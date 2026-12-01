@@ -7,6 +7,12 @@ on:
     # and corrections. If nothing changed, nothing is committed.
     - cron: "0 6 2,10,20 * *"
   workflow_dispatch:        # "Run workflow" button in the Actions tab
+  push:                     # also run when the script or this workflow changes
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/**"
+      - "requirements.txt"
 
 permissions:
   contents: write           # allow the job to commit updated CSVs
