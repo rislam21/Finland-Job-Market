@@ -1,5 +1,7 @@
 # Finland Job Market Dashboard
 
+[![Update job market data](https://github.com/rislam21/Finland-Job-Market/actions/workflows/update-data.yml/badge.svg)](https://github.com/rislam21/Finland-Job-Market/actions/workflows/update-data.yml)
+
 An automatically updated analysis of job vacancies and jobseekers in Finland by region and occupation, from 2009 to the present, built with **Python, GitHub Actions and Power BI**.
 
 **Pipeline:** StatFin PxWeb API → Python (pandas) → 12-month forecast → GitHub Actions (monthly) → CSV in this repo → Power BI (scheduled refresh)
@@ -63,26 +65,38 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 | `data/last_updated.csv` | When the data was last refreshed and the latest month |
 
 ## How the automation works
-`.github/workflows/update-data.yml` runs on the 2nd, 10th and 20th of every month, and whenever the pipeline code changes. It downloads the latest data and commits the CSVs only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
+`.github/workflows/update-data.yml` runs on the 2nd, 10th and 20th of every month, and whenever the pipeline code changes. It downloads the latest data, re-trains the forecast models, and commits the CSVs only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
 
 ## Run locally
 ```bash
 pip install -r requirements.txt
-python scripts/finland_vacancies.py
+python scripts/finland_vacancies.py   # download data (and quick-look charts)
+python scripts/forecast.py            # backtest models and write the forecast (about 20 s)
 ```
 
 ## Power BI
 In Power BI Desktop choose **Get data → Web** and use these raw file links:
 ```
-https://raw.githubusercontent.com/rislam21/finland-job-market/main/data/vacancies_region_monthly.csv
-https://raw.githubusercontent.com/rislam21/finland-job-market/main/data/vacancies_region_occupation.csv
-https://raw.githubusercontent.com/rislam21/finland-job-market/main/data/last_updated.csv
+https://raw.githubusercontent.com/rislam21/Finland-Job-Market/main/data/vacancies_region_monthly.csv
+https://raw.githubusercontent.com/rislam21/Finland-Job-Market/main/data/vacancies_region_occupation.csv
+https://raw.githubusercontent.com/rislam21/Finland-Job-Market/main/data/last_updated.csv
+https://raw.githubusercontent.com/rislam21/Finland-Job-Market/main/data/forecast.csv
 ```
 After publishing to the Power BI Service, set up a scheduled refresh under the semantic model's settings. No gateway is needed.
 
 Step-by-step build guides with every DAX measure:
 - [Page 1 guide (PDF)](docs/Finland_Job_Market_Dashboard_Page1_Guide.pdf)
 - [Pages 2–3 and publishing guide (PDF)](docs/Finland_Job_Market_Dashboard_Pages2-3_Guide.pdf)
+
+## Project structure
+```
+.github/workflows/update-data.yml   monthly automation (data + forecast)
+scripts/finland_vacancies.py        downloads data from the StatFin PxWeb API
+scripts/forecast.py                 models, backtest and 12-month forecast
+notebooks/forecasting.ipynb         forecasting analysis, explained step by step
+data/                               CSV files read by Power BI (updated automatically)
+docs/                               Power BI build guides (PDF) and dashboard screenshots
+```
 
 ## Skills demonstrated
 Python (requests, pandas, scikit-learn, scipy) · time-series forecasting and backtesting · REST API (PxWeb, JSON-stat) · GitHub Actions automation · Power Query · DAX · Power BI dashboard design · labour market data analysis · documentation
