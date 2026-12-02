@@ -1,0 +1,961 @@
+model,RegionName,horizon,MAPE
+ensemble,Central Finland,1,10.3
+ensemble,Central Finland,2,13.97
+ensemble,Central Finland,3,16.6
+ensemble,Central Finland,4,19.64
+ensemble,Central Finland,5,20.79
+ensemble,Central Finland,6,22.32
+ensemble,Central Finland,7,22.51
+ensemble,Central Finland,8,25.16
+ensemble,Central Finland,9,26.01
+ensemble,Central Finland,10,27.15
+ensemble,Central Finland,11,29.18
+ensemble,Central Finland,12,32.34
+ensemble,Central Ostrobothnia,1,13.2
+ensemble,Central Ostrobothnia,2,18.23
+ensemble,Central Ostrobothnia,3,18.9
+ensemble,Central Ostrobothnia,4,22.15
+ensemble,Central Ostrobothnia,5,21.98
+ensemble,Central Ostrobothnia,6,22.81
+ensemble,Central Ostrobothnia,7,25.31
+ensemble,Central Ostrobothnia,8,24.54
+ensemble,Central Ostrobothnia,9,27.62
+ensemble,Central Ostrobothnia,10,29.58
+ensemble,Central Ostrobothnia,11,29.91
+ensemble,Central Ostrobothnia,12,33.92
+ensemble,Kainuu,1,9.48
+ensemble,Kainuu,2,12.35
+ensemble,Kainuu,3,15.31
+ensemble,Kainuu,4,16.24
+ensemble,Kainuu,5,17.22
+ensemble,Kainuu,6,20.72
+ensemble,Kainuu,7,19.34
+ensemble,Kainuu,8,20.81
+ensemble,Kainuu,9,25.36
+ensemble,Kainuu,10,24.03
+ensemble,Kainuu,11,25.46
+ensemble,Kainuu,12,30.53
+ensemble,Kanta-Häme,1,11.72
+ensemble,Kanta-Häme,2,14.28
+ensemble,Kanta-Häme,3,17.4
+ensemble,Kanta-Häme,4,20.45
+ensemble,Kanta-Häme,5,20.87
+ensemble,Kanta-Häme,6,23.35
+ensemble,Kanta-Häme,7,26.41
+ensemble,Kanta-Häme,8,26.05
+ensemble,Kanta-Häme,9,28.97
+ensemble,Kanta-Häme,10,31.01
+ensemble,Kanta-Häme,11,32.16
+ensemble,Kanta-Häme,12,35.56
+ensemble,Kymenlaakso,1,10.77
+ensemble,Kymenlaakso,2,14.37
+ensemble,Kymenlaakso,3,17.28
+ensemble,Kymenlaakso,4,21.04
+ensemble,Kymenlaakso,5,23.6
+ensemble,Kymenlaakso,6,24.82
+ensemble,Kymenlaakso,7,27.13
+ensemble,Kymenlaakso,8,28.74
+ensemble,Kymenlaakso,9,27.63
+ensemble,Kymenlaakso,10,27.38
+ensemble,Kymenlaakso,11,27.83
+ensemble,Kymenlaakso,12,27.3
+ensemble,Lapland,1,9.89
+ensemble,Lapland,2,13.0
+ensemble,Lapland,3,15.56
+ensemble,Lapland,4,18.33
+ensemble,Lapland,5,19.8
+ensemble,Lapland,6,20.66
+ensemble,Lapland,7,23.09
+ensemble,Lapland,8,24.24
+ensemble,Lapland,9,22.86
+ensemble,Lapland,10,23.88
+ensemble,Lapland,11,25.22
+ensemble,Lapland,12,25.6
+ensemble,North Karelia,1,12.68
+ensemble,North Karelia,2,14.61
+ensemble,North Karelia,3,18.0
+ensemble,North Karelia,4,20.64
+ensemble,North Karelia,5,20.72
+ensemble,North Karelia,6,24.36
+ensemble,North Karelia,7,25.59
+ensemble,North Karelia,8,25.26
+ensemble,North Karelia,9,27.93
+ensemble,North Karelia,10,28.76
+ensemble,North Karelia,11,29.12
+ensemble,North Karelia,12,33.37
+ensemble,North Ostrobothnia,1,8.31
+ensemble,North Ostrobothnia,2,11.75
+ensemble,North Ostrobothnia,3,14.13
+ensemble,North Ostrobothnia,4,15.77
+ensemble,North Ostrobothnia,5,18.0
+ensemble,North Ostrobothnia,6,18.98
+ensemble,North Ostrobothnia,7,19.62
+ensemble,North Ostrobothnia,8,22.01
+ensemble,North Ostrobothnia,9,22.75
+ensemble,North Ostrobothnia,10,23.31
+ensemble,North Ostrobothnia,11,26.29
+ensemble,North Ostrobothnia,12,28.16
+ensemble,North Savo,1,9.28
+ensemble,North Savo,2,10.63
+ensemble,North Savo,3,13.26
+ensemble,North Savo,4,16.15
+ensemble,North Savo,5,17.91
+ensemble,North Savo,6,20.03
+ensemble,North Savo,7,21.67
+ensemble,North Savo,8,22.88
+ensemble,North Savo,9,24.04
+ensemble,North Savo,10,26.05
+ensemble,North Savo,11,26.92
+ensemble,North Savo,12,29.59
+ensemble,Ostrobothnia,1,14.5
+ensemble,Ostrobothnia,2,15.35
+ensemble,Ostrobothnia,3,18.47
+ensemble,Ostrobothnia,4,21.95
+ensemble,Ostrobothnia,5,23.74
+ensemble,Ostrobothnia,6,25.34
+ensemble,Ostrobothnia,7,28.17
+ensemble,Ostrobothnia,8,29.86
+ensemble,Ostrobothnia,9,32.44
+ensemble,Ostrobothnia,10,36.24
+ensemble,Ostrobothnia,11,35.37
+ensemble,Ostrobothnia,12,38.23
+ensemble,Pirkanmaa,1,9.69
+ensemble,Pirkanmaa,2,12.69
+ensemble,Pirkanmaa,3,15.72
+ensemble,Pirkanmaa,4,16.82
+ensemble,Pirkanmaa,5,20.08
+ensemble,Pirkanmaa,6,22.26
+ensemble,Pirkanmaa,7,23.65
+ensemble,Pirkanmaa,8,25.43
+ensemble,Pirkanmaa,9,28.38
+ensemble,Pirkanmaa,10,28.1
+ensemble,Pirkanmaa,11,30.58
+ensemble,Pirkanmaa,12,35.17
+ensemble,Päijät-Häme,1,10.38
+ensemble,Päijät-Häme,2,13.72
+ensemble,Päijät-Häme,3,15.34
+ensemble,Päijät-Häme,4,19.18
+ensemble,Päijät-Häme,5,20.16
+ensemble,Päijät-Häme,6,21.68
+ensemble,Päijät-Häme,7,26.4
+ensemble,Päijät-Häme,8,26.36
+ensemble,Päijät-Häme,9,28.36
+ensemble,Päijät-Häme,10,31.3
+ensemble,Päijät-Häme,11,30.17
+ensemble,Päijät-Häme,12,33.59
+ensemble,Satakunta,1,10.27
+ensemble,Satakunta,2,12.37
+ensemble,Satakunta,3,16.92
+ensemble,Satakunta,4,17.92
+ensemble,Satakunta,5,20.84
+ensemble,Satakunta,6,21.0
+ensemble,Satakunta,7,22.09
+ensemble,Satakunta,8,24.1
+ensemble,Satakunta,9,25.84
+ensemble,Satakunta,10,24.81
+ensemble,Satakunta,11,27.54
+ensemble,Satakunta,12,30.3
+ensemble,South Karelia,1,10.19
+ensemble,South Karelia,2,11.03
+ensemble,South Karelia,3,12.08
+ensemble,South Karelia,4,16.06
+ensemble,South Karelia,5,15.69
+ensemble,South Karelia,6,17.95
+ensemble,South Karelia,7,22.38
+ensemble,South Karelia,8,21.48
+ensemble,South Karelia,9,22.3
+ensemble,South Karelia,10,25.01
+ensemble,South Karelia,11,25.07
+ensemble,South Karelia,12,26.9
+ensemble,South Ostrobothnia,1,9.55
+ensemble,South Ostrobothnia,2,13.13
+ensemble,South Ostrobothnia,3,14.34
+ensemble,South Ostrobothnia,4,16.41
+ensemble,South Ostrobothnia,5,18.89
+ensemble,South Ostrobothnia,6,19.3
+ensemble,South Ostrobothnia,7,20.34
+ensemble,South Ostrobothnia,8,23.22
+ensemble,South Ostrobothnia,9,25.73
+ensemble,South Ostrobothnia,10,27.51
+ensemble,South Ostrobothnia,11,29.21
+ensemble,South Ostrobothnia,12,33.7
+ensemble,South Savo,1,14.19
+ensemble,South Savo,2,15.85
+ensemble,South Savo,3,20.08
+ensemble,South Savo,4,22.33
+ensemble,South Savo,5,24.38
+ensemble,South Savo,6,25.04
+ensemble,South Savo,7,26.47
+ensemble,South Savo,8,29.55
+ensemble,South Savo,9,27.58
+ensemble,South Savo,10,26.8
+ensemble,South Savo,11,31.21
+ensemble,South Savo,12,32.97
+ensemble,Southwest Finland,1,8.3
+ensemble,Southwest Finland,2,11.91
+ensemble,Southwest Finland,3,15.26
+ensemble,Southwest Finland,4,16.52
+ensemble,Southwest Finland,5,19.1
+ensemble,Southwest Finland,6,21.49
+ensemble,Southwest Finland,7,22.4
+ensemble,Southwest Finland,8,23.66
+ensemble,Southwest Finland,9,26.4
+ensemble,Southwest Finland,10,26.58
+ensemble,Southwest Finland,11,29.37
+ensemble,Southwest Finland,12,32.79
+ensemble,Uusimaa,1,8.47
+ensemble,Uusimaa,2,11.61
+ensemble,Uusimaa,3,14.28
+ensemble,Uusimaa,4,16.9
+ensemble,Uusimaa,5,19.12
+ensemble,Uusimaa,6,21.14
+ensemble,Uusimaa,7,22.68
+ensemble,Uusimaa,8,24.69
+ensemble,Uusimaa,9,28.34
+ensemble,Uusimaa,10,30.38
+ensemble,Uusimaa,11,32.19
+ensemble,Uusimaa,12,37.11
+ensemble,Whole country,1,6.32
+ensemble,Whole country,2,8.66
+ensemble,Whole country,3,11.08
+ensemble,Whole country,4,12.25
+ensemble,Whole country,5,14.2
+ensemble,Whole country,6,16.38
+ensemble,Whole country,7,18.16
+ensemble,Whole country,8,19.93
+ensemble,Whole country,9,22.16
+ensemble,Whole country,10,22.09
+ensemble,Whole country,11,24.16
+ensemble,Whole country,12,26.87
+ensemble,Åland,1,12.49
+ensemble,Åland,2,12.42
+ensemble,Åland,3,19.69
+ensemble,Åland,4,21.79
+ensemble,Åland,5,18.78
+ensemble,Åland,6,24.75
+ensemble,Åland,7,26.39
+ensemble,Åland,8,24.42
+ensemble,Åland,9,27.52
+ensemble,Åland,10,29.14
+ensemble,Åland,11,27.33
+ensemble,Åland,12,29.66
+global_ridge,Central Finland,1,10.63
+global_ridge,Central Finland,2,13.66
+global_ridge,Central Finland,3,16.04
+global_ridge,Central Finland,4,19.35
+global_ridge,Central Finland,5,21.08
+global_ridge,Central Finland,6,22.33
+global_ridge,Central Finland,7,23.15
+global_ridge,Central Finland,8,25.9
+global_ridge,Central Finland,9,27.24
+global_ridge,Central Finland,10,28.07
+global_ridge,Central Finland,11,31.29
+global_ridge,Central Finland,12,34.76
+global_ridge,Central Ostrobothnia,1,12.1
+global_ridge,Central Ostrobothnia,2,20.54
+global_ridge,Central Ostrobothnia,3,18.82
+global_ridge,Central Ostrobothnia,4,22.56
+global_ridge,Central Ostrobothnia,5,23.82
+global_ridge,Central Ostrobothnia,6,22.19
+global_ridge,Central Ostrobothnia,7,24.96
+global_ridge,Central Ostrobothnia,8,25.19
+global_ridge,Central Ostrobothnia,9,26.06
+global_ridge,Central Ostrobothnia,10,28.7
+global_ridge,Central Ostrobothnia,11,31.64
+global_ridge,Central Ostrobothnia,12,33.56
+global_ridge,Kainuu,1,9.56
+global_ridge,Kainuu,2,13.02
+global_ridge,Kainuu,3,16.45
+global_ridge,Kainuu,4,16.04
+global_ridge,Kainuu,5,18.15
+global_ridge,Kainuu,6,22.25
+global_ridge,Kainuu,7,20.58
+global_ridge,Kainuu,8,22.42
+global_ridge,Kainuu,9,26.17
+global_ridge,Kainuu,10,24.74
+global_ridge,Kainuu,11,26.88
+global_ridge,Kainuu,12,32.27
+global_ridge,Kanta-Häme,1,11.05
+global_ridge,Kanta-Häme,2,14.68
+global_ridge,Kanta-Häme,3,16.92
+global_ridge,Kanta-Häme,4,20.74
+global_ridge,Kanta-Häme,5,22.78
+global_ridge,Kanta-Häme,6,24.51
+global_ridge,Kanta-Häme,7,26.82
+global_ridge,Kanta-Häme,8,28.45
+global_ridge,Kanta-Häme,9,30.69
+global_ridge,Kanta-Häme,10,31.95
+global_ridge,Kanta-Häme,11,34.33
+global_ridge,Kanta-Häme,12,37.61
+global_ridge,Kymenlaakso,1,10.06
+global_ridge,Kymenlaakso,2,13.71
+global_ridge,Kymenlaakso,3,15.34
+global_ridge,Kymenlaakso,4,18.34
+global_ridge,Kymenlaakso,5,21.23
+global_ridge,Kymenlaakso,6,22.72
+global_ridge,Kymenlaakso,7,24.81
+global_ridge,Kymenlaakso,8,27.1
+global_ridge,Kymenlaakso,9,26.7
+global_ridge,Kymenlaakso,10,26.94
+global_ridge,Kymenlaakso,11,28.18
+global_ridge,Kymenlaakso,12,28.95
+global_ridge,Lapland,1,9.31
+global_ridge,Lapland,2,13.54
+global_ridge,Lapland,3,16.28
+global_ridge,Lapland,4,19.18
+global_ridge,Lapland,5,21.08
+global_ridge,Lapland,6,21.83
+global_ridge,Lapland,7,24.32
+global_ridge,Lapland,8,25.07
+global_ridge,Lapland,9,24.3
+global_ridge,Lapland,10,24.98
+global_ridge,Lapland,11,25.15
+global_ridge,Lapland,12,26.4
+global_ridge,North Karelia,1,11.92
+global_ridge,North Karelia,2,14.37
+global_ridge,North Karelia,3,17.25
+global_ridge,North Karelia,4,19.58
+global_ridge,North Karelia,5,20.38
+global_ridge,North Karelia,6,23.03
+global_ridge,North Karelia,7,23.91
+global_ridge,North Karelia,8,24.98
+global_ridge,North Karelia,9,27.07
+global_ridge,North Karelia,10,29.13
+global_ridge,North Karelia,11,30.18
+global_ridge,North Karelia,12,34.5
+global_ridge,North Ostrobothnia,1,8.15
+global_ridge,North Ostrobothnia,2,11.45
+global_ridge,North Ostrobothnia,3,13.27
+global_ridge,North Ostrobothnia,4,13.78
+global_ridge,North Ostrobothnia,5,16.81
+global_ridge,North Ostrobothnia,6,18.46
+global_ridge,North Ostrobothnia,7,18.8
+global_ridge,North Ostrobothnia,8,21.51
+global_ridge,North Ostrobothnia,9,23.04
+global_ridge,North Ostrobothnia,10,23.21
+global_ridge,North Ostrobothnia,11,26.37
+global_ridge,North Ostrobothnia,12,29.38
+global_ridge,North Savo,1,9.45
+global_ridge,North Savo,2,10.72
+global_ridge,North Savo,3,13.02
+global_ridge,North Savo,4,16.16
+global_ridge,North Savo,5,18.15
+global_ridge,North Savo,6,20.0
+global_ridge,North Savo,7,22.09
+global_ridge,North Savo,8,23.9
+global_ridge,North Savo,9,24.96
+global_ridge,North Savo,10,27.76
+global_ridge,North Savo,11,29.14
+global_ridge,North Savo,12,32.39
+global_ridge,Ostrobothnia,1,15.35
+global_ridge,Ostrobothnia,2,16.03
+global_ridge,Ostrobothnia,3,19.16
+global_ridge,Ostrobothnia,4,21.69
+global_ridge,Ostrobothnia,5,22.92
+global_ridge,Ostrobothnia,6,26.21
+global_ridge,Ostrobothnia,7,29.12
+global_ridge,Ostrobothnia,8,30.61
+global_ridge,Ostrobothnia,9,33.56
+global_ridge,Ostrobothnia,10,36.54
+global_ridge,Ostrobothnia,11,37.14
+global_ridge,Ostrobothnia,12,41.12
+global_ridge,Pirkanmaa,1,9.11
+global_ridge,Pirkanmaa,2,12.42
+global_ridge,Pirkanmaa,3,16.25
+global_ridge,Pirkanmaa,4,18.25
+global_ridge,Pirkanmaa,5,21.46
+global_ridge,Pirkanmaa,6,24.67
+global_ridge,Pirkanmaa,7,26.13
+global_ridge,Pirkanmaa,8,28.18
+global_ridge,Pirkanmaa,9,31.07
+global_ridge,Pirkanmaa,10,31.05
+global_ridge,Pirkanmaa,11,34.17
+global_ridge,Pirkanmaa,12,38.52
+global_ridge,Päijät-Häme,1,10.03
+global_ridge,Päijät-Häme,2,13.04
+global_ridge,Päijät-Häme,3,16.04
+global_ridge,Päijät-Häme,4,19.69
+global_ridge,Päijät-Häme,5,21.02
+global_ridge,Päijät-Häme,6,23.14
+global_ridge,Päijät-Häme,7,27.09
+global_ridge,Päijät-Häme,8,26.56
+global_ridge,Päijät-Häme,9,29.14
+global_ridge,Päijät-Häme,10,32.72
+global_ridge,Päijät-Häme,11,32.48
+global_ridge,Päijät-Häme,12,36.79
+global_ridge,Satakunta,1,9.36
+global_ridge,Satakunta,2,12.74
+global_ridge,Satakunta,3,17.0
+global_ridge,Satakunta,4,17.9
+global_ridge,Satakunta,5,21.36
+global_ridge,Satakunta,6,22.37
+global_ridge,Satakunta,7,22.48
+global_ridge,Satakunta,8,25.36
+global_ridge,Satakunta,9,26.57
+global_ridge,Satakunta,10,25.83
+global_ridge,Satakunta,11,29.04
+global_ridge,Satakunta,12,32.27
+global_ridge,South Karelia,1,9.56
+global_ridge,South Karelia,2,11.91
+global_ridge,South Karelia,3,12.8
+global_ridge,South Karelia,4,15.77
+global_ridge,South Karelia,5,16.51
+global_ridge,South Karelia,6,17.91
+global_ridge,South Karelia,7,20.91
+global_ridge,South Karelia,8,21.74
+global_ridge,South Karelia,9,23.01
+global_ridge,South Karelia,10,24.69
+global_ridge,South Karelia,11,26.42
+global_ridge,South Karelia,12,29.24
+global_ridge,South Ostrobothnia,1,9.87
+global_ridge,South Ostrobothnia,2,14.65
+global_ridge,South Ostrobothnia,3,16.61
+global_ridge,South Ostrobothnia,4,17.8
+global_ridge,South Ostrobothnia,5,21.01
+global_ridge,South Ostrobothnia,6,21.79
+global_ridge,South Ostrobothnia,7,22.23
+global_ridge,South Ostrobothnia,8,25.89
+global_ridge,South Ostrobothnia,9,28.03
+global_ridge,South Ostrobothnia,10,29.0
+global_ridge,South Ostrobothnia,11,31.91
+global_ridge,South Ostrobothnia,12,36.47
+global_ridge,South Savo,1,12.3
+global_ridge,South Savo,2,16.71
+global_ridge,South Savo,3,20.04
+global_ridge,South Savo,4,21.11
+global_ridge,South Savo,5,25.2
+global_ridge,South Savo,6,25.04
+global_ridge,South Savo,7,25.43
+global_ridge,South Savo,8,30.53
+global_ridge,South Savo,9,28.19
+global_ridge,South Savo,10,27.55
+global_ridge,South Savo,11,33.15
+global_ridge,South Savo,12,34.47
+global_ridge,Southwest Finland,1,7.42
+global_ridge,Southwest Finland,2,11.5
+global_ridge,Southwest Finland,3,14.47
+global_ridge,Southwest Finland,4,15.39
+global_ridge,Southwest Finland,5,18.39
+global_ridge,Southwest Finland,6,21.09
+global_ridge,Southwest Finland,7,21.56
+global_ridge,Southwest Finland,8,23.77
+global_ridge,Southwest Finland,9,26.79
+global_ridge,Southwest Finland,10,28.03
+global_ridge,Southwest Finland,11,31.44
+global_ridge,Southwest Finland,12,35.92
+global_ridge,Uusimaa,1,8.46
+global_ridge,Uusimaa,2,12.4
+global_ridge,Uusimaa,3,15.26
+global_ridge,Uusimaa,4,18.0
+global_ridge,Uusimaa,5,20.85
+global_ridge,Uusimaa,6,22.96
+global_ridge,Uusimaa,7,24.7
+global_ridge,Uusimaa,8,26.86
+global_ridge,Uusimaa,9,30.44
+global_ridge,Uusimaa,10,32.8
+global_ridge,Uusimaa,11,34.68
+global_ridge,Uusimaa,12,40.32
+global_ridge,Whole country,1,6.84
+global_ridge,Whole country,2,9.97
+global_ridge,Whole country,3,12.35
+global_ridge,Whole country,4,14.37
+global_ridge,Whole country,5,17.14
+global_ridge,Whole country,6,19.77
+global_ridge,Whole country,7,21.29
+global_ridge,Whole country,8,23.05
+global_ridge,Whole country,9,25.28
+global_ridge,Whole country,10,25.19
+global_ridge,Whole country,11,27.2
+global_ridge,Whole country,12,30.04
+global_ridge,Åland,1,13.27
+global_ridge,Åland,2,12.6
+global_ridge,Åland,3,19.92
+global_ridge,Åland,4,23.32
+global_ridge,Åland,5,19.84
+global_ridge,Åland,6,24.21
+global_ridge,Åland,7,28.4
+global_ridge,Åland,8,25.26
+global_ridge,Åland,9,27.79
+global_ridge,Åland,10,30.89
+global_ridge,Åland,11,28.17
+global_ridge,Åland,12,30.82
+holt_winters,Central Finland,1,11.18
+holt_winters,Central Finland,2,14.7
+holt_winters,Central Finland,3,17.83
+holt_winters,Central Finland,4,21.62
+holt_winters,Central Finland,5,22.43
+holt_winters,Central Finland,6,23.44
+holt_winters,Central Finland,7,23.99
+holt_winters,Central Finland,8,25.58
+holt_winters,Central Finland,9,26.36
+holt_winters,Central Finland,10,27.1
+holt_winters,Central Finland,11,27.83
+holt_winters,Central Finland,12,30.44
+holt_winters,Central Ostrobothnia,1,15.03
+holt_winters,Central Ostrobothnia,2,17.87
+holt_winters,Central Ostrobothnia,3,20.43
+holt_winters,Central Ostrobothnia,4,22.65
+holt_winters,Central Ostrobothnia,5,21.89
+holt_winters,Central Ostrobothnia,6,24.68
+holt_winters,Central Ostrobothnia,7,26.21
+holt_winters,Central Ostrobothnia,8,24.97
+holt_winters,Central Ostrobothnia,9,29.53
+holt_winters,Central Ostrobothnia,10,30.88
+holt_winters,Central Ostrobothnia,11,28.89
+holt_winters,Central Ostrobothnia,12,34.7
+holt_winters,Kainuu,1,11.55
+holt_winters,Kainuu,2,14.63
+holt_winters,Kainuu,3,17.14
+holt_winters,Kainuu,4,18.31
+holt_winters,Kainuu,5,18.47
+holt_winters,Kainuu,6,22.22
+holt_winters,Kainuu,7,21.04
+holt_winters,Kainuu,8,22.24
+holt_winters,Kainuu,9,26.73
+holt_winters,Kainuu,10,24.35
+holt_winters,Kainuu,11,24.27
+holt_winters,Kainuu,12,29.34
+holt_winters,Kanta-Häme,1,13.22
+holt_winters,Kanta-Häme,2,15.58
+holt_winters,Kanta-Häme,3,19.84
+holt_winters,Kanta-Häme,4,22.5
+holt_winters,Kanta-Häme,5,21.87
+holt_winters,Kanta-Häme,6,23.9
+holt_winters,Kanta-Häme,7,28.64
+holt_winters,Kanta-Häme,8,26.57
+holt_winters,Kanta-Häme,9,29.41
+holt_winters,Kanta-Häme,10,31.55
+holt_winters,Kanta-Häme,11,30.85
+holt_winters,Kanta-Häme,12,33.93
+holt_winters,Kymenlaakso,1,12.72
+holt_winters,Kymenlaakso,2,16.35
+holt_winters,Kymenlaakso,3,22.12
+holt_winters,Kymenlaakso,4,26.95
+holt_winters,Kymenlaakso,5,30.01
+holt_winters,Kymenlaakso,6,30.98
+holt_winters,Kymenlaakso,7,30.67
+holt_winters,Kymenlaakso,8,31.79
+holt_winters,Kymenlaakso,9,29.81
+holt_winters,Kymenlaakso,10,28.29
+holt_winters,Kymenlaakso,11,27.91
+holt_winters,Kymenlaakso,12,25.88
+holt_winters,Lapland,1,11.36
+holt_winters,Lapland,2,13.96
+holt_winters,Lapland,3,15.85
+holt_winters,Lapland,4,18.77
+holt_winters,Lapland,5,20.69
+holt_winters,Lapland,6,21.54
+holt_winters,Lapland,7,23.1
+holt_winters,Lapland,8,24.5
+holt_winters,Lapland,9,22.73
+holt_winters,Lapland,10,23.35
+holt_winters,Lapland,11,25.71
+holt_winters,Lapland,12,24.97
+holt_winters,North Karelia,1,14.44
+holt_winters,North Karelia,2,15.97
+holt_winters,North Karelia,3,19.7
+holt_winters,North Karelia,4,23.11
+holt_winters,North Karelia,5,23.43
+holt_winters,North Karelia,6,26.87
+holt_winters,North Karelia,7,28.34
+holt_winters,North Karelia,8,26.99
+holt_winters,North Karelia,9,30.32
+holt_winters,North Karelia,10,28.86
+holt_winters,North Karelia,11,28.27
+holt_winters,North Karelia,12,32.52
+holt_winters,North Ostrobothnia,1,10.43
+holt_winters,North Ostrobothnia,2,13.77
+holt_winters,North Ostrobothnia,3,17.11
+holt_winters,North Ostrobothnia,4,19.81
+holt_winters,North Ostrobothnia,5,22.1
+holt_winters,North Ostrobothnia,6,22.65
+holt_winters,North Ostrobothnia,7,23.06
+holt_winters,North Ostrobothnia,8,24.23
+holt_winters,North Ostrobothnia,9,24.49
+holt_winters,North Ostrobothnia,10,24.46
+holt_winters,North Ostrobothnia,11,26.45
+holt_winters,North Ostrobothnia,12,27.18
+holt_winters,North Savo,1,9.98
+holt_winters,North Savo,2,11.75
+holt_winters,North Savo,3,15.12
+holt_winters,North Savo,4,18.38
+holt_winters,North Savo,5,19.69
+holt_winters,North Savo,6,21.24
+holt_winters,North Savo,7,22.71
+holt_winters,North Savo,8,23.5
+holt_winters,North Savo,9,24.26
+holt_winters,North Savo,10,25.15
+holt_winters,North Savo,11,25.13
+holt_winters,North Savo,12,27.19
+holt_winters,Ostrobothnia,1,15.57
+holt_winters,Ostrobothnia,2,17.14
+holt_winters,Ostrobothnia,3,20.26
+holt_winters,Ostrobothnia,4,23.9
+holt_winters,Ostrobothnia,5,25.89
+holt_winters,Ostrobothnia,6,26.55
+holt_winters,Ostrobothnia,7,29.23
+holt_winters,Ostrobothnia,8,30.59
+holt_winters,Ostrobothnia,9,32.3
+holt_winters,Ostrobothnia,10,36.56
+holt_winters,Ostrobothnia,11,34.29
+holt_winters,Ostrobothnia,12,35.91
+holt_winters,Pirkanmaa,1,10.75
+holt_winters,Pirkanmaa,2,14.13
+holt_winters,Pirkanmaa,3,16.58
+holt_winters,Pirkanmaa,4,18.91
+holt_winters,Pirkanmaa,5,22.63
+holt_winters,Pirkanmaa,6,24.12
+holt_winters,Pirkanmaa,7,23.52
+holt_winters,Pirkanmaa,8,24.18
+holt_winters,Pirkanmaa,9,26.66
+holt_winters,Pirkanmaa,10,25.61
+holt_winters,Pirkanmaa,11,28.35
+holt_winters,Pirkanmaa,12,32.67
+holt_winters,Päijät-Häme,1,11.41
+holt_winters,Päijät-Häme,2,15.21
+holt_winters,Päijät-Häme,3,16.57
+holt_winters,Päijät-Häme,4,18.96
+holt_winters,Päijät-Häme,5,20.51
+holt_winters,Päijät-Häme,6,21.34
+holt_winters,Päijät-Häme,7,26.96
+holt_winters,Päijät-Häme,8,27.29
+holt_winters,Päijät-Häme,9,28.52
+holt_winters,Päijät-Häme,10,31.58
+holt_winters,Päijät-Häme,11,29.57
+holt_winters,Päijät-Häme,12,31.47
+holt_winters,Satakunta,1,11.7
+holt_winters,Satakunta,2,13.23
+holt_winters,Satakunta,3,18.31
+holt_winters,Satakunta,4,20.0
+holt_winters,Satakunta,5,21.85
+holt_winters,Satakunta,6,22.86
+holt_winters,Satakunta,7,24.46
+holt_winters,Satakunta,8,25.21
+holt_winters,Satakunta,9,26.22
+holt_winters,Satakunta,10,25.01
+holt_winters,Satakunta,11,26.54
+holt_winters,Satakunta,12,28.64
+holt_winters,South Karelia,1,12.01
+holt_winters,South Karelia,2,12.46
+holt_winters,South Karelia,3,13.72
+holt_winters,South Karelia,4,19.86
+holt_winters,South Karelia,5,18.11
+holt_winters,South Karelia,6,18.81
+holt_winters,South Karelia,7,24.97
+holt_winters,South Karelia,8,23.6
+holt_winters,South Karelia,9,22.65
+holt_winters,South Karelia,10,25.63
+holt_winters,South Karelia,11,24.1
+holt_winters,South Karelia,12,24.86
+holt_winters,South Ostrobothnia,1,10.82
+holt_winters,South Ostrobothnia,2,13.48
+holt_winters,South Ostrobothnia,3,14.04
+holt_winters,South Ostrobothnia,4,17.05
+holt_winters,South Ostrobothnia,5,19.98
+holt_winters,South Ostrobothnia,6,19.55
+holt_winters,South Ostrobothnia,7,20.96
+holt_winters,South Ostrobothnia,8,22.21
+holt_winters,South Ostrobothnia,9,23.93
+holt_winters,South Ostrobothnia,10,26.49
+holt_winters,South Ostrobothnia,11,27.6
+holt_winters,South Ostrobothnia,12,31.23
+holt_winters,South Savo,1,16.97
+holt_winters,South Savo,2,18.0
+holt_winters,South Savo,3,21.82
+holt_winters,South Savo,4,25.18
+holt_winters,South Savo,5,26.61
+holt_winters,South Savo,6,27.32
+holt_winters,South Savo,7,28.35
+holt_winters,South Savo,8,29.83
+holt_winters,South Savo,9,27.94
+holt_winters,South Savo,10,26.69
+holt_winters,South Savo,11,30.03
+holt_winters,South Savo,12,32.04
+holt_winters,Southwest Finland,1,10.15
+holt_winters,Southwest Finland,2,13.49
+holt_winters,Southwest Finland,3,17.13
+holt_winters,Southwest Finland,4,19.71
+holt_winters,Southwest Finland,5,21.71
+holt_winters,Southwest Finland,6,23.42
+holt_winters,Southwest Finland,7,25.2
+holt_winters,Southwest Finland,8,25.79
+holt_winters,Southwest Finland,9,27.36
+holt_winters,Southwest Finland,10,26.41
+holt_winters,Southwest Finland,11,28.0
+holt_winters,Southwest Finland,12,30.23
+holt_winters,Uusimaa,1,8.99
+holt_winters,Uusimaa,2,12.06
+holt_winters,Uusimaa,3,14.91
+holt_winters,Uusimaa,4,18.19
+holt_winters,Uusimaa,5,20.38
+holt_winters,Uusimaa,6,21.12
+holt_winters,Uusimaa,7,22.7
+holt_winters,Uusimaa,8,24.69
+holt_winters,Uusimaa,9,26.84
+holt_winters,Uusimaa,10,28.44
+holt_winters,Uusimaa,11,30.1
+holt_winters,Uusimaa,12,34.5
+holt_winters,Whole country,1,6.71
+holt_winters,Whole country,2,9.5
+holt_winters,Whole country,3,13.08
+holt_winters,Whole country,4,15.11
+holt_winters,Whole country,5,16.52
+holt_winters,Whole country,6,18.05
+holt_winters,Whole country,7,18.89
+holt_winters,Whole country,8,18.92
+holt_winters,Whole country,9,20.44
+holt_winters,Whole country,10,21.54
+holt_winters,Whole country,11,22.64
+holt_winters,Whole country,12,24.07
+holt_winters,Åland,1,12.54
+holt_winters,Åland,2,13.53
+holt_winters,Åland,3,20.06
+holt_winters,Åland,4,21.68
+holt_winters,Åland,5,20.14
+holt_winters,Åland,6,26.46
+holt_winters,Åland,7,25.93
+holt_winters,Åland,8,24.86
+holt_winters,Åland,9,28.07
+holt_winters,Åland,10,28.48
+holt_winters,Åland,11,26.95
+holt_winters,Åland,12,29.28
+seasonal_naive,Central Finland,1,26.79
+seasonal_naive,Central Finland,2,27.14
+seasonal_naive,Central Finland,3,27.08
+seasonal_naive,Central Finland,4,29.07
+seasonal_naive,Central Finland,5,29.1
+seasonal_naive,Central Finland,6,28.64
+seasonal_naive,Central Finland,7,29.88
+seasonal_naive,Central Finland,8,31.37
+seasonal_naive,Central Finland,9,29.71
+seasonal_naive,Central Finland,10,30.54
+seasonal_naive,Central Finland,11,31.58
+seasonal_naive,Central Finland,12,29.94
+seasonal_naive,Central Ostrobothnia,1,29.09
+seasonal_naive,Central Ostrobothnia,2,28.34
+seasonal_naive,Central Ostrobothnia,3,29.2
+seasonal_naive,Central Ostrobothnia,4,30.46
+seasonal_naive,Central Ostrobothnia,5,28.65
+seasonal_naive,Central Ostrobothnia,6,31.67
+seasonal_naive,Central Ostrobothnia,7,32.94
+seasonal_naive,Central Ostrobothnia,8,29.78
+seasonal_naive,Central Ostrobothnia,9,32.56
+seasonal_naive,Central Ostrobothnia,10,33.52
+seasonal_naive,Central Ostrobothnia,11,30.36
+seasonal_naive,Central Ostrobothnia,12,33.15
+seasonal_naive,Kainuu,1,26.27
+seasonal_naive,Kainuu,2,24.41
+seasonal_naive,Kainuu,3,27.39
+seasonal_naive,Kainuu,4,26.52
+seasonal_naive,Kainuu,5,25.03
+seasonal_naive,Kainuu,6,28.14
+seasonal_naive,Kainuu,7,27.18
+seasonal_naive,Kainuu,8,25.65
+seasonal_naive,Kainuu,9,28.13
+seasonal_naive,Kainuu,10,27.1
+seasonal_naive,Kainuu,11,25.41
+seasonal_naive,Kainuu,12,28.99
+seasonal_naive,Kanta-Häme,1,33.44
+seasonal_naive,Kanta-Häme,2,31.85
+seasonal_naive,Kanta-Häme,3,32.21
+seasonal_naive,Kanta-Häme,4,34.41
+seasonal_naive,Kanta-Häme,5,32.76
+seasonal_naive,Kanta-Häme,6,33.53
+seasonal_naive,Kanta-Häme,7,34.96
+seasonal_naive,Kanta-Häme,8,33.07
+seasonal_naive,Kanta-Häme,9,34.02
+seasonal_naive,Kanta-Häme,10,34.84
+seasonal_naive,Kanta-Häme,11,33.07
+seasonal_naive,Kanta-Häme,12,33.81
+seasonal_naive,Kymenlaakso,1,24.73
+seasonal_naive,Kymenlaakso,2,25.37
+seasonal_naive,Kymenlaakso,3,24.43
+seasonal_naive,Kymenlaakso,4,26.15
+seasonal_naive,Kymenlaakso,5,26.66
+seasonal_naive,Kymenlaakso,6,25.72
+seasonal_naive,Kymenlaakso,7,26.48
+seasonal_naive,Kymenlaakso,8,26.73
+seasonal_naive,Kymenlaakso,9,25.24
+seasonal_naive,Kymenlaakso,10,26.37
+seasonal_naive,Kymenlaakso,11,26.45
+seasonal_naive,Kymenlaakso,12,25.68
+seasonal_naive,Lapland,1,23.15
+seasonal_naive,Lapland,2,23.89
+seasonal_naive,Lapland,3,24.03
+seasonal_naive,Lapland,4,24.43
+seasonal_naive,Lapland,5,24.56
+seasonal_naive,Lapland,6,24.7
+seasonal_naive,Lapland,7,25.28
+seasonal_naive,Lapland,8,25.59
+seasonal_naive,Lapland,9,24.85
+seasonal_naive,Lapland,10,25.04
+seasonal_naive,Lapland,11,25.66
+seasonal_naive,Lapland,12,24.94
+seasonal_naive,North Karelia,1,30.07
+seasonal_naive,North Karelia,2,27.44
+seasonal_naive,North Karelia,3,30.41
+seasonal_naive,North Karelia,4,32.06
+seasonal_naive,North Karelia,5,28.7
+seasonal_naive,North Karelia,6,30.57
+seasonal_naive,North Karelia,7,32.1
+seasonal_naive,North Karelia,8,29.47
+seasonal_naive,North Karelia,9,31.46
+seasonal_naive,North Karelia,10,32.57
+seasonal_naive,North Karelia,11,29.65
+seasonal_naive,North Karelia,12,32.14
+seasonal_naive,North Ostrobothnia,1,23.72
+seasonal_naive,North Ostrobothnia,2,23.42
+seasonal_naive,North Ostrobothnia,3,24.15
+seasonal_naive,North Ostrobothnia,4,24.44
+seasonal_naive,North Ostrobothnia,5,24.28
+seasonal_naive,North Ostrobothnia,6,25.44
+seasonal_naive,North Ostrobothnia,7,25.66
+seasonal_naive,North Ostrobothnia,8,25.97
+seasonal_naive,North Ostrobothnia,9,26.15
+seasonal_naive,North Ostrobothnia,10,25.32
+seasonal_naive,North Ostrobothnia,11,26.16
+seasonal_naive,North Ostrobothnia,12,26.46
+seasonal_naive,North Savo,1,27.5
+seasonal_naive,North Savo,2,26.17
+seasonal_naive,North Savo,3,26.16
+seasonal_naive,North Savo,4,27.85
+seasonal_naive,North Savo,5,26.88
+seasonal_naive,North Savo,6,27.32
+seasonal_naive,North Savo,7,28.88
+seasonal_naive,North Savo,8,28.23
+seasonal_naive,North Savo,9,28.11
+seasonal_naive,North Savo,10,29.05
+seasonal_naive,North Savo,11,28.04
+seasonal_naive,North Savo,12,28.17
+seasonal_naive,Ostrobothnia,1,36.38
+seasonal_naive,Ostrobothnia,2,32.95
+seasonal_naive,Ostrobothnia,3,34.7
+seasonal_naive,Ostrobothnia,4,37.61
+seasonal_naive,Ostrobothnia,5,34.12
+seasonal_naive,Ostrobothnia,6,35.96
+seasonal_naive,Ostrobothnia,7,38.13
+seasonal_naive,Ostrobothnia,8,35.09
+seasonal_naive,Ostrobothnia,9,36.05
+seasonal_naive,Ostrobothnia,10,38.58
+seasonal_naive,Ostrobothnia,11,35.54
+seasonal_naive,Ostrobothnia,12,35.71
+seasonal_naive,Pirkanmaa,1,29.95
+seasonal_naive,Pirkanmaa,2,30.17
+seasonal_naive,Pirkanmaa,3,31.21
+seasonal_naive,Pirkanmaa,4,31.07
+seasonal_naive,Pirkanmaa,5,31.24
+seasonal_naive,Pirkanmaa,6,31.98
+seasonal_naive,Pirkanmaa,7,31.84
+seasonal_naive,Pirkanmaa,8,31.94
+seasonal_naive,Pirkanmaa,9,32.05
+seasonal_naive,Pirkanmaa,10,31.53
+seasonal_naive,Pirkanmaa,11,31.76
+seasonal_naive,Pirkanmaa,12,32.18
+seasonal_naive,Päijät-Häme,1,31.67
+seasonal_naive,Päijät-Häme,2,30.36
+seasonal_naive,Päijät-Häme,3,30.64
+seasonal_naive,Päijät-Häme,4,32.69
+seasonal_naive,Päijät-Häme,5,31.25
+seasonal_naive,Päijät-Häme,6,31.45
+seasonal_naive,Päijät-Häme,7,33.74
+seasonal_naive,Päijät-Häme,8,31.88
+seasonal_naive,Päijät-Häme,9,31.47
+seasonal_naive,Päijät-Häme,10,33.98
+seasonal_naive,Päijät-Häme,11,31.87
+seasonal_naive,Päijät-Häme,12,31.5
+seasonal_naive,Satakunta,1,25.0
+seasonal_naive,Satakunta,2,25.81
+seasonal_naive,Satakunta,3,27.1
+seasonal_naive,Satakunta,4,26.17
+seasonal_naive,Satakunta,5,26.86
+seasonal_naive,Satakunta,6,28.63
+seasonal_naive,Satakunta,7,27.13
+seasonal_naive,Satakunta,8,27.62
+seasonal_naive,Satakunta,9,28.59
+seasonal_naive,Satakunta,10,26.98
+seasonal_naive,Satakunta,11,27.74
+seasonal_naive,Satakunta,12,28.72
+seasonal_naive,South Karelia,1,24.66
+seasonal_naive,South Karelia,2,23.81
+seasonal_naive,South Karelia,3,22.37
+seasonal_naive,South Karelia,4,26.2
+seasonal_naive,South Karelia,5,24.51
+seasonal_naive,South Karelia,6,23.59
+seasonal_naive,South Karelia,7,27.11
+seasonal_naive,South Karelia,8,25.94
+seasonal_naive,South Karelia,9,24.65
+seasonal_naive,South Karelia,10,27.32
+seasonal_naive,South Karelia,11,25.84
+seasonal_naive,South Karelia,12,24.85
+seasonal_naive,South Ostrobothnia,1,29.23
+seasonal_naive,South Ostrobothnia,2,28.86
+seasonal_naive,South Ostrobothnia,3,28.6
+seasonal_naive,South Ostrobothnia,4,29.89
+seasonal_naive,South Ostrobothnia,5,29.97
+seasonal_naive,South Ostrobothnia,6,29.71
+seasonal_naive,South Ostrobothnia,7,29.98
+seasonal_naive,South Ostrobothnia,8,30.77
+seasonal_naive,South Ostrobothnia,9,30.25
+seasonal_naive,South Ostrobothnia,10,29.97
+seasonal_naive,South Ostrobothnia,11,31.02
+seasonal_naive,South Ostrobothnia,12,30.45
+seasonal_naive,South Savo,1,25.33
+seasonal_naive,South Savo,2,27.41
+seasonal_naive,South Savo,3,29.28
+seasonal_naive,South Savo,4,26.63
+seasonal_naive,South Savo,5,28.52
+seasonal_naive,South Savo,6,30.94
+seasonal_naive,South Savo,7,27.95
+seasonal_naive,South Savo,8,30.32
+seasonal_naive,South Savo,9,31.88
+seasonal_naive,South Savo,10,27.75
+seasonal_naive,South Savo,11,31.24
+seasonal_naive,South Savo,12,32.93
+seasonal_naive,Southwest Finland,1,29.13
+seasonal_naive,Southwest Finland,2,30.02
+seasonal_naive,Southwest Finland,3,29.28
+seasonal_naive,Southwest Finland,4,29.64
+seasonal_naive,Southwest Finland,5,30.54
+seasonal_naive,Southwest Finland,6,30.26
+seasonal_naive,Southwest Finland,7,30.26
+seasonal_naive,Southwest Finland,8,30.99
+seasonal_naive,Southwest Finland,9,29.91
+seasonal_naive,Southwest Finland,10,30.29
+seasonal_naive,Southwest Finland,11,31.07
+seasonal_naive,Southwest Finland,12,29.92
+seasonal_naive,Uusimaa,1,33.37
+seasonal_naive,Uusimaa,2,32.76
+seasonal_naive,Uusimaa,3,32.82
+seasonal_naive,Uusimaa,4,34.34
+seasonal_naive,Uusimaa,5,33.72
+seasonal_naive,Uusimaa,6,33.4
+seasonal_naive,Uusimaa,7,34.76
+seasonal_naive,Uusimaa,8,33.86
+seasonal_naive,Uusimaa,9,33.39
+seasonal_naive,Uusimaa,10,35.27
+seasonal_naive,Uusimaa,11,34.21
+seasonal_naive,Uusimaa,12,33.61
+seasonal_naive,Whole country,1,23.95
+seasonal_naive,Whole country,2,23.73
+seasonal_naive,Whole country,3,24.67
+seasonal_naive,Whole country,4,24.29
+seasonal_naive,Whole country,5,24.03
+seasonal_naive,Whole country,6,25.1
+seasonal_naive,Whole country,7,24.82
+seasonal_naive,Whole country,8,24.59
+seasonal_naive,Whole country,9,25.18
+seasonal_naive,Whole country,10,24.68
+seasonal_naive,Whole country,11,24.51
+seasonal_naive,Whole country,12,25.27
+seasonal_naive,Åland,1,26.45
+seasonal_naive,Åland,2,26.89
+seasonal_naive,Åland,3,28.89
+seasonal_naive,Åland,4,28.74
+seasonal_naive,Åland,5,28.66
+seasonal_naive,Åland,6,30.2
+seasonal_naive,Åland,7,29.75
+seasonal_naive,Åland,8,30.33
+seasonal_naive,Åland,9,29.57
+seasonal_naive,Åland,10,29.31
+seasonal_naive,Åland,11,29.85
+seasonal_naive,Åland,12,29.1
