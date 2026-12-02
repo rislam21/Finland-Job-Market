@@ -140,6 +140,9 @@ def tidy(df, v):
     idx = ["region_code", "region", "month_code", "occupation_code", "occupation"]
     wide = df.pivot_table(index=idx, columns="measure", values="value", aggfunc="first").reset_index()
     wide.columns.name = None
+    for col in CONTENT.values():          # whole numbers, so "10" not "10.0" (works in any locale)
+        if col in wide:
+            wide[col] = wide[col].round().astype("Int64")
     wide["date"] = pd.to_datetime(wide["month_code"].str.replace("M", "-"), format="%Y-%m")
     return wide
 
