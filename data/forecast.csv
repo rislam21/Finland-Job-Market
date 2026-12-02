@@ -1,0 +1,961 @@
+RegionName,date,type,vacancies,forecast,lower_80,upper_80,model
+Central Finland,2023-11-01,Actual,2569,,,,ensemble
+Central Finland,2023-12-01,Actual,2214,,,,ensemble
+Central Finland,2024-01-01,Actual,4081,,,,ensemble
+Central Finland,2024-02-01,Actual,4826,,,,ensemble
+Central Finland,2024-03-01,Actual,4427,,,,ensemble
+Central Finland,2024-04-01,Actual,5036,,,,ensemble
+Central Finland,2024-05-01,Actual,4507,,,,ensemble
+Central Finland,2024-06-01,Actual,3496,,,,ensemble
+Central Finland,2024-07-01,Actual,2042,,,,ensemble
+Central Finland,2024-08-01,Actual,1805,,,,ensemble
+Central Finland,2024-09-01,Actual,1683,,,,ensemble
+Central Finland,2024-10-01,Actual,1652,,,,ensemble
+Central Finland,2024-11-01,Actual,1558,,,,ensemble
+Central Finland,2024-12-01,Actual,1362,,,,ensemble
+Central Finland,2025-01-01,Actual,3121,,,,ensemble
+Central Finland,2025-02-01,Actual,3677,,,,ensemble
+Central Finland,2025-03-01,Actual,3832,,,,ensemble
+Central Finland,2025-04-01,Actual,3121,,,,ensemble
+Central Finland,2025-05-01,Actual,3172,,,,ensemble
+Central Finland,2025-06-01,Actual,2033,,,,ensemble
+Central Finland,2025-07-01,Actual,1543,,,,ensemble
+Central Finland,2025-08-01,Actual,1378,,,,ensemble
+Central Finland,2025-09-01,Actual,1405,,,,ensemble
+Central Finland,2025-10-01,Actual,1226,,,,ensemble
+Central Finland,2025-11-01,Actual,1029,,,,ensemble
+Central Finland,2025-12-01,Actual,892,,,,ensemble
+Central Finland,2026-01-01,Actual,1546,,,,ensemble
+Central Finland,2026-02-01,Actual,1971,,,,ensemble
+Central Finland,2026-03-01,Actual,2143,,,,ensemble
+Central Finland,2026-04-01,Actual,2122,,,,ensemble
+Central Finland,2026-05-01,Actual,1438,,,,ensemble
+Central Finland,2026-06-01,Actual,1253,,,,ensemble
+Central Finland,2026-07-01,Actual,1181,,,,ensemble
+Central Finland,2026-08-01,Actual,1221,,,,ensemble
+Central Finland,2026-09-01,Actual,1152,,,,ensemble
+Central Finland,2026-10-01,Actual,1034,,,,ensemble
+Central Finland,2026-11-01,Forecast,,945,806,1122,ensemble
+Central Finland,2026-12-01,Forecast,,899,723,1101,ensemble
+Central Finland,2027-01-01,Forecast,,1475,1140,1860,ensemble
+Central Finland,2027-02-01,Forecast,,1736,1285,2272,ensemble
+Central Finland,2027-03-01,Forecast,,1774,1270,2351,ensemble
+Central Finland,2027-04-01,Forecast,,1589,1105,2125,ensemble
+Central Finland,2027-05-01,Forecast,,1357,915,1829,ensemble
+Central Finland,2027-06-01,Forecast,,1126,742,1518,ensemble
+Central Finland,2027-07-01,Forecast,,975,621,1314,ensemble
+Central Finland,2027-08-01,Forecast,,1050,670,1474,ensemble
+Central Finland,2027-09-01,Forecast,,1059,651,1480,ensemble
+Central Finland,2027-10-01,Forecast,,1005,579,1435,ensemble
+Central Ostrobothnia,2023-11-01,Actual,858,,,,ensemble
+Central Ostrobothnia,2023-12-01,Actual,1281,,,,ensemble
+Central Ostrobothnia,2024-01-01,Actual,3075,,,,ensemble
+Central Ostrobothnia,2024-02-01,Actual,3146,,,,ensemble
+Central Ostrobothnia,2024-03-01,Actual,2985,,,,ensemble
+Central Ostrobothnia,2024-04-01,Actual,2310,,,,ensemble
+Central Ostrobothnia,2024-05-01,Actual,1031,,,,ensemble
+Central Ostrobothnia,2024-06-01,Actual,723,,,,ensemble
+Central Ostrobothnia,2024-07-01,Actual,626,,,,ensemble
+Central Ostrobothnia,2024-08-01,Actual,955,,,,ensemble
+Central Ostrobothnia,2024-09-01,Actual,993,,,,ensemble
+Central Ostrobothnia,2024-10-01,Actual,853,,,,ensemble
+Central Ostrobothnia,2024-11-01,Actual,638,,,,ensemble
+Central Ostrobothnia,2024-12-01,Actual,871,,,,ensemble
+Central Ostrobothnia,2025-01-01,Actual,1558,,,,ensemble
+Central Ostrobothnia,2025-02-01,Actual,1622,,,,ensemble
+Central Ostrobothnia,2025-03-01,Actual,1607,,,,ensemble
+Central Ostrobothnia,2025-04-01,Actual,1213,,,,ensemble
+Central Ostrobothnia,2025-05-01,Actual,941,,,,ensemble
+Central Ostrobothnia,2025-06-01,Actual,613,,,,ensemble
+Central Ostrobothnia,2025-07-01,Actual,371,,,,ensemble
+Central Ostrobothnia,2025-08-01,Actual,347,,,,ensemble
+Central Ostrobothnia,2025-09-01,Actual,371,,,,ensemble
+Central Ostrobothnia,2025-10-01,Actual,290,,,,ensemble
+Central Ostrobothnia,2025-11-01,Actual,283,,,,ensemble
+Central Ostrobothnia,2025-12-01,Actual,332,,,,ensemble
+Central Ostrobothnia,2026-01-01,Actual,934,,,,ensemble
+Central Ostrobothnia,2026-02-01,Actual,1116,,,,ensemble
+Central Ostrobothnia,2026-03-01,Actual,769,,,,ensemble
+Central Ostrobothnia,2026-04-01,Actual,578,,,,ensemble
+Central Ostrobothnia,2026-05-01,Actual,571,,,,ensemble
+Central Ostrobothnia,2026-06-01,Actual,405,,,,ensemble
+Central Ostrobothnia,2026-07-01,Actual,265,,,,ensemble
+Central Ostrobothnia,2026-08-01,Actual,261,,,,ensemble
+Central Ostrobothnia,2026-09-01,Actual,285,,,,ensemble
+Central Ostrobothnia,2026-10-01,Actual,262,,,,ensemble
+Central Ostrobothnia,2026-11-01,Forecast,,257,219,305,ensemble
+Central Ostrobothnia,2026-12-01,Forecast,,322,259,394,ensemble
+Central Ostrobothnia,2027-01-01,Forecast,,669,517,843,ensemble
+Central Ostrobothnia,2027-02-01,Forecast,,784,581,1026,ensemble
+Central Ostrobothnia,2027-03-01,Forecast,,687,492,910,ensemble
+Central Ostrobothnia,2027-04-01,Forecast,,519,361,694,ensemble
+Central Ostrobothnia,2027-05-01,Forecast,,414,279,558,ensemble
+Central Ostrobothnia,2027-06-01,Forecast,,311,205,419,ensemble
+Central Ostrobothnia,2027-07-01,Forecast,,235,149,316,ensemble
+Central Ostrobothnia,2027-08-01,Forecast,,254,162,357,ensemble
+Central Ostrobothnia,2027-09-01,Forecast,,270,166,378,ensemble
+Central Ostrobothnia,2027-10-01,Forecast,,260,150,371,ensemble
+Kainuu,2023-11-01,Actual,1251,,,,ensemble
+Kainuu,2023-12-01,Actual,1478,,,,ensemble
+Kainuu,2024-01-01,Actual,2124,,,,ensemble
+Kainuu,2024-02-01,Actual,2394,,,,ensemble
+Kainuu,2024-03-01,Actual,2097,,,,ensemble
+Kainuu,2024-04-01,Actual,2285,,,,ensemble
+Kainuu,2024-05-01,Actual,1767,,,,ensemble
+Kainuu,2024-06-01,Actual,1050,,,,ensemble
+Kainuu,2024-07-01,Actual,823,,,,ensemble
+Kainuu,2024-08-01,Actual,880,,,,ensemble
+Kainuu,2024-09-01,Actual,779,,,,ensemble
+Kainuu,2024-10-01,Actual,715,,,,ensemble
+Kainuu,2024-11-01,Actual,620,,,,ensemble
+Kainuu,2024-12-01,Actual,460,,,,ensemble
+Kainuu,2025-01-01,Actual,953,,,,ensemble
+Kainuu,2025-02-01,Actual,1380,,,,ensemble
+Kainuu,2025-03-01,Actual,1229,,,,ensemble
+Kainuu,2025-04-01,Actual,1195,,,,ensemble
+Kainuu,2025-05-01,Actual,1185,,,,ensemble
+Kainuu,2025-06-01,Actual,754,,,,ensemble
+Kainuu,2025-07-01,Actual,525,,,,ensemble
+Kainuu,2025-08-01,Actual,614,,,,ensemble
+Kainuu,2025-09-01,Actual,765,,,,ensemble
+Kainuu,2025-10-01,Actual,604,,,,ensemble
+Kainuu,2025-11-01,Actual,539,,,,ensemble
+Kainuu,2025-12-01,Actual,457,,,,ensemble
+Kainuu,2026-01-01,Actual,769,,,,ensemble
+Kainuu,2026-02-01,Actual,1044,,,,ensemble
+Kainuu,2026-03-01,Actual,922,,,,ensemble
+Kainuu,2026-04-01,Actual,863,,,,ensemble
+Kainuu,2026-05-01,Actual,841,,,,ensemble
+Kainuu,2026-06-01,Actual,645,,,,ensemble
+Kainuu,2026-07-01,Actual,674,,,,ensemble
+Kainuu,2026-08-01,Actual,568,,,,ensemble
+Kainuu,2026-09-01,Actual,475,,,,ensemble
+Kainuu,2026-10-01,Actual,485,,,,ensemble
+Kainuu,2026-11-01,Forecast,,431,367,511,ensemble
+Kainuu,2026-12-01,Forecast,,418,336,512,ensemble
+Kainuu,2027-01-01,Forecast,,674,521,850,ensemble
+Kainuu,2027-02-01,Forecast,,836,619,1094,ensemble
+Kainuu,2027-03-01,Forecast,,775,555,1027,ensemble
+Kainuu,2027-04-01,Forecast,,719,500,961,ensemble
+Kainuu,2027-05-01,Forecast,,674,455,909,ensemble
+Kainuu,2027-06-01,Forecast,,536,353,722,ensemble
+Kainuu,2027-07-01,Forecast,,487,310,656,ensemble
+Kainuu,2027-08-01,Forecast,,501,320,704,ensemble
+Kainuu,2027-09-01,Forecast,,486,299,679,ensemble
+Kainuu,2027-10-01,Forecast,,464,267,663,ensemble
+Kanta-Häme,2023-11-01,Actual,2397,,,,ensemble
+Kanta-Häme,2023-12-01,Actual,2030,,,,ensemble
+Kanta-Häme,2024-01-01,Actual,3390,,,,ensemble
+Kanta-Häme,2024-02-01,Actual,4147,,,,ensemble
+Kanta-Häme,2024-03-01,Actual,3726,,,,ensemble
+Kanta-Häme,2024-04-01,Actual,3121,,,,ensemble
+Kanta-Häme,2024-05-01,Actual,2709,,,,ensemble
+Kanta-Häme,2024-06-01,Actual,1668,,,,ensemble
+Kanta-Häme,2024-07-01,Actual,1142,,,,ensemble
+Kanta-Häme,2024-08-01,Actual,1156,,,,ensemble
+Kanta-Häme,2024-09-01,Actual,1212,,,,ensemble
+Kanta-Häme,2024-10-01,Actual,1110,,,,ensemble
+Kanta-Häme,2024-11-01,Actual,1009,,,,ensemble
+Kanta-Häme,2024-12-01,Actual,1043,,,,ensemble
+Kanta-Häme,2025-01-01,Actual,2048,,,,ensemble
+Kanta-Häme,2025-02-01,Actual,2704,,,,ensemble
+Kanta-Häme,2025-03-01,Actual,2823,,,,ensemble
+Kanta-Häme,2025-04-01,Actual,2220,,,,ensemble
+Kanta-Häme,2025-05-01,Actual,1923,,,,ensemble
+Kanta-Häme,2025-06-01,Actual,1336,,,,ensemble
+Kanta-Häme,2025-07-01,Actual,955,,,,ensemble
+Kanta-Häme,2025-08-01,Actual,1037,,,,ensemble
+Kanta-Häme,2025-09-01,Actual,1032,,,,ensemble
+Kanta-Häme,2025-10-01,Actual,874,,,,ensemble
+Kanta-Häme,2025-11-01,Actual,859,,,,ensemble
+Kanta-Häme,2025-12-01,Actual,906,,,,ensemble
+Kanta-Häme,2026-01-01,Actual,1431,,,,ensemble
+Kanta-Häme,2026-02-01,Actual,1881,,,,ensemble
+Kanta-Häme,2026-03-01,Actual,1726,,,,ensemble
+Kanta-Häme,2026-04-01,Actual,1600,,,,ensemble
+Kanta-Häme,2026-05-01,Actual,1306,,,,ensemble
+Kanta-Häme,2026-06-01,Actual,1020,,,,ensemble
+Kanta-Häme,2026-07-01,Actual,901,,,,ensemble
+Kanta-Häme,2026-08-01,Actual,856,,,,ensemble
+Kanta-Häme,2026-09-01,Actual,859,,,,ensemble
+Kanta-Häme,2026-10-01,Actual,916,,,,ensemble
+Kanta-Häme,2026-11-01,Forecast,,827,705,982,ensemble
+Kanta-Häme,2026-12-01,Forecast,,832,669,1019,ensemble
+Kanta-Häme,2027-01-01,Forecast,,1311,1013,1653,ensemble
+Kanta-Häme,2027-02-01,Forecast,,1692,1252,2214,ensemble
+Kanta-Häme,2027-03-01,Forecast,,1760,1261,2333,ensemble
+Kanta-Häme,2027-04-01,Forecast,,1566,1089,2094,ensemble
+Kanta-Häme,2027-05-01,Forecast,,1402,946,1890,ensemble
+Kanta-Häme,2027-06-01,Forecast,,1108,730,1494,ensemble
+Kanta-Häme,2027-07-01,Forecast,,912,581,1230,ensemble
+Kanta-Häme,2027-08-01,Forecast,,938,598,1316,ensemble
+Kanta-Häme,2027-09-01,Forecast,,932,573,1302,ensemble
+Kanta-Häme,2027-10-01,Forecast,,904,520,1290,ensemble
+Kymenlaakso,2023-11-01,Actual,1458,,,,ensemble
+Kymenlaakso,2023-12-01,Actual,1499,,,,ensemble
+Kymenlaakso,2024-01-01,Actual,2530,,,,ensemble
+Kymenlaakso,2024-02-01,Actual,3074,,,,ensemble
+Kymenlaakso,2024-03-01,Actual,2711,,,,ensemble
+Kymenlaakso,2024-04-01,Actual,2134,,,,ensemble
+Kymenlaakso,2024-05-01,Actual,1695,,,,ensemble
+Kymenlaakso,2024-06-01,Actual,1148,,,,ensemble
+Kymenlaakso,2024-07-01,Actual,945,,,,ensemble
+Kymenlaakso,2024-08-01,Actual,934,,,,ensemble
+Kymenlaakso,2024-09-01,Actual,1019,,,,ensemble
+Kymenlaakso,2024-10-01,Actual,920,,,,ensemble
+Kymenlaakso,2024-11-01,Actual,805,,,,ensemble
+Kymenlaakso,2024-12-01,Actual,926,,,,ensemble
+Kymenlaakso,2025-01-01,Actual,2675,,,,ensemble
+Kymenlaakso,2025-02-01,Actual,2976,,,,ensemble
+Kymenlaakso,2025-03-01,Actual,2602,,,,ensemble
+Kymenlaakso,2025-04-01,Actual,1511,,,,ensemble
+Kymenlaakso,2025-05-01,Actual,1560,,,,ensemble
+Kymenlaakso,2025-06-01,Actual,1087,,,,ensemble
+Kymenlaakso,2025-07-01,Actual,885,,,,ensemble
+Kymenlaakso,2025-08-01,Actual,1098,,,,ensemble
+Kymenlaakso,2025-09-01,Actual,852,,,,ensemble
+Kymenlaakso,2025-10-01,Actual,775,,,,ensemble
+Kymenlaakso,2025-11-01,Actual,640,,,,ensemble
+Kymenlaakso,2025-12-01,Actual,572,,,,ensemble
+Kymenlaakso,2026-01-01,Actual,1504,,,,ensemble
+Kymenlaakso,2026-02-01,Actual,1636,,,,ensemble
+Kymenlaakso,2026-03-01,Actual,1578,,,,ensemble
+Kymenlaakso,2026-04-01,Actual,1171,,,,ensemble
+Kymenlaakso,2026-05-01,Actual,1174,,,,ensemble
+Kymenlaakso,2026-06-01,Actual,1107,,,,ensemble
+Kymenlaakso,2026-07-01,Actual,1006,,,,ensemble
+Kymenlaakso,2026-08-01,Actual,1027,,,,ensemble
+Kymenlaakso,2026-09-01,Actual,1089,,,,ensemble
+Kymenlaakso,2026-10-01,Actual,1054,,,,ensemble
+Kymenlaakso,2026-11-01,Forecast,,925,789,1099,ensemble
+Kymenlaakso,2026-12-01,Forecast,,938,754,1149,ensemble
+Kymenlaakso,2027-01-01,Forecast,,2055,1588,2591,ensemble
+Kymenlaakso,2027-02-01,Forecast,,2323,1720,3041,ensemble
+Kymenlaakso,2027-03-01,Forecast,,2128,1524,2820,ensemble
+Kymenlaakso,2027-04-01,Forecast,,1534,1066,2050,ensemble
+Kymenlaakso,2027-05-01,Forecast,,1445,975,1948,ensemble
+Kymenlaakso,2027-06-01,Forecast,,1222,806,1647,ensemble
+Kymenlaakso,2027-07-01,Forecast,,1038,661,1399,ensemble
+Kymenlaakso,2027-08-01,Forecast,,1113,711,1562,ensemble
+Kymenlaakso,2027-09-01,Forecast,,1121,689,1566,ensemble
+Kymenlaakso,2027-10-01,Forecast,,1076,619,1536,ensemble
+Lapland,2023-11-01,Actual,5705,,,,ensemble
+Lapland,2023-12-01,Actual,4153,,,,ensemble
+Lapland,2024-01-01,Actual,5812,,,,ensemble
+Lapland,2024-02-01,Actual,6721,,,,ensemble
+Lapland,2024-03-01,Actual,5973,,,,ensemble
+Lapland,2024-04-01,Actual,5869,,,,ensemble
+Lapland,2024-05-01,Actual,5925,,,,ensemble
+Lapland,2024-06-01,Actual,4846,,,,ensemble
+Lapland,2024-07-01,Actual,4447,,,,ensemble
+Lapland,2024-08-01,Actual,5528,,,,ensemble
+Lapland,2024-09-01,Actual,6302,,,,ensemble
+Lapland,2024-10-01,Actual,5391,,,,ensemble
+Lapland,2024-11-01,Actual,3992,,,,ensemble
+Lapland,2024-12-01,Actual,3163,,,,ensemble
+Lapland,2025-01-01,Actual,5357,,,,ensemble
+Lapland,2025-02-01,Actual,5992,,,,ensemble
+Lapland,2025-03-01,Actual,5807,,,,ensemble
+Lapland,2025-04-01,Actual,5102,,,,ensemble
+Lapland,2025-05-01,Actual,6149,,,,ensemble
+Lapland,2025-06-01,Actual,5052,,,,ensemble
+Lapland,2025-07-01,Actual,5014,,,,ensemble
+Lapland,2025-08-01,Actual,5539,,,,ensemble
+Lapland,2025-09-01,Actual,4991,,,,ensemble
+Lapland,2025-10-01,Actual,4115,,,,ensemble
+Lapland,2025-11-01,Actual,2715,,,,ensemble
+Lapland,2025-12-01,Actual,2502,,,,ensemble
+Lapland,2026-01-01,Actual,3147,,,,ensemble
+Lapland,2026-02-01,Actual,4628,,,,ensemble
+Lapland,2026-03-01,Actual,4216,,,,ensemble
+Lapland,2026-04-01,Actual,3538,,,,ensemble
+Lapland,2026-05-01,Actual,3823,,,,ensemble
+Lapland,2026-06-01,Actual,4020,,,,ensemble
+Lapland,2026-07-01,Actual,4556,,,,ensemble
+Lapland,2026-08-01,Actual,4431,,,,ensemble
+Lapland,2026-09-01,Actual,4317,,,,ensemble
+Lapland,2026-10-01,Actual,3257,,,,ensemble
+Lapland,2026-11-01,Forecast,,2581,2200,3065,ensemble
+Lapland,2026-12-01,Forecast,,2287,1840,2802,ensemble
+Lapland,2027-01-01,Forecast,,3201,2474,4036,ensemble
+Lapland,2027-02-01,Forecast,,4047,2996,5297,ensemble
+Lapland,2027-03-01,Forecast,,3903,2795,5172,ensemble
+Lapland,2027-04-01,Forecast,,3486,2423,4660,ensemble
+Lapland,2027-05-01,Forecast,,3727,2514,5026,ensemble
+Lapland,2027-06-01,Forecast,,3549,2339,4783,ensemble
+Lapland,2027-07-01,Forecast,,3527,2245,4754,ensemble
+Lapland,2027-08-01,Forecast,,3831,2444,5375,ensemble
+Lapland,2027-09-01,Forecast,,3754,2308,5245,ensemble
+Lapland,2027-10-01,Forecast,,3167,1823,4521,ensemble
+North Karelia,2023-11-01,Actual,2005,,,,ensemble
+North Karelia,2023-12-01,Actual,2128,,,,ensemble
+North Karelia,2024-01-01,Actual,2878,,,,ensemble
+North Karelia,2024-02-01,Actual,3388,,,,ensemble
+North Karelia,2024-03-01,Actual,2710,,,,ensemble
+North Karelia,2024-04-01,Actual,2211,,,,ensemble
+North Karelia,2024-05-01,Actual,1949,,,,ensemble
+North Karelia,2024-06-01,Actual,1054,,,,ensemble
+North Karelia,2024-07-01,Actual,834,,,,ensemble
+North Karelia,2024-08-01,Actual,858,,,,ensemble
+North Karelia,2024-09-01,Actual,962,,,,ensemble
+North Karelia,2024-10-01,Actual,819,,,,ensemble
+North Karelia,2024-11-01,Actual,747,,,,ensemble
+North Karelia,2024-12-01,Actual,1105,,,,ensemble
+North Karelia,2025-01-01,Actual,1936,,,,ensemble
+North Karelia,2025-02-01,Actual,2325,,,,ensemble
+North Karelia,2025-03-01,Actual,2082,,,,ensemble
+North Karelia,2025-04-01,Actual,1425,,,,ensemble
+North Karelia,2025-05-01,Actual,1431,,,,ensemble
+North Karelia,2025-06-01,Actual,944,,,,ensemble
+North Karelia,2025-07-01,Actual,610,,,,ensemble
+North Karelia,2025-08-01,Actual,623,,,,ensemble
+North Karelia,2025-09-01,Actual,658,,,,ensemble
+North Karelia,2025-10-01,Actual,594,,,,ensemble
+North Karelia,2025-11-01,Actual,557,,,,ensemble
+North Karelia,2025-12-01,Actual,540,,,,ensemble
+North Karelia,2026-01-01,Actual,915,,,,ensemble
+North Karelia,2026-02-01,Actual,1351,,,,ensemble
+North Karelia,2026-03-01,Actual,1553,,,,ensemble
+North Karelia,2026-04-01,Actual,1198,,,,ensemble
+North Karelia,2026-05-01,Actual,922,,,,ensemble
+North Karelia,2026-06-01,Actual,672,,,,ensemble
+North Karelia,2026-07-01,Actual,469,,,,ensemble
+North Karelia,2026-08-01,Actual,576,,,,ensemble
+North Karelia,2026-09-01,Actual,474,,,,ensemble
+North Karelia,2026-10-01,Actual,436,,,,ensemble
+North Karelia,2026-11-01,Forecast,,421,359,500,ensemble
+North Karelia,2026-12-01,Forecast,,452,364,554,ensemble
+North Karelia,2027-01-01,Forecast,,713,551,899,ensemble
+North Karelia,2027-02-01,Forecast,,882,653,1155,ensemble
+North Karelia,2027-03-01,Forecast,,867,621,1148,ensemble
+North Karelia,2027-04-01,Forecast,,684,476,915,ensemble
+North Karelia,2027-05-01,Forecast,,612,413,826,ensemble
+North Karelia,2027-06-01,Forecast,,467,308,629,ensemble
+North Karelia,2027-07-01,Forecast,,372,236,501,ensemble
+North Karelia,2027-08-01,Forecast,,437,279,614,ensemble
+North Karelia,2027-09-01,Forecast,,430,264,601,ensemble
+North Karelia,2027-10-01,Forecast,,418,241,597,ensemble
+North Ostrobothnia,2023-11-01,Actual,6220,,,,ensemble
+North Ostrobothnia,2023-12-01,Actual,5505,,,,ensemble
+North Ostrobothnia,2024-01-01,Actual,10652,,,,ensemble
+North Ostrobothnia,2024-02-01,Actual,12366,,,,ensemble
+North Ostrobothnia,2024-03-01,Actual,10703,,,,ensemble
+North Ostrobothnia,2024-04-01,Actual,9086,,,,ensemble
+North Ostrobothnia,2024-05-01,Actual,6964,,,,ensemble
+North Ostrobothnia,2024-06-01,Actual,4304,,,,ensemble
+North Ostrobothnia,2024-07-01,Actual,3782,,,,ensemble
+North Ostrobothnia,2024-08-01,Actual,4333,,,,ensemble
+North Ostrobothnia,2024-09-01,Actual,4610,,,,ensemble
+North Ostrobothnia,2024-10-01,Actual,4042,,,,ensemble
+North Ostrobothnia,2024-11-01,Actual,3518,,,,ensemble
+North Ostrobothnia,2024-12-01,Actual,3452,,,,ensemble
+North Ostrobothnia,2025-01-01,Actual,5952,,,,ensemble
+North Ostrobothnia,2025-02-01,Actual,6932,,,,ensemble
+North Ostrobothnia,2025-03-01,Actual,6952,,,,ensemble
+North Ostrobothnia,2025-04-01,Actual,6362,,,,ensemble
+North Ostrobothnia,2025-05-01,Actual,6172,,,,ensemble
+North Ostrobothnia,2025-06-01,Actual,3942,,,,ensemble
+North Ostrobothnia,2025-07-01,Actual,2874,,,,ensemble
+North Ostrobothnia,2025-08-01,Actual,3284,,,,ensemble
+North Ostrobothnia,2025-09-01,Actual,3473,,,,ensemble
+North Ostrobothnia,2025-10-01,Actual,3274,,,,ensemble
+North Ostrobothnia,2025-11-01,Actual,2670,,,,ensemble
+North Ostrobothnia,2025-12-01,Actual,3135,,,,ensemble
+North Ostrobothnia,2026-01-01,Actual,4164,,,,ensemble
+North Ostrobothnia,2026-02-01,Actual,5015,,,,ensemble
+North Ostrobothnia,2026-03-01,Actual,4359,,,,ensemble
+North Ostrobothnia,2026-04-01,Actual,4118,,,,ensemble
+North Ostrobothnia,2026-05-01,Actual,3368,,,,ensemble
+North Ostrobothnia,2026-06-01,Actual,2777,,,,ensemble
+North Ostrobothnia,2026-07-01,Actual,2755,,,,ensemble
+North Ostrobothnia,2026-08-01,Actual,2873,,,,ensemble
+North Ostrobothnia,2026-09-01,Actual,2806,,,,ensemble
+North Ostrobothnia,2026-10-01,Actual,2552,,,,ensemble
+North Ostrobothnia,2026-11-01,Forecast,,2265,1931,2690,ensemble
+North Ostrobothnia,2026-12-01,Forecast,,2387,1919,2923,ensemble
+North Ostrobothnia,2027-01-01,Forecast,,3440,2659,4338,ensemble
+North Ostrobothnia,2027-02-01,Forecast,,3936,2913,5151,ensemble
+North Ostrobothnia,2027-03-01,Forecast,,3635,2603,4817,ensemble
+North Ostrobothnia,2027-04-01,Forecast,,3260,2266,4358,ensemble
+North Ostrobothnia,2027-05-01,Forecast,,2910,1963,3924,ensemble
+North Ostrobothnia,2027-06-01,Forecast,,2387,1573,3217,ensemble
+North Ostrobothnia,2027-07-01,Forecast,,2217,1411,2988,ensemble
+North Ostrobothnia,2027-08-01,Forecast,,2535,1617,3556,ensemble
+North Ostrobothnia,2027-09-01,Forecast,,2610,1604,3646,ensemble
+North Ostrobothnia,2027-10-01,Forecast,,2457,1414,3507,ensemble
+North Savo,2023-11-01,Actual,4157,,,,ensemble
+North Savo,2023-12-01,Actual,4132,,,,ensemble
+North Savo,2024-01-01,Actual,5856,,,,ensemble
+North Savo,2024-02-01,Actual,6876,,,,ensemble
+North Savo,2024-03-01,Actual,6861,,,,ensemble
+North Savo,2024-04-01,Actual,5373,,,,ensemble
+North Savo,2024-05-01,Actual,4289,,,,ensemble
+North Savo,2024-06-01,Actual,2636,,,,ensemble
+North Savo,2024-07-01,Actual,2155,,,,ensemble
+North Savo,2024-08-01,Actual,2212,,,,ensemble
+North Savo,2024-09-01,Actual,2232,,,,ensemble
+North Savo,2024-10-01,Actual,2077,,,,ensemble
+North Savo,2024-11-01,Actual,2061,,,,ensemble
+North Savo,2024-12-01,Actual,2281,,,,ensemble
+North Savo,2025-01-01,Actual,3651,,,,ensemble
+North Savo,2025-02-01,Actual,4584,,,,ensemble
+North Savo,2025-03-01,Actual,4722,,,,ensemble
+North Savo,2025-04-01,Actual,3172,,,,ensemble
+North Savo,2025-05-01,Actual,3128,,,,ensemble
+North Savo,2025-06-01,Actual,2100,,,,ensemble
+North Savo,2025-07-01,Actual,1510,,,,ensemble
+North Savo,2025-08-01,Actual,1605,,,,ensemble
+North Savo,2025-09-01,Actual,1855,,,,ensemble
+North Savo,2025-10-01,Actual,1769,,,,ensemble
+North Savo,2025-11-01,Actual,1885,,,,ensemble
+North Savo,2025-12-01,Actual,1738,,,,ensemble
+North Savo,2026-01-01,Actual,2769,,,,ensemble
+North Savo,2026-02-01,Actual,3400,,,,ensemble
+North Savo,2026-03-01,Actual,2840,,,,ensemble
+North Savo,2026-04-01,Actual,2058,,,,ensemble
+North Savo,2026-05-01,Actual,1845,,,,ensemble
+North Savo,2026-06-01,Actual,1350,,,,ensemble
+North Savo,2026-07-01,Actual,1115,,,,ensemble
+North Savo,2026-08-01,Actual,1330,,,,ensemble
+North Savo,2026-09-01,Actual,1466,,,,ensemble
+North Savo,2026-10-01,Actual,1377,,,,ensemble
+North Savo,2026-11-01,Forecast,,1386,1181,1646,ensemble
+North Savo,2026-12-01,Forecast,,1335,1074,1635,ensemble
+North Savo,2027-01-01,Forecast,,2044,1580,2578,ensemble
+North Savo,2027-02-01,Forecast,,2391,1770,3129,ensemble
+North Savo,2027-03-01,Forecast,,2130,1525,2823,ensemble
+North Savo,2027-04-01,Forecast,,1615,1123,2160,ensemble
+North Savo,2027-05-01,Forecast,,1474,994,1988,ensemble
+North Savo,2027-06-01,Forecast,,1120,738,1510,ensemble
+North Savo,2027-07-01,Forecast,,948,603,1277,ensemble
+North Savo,2027-08-01,Forecast,,1130,721,1586,ensemble
+North Savo,2027-09-01,Forecast,,1245,765,1740,ensemble
+North Savo,2027-10-01,Forecast,,1225,705,1749,ensemble
+Ostrobothnia,2023-11-01,Actual,2020,,,,ensemble
+Ostrobothnia,2023-12-01,Actual,2253,,,,ensemble
+Ostrobothnia,2024-01-01,Actual,4585,,,,ensemble
+Ostrobothnia,2024-02-01,Actual,5061,,,,ensemble
+Ostrobothnia,2024-03-01,Actual,4894,,,,ensemble
+Ostrobothnia,2024-04-01,Actual,3180,,,,ensemble
+Ostrobothnia,2024-05-01,Actual,1976,,,,ensemble
+Ostrobothnia,2024-06-01,Actual,1360,,,,ensemble
+Ostrobothnia,2024-07-01,Actual,1096,,,,ensemble
+Ostrobothnia,2024-08-01,Actual,1389,,,,ensemble
+Ostrobothnia,2024-09-01,Actual,1313,,,,ensemble
+Ostrobothnia,2024-10-01,Actual,1044,,,,ensemble
+Ostrobothnia,2024-11-01,Actual,1008,,,,ensemble
+Ostrobothnia,2024-12-01,Actual,862,,,,ensemble
+Ostrobothnia,2025-01-01,Actual,2555,,,,ensemble
+Ostrobothnia,2025-02-01,Actual,2970,,,,ensemble
+Ostrobothnia,2025-03-01,Actual,2841,,,,ensemble
+Ostrobothnia,2025-04-01,Actual,1655,,,,ensemble
+Ostrobothnia,2025-05-01,Actual,1660,,,,ensemble
+Ostrobothnia,2025-06-01,Actual,1002,,,,ensemble
+Ostrobothnia,2025-07-01,Actual,697,,,,ensemble
+Ostrobothnia,2025-08-01,Actual,845,,,,ensemble
+Ostrobothnia,2025-09-01,Actual,984,,,,ensemble
+Ostrobothnia,2025-10-01,Actual,991,,,,ensemble
+Ostrobothnia,2025-11-01,Actual,822,,,,ensemble
+Ostrobothnia,2025-12-01,Actual,921,,,,ensemble
+Ostrobothnia,2026-01-01,Actual,1630,,,,ensemble
+Ostrobothnia,2026-02-01,Actual,1944,,,,ensemble
+Ostrobothnia,2026-03-01,Actual,1796,,,,ensemble
+Ostrobothnia,2026-04-01,Actual,1246,,,,ensemble
+Ostrobothnia,2026-05-01,Actual,1063,,,,ensemble
+Ostrobothnia,2026-06-01,Actual,940,,,,ensemble
+Ostrobothnia,2026-07-01,Actual,884,,,,ensemble
+Ostrobothnia,2026-08-01,Actual,1056,,,,ensemble
+Ostrobothnia,2026-09-01,Actual,1006,,,,ensemble
+Ostrobothnia,2026-10-01,Actual,1029,,,,ensemble
+Ostrobothnia,2026-11-01,Forecast,,913,779,1085,ensemble
+Ostrobothnia,2026-12-01,Forecast,,970,780,1188,ensemble
+Ostrobothnia,2027-01-01,Forecast,,1792,1385,2260,ensemble
+Ostrobothnia,2027-02-01,Forecast,,2164,1602,2832,ensemble
+Ostrobothnia,2027-03-01,Forecast,,2033,1456,2695,ensemble
+Ostrobothnia,2027-04-01,Forecast,,1439,1000,1923,ensemble
+Ostrobothnia,2027-05-01,Forecast,,1236,834,1666,ensemble
+Ostrobothnia,2027-06-01,Forecast,,984,649,1327,ensemble
+Ostrobothnia,2027-07-01,Forecast,,848,540,1143,ensemble
+Ostrobothnia,2027-08-01,Forecast,,1005,641,1410,ensemble
+Ostrobothnia,2027-09-01,Forecast,,1021,628,1426,ensemble
+Ostrobothnia,2027-10-01,Forecast,,1017,585,1452,ensemble
+Pirkanmaa,2023-11-01,Actual,8243,,,,ensemble
+Pirkanmaa,2023-12-01,Actual,7177,,,,ensemble
+Pirkanmaa,2024-01-01,Actual,12914,,,,ensemble
+Pirkanmaa,2024-02-01,Actual,16064,,,,ensemble
+Pirkanmaa,2024-03-01,Actual,13515,,,,ensemble
+Pirkanmaa,2024-04-01,Actual,11300,,,,ensemble
+Pirkanmaa,2024-05-01,Actual,8745,,,,ensemble
+Pirkanmaa,2024-06-01,Actual,5280,,,,ensemble
+Pirkanmaa,2024-07-01,Actual,3987,,,,ensemble
+Pirkanmaa,2024-08-01,Actual,4554,,,,ensemble
+Pirkanmaa,2024-09-01,Actual,4723,,,,ensemble
+Pirkanmaa,2024-10-01,Actual,4519,,,,ensemble
+Pirkanmaa,2024-11-01,Actual,3914,,,,ensemble
+Pirkanmaa,2024-12-01,Actual,3888,,,,ensemble
+Pirkanmaa,2025-01-01,Actual,9977,,,,ensemble
+Pirkanmaa,2025-02-01,Actual,11356,,,,ensemble
+Pirkanmaa,2025-03-01,Actual,9315,,,,ensemble
+Pirkanmaa,2025-04-01,Actual,7776,,,,ensemble
+Pirkanmaa,2025-05-01,Actual,8121,,,,ensemble
+Pirkanmaa,2025-06-01,Actual,5500,,,,ensemble
+Pirkanmaa,2025-07-01,Actual,3846,,,,ensemble
+Pirkanmaa,2025-08-01,Actual,4165,,,,ensemble
+Pirkanmaa,2025-09-01,Actual,4124,,,,ensemble
+Pirkanmaa,2025-10-01,Actual,4306,,,,ensemble
+Pirkanmaa,2025-11-01,Actual,3738,,,,ensemble
+Pirkanmaa,2025-12-01,Actual,3350,,,,ensemble
+Pirkanmaa,2026-01-01,Actual,6335,,,,ensemble
+Pirkanmaa,2026-02-01,Actual,7705,,,,ensemble
+Pirkanmaa,2026-03-01,Actual,6700,,,,ensemble
+Pirkanmaa,2026-04-01,Actual,5554,,,,ensemble
+Pirkanmaa,2026-05-01,Actual,5419,,,,ensemble
+Pirkanmaa,2026-06-01,Actual,5076,,,,ensemble
+Pirkanmaa,2026-07-01,Actual,4290,,,,ensemble
+Pirkanmaa,2026-08-01,Actual,4662,,,,ensemble
+Pirkanmaa,2026-09-01,Actual,4661,,,,ensemble
+Pirkanmaa,2026-10-01,Actual,4497,,,,ensemble
+Pirkanmaa,2026-11-01,Forecast,,4000,3410,4751,ensemble
+Pirkanmaa,2026-12-01,Forecast,,3846,3093,4710,ensemble
+Pirkanmaa,2027-01-01,Forecast,,6350,4908,8008,ensemble
+Pirkanmaa,2027-02-01,Forecast,,7615,5636,9965,ensemble
+Pirkanmaa,2027-03-01,Forecast,,7341,5258,9730,ensemble
+Pirkanmaa,2027-04-01,Forecast,,6371,4429,8517,ensemble
+Pirkanmaa,2027-05-01,Forecast,,5914,3990,7975,ensemble
+Pirkanmaa,2027-06-01,Forecast,,4901,3231,6606,ensemble
+Pirkanmaa,2027-07-01,Forecast,,4127,2627,5563,ensemble
+Pirkanmaa,2027-08-01,Forecast,,4600,2935,6454,ensemble
+Pirkanmaa,2027-09-01,Forecast,,4596,2825,6421,ensemble
+Pirkanmaa,2027-10-01,Forecast,,4449,2561,6351,ensemble
+Päijät-Häme,2023-11-01,Actual,2164,,,,ensemble
+Päijät-Häme,2023-12-01,Actual,1923,,,,ensemble
+Päijät-Häme,2024-01-01,Actual,2962,,,,ensemble
+Päijät-Häme,2024-02-01,Actual,3993,,,,ensemble
+Päijät-Häme,2024-03-01,Actual,3975,,,,ensemble
+Päijät-Häme,2024-04-01,Actual,2627,,,,ensemble
+Päijät-Häme,2024-05-01,Actual,2343,,,,ensemble
+Päijät-Häme,2024-06-01,Actual,1632,,,,ensemble
+Päijät-Häme,2024-07-01,Actual,1396,,,,ensemble
+Päijät-Häme,2024-08-01,Actual,1366,,,,ensemble
+Päijät-Häme,2024-09-01,Actual,1147,,,,ensemble
+Päijät-Häme,2024-10-01,Actual,1118,,,,ensemble
+Päijät-Häme,2024-11-01,Actual,1083,,,,ensemble
+Päijät-Häme,2024-12-01,Actual,1045,,,,ensemble
+Päijät-Häme,2025-01-01,Actual,1924,,,,ensemble
+Päijät-Häme,2025-02-01,Actual,2593,,,,ensemble
+Päijät-Häme,2025-03-01,Actual,2683,,,,ensemble
+Päijät-Häme,2025-04-01,Actual,2024,,,,ensemble
+Päijät-Häme,2025-05-01,Actual,1916,,,,ensemble
+Päijät-Häme,2025-06-01,Actual,1269,,,,ensemble
+Päijät-Häme,2025-07-01,Actual,981,,,,ensemble
+Päijät-Häme,2025-08-01,Actual,991,,,,ensemble
+Päijät-Häme,2025-09-01,Actual,1074,,,,ensemble
+Päijät-Häme,2025-10-01,Actual,945,,,,ensemble
+Päijät-Häme,2025-11-01,Actual,879,,,,ensemble
+Päijät-Häme,2025-12-01,Actual,790,,,,ensemble
+Päijät-Häme,2026-01-01,Actual,1198,,,,ensemble
+Päijät-Häme,2026-02-01,Actual,1792,,,,ensemble
+Päijät-Häme,2026-03-01,Actual,1768,,,,ensemble
+Päijät-Häme,2026-04-01,Actual,1177,,,,ensemble
+Päijät-Häme,2026-05-01,Actual,1232,,,,ensemble
+Päijät-Häme,2026-06-01,Actual,1018,,,,ensemble
+Päijät-Häme,2026-07-01,Actual,776,,,,ensemble
+Päijät-Häme,2026-08-01,Actual,1006,,,,ensemble
+Päijät-Häme,2026-09-01,Actual,983,,,,ensemble
+Päijät-Häme,2026-10-01,Actual,1010,,,,ensemble
+Päijät-Häme,2026-11-01,Forecast,,929,792,1103,ensemble
+Päijät-Häme,2026-12-01,Forecast,,873,702,1070,ensemble
+Päijät-Häme,2027-01-01,Forecast,,1382,1068,1742,ensemble
+Päijät-Häme,2027-02-01,Forecast,,1898,1405,2484,ensemble
+Päijät-Häme,2027-03-01,Forecast,,1836,1315,2433,ensemble
+Päijät-Häme,2027-04-01,Forecast,,1323,920,1768,ensemble
+Päijät-Häme,2027-05-01,Forecast,,1289,869,1738,ensemble
+Päijät-Häme,2027-06-01,Forecast,,1025,675,1381,ensemble
+Päijät-Häme,2027-07-01,Forecast,,833,530,1122,ensemble
+Päijät-Häme,2027-08-01,Forecast,,1001,639,1405,ensemble
+Päijät-Häme,2027-09-01,Forecast,,997,613,1392,ensemble
+Päijät-Häme,2027-10-01,Forecast,,994,572,1419,ensemble
+Satakunta,2023-11-01,Actual,2527,,,,ensemble
+Satakunta,2023-12-01,Actual,3147,,,,ensemble
+Satakunta,2024-01-01,Actual,5458,,,,ensemble
+Satakunta,2024-02-01,Actual,6417,,,,ensemble
+Satakunta,2024-03-01,Actual,4636,,,,ensemble
+Satakunta,2024-04-01,Actual,3679,,,,ensemble
+Satakunta,2024-05-01,Actual,2775,,,,ensemble
+Satakunta,2024-06-01,Actual,1703,,,,ensemble
+Satakunta,2024-07-01,Actual,1218,,,,ensemble
+Satakunta,2024-08-01,Actual,1536,,,,ensemble
+Satakunta,2024-09-01,Actual,1651,,,,ensemble
+Satakunta,2024-10-01,Actual,1761,,,,ensemble
+Satakunta,2024-11-01,Actual,1576,,,,ensemble
+Satakunta,2024-12-01,Actual,1595,,,,ensemble
+Satakunta,2025-01-01,Actual,3854,,,,ensemble
+Satakunta,2025-02-01,Actual,4499,,,,ensemble
+Satakunta,2025-03-01,Actual,3682,,,,ensemble
+Satakunta,2025-04-01,Actual,2565,,,,ensemble
+Satakunta,2025-05-01,Actual,2045,,,,ensemble
+Satakunta,2025-06-01,Actual,1368,,,,ensemble
+Satakunta,2025-07-01,Actual,1004,,,,ensemble
+Satakunta,2025-08-01,Actual,1293,,,,ensemble
+Satakunta,2025-09-01,Actual,1287,,,,ensemble
+Satakunta,2025-10-01,Actual,1219,,,,ensemble
+Satakunta,2025-11-01,Actual,1048,,,,ensemble
+Satakunta,2025-12-01,Actual,1472,,,,ensemble
+Satakunta,2026-01-01,Actual,2412,,,,ensemble
+Satakunta,2026-02-01,Actual,2764,,,,ensemble
+Satakunta,2026-03-01,Actual,2088,,,,ensemble
+Satakunta,2026-04-01,Actual,1783,,,,ensemble
+Satakunta,2026-05-01,Actual,1442,,,,ensemble
+Satakunta,2026-06-01,Actual,1254,,,,ensemble
+Satakunta,2026-07-01,Actual,1017,,,,ensemble
+Satakunta,2026-08-01,Actual,1389,,,,ensemble
+Satakunta,2026-09-01,Actual,1409,,,,ensemble
+Satakunta,2026-10-01,Actual,1390,,,,ensemble
+Satakunta,2026-11-01,Forecast,,1250,1066,1485,ensemble
+Satakunta,2026-12-01,Forecast,,1461,1175,1790,ensemble
+Satakunta,2027-01-01,Forecast,,2425,1875,3059,ensemble
+Satakunta,2027-02-01,Forecast,,2721,2014,3560,ensemble
+Satakunta,2027-03-01,Forecast,,2218,1589,2940,ensemble
+Satakunta,2027-04-01,Forecast,,1780,1237,2379,ensemble
+Satakunta,2027-05-01,Forecast,,1522,1027,2053,ensemble
+Satakunta,2027-06-01,Forecast,,1252,825,1688,ensemble
+Satakunta,2027-07-01,Forecast,,1052,670,1418,ensemble
+Satakunta,2027-08-01,Forecast,,1366,872,1916,ensemble
+Satakunta,2027-09-01,Forecast,,1414,869,1975,ensemble
+Satakunta,2027-10-01,Forecast,,1394,802,1989,ensemble
+South Karelia,2023-11-01,Actual,1104,,,,ensemble
+South Karelia,2023-12-01,Actual,952,,,,ensemble
+South Karelia,2024-01-01,Actual,1710,,,,ensemble
+South Karelia,2024-02-01,Actual,2123,,,,ensemble
+South Karelia,2024-03-01,Actual,1694,,,,ensemble
+South Karelia,2024-04-01,Actual,1334,,,,ensemble
+South Karelia,2024-05-01,Actual,1073,,,,ensemble
+South Karelia,2024-06-01,Actual,756,,,,ensemble
+South Karelia,2024-07-01,Actual,648,,,,ensemble
+South Karelia,2024-08-01,Actual,637,,,,ensemble
+South Karelia,2024-09-01,Actual,685,,,,ensemble
+South Karelia,2024-10-01,Actual,715,,,,ensemble
+South Karelia,2024-11-01,Actual,600,,,,ensemble
+South Karelia,2024-12-01,Actual,732,,,,ensemble
+South Karelia,2025-01-01,Actual,1391,,,,ensemble
+South Karelia,2025-02-01,Actual,1448,,,,ensemble
+South Karelia,2025-03-01,Actual,1139,,,,ensemble
+South Karelia,2025-04-01,Actual,942,,,,ensemble
+South Karelia,2025-05-01,Actual,957,,,,ensemble
+South Karelia,2025-06-01,Actual,630,,,,ensemble
+South Karelia,2025-07-01,Actual,453,,,,ensemble
+South Karelia,2025-08-01,Actual,509,,,,ensemble
+South Karelia,2025-09-01,Actual,573,,,,ensemble
+South Karelia,2025-10-01,Actual,367,,,,ensemble
+South Karelia,2025-11-01,Actual,486,,,,ensemble
+South Karelia,2025-12-01,Actual,528,,,,ensemble
+South Karelia,2026-01-01,Actual,800,,,,ensemble
+South Karelia,2026-02-01,Actual,1050,,,,ensemble
+South Karelia,2026-03-01,Actual,698,,,,ensemble
+South Karelia,2026-04-01,Actual,632,,,,ensemble
+South Karelia,2026-05-01,Actual,545,,,,ensemble
+South Karelia,2026-06-01,Actual,425,,,,ensemble
+South Karelia,2026-07-01,Actual,385,,,,ensemble
+South Karelia,2026-08-01,Actual,540,,,,ensemble
+South Karelia,2026-09-01,Actual,670,,,,ensemble
+South Karelia,2026-10-01,Actual,792,,,,ensemble
+South Karelia,2026-11-01,Forecast,,769,656,914,ensemble
+South Karelia,2026-12-01,Forecast,,780,628,956,ensemble
+South Karelia,2027-01-01,Forecast,,1209,935,1525,ensemble
+South Karelia,2027-02-01,Forecast,,1395,1033,1826,ensemble
+South Karelia,2027-03-01,Forecast,,1186,850,1573,ensemble
+South Karelia,2027-04-01,Forecast,,1027,714,1374,ensemble
+South Karelia,2027-05-01,Forecast,,930,627,1253,ensemble
+South Karelia,2027-06-01,Forecast,,742,489,1000,ensemble
+South Karelia,2027-07-01,Forecast,,658,419,887,ensemble
+South Karelia,2027-08-01,Forecast,,794,507,1115,ensemble
+South Karelia,2027-09-01,Forecast,,858,528,1199,ensemble
+South Karelia,2027-10-01,Forecast,,841,484,1201,ensemble
+South Ostrobothnia,2023-11-01,Actual,2652,,,,ensemble
+South Ostrobothnia,2023-12-01,Actual,3057,,,,ensemble
+South Ostrobothnia,2024-01-01,Actual,4438,,,,ensemble
+South Ostrobothnia,2024-02-01,Actual,4989,,,,ensemble
+South Ostrobothnia,2024-03-01,Actual,4494,,,,ensemble
+South Ostrobothnia,2024-04-01,Actual,3743,,,,ensemble
+South Ostrobothnia,2024-05-01,Actual,3098,,,,ensemble
+South Ostrobothnia,2024-06-01,Actual,1978,,,,ensemble
+South Ostrobothnia,2024-07-01,Actual,1494,,,,ensemble
+South Ostrobothnia,2024-08-01,Actual,1768,,,,ensemble
+South Ostrobothnia,2024-09-01,Actual,1599,,,,ensemble
+South Ostrobothnia,2024-10-01,Actual,1371,,,,ensemble
+South Ostrobothnia,2024-11-01,Actual,1390,,,,ensemble
+South Ostrobothnia,2024-12-01,Actual,1556,,,,ensemble
+South Ostrobothnia,2025-01-01,Actual,2913,,,,ensemble
+South Ostrobothnia,2025-02-01,Actual,3585,,,,ensemble
+South Ostrobothnia,2025-03-01,Actual,3168,,,,ensemble
+South Ostrobothnia,2025-04-01,Actual,2585,,,,ensemble
+South Ostrobothnia,2025-05-01,Actual,2656,,,,ensemble
+South Ostrobothnia,2025-06-01,Actual,1526,,,,ensemble
+South Ostrobothnia,2025-07-01,Actual,957,,,,ensemble
+South Ostrobothnia,2025-08-01,Actual,968,,,,ensemble
+South Ostrobothnia,2025-09-01,Actual,943,,,,ensemble
+South Ostrobothnia,2025-10-01,Actual,1069,,,,ensemble
+South Ostrobothnia,2025-11-01,Actual,916,,,,ensemble
+South Ostrobothnia,2025-12-01,Actual,1077,,,,ensemble
+South Ostrobothnia,2026-01-01,Actual,2095,,,,ensemble
+South Ostrobothnia,2026-02-01,Actual,2405,,,,ensemble
+South Ostrobothnia,2026-03-01,Actual,2118,,,,ensemble
+South Ostrobothnia,2026-04-01,Actual,1842,,,,ensemble
+South Ostrobothnia,2026-05-01,Actual,1783,,,,ensemble
+South Ostrobothnia,2026-06-01,Actual,1195,,,,ensemble
+South Ostrobothnia,2026-07-01,Actual,948,,,,ensemble
+South Ostrobothnia,2026-08-01,Actual,1161,,,,ensemble
+South Ostrobothnia,2026-09-01,Actual,1091,,,,ensemble
+South Ostrobothnia,2026-10-01,Actual,1101,,,,ensemble
+South Ostrobothnia,2026-11-01,Forecast,,992,846,1179,ensemble
+South Ostrobothnia,2026-12-01,Forecast,,1166,938,1428,ensemble
+South Ostrobothnia,2027-01-01,Forecast,,2028,1568,2558,ensemble
+South Ostrobothnia,2027-02-01,Forecast,,2373,1756,3105,ensemble
+South Ostrobothnia,2027-03-01,Forecast,,2217,1588,2938,ensemble
+South Ostrobothnia,2027-04-01,Forecast,,1903,1323,2544,ensemble
+South Ostrobothnia,2027-05-01,Forecast,,1767,1192,2383,ensemble
+South Ostrobothnia,2027-06-01,Forecast,,1250,824,1685,ensemble
+South Ostrobothnia,2027-07-01,Forecast,,1003,639,1352,ensemble
+South Ostrobothnia,2027-08-01,Forecast,,1151,735,1615,ensemble
+South Ostrobothnia,2027-09-01,Forecast,,1107,680,1546,ensemble
+South Ostrobothnia,2027-10-01,Forecast,,1087,626,1551,ensemble
+South Savo,2023-11-01,Actual,1236,,,,ensemble
+South Savo,2023-12-01,Actual,1776,,,,ensemble
+South Savo,2024-01-01,Actual,3673,,,,ensemble
+South Savo,2024-02-01,Actual,4052,,,,ensemble
+South Savo,2024-03-01,Actual,3403,,,,ensemble
+South Savo,2024-04-01,Actual,2642,,,,ensemble
+South Savo,2024-05-01,Actual,2075,,,,ensemble
+South Savo,2024-06-01,Actual,1381,,,,ensemble
+South Savo,2024-07-01,Actual,1068,,,,ensemble
+South Savo,2024-08-01,Actual,1014,,,,ensemble
+South Savo,2024-09-01,Actual,858,,,,ensemble
+South Savo,2024-10-01,Actual,951,,,,ensemble
+South Savo,2024-11-01,Actual,896,,,,ensemble
+South Savo,2024-12-01,Actual,1600,,,,ensemble
+South Savo,2025-01-01,Actual,3041,,,,ensemble
+South Savo,2025-02-01,Actual,3369,,,,ensemble
+South Savo,2025-03-01,Actual,3204,,,,ensemble
+South Savo,2025-04-01,Actual,1920,,,,ensemble
+South Savo,2025-05-01,Actual,1706,,,,ensemble
+South Savo,2025-06-01,Actual,1059,,,,ensemble
+South Savo,2025-07-01,Actual,797,,,,ensemble
+South Savo,2025-08-01,Actual,841,,,,ensemble
+South Savo,2025-09-01,Actual,826,,,,ensemble
+South Savo,2025-10-01,Actual,635,,,,ensemble
+South Savo,2025-11-01,Actual,593,,,,ensemble
+South Savo,2025-12-01,Actual,926,,,,ensemble
+South Savo,2026-01-01,Actual,1852,,,,ensemble
+South Savo,2026-02-01,Actual,2153,,,,ensemble
+South Savo,2026-03-01,Actual,1755,,,,ensemble
+South Savo,2026-04-01,Actual,1137,,,,ensemble
+South Savo,2026-05-01,Actual,942,,,,ensemble
+South Savo,2026-06-01,Actual,735,,,,ensemble
+South Savo,2026-07-01,Actual,684,,,,ensemble
+South Savo,2026-08-01,Actual,577,,,,ensemble
+South Savo,2026-09-01,Actual,533,,,,ensemble
+South Savo,2026-10-01,Actual,528,,,,ensemble
+South Savo,2026-11-01,Forecast,,534,455,634,ensemble
+South Savo,2026-12-01,Forecast,,757,609,927,ensemble
+South Savo,2027-01-01,Forecast,,1393,1076,1756,ensemble
+South Savo,2027-02-01,Forecast,,1601,1185,2095,ensemble
+South Savo,2027-03-01,Forecast,,1385,992,1835,ensemble
+South Savo,2027-04-01,Forecast,,959,667,1282,ensemble
+South Savo,2027-05-01,Forecast,,818,552,1103,ensemble
+South Savo,2027-06-01,Forecast,,629,415,848,ensemble
+South Savo,2027-07-01,Forecast,,540,344,728,ensemble
+South Savo,2027-08-01,Forecast,,529,337,742,ensemble
+South Savo,2027-09-01,Forecast,,518,319,724,ensemble
+South Savo,2027-10-01,Forecast,,514,296,734,ensemble
+Southwest Finland,2023-11-01,Actual,7394,,,,ensemble
+Southwest Finland,2023-12-01,Actual,6385,,,,ensemble
+Southwest Finland,2024-01-01,Actual,9821,,,,ensemble
+Southwest Finland,2024-02-01,Actual,11734,,,,ensemble
+Southwest Finland,2024-03-01,Actual,10471,,,,ensemble
+Southwest Finland,2024-04-01,Actual,9159,,,,ensemble
+Southwest Finland,2024-05-01,Actual,7223,,,,ensemble
+Southwest Finland,2024-06-01,Actual,4925,,,,ensemble
+Southwest Finland,2024-07-01,Actual,4192,,,,ensemble
+Southwest Finland,2024-08-01,Actual,4294,,,,ensemble
+Southwest Finland,2024-09-01,Actual,4266,,,,ensemble
+Southwest Finland,2024-10-01,Actual,4055,,,,ensemble
+Southwest Finland,2024-11-01,Actual,3855,,,,ensemble
+Southwest Finland,2024-12-01,Actual,3611,,,,ensemble
+Southwest Finland,2025-01-01,Actual,6298,,,,ensemble
+Southwest Finland,2025-02-01,Actual,7460,,,,ensemble
+Southwest Finland,2025-03-01,Actual,7459,,,,ensemble
+Southwest Finland,2025-04-01,Actual,6171,,,,ensemble
+Southwest Finland,2025-05-01,Actual,5513,,,,ensemble
+Southwest Finland,2025-06-01,Actual,3817,,,,ensemble
+Southwest Finland,2025-07-01,Actual,2768,,,,ensemble
+Southwest Finland,2025-08-01,Actual,2991,,,,ensemble
+Southwest Finland,2025-09-01,Actual,3292,,,,ensemble
+Southwest Finland,2025-10-01,Actual,3280,,,,ensemble
+Southwest Finland,2025-11-01,Actual,2935,,,,ensemble
+Southwest Finland,2025-12-01,Actual,3237,,,,ensemble
+Southwest Finland,2026-01-01,Actual,4947,,,,ensemble
+Southwest Finland,2026-02-01,Actual,5820,,,,ensemble
+Southwest Finland,2026-03-01,Actual,5172,,,,ensemble
+Southwest Finland,2026-04-01,Actual,4554,,,,ensemble
+Southwest Finland,2026-05-01,Actual,4269,,,,ensemble
+Southwest Finland,2026-06-01,Actual,3674,,,,ensemble
+Southwest Finland,2026-07-01,Actual,2843,,,,ensemble
+Southwest Finland,2026-08-01,Actual,3217,,,,ensemble
+Southwest Finland,2026-09-01,Actual,3557,,,,ensemble
+Southwest Finland,2026-10-01,Actual,3588,,,,ensemble
+Southwest Finland,2026-11-01,Forecast,,3231,2755,3838,ensemble
+Southwest Finland,2026-12-01,Forecast,,3182,2559,3898,ensemble
+Southwest Finland,2027-01-01,Forecast,,4751,3672,5992,ensemble
+Southwest Finland,2027-02-01,Forecast,,5649,4181,7392,ensemble
+Southwest Finland,2027-03-01,Forecast,,5679,4067,7527,ensemble
+Southwest Finland,2027-04-01,Forecast,,5126,3564,6853,ensemble
+Southwest Finland,2027-05-01,Forecast,,4837,3263,6523,ensemble
+Southwest Finland,2027-06-01,Forecast,,3984,2626,5370,ensemble
+Southwest Finland,2027-07-01,Forecast,,3254,2071,4386,ensemble
+Southwest Finland,2027-08-01,Forecast,,3604,2300,5057,ensemble
+Southwest Finland,2027-09-01,Forecast,,3693,2270,5159,ensemble
+Southwest Finland,2027-10-01,Forecast,,3558,2048,5079,ensemble
+Uusimaa,2023-11-01,Actual,27072,,,,ensemble
+Uusimaa,2023-12-01,Actual,24945,,,,ensemble
+Uusimaa,2024-01-01,Actual,36400,,,,ensemble
+Uusimaa,2024-02-01,Actual,38466,,,,ensemble
+Uusimaa,2024-03-01,Actual,36258,,,,ensemble
+Uusimaa,2024-04-01,Actual,30865,,,,ensemble
+Uusimaa,2024-05-01,Actual,25956,,,,ensemble
+Uusimaa,2024-06-01,Actual,15521,,,,ensemble
+Uusimaa,2024-07-01,Actual,12008,,,,ensemble
+Uusimaa,2024-08-01,Actual,13786,,,,ensemble
+Uusimaa,2024-09-01,Actual,14285,,,,ensemble
+Uusimaa,2024-10-01,Actual,12611,,,,ensemble
+Uusimaa,2024-11-01,Actual,10553,,,,ensemble
+Uusimaa,2024-12-01,Actual,9583,,,,ensemble
+Uusimaa,2025-01-01,Actual,21236,,,,ensemble
+Uusimaa,2025-02-01,Actual,24536,,,,ensemble
+Uusimaa,2025-03-01,Actual,21418,,,,ensemble
+Uusimaa,2025-04-01,Actual,17320,,,,ensemble
+Uusimaa,2025-05-01,Actual,16862,,,,ensemble
+Uusimaa,2025-06-01,Actual,10190,,,,ensemble
+Uusimaa,2025-07-01,Actual,7489,,,,ensemble
+Uusimaa,2025-08-01,Actual,9075,,,,ensemble
+Uusimaa,2025-09-01,Actual,9902,,,,ensemble
+Uusimaa,2025-10-01,Actual,9479,,,,ensemble
+Uusimaa,2025-11-01,Actual,9031,,,,ensemble
+Uusimaa,2025-12-01,Actual,9141,,,,ensemble
+Uusimaa,2026-01-01,Actual,14492,,,,ensemble
+Uusimaa,2026-02-01,Actual,16868,,,,ensemble
+Uusimaa,2026-03-01,Actual,16185,,,,ensemble
+Uusimaa,2026-04-01,Actual,13955,,,,ensemble
+Uusimaa,2026-05-01,Actual,13677,,,,ensemble
+Uusimaa,2026-06-01,Actual,11675,,,,ensemble
+Uusimaa,2026-07-01,Actual,10962,,,,ensemble
+Uusimaa,2026-08-01,Actual,11673,,,,ensemble
+Uusimaa,2026-09-01,Actual,11530,,,,ensemble
+Uusimaa,2026-10-01,Actual,10642,,,,ensemble
+Uusimaa,2026-11-01,Forecast,,9790,8346,11627,ensemble
+Uusimaa,2026-12-01,Forecast,,9519,7656,11660,ensemble
+Uusimaa,2027-01-01,Forecast,,14334,11079,18076,ensemble
+Uusimaa,2027-02-01,Forecast,,16822,12450,22013,ensemble
+Uusimaa,2027-03-01,Forecast,,16923,12120,22429,ensemble
+Uusimaa,2027-04-01,Forecast,,14382,9999,19227,ensemble
+Uusimaa,2027-05-01,Forecast,,13215,8915,17820,ensemble
+Uusimaa,2027-06-01,Forecast,,10807,7124,14567,ensemble
+Uusimaa,2027-07-01,Forecast,,9605,6113,12946,ensemble
+Uusimaa,2027-08-01,Forecast,,11134,7105,15623,ensemble
+Uusimaa,2027-09-01,Forecast,,11197,6882,15642,ensemble
+Uusimaa,2027-10-01,Forecast,,10566,6082,15082,ensemble
+Whole country,2023-11-01,Actual,86968,,,,ensemble
+Whole country,2023-12-01,Actual,82097,,,,ensemble
+Whole country,2024-01-01,Actual,133391,,,,ensemble
+Whole country,2024-02-01,Actual,151436,,,,ensemble
+Whole country,2024-03-01,Actual,134933,,,,ensemble
+Whole country,2024-04-01,Actual,114488,,,,ensemble
+Whole country,2024-05-01,Actual,93706,,,,ensemble
+Whole country,2024-06-01,Actual,60122,,,,ensemble
+Whole country,2024-07-01,Actual,48217,,,,ensemble
+Whole country,2024-08-01,Actual,54285,,,,ensemble
+Whole country,2024-09-01,Actual,56202,,,,ensemble
+Whole country,2024-10-01,Actual,51313,,,,ensemble
+Whole country,2024-11-01,Actual,44376,,,,ensemble
+Whole country,2024-12-01,Actual,43405,,,,ensemble
+Whole country,2025-01-01,Actual,96174,,,,ensemble
+Whole country,2025-02-01,Actual,113296,,,,ensemble
+Whole country,2025-03-01,Actual,106360,,,,ensemble
+Whole country,2025-04-01,Actual,84630,,,,ensemble
+Whole country,2025-05-01,Actual,84999,,,,ensemble
+Whole country,2025-06-01,Actual,63649,,,,ensemble
+Whole country,2025-07-01,Actual,49234,,,,ensemble
+Whole country,2025-08-01,Actual,55824,,,,ensemble
+Whole country,2025-09-01,Actual,57766,,,,ensemble
+Whole country,2025-10-01,Actual,54752,,,,ensemble
+Whole country,2025-11-01,Actual,48810,,,,ensemble
+Whole country,2025-12-01,Actual,51288,,,,ensemble
+Whole country,2026-01-01,Actual,82789,,,,ensemble
+Whole country,2026-02-01,Actual,98886,,,,ensemble
+Whole country,2026-03-01,Actual,86404,,,,ensemble
+Whole country,2026-04-01,Actual,67070,,,,ensemble
+Whole country,2026-05-01,Actual,62039,,,,ensemble
+Whole country,2026-06-01,Actual,55531,,,,ensemble
+Whole country,2026-07-01,Actual,50245,,,,ensemble
+Whole country,2026-08-01,Actual,53901,,,,ensemble
+Whole country,2026-09-01,Actual,54469,,,,ensemble
+Whole country,2026-10-01,Actual,51944,,,,ensemble
+Whole country,2026-11-01,Forecast,,47679,40647,56627,ensemble
+Whole country,2026-12-01,Forecast,,47589,38275,58291,ensemble
+Whole country,2027-01-01,Forecast,,73468,56784,92648,ensemble
+Whole country,2027-02-01,Forecast,,90277,66815,118136,ensemble
+Whole country,2027-03-01,Forecast,,91209,65322,120884,ensemble
+Whole country,2027-04-01,Forecast,,75118,52223,100421,ensemble
+Whole country,2027-05-01,Forecast,,67014,45206,90364,ensemble
+Whole country,2027-06-01,Forecast,,54851,36157,73932,ensemble
+Whole country,2027-07-01,Forecast,,47036,29937,63398,ensemble
+Whole country,2027-08-01,Forecast,,53516,34149,75091,ensemble
+Whole country,2027-09-01,Forecast,,53422,32836,74626,ensemble
+Whole country,2027-10-01,Forecast,,50930,29317,72698,ensemble
+Åland,2023-11-01,Actual,426,,,,ensemble
+Åland,2023-12-01,Actual,550,,,,ensemble
+Åland,2024-01-01,Actual,1118,,,,ensemble
+Åland,2024-02-01,Actual,1159,,,,ensemble
+Åland,2024-03-01,Actual,965,,,,ensemble
+Åland,2024-04-01,Actual,873,,,,ensemble
+Åland,2024-05-01,Actual,674,,,,ensemble
+Åland,2024-06-01,Actual,382,,,,ensemble
+Åland,2024-07-01,Actual,290,,,,ensemble
+Åland,2024-08-01,Actual,397,,,,ensemble
+Åland,2024-09-01,Actual,403,,,,ensemble
+Åland,2024-10-01,Actual,345,,,,ensemble
+Åland,2024-11-01,Actual,357,,,,ensemble
+Åland,2024-12-01,Actual,402,,,,ensemble
+Åland,2025-01-01,Actual,792,,,,ensemble
+Åland,2025-02-01,Actual,864,,,,ensemble
+Åland,2025-03-01,Actual,873,,,,ensemble
+Åland,2025-04-01,Actual,575,,,,ensemble
+Åland,2025-05-01,Actual,450,,,,ensemble
+Åland,2025-06-01,Actual,196,,,,ensemble
+Åland,2025-07-01,Actual,140,,,,ensemble
+Åland,2025-08-01,Actual,208,,,,ensemble
+Åland,2025-09-01,Actual,192,,,,ensemble
+Åland,2025-10-01,Actual,184,,,,ensemble
+Åland,2025-11-01,Actual,149,,,,ensemble
+Åland,2025-12-01,Actual,159,,,,ensemble
+Åland,2026-01-01,Actual,384,,,,ensemble
+Åland,2026-02-01,Actual,471,,,,ensemble
+Åland,2026-03-01,Actual,535,,,,ensemble
+Åland,2026-04-01,Actual,397,,,,ensemble
+Åland,2026-05-01,Actual,257,,,,ensemble
+Åland,2026-06-01,Actual,198,,,,ensemble
+Åland,2026-07-01,Actual,165,,,,ensemble
+Åland,2026-08-01,Actual,222,,,,ensemble
+Åland,2026-09-01,Actual,177,,,,ensemble
+Åland,2026-10-01,Actual,175,,,,ensemble
+Åland,2026-11-01,Forecast,,158,135,188,ensemble
+Åland,2026-12-01,Forecast,,180,145,220,ensemble
+Åland,2027-01-01,Forecast,,365,282,460,ensemble
+Åland,2027-02-01,Forecast,,431,319,564,ensemble
+Åland,2027-03-01,Forecast,,436,312,578,ensemble
+Åland,2027-04-01,Forecast,,321,223,429,ensemble
+Åland,2027-05-01,Forecast,,242,163,326,ensemble
+Åland,2027-06-01,Forecast,,175,115,236,ensemble
+Åland,2027-07-01,Forecast,,145,92,195,ensemble
+Åland,2027-08-01,Forecast,,189,121,266,ensemble
+Åland,2027-09-01,Forecast,,177,109,247,ensemble
+Åland,2027-10-01,Forecast,,173,100,247,ensemble

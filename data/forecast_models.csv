@@ -1,0 +1,5 @@
+model,MAPE,MAPE_whole_country,selected
+ensemble,21.82,16.86,True
+global_ridge,22.55,19.37,False
+holt_winters,22.63,17.12,False
+seasonal_naive,29.1,24.57,False

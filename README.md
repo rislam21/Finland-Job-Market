@@ -2,7 +2,7 @@
 
 An automatically updated analysis of job vacancies and jobseekers in Finland by region and occupation, from 2009 to the present, built with **Python, GitHub Actions and Power BI**.
 
-**Pipeline:** StatFin PxWeb API → Python (pandas) → GitHub Actions (monthly) → CSV in this repo → Power BI (scheduled refresh)
+**Pipeline:** StatFin PxWeb API → Python (pandas) → 12-month forecast → GitHub Actions (monthly) → CSV in this repo → Power BI (scheduled refresh)
 
 ![Overview page](docs/images/overview.png)
 
@@ -16,6 +16,21 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 6. **Data and AI jobs are scarce in this register and concentrated in two regions.** In October 2026 there were 119 vacancies in data, AI and software occupations, against 12,618 registered jobseekers in those occupations (up 37% from November 2024). In 2026, 76% of these vacancies were in Uusimaa and 15% in Pirkanmaa.
 
 > **Caveat:** many professional and tech jobs are advertised on other channels (LinkedIn, company sites, private job boards) and never reach the public employment services. These figures describe the public register, not the whole job market.
+
+## 12-month forecast
+`scripts/forecast.py` forecasts vacancies 12 months ahead for the whole country and all 19 regions, and runs every month in GitHub Actions together with the data update. The full analysis is in [`notebooks/forecasting.ipynb`](notebooks/forecasting.ipynb).
+
+- **Models:** seasonal-naive baseline, Holt-Winters with damped trend, a global Ridge model trained on all 20 series, and an ensemble of the last two.
+- **Evaluation:** rolling-origin backtest with 44 origins (Dec 2014 – Sep 2025), 20 series and 12 horizons.
+- **Result:** the ensemble cuts error by about **25%** compared with the baseline (MAPE 21.8% vs 29.1% across all series; 16.9% for the whole country). One month ahead the error is about 6%.
+- **Honest limit:** the advantage over the baseline disappears at about 11–12 months, and errors are largest in shock years (COVID, the 2021–22 boom and the 2023–24 fall).
+- **Uncertainty:** every forecast comes with an 80% range based on the model's own past errors at each horizon.
+
+| File | Contents |
+|---|---|
+| `data/forecast.csv` | Last 36 months of actuals plus the 12-month forecast with an 80% range, per region |
+| `data/forecast_backtest.csv` | Backtest error (MAPE) per model, region and horizon |
+| `data/forecast_models.csv` | Overall score of each model and which one is used |
 
 ## Dashboard
 
@@ -67,7 +82,7 @@ Step-by-step build guides with every DAX measure:
 - [Pages 2–3 and publishing guide (PDF)](docs/Finland_Job_Market_Dashboard_Pages2-3_Guide.pdf)
 
 ## Skills demonstrated
-Python (requests, pandas) · REST API (PxWeb, JSON-stat) · GitHub Actions automation · Power Query · DAX · Power BI dashboard design · labour market data analysis · documentation
+Python (requests, pandas, scikit-learn, scipy) · time-series forecasting and backtesting · REST API (PxWeb, JSON-stat) · GitHub Actions automation · Power Query · DAX · Power BI dashboard design · labour market data analysis · documentation
 
 ## Author
 Rabiul Islam, MSc student in ICT (Data Analytics), University of Turku · [github.com/rislam21](https://github.com/rislam21)
