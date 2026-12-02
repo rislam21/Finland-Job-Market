@@ -26,6 +26,8 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 - **Honest limit:** the advantage over the baseline disappears at about 11–12 months, and errors are largest in shock years (COVID, the 2021–22 boom and the 2023–24 fall).
 - **Uncertainty:** every forecast comes with an 80% range based on the model's own past errors at each horizon.
 
+![Forecast page](docs/images/forecast.png)
+
 | File | Contents |
 |---|---|
 | `data/forecast.csv` | Last 36 months of actuals plus the 12-month forecast with an 80% range, per region |
@@ -39,6 +41,7 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 | **Yleiskatsaus** (Overview) | Latest vacancies, change vs. last year, jobseekers, jobseekers per vacancy, monthly trend since 2009, vacancies by region |
 | **Ammatit** (Occupations) | Top 15 occupations, data and AI jobs trend, region selector |
 | **Työvoimapula** (Labour shortage) | Jobseekers per vacancy by occupation, colour-coded, region selector |
+| **Ennuste** (Forecast) | 12-month forecast with an 80% range for the whole country or any region, plus an accuracy note |
 
 ![Occupations page](docs/images/occupations.png)
 ![Labour shortage page](docs/images/shortage.png)
