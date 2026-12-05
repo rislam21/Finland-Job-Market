@@ -134,6 +134,7 @@
 
 <footer>
   <p><b>Data:</b> KEHA Centre, Employment Service Statistics (StatFin tables 12tu and 12r5) and Statistics Finland earnings statistics (table 15au), via the StatFin PxWeb API. Vacancies cover only jobs reported to the public employment services.</p>
+  <p><b>Two unemployment rates:</b> this page uses the KEHA Centre's register (registered unemployed jobseekers as a share of the workforce). Statistics Finland's Labour Force Survey is a sample survey using the international ILO definition and usually gives a lower rate (10.0% in October 2026 vs 11.9% here). Both are official; they measure different things.</p>
   <p><b>How it works:</b> a GitHub Actions pipeline downloads the data every month, runs data quality checks, re-trains the forecast models (seasonal-naive baseline, Holt-Winters, a global Ridge model and an ensemble, chosen by a 44-origin backtest) and saves the results to the repository. This page reads those files directly.</p>
 </footer>
 
@@ -194,8 +195,8 @@ function kpis() {
   if (D.jobseekers_by_area) {
     const j = D.jobseekers_by_area.filter(r => r.area_code === "SSS").sort((a, b) => a.month_code.localeCompare(b.month_code));
     const l = j[j.length - 1], p = j[j.length - 13];
-    html += `<div class="kpi"><div class="label">Unemployment rate, ${ym(l.month_code)}</div><div class="value">${l.unemployment_rate.toFixed(1)} %</div>
-      <div class="sub">a year ago ${p.unemployment_rate.toFixed(1)} %</div></div>`;
+    html += `<div class="kpi"><div class="label">Registered unemployment rate, ${ym(l.month_code)}</div><div class="value">${l.unemployment_rate.toFixed(1)} %</div>
+      <div class="sub">a year ago ${p.unemployment_rate.toFixed(1)} % · KEHA register, not the Labour Force Survey</div></div>`;
   }
   const f = D.forecast.filter(r => r.RegionName === "Whole country" && r.type === "Forecast");
   const peak = f.reduce((a, b) => b.forecast > a.forecast ? b : a);
@@ -271,7 +272,7 @@ function regional(region) {
                     ["unemployed_over_50", "Over 50", C.purple], ["unemployed_foreign", "Foreign nationals", C.amber],
                     ["laid_off", "Fully laid off", C.grey]];
     const l = j[j.length - 1];
-    document.getElementById("groupsLead").textContent = l ? `${region}: unemployment rate ${l.unemployment_rate.toFixed(1)} % in ${ym(l.month_code)}, ` +
+    document.getElementById("groupsLead").textContent = l ? `${region}: registered unemployment rate ${l.unemployment_rate.toFixed(1)} % in ${ym(l.month_code)}, ` +
       `${fmt(l.unemployed)} unemployed, of whom ${fmt(l.long_term_unemployed)} long-term.` : "";
     draw("groupsChart", { type: "line", data: { labels: j.map(r => ym(r.month_code)), datasets:
         groups.filter(g => j.length && g[0] in j[0]).map(g => ({ label: g[1], data: series(j, g[0]), borderColor: g[2], borderWidth: 2, pointRadius: 0 })) },
