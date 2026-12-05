@@ -4,7 +4,9 @@
 
 An automatically updated analysis of job vacancies and jobseekers in Finland by region and occupation, from 2009 to the present, built with **Python, GitHub Actions and Power BI**.
 
-**Pipeline:** StatFin PxWeb API → Python (pandas) → 12-month forecast → GitHub Actions (monthly) → CSV in this repo → Power BI (scheduled refresh)
+**Live web dashboard:** https://rislam21.github.io/Finland-Job-Market/
+
+**Pipeline:** StatFin PxWeb API → Python (pandas) → data quality checks → 12-month forecast + monitoring → GitHub Actions (monthly) → CSV in this repo → Power BI (scheduled refresh) and a public web dashboard (GitHub Pages)
 
 ![Overview page](docs/images/overview.png)
 
@@ -12,10 +14,15 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 
 1. **Competition for jobs has almost quadrupled.** The yearly average of open vacancies fell from 191,000 in 2022 to 72,000 in 2025 (−62%). There were 51,944 vacancies in October 2026 (−5.1% year on year) against 578,516 jobseekers: **11.1 jobseekers per vacancy**, compared with 3.0 in 2022.
 2. **Hiring is seasonal.** Between 2010 and 2025, vacancies peaked in February–March and were lowest in July and December.
-3. **Regions differ a lot.** Uusimaa has 29% of all vacancies but 18.5 jobseekers per vacancy. Lapland is the tightest market (5.0), and North Karelia has the most competition (43.3). Compared with a year earlier, South Karelia (+116%), Kymenlaakso (+36%) and Southwest Finland (+9%) grew, while North Karelia fell (−27%).
+3. **Regions differ a lot.** Uusimaa has 29% of the vacancies that are tied to one region, but 18.5 jobseekers per vacancy. Lapland is the tightest market (5.0), and North Karelia has the most competition (43.3). Compared with a year earlier, South Karelia (+116%), Kymenlaakso (+36%) and Southwest Finland (+9%) grew, while North Karelia fell (−27%).
 4. **Most open jobs are hands-on and service work.** The top occupations are health care assistants (1,765), shop sales assistants (1,476) and building electricians (1,210). Craft and trades plus service and sales work account for 55% of vacancies; professionals account for 12%.
 5. **Doctors are the clearest shortage.** Among occupations with at least 100 vacancies, specialist medical practitioners are the only one with fewer jobseekers than vacancies (0.7 per vacancy). Building structure cleaners (1.5), forestry labourers (2.0) and early childhood educators (2.1) follow. At the other end, teachers' aides have 55 jobseekers per vacancy.
 6. **Data and AI jobs are scarce in this register and concentrated in two regions.** In October 2026 there were 119 vacancies in data, AI and software occupations, against 12,618 registered jobseekers in those occupations (up 37% from November 2024). In 2026, 76% of these vacancies were in Uusimaa and 15% in Pirkanmaa.
+
+7. **Unemployment is high and getting more long-term.** The unemployment rate was 11.9% in October 2026 (8.8% in October 2022). Long-term unemployed (over a year) rose from 88,000 to 142,000 in four years (+62%).
+8. **Shortage jobs don't pay more.** Among occupations with at least 50 vacancies, there is no link between pay and the number of jobseekers per vacancy (Spearman correlation 0.0). The median pay of shortage occupations is about the same as of other occupations; doctors are the exception.
+9. **30% of vacancies now have no fixed location.** Since the "flexible" location category appeared in 2025, its share has grown from 8.5% to 29.8% of all vacancies.
+10. **In Southwest Finland, Turku has the highest unemployment** (14.4%), and the rural municipalities around it the lowest (Rusko 5.6%, Sauvo 5.8%, Lieto 5.9%). Uusikaupunki had the biggest rise in a year (+29% unemployed).
 
 > **Caveat:** many professional and tech jobs are advertised on other channels (LinkedIn, company sites, private job boards) and never reach the public employment services. These figures describe the public register, not the whole job market.
 
@@ -27,6 +34,7 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 - **Result:** the ensemble cuts error by about **25%** compared with the baseline (MAPE 21.8% vs 29.1% across all series; 16.9% for the whole country). One month ahead the error is about 6%.
 - **Honest limit:** the advantage over the baseline disappears at about 11–12 months, and errors are largest in shock years (COVID, the 2021–22 boom and the 2023–24 fall).
 - **Uncertainty:** every forecast comes with an 80% range based on the model's own past errors at each horizon.
+- **Monitoring:** every forecast is saved (`data/forecast_history.csv`) and later compared with what really happened (`data/forecast_accuracy.csv`): error per horizon and how often reality fell inside the 80% range. The history is seeded with the backtest; live checks start with the next monthly update.
 
 ![Forecast page](docs/images/forecast.png)
 
@@ -35,6 +43,8 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 | `data/forecast.csv` | Last 36 months of actuals plus the 12-month forecast with an 80% range, per region |
 | `data/forecast_backtest.csv` | Backtest error (MAPE) per model, region and horizon |
 | `data/forecast_models.csv` | Overall score of each model and which one is used |
+| `data/forecast_history.csv` | Every forecast ever made (backtest + live) |
+| `data/forecast_accuracy.csv` | Past forecasts compared with actual values |
 
 ## Dashboard
 
@@ -63,15 +73,31 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 | `data/vacancies_region_monthly.csv` | Whole country and every region, totals per month since 2009 |
 | `data/vacancies_region_occupation.csv` | Region × occupation (ISCO-08, 4-digit), last 24 months, vacancies + jobseekers |
 | `data/last_updated.csv` | When the data was last refreshed and the latest month |
+| `data/vacancies_location_type.csv` | Vacancies with a flexible location, abroad or unknown, per month |
+| `data/jobseekers_by_area.csv` | Whole country and regions, monthly since 2009: unemployment rate, under 25, over 50, long-term, foreign nationals, laid off (table 12r5) |
+| `data/municipalities_monthly.csv` | All municipalities, last 36 months, same measures; `in_southwest` marks the 27 municipalities of Southwest Finland |
+| `data/salaries_by_occupation.csv` | Median, mean, 10th and 90th percentile monthly pay by occupation (Statistics Finland table 15au) |
+| `data/shortage_vs_pay.csv` | Latest vacancies and jobseekers per occupation joined with median pay |
+| `data/web/` | Small summary files for the web dashboard |
 
 ## How the automation works
-`.github/workflows/update-data.yml` runs on the 2nd, 10th and 20th of every month, and whenever the pipeline code changes. It downloads the latest data, re-trains the forecast models, and commits the CSVs only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
+`.github/workflows/update-data.yml` runs on the 2nd, 10th and 20th of every month, and whenever the pipeline code changes:
+
+1. `finland_vacancies.py` downloads vacancies and jobseekers by region and occupation.
+2. `extra_data.py` downloads jobseeker groups, municipalities and salaries (if this source fails, the rest still updates).
+3. `forecast.py` re-runs the backtest, writes the forecast and updates the monitoring files.
+4. `validate.py` runs 30 data quality checks (continuous months, no negative values, regions add up, forecast ranges in order, salary percentiles in order, 27 Southwest Finland municipalities…). **If any check fails, the run stops and the old data stays.**
+5. `web_data.py` writes small summary files for the web dashboard.
+6. The CSVs are committed only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
 
 ## Run locally
 ```bash
 pip install -r requirements.txt
 python scripts/finland_vacancies.py   # download data (and quick-look charts)
-python scripts/forecast.py            # backtest models and write the forecast (about 20 s)
+python scripts/extra_data.py          # jobseeker groups, municipalities, salaries
+python scripts/forecast.py            # backtest models, write the forecast and monitoring (about 20 s)
+python scripts/validate.py            # data quality checks
+python scripts/web_data.py            # summary files for index.html
 ```
 
 ## Power BI
@@ -92,14 +118,18 @@ Step-by-step build guides with every DAX measure:
 ```
 .github/workflows/update-data.yml   monthly automation (data + forecast)
 scripts/finland_vacancies.py        downloads data from the StatFin PxWeb API
-scripts/forecast.py                 models, backtest and 12-month forecast
+scripts/extra_data.py               jobseeker groups, municipalities, salaries
+scripts/forecast.py                 models, backtest, 12-month forecast and monitoring
+scripts/validate.py                 data quality checks (stop the pipeline if data looks wrong)
+scripts/web_data.py                 summary files for the web dashboard
+index.html                          public web dashboard (GitHub Pages, Chart.js)
 notebooks/forecasting.ipynb         forecasting analysis, explained step by step
 data/                               CSV files read by Power BI (updated automatically)
 docs/                               Power BI build guides (PDF) and dashboard screenshots
 ```
 
 ## Skills demonstrated
-Python (requests, pandas, scikit-learn, scipy) · time-series forecasting and backtesting · REST API (PxWeb, JSON-stat) · GitHub Actions automation · Power Query · DAX · Power BI dashboard design · labour market data analysis · documentation
+Python (requests, pandas, scikit-learn, scipy) · time-series forecasting, backtesting and model monitoring · data quality testing · REST API (PxWeb, JSON-stat) · GitHub Actions automation · Power Query · DAX · Power BI dashboard design · JavaScript (Chart.js) web dashboard · labour market data analysis · documentation
 
 ## Author
 Rabiul Islam, MSc student in ICT (Data Analytics), University of Turku · [github.com/rislam21](https://github.com/rislam21)
