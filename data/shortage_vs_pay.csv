@@ -1,0 +1,419 @@
+occupation_code,occupation,major_group,vacancies,jobseekers,jobseekers_per_vacancy,median_pay,pay_p10,pay_p90,earners,month_code,pay_year
+0110,0110 Commissioned armed forces officers,Armed forces,0.0,32.0,inf,5801,4008,7799,5525,2026M10,2025
+0210,0210 Non-commissioned armed forces officers,Armed forces,0.0,22.0,inf,4168,3055,5529,3912,2026M10,2025
+0310,"0310 Armed forces occupations, other ranks",Armed forces,0.0,32.0,inf,2414,1919,4335,800,2026M10,2025
+1111,1111 Legislators,Managers,0.0,5.0,inf,,,,322,2026M10,2025
+1112,1112 Senior central government officials,Managers,0.0,35.0,inf,8279,6254,11809,1606,2026M10,2025
+1114,1114 Senior officials of special-interest organiäations,Managers,0.0,265.0,inf,,,,1492,2026M10,2025
+1120,1120 Managing directors and chief executives,Managers,20.0,1703.0,85.15,13020,7375,24222,2744,2026M10,2025
+1211,1211 Finance managers,Managers,5.0,581.0,116.2,8518,5632,13185,3708,2026M10,2025
+1212,1212 Human resource managers,Managers,6.0,626.0,104.33,8503,5305,12777,1468,2026M10,2025
+1213,1213 Policy and planning managers,Managers,9.0,994.0,110.44,8348,5638,13627,2343,2026M10,2025
+1219,1219 Business services and administration managers not elsewhere classified,Managers,58.0,1289.0,22.22,8161,5020,13373,3549,2026M10,2025
+1221,1221 Sales and marketing managers,Managers,46.0,2603.0,56.59,7718,5000,11924,8271,2026M10,2025
+1222,1222 Advertising and public relations managers,Managers,0.0,157.0,inf,7520,5098,11332,870,2026M10,2025
+1223,1223 Research and development managers,Managers,17.0,781.0,45.94,7935,5833,11461,4768,2026M10,2025
+1311,1311 Agricultural and forestry production managers,Managers,0.0,57.0,inf,,,,95,2026M10,2025
+1312,1312 Aquaculture and fisheries production managers,Managers,0.0,0.0,,,,,8,2026M10,2025
+1321,1321 Manufacturing managers,Managers,5.0,558.0,111.6,8112,5220,12941,3798,2026M10,2025
+1322,1322 Mining managers,Managers,0.0,0.0,,9050,5826,14876,72,2026M10,2025
+1323,1323 Construction managers,Managers,19.0,117.0,6.16,7788,5268,11950,2112,2026M10,2025
+1324,"1324 Supply, distribution and related managers",Managers,12.0,589.0,49.08,8037,4947,12000,1300,2026M10,2025
+1330,1330 Information and communications technology service managers,Managers,26.0,1202.0,46.23,8518,6139,12462,3403,2026M10,2025
+1341,1341 Child care services managers,Managers,13.0,16.0,1.23,4280,3607,5137,2752,2026M10,2025
+1342,1342 Health services managers,Managers,0.0,25.0,inf,7990,5277,14441,805,2026M10,2025
+1343,1343 Aged care services managers,Managers,0.0,13.0,inf,4300,3870,5720,467,2026M10,2025
+1344,1344 Social welfare managers,Managers,0.0,49.0,inf,4666,3918,7721,1751,2026M10,2025
+1345,1345 Education managers,Managers,6.0,129.0,21.5,6647,5256,8511,3736,2026M10,2025
+1346,1346 Financial and insurance services branch managers,Managers,0.0,99.0,inf,9923,6398,15454,2012,2026M10,2025
+1349,1349 Professional services managers not elsewhere classified,Managers,8.0,138.0,17.25,6712,4000,10696,1654,2026M10,2025
+1411,1411 Hotel managers,Managers,5.0,106.0,21.2,5653,3895,8562,313,2026M10,2025
+1412,1412 Restaurant managers,Managers,58.0,666.0,11.48,4583,3227,6888,511,2026M10,2025
+1420,1420 Retail and wholesale trade managers,Managers,22.0,862.0,39.18,8520,4791,15144,1427,2026M10,2025
+1431,"1431 Sports, recreation and cultural centre managers",Managers,0.0,433.0,inf,5539,3535,9020,416,2026M10,2025
+1439,1439 Services managers not elsewhere classified,Managers,13.0,228.0,17.54,7294,4128,11012,714,2026M10,2025
+2111,2111 Physicists and astronomers,Professionals,0.0,209.0,inf,4204,2783,6989,1197,2026M10,2025
+2112,2112 Meteorologists,Professionals,0.0,19.0,inf,4829,3300,6337,142,2026M10,2025
+2113,2113 Chemists,Professionals,0.0,502.0,inf,4582,3007,6607,1353,2026M10,2025
+2114,2114 Geologists and geophysicists,Professionals,0.0,137.0,inf,4629,3285,6078,423,2026M10,2025
+2120,"2120 Mathematicians, actuaries and statisticians",Professionals,0.0,289.0,inf,5030,3681,6832,2880,2026M10,2025
+2131,"2131 Biologists, botanists, zoologists and related professionals",Professionals,0.0,1145.0,inf,4284,2692,6526,2732,2026M10,2025
+2132,"2132 Farming, forestry and fisheries advisers",Professionals,0.0,480.0,inf,4000,3206,5511,3012,2026M10,2025
+2133,2133 Environmental protection professionals,Professionals,0.0,632.0,inf,4662,3398,6359,2457,2026M10,2025
+2141,2141 Industrial and production engineers,Professionals,72.0,1558.0,21.64,5222,3600,7352,6158,2026M10,2025
+2142,2142 Civil engineers,Professionals,156.0,1834.0,11.76,5049,3717,7220,14388,2026M10,2025
+2143,2143 Environmental engineers,Professionals,0.0,516.0,inf,4413,3062,6281,788,2026M10,2025
+2144,2144 Mechanical engineers,Professionals,93.0,2378.0,25.57,4827,3550,6863,19574,2026M10,2025
+2145,2145 Chemical engineers,Professionals,0.0,425.0,inf,5363,3748,7594,4794,2026M10,2025
+2146,"2146 Mining engineers, metallurgists and related professionals",Professionals,0.0,69.0,inf,5334,3916,7330,1258,2026M10,2025
+2149,2149 Engineering professionals not elsewhere classified,Professionals,58.0,2245.0,38.71,5202,3655,7394,14306,2026M10,2025
+2151,2151 Electrical engineers,Professionals,188.0,1007.0,5.36,4964,3553,7118,10328,2026M10,2025
+2152,2152 Electronics engineers,Professionals,0.0,590.0,inf,5315,3850,7596,8454,2026M10,2025
+2153,2153 Telecommunications engineers,Professionals,0.0,1331.0,inf,5237,2866,7169,3499,2026M10,2025
+2161,2161 Building architects,Professionals,0.0,1513.0,inf,4727,3319,6497,2673,2026M10,2025
+2162,2162 Landscape architects,Professionals,0.0,68.0,inf,4494,3020,5463,162,2026M10,2025
+2163,2163 Product and garment designers,Professionals,0.0,1350.0,inf,4120,3000,5896,530,2026M10,2025
+2164,2164 Town and traffic planners,Professionals,5.0,153.0,30.6,4837,3608,6608,3219,2026M10,2025
+2165,2165 Cartographers and surveyors,Professionals,9.0,201.0,22.33,4254,3484,5782,1522,2026M10,2025
+2166,2166 Graphic and multimedia designers,Professionals,5.0,5014.0,1002.8,3981,2803,5672,2673,2026M10,2025
+2211,2211 Generalist medical practitioners,Professionals,186.0,432.0,2.32,8063,4683,11749,4232,2026M10,2025
+2212,2212 Specialist medical practitioners,Professionals,220.0,155.0,0.7,9220,5031,14280,10454,2026M10,2025
+2221,2221 Nursing professionals,Professionals,605.0,6265.0,10.36,4372,3821,5394,5473,2026M10,2025
+2250,2250 Veterinarians,Professionals,0.0,99.0,inf,6239,3903,9614,1070,2026M10,2025
+2261,2261 Dentists,Professionals,90.0,536.0,5.96,7470,5344,10056,1955,2026M10,2025
+2262,2262 Pharmacists,Professionals,11.0,502.0,45.64,5193,4028,6964,983,2026M10,2025
+2263,2263 Environmental and occupational health and hygiene professionals,Professionals,6.0,86.0,14.33,5406,4121,7252,708,2026M10,2025
+2265,2265 Dieticians and nutritionists,Professionals,0.0,55.0,inf,4236,3512,4871,328,2026M10,2025
+2266,2266 Audiologists and speech therapists,Professionals,19.0,65.0,3.42,4275,3432,5446,1205,2026M10,2025
+2269,2269 Health professionals not elsewhere classified,Professionals,51.0,951.0,18.65,4789,3060,6587,2823,2026M10,2025
+2310,2310 University and higher education teachers,Professionals,42.0,1457.0,34.69,5270,3032,7529,16554,2026M10,2025
+2320,2320 Vocational education teachers,Professionals,135.0,1193.0,8.84,4676,3495,5371,11242,2026M10,2025
+2330,2330 Secondary education teachers,Professionals,139.0,3590.0,25.83,4820,3664,5950,19379,2026M10,2025
+2341,2341 Primary school teachers,Professionals,103.0,2265.0,21.99,4331,3445,5195,22244,2026M10,2025
+2342,2342 Early childhood educators,Professionals,650.0,1365.0,2.1,3321,2877,3754,20302,2026M10,2025
+2351,2351 Education methods specialists,Professionals,0.0,215.0,inf,4115,3119,6100,5898,2026M10,2025
+2352,2352 Special needs teachers,Professionals,86.0,360.0,4.19,4618,3489,5575,9488,2026M10,2025
+2353,2353 Other language teachers,Professionals,0.0,752.0,inf,3800,2671,4498,107,2026M10,2025
+2354,2354 Other music teachers,Professionals,8.0,612.0,76.5,3647,2449,4450,1415,2026M10,2025
+2355,2355 Other arts teachers,Professionals,0.0,590.0,inf,3193,1783,4273,462,2026M10,2025
+2356,2356 Information technology trainers,Professionals,0.0,54.0,inf,4150,3650,5480,70,2026M10,2025
+2359,2359 Career counsellors,Professionals,39.0,706.0,18.1,3801,2646,5289,7420,2026M10,2025
+2411,2411 Accountants,Professionals,31.0,1193.0,38.48,5145,3520,7836,18388,2026M10,2025
+2412,2412 Financial and investment advisers,Professionals,0.0,416.0,inf,5701,3937,9564,3722,2026M10,2025
+2413,2413 Financial analysts,Professionals,7.0,188.0,26.86,5639,3800,8762,1359,2026M10,2025
+2421,2421 Management and organization analysts,Professionals,14.0,1240.0,88.57,5689,3934,8430,10967,2026M10,2025
+2422,2422 Policy administration professionals,Professionals,104.0,1079.0,10.38,4753,3438,6646,23755,2026M10,2025
+2423,2423 Personnel and careers professionals,Professionals,47.0,1231.0,26.19,4636,3309,7058,9349,2026M10,2025
+2424,2424 Training and staff development professionals,Professionals,0.0,219.0,inf,4512,3220,6550,2395,2026M10,2025
+2431,2431 Advertising and marketing professionals,Professionals,79.0,6811.0,86.22,4736,3200,7068,17339,2026M10,2025
+2432,2432 Public relations professionals,Professionals,22.0,870.0,39.55,4485,3362,6274,5490,2026M10,2025
+2433,2433 Technical and medical sales professionals (excluding ICT),Professionals,34.0,841.0,24.74,5780,3962,8202,8569,2026M10,2025
+2434,2434 Information and communications technology sales professionals,Professionals,0.0,493.0,inf,5804,3690,10339,4280,2026M10,2025
+2511,2511 Systems analysts,Professionals,60.0,2467.0,41.12,5710,4187,7653,20680,2026M10,2025
+2512,2512 Software developers,Professionals,30.0,5410.0,180.33,5189,3577,7341,29895,2026M10,2025
+2513,2513 Web and multimedia developers,Professionals,0.0,1119.0,inf,4985,3310,7470,1805,2026M10,2025
+2514,2514 Applications programmers,Professionals,5.0,1733.0,346.6,4770,3196,6937,2179,2026M10,2025
+2519,2519 Software and applications developers and analysts not elsewhere classified,Professionals,7.0,795.0,113.57,5357,3576,8330,6204,2026M10,2025
+2521,2521 Database designers and administrators,Professionals,6.0,604.0,100.67,4096,2942,5834,4003,2026M10,2025
+2522,2522 Systems administrators,Professionals,13.0,710.0,54.62,5028,3323,7510,3878,2026M10,2025
+2523,2523 Computer network professionals,Professionals,0.0,164.0,inf,5553,3520,7739,1824,2026M10,2025
+2529,2529 Database and network professionals not elsewhere classified,Professionals,11.0,201.0,18.27,5593,3926,8096,3298,2026M10,2025
+2611,2611 Lawyers,Professionals,18.0,906.0,50.33,6156,4691,9133,6055,2026M10,2025
+2612,2612 Judges,Professionals,0.0,23.0,inf,,,,1888,2026M10,2025
+2619,2619 Legal professionals not elsewhere classified,Professionals,9.0,260.0,28.89,,,,2819,2026M10,2025
+2621,2621 Archivists and curators,Professionals,0.0,519.0,inf,3600,2882,4856,1536,2026M10,2025
+2622,2622 Librarians and related information professionals,Professionals,10.0,568.0,56.8,3577,2996,4980,2235,2026M10,2025
+2631,2631 Economists,Professionals,0.0,497.0,inf,5033,2937,7931,1206,2026M10,2025
+2632,"2632 Sociologists, anthropologists and related professionals",Professionals,0.0,1184.0,inf,4075,2865,5571,1301,2026M10,2025
+2633,"2633 Philosophers, historians and political scientists",Professionals,0.0,506.0,inf,4055,2647,5677,724,2026M10,2025
+2634,2634 Psychologists,Professionals,81.0,546.0,6.74,4662,3767,5606,3266,2026M10,2025
+2635,2635 Social work and counselling professionals,Professionals,228.0,2716.0,11.91,4366,3439,5362,13601,2026M10,2025
+2636,2636 Religious professionals,Professionals,32.0,279.0,8.72,4322,3344,5899,2237,2026M10,2025
+2641,2641 Authors and related writers,Professionals,0.0,518.0,inf,3919,3008,4833,461,2026M10,2025
+2642,2642 Journalists,Professionals,0.0,1428.0,inf,4459,3462,6247,4724,2026M10,2025
+2643,"2643 Translators, interpreters and other linguists",Professionals,106.0,1649.0,15.56,3821,2629,5320,1485,2026M10,2025
+2651,2651 Visual artists,Professionals,0.0,2107.0,inf,3485,2510,5571,127,2026M10,2025
+2652,"2652 Musicians, singers and composers",Professionals,26.0,2061.0,79.27,3689,2909,4634,2016,2026M10,2025
+2653,2653 Dancers and choreographers,Professionals,0.0,443.0,inf,3584,2456,4978,189,2026M10,2025
+2654,"2654 Film, stage and related directors and producers",Professionals,9.0,1722.0,191.33,4200,2994,5853,1428,2026M10,2025
+2655,2655 Actors,Professionals,15.0,855.0,57.0,3600,2750,5297,713,2026M10,2025
+2656,"2656 Announcers on radio, television and other media",Professionals,30.0,69.0,2.3,4378,2550,5370,125,2026M10,2025
+2659,2659 Creative and performing artists not elsewhere classified,Professionals,0.0,472.0,inf,3391,2050,5902,134,2026M10,2025
+3111,3111 Chemical and physical science technicians,Technicians & associate professionals,0.0,146.0,inf,3520,2507,4578,355,2026M10,2025
+3112,3112 Building construction technicians,Technicians & associate professionals,32.0,766.0,23.94,4127,3021,5837,7157,2026M10,2025
+3113,3113 Electrical engineering technicians,Technicians & associate professionals,17.0,290.0,17.06,4620,3400,6720,3183,2026M10,2025
+3114,3114 Electronics engineering technicians,Technicians & associate professionals,0.0,840.0,inf,4633,3264,7032,2378,2026M10,2025
+3115,3115 Mechanical engineering technicians,Technicians & associate professionals,132.0,1086.0,8.23,4471,3370,6128,12547,2026M10,2025
+3116,3116 Chemical engineering technicians,Technicians & associate professionals,0.0,127.0,inf,4319,3303,6025,1599,2026M10,2025
+3117,3117 Mining and metallurgical technicians,Technicians & associate professionals,0.0,15.0,inf,4357,3367,5738,933,2026M10,2025
+3118,3118 Draughtspersons,Technicians & associate professionals,28.0,874.0,31.21,3673,2800,5507,1810,2026M10,2025
+3119,3119 Physical and engineering science technicians not elsewhere classified,Technicians & associate professionals,19.0,963.0,50.68,4116,2792,5850,11755,2026M10,2025
+3121,3121 Mining supervisors,Technicians & associate professionals,0.0,5.0,inf,5014,3698,6835,272,2026M10,2025
+3122,3122 Manufacturing supervisors,Technicians & associate professionals,74.0,1451.0,19.61,4373,3457,6207,6872,2026M10,2025
+3123,3123 Construction supervisors,Technicians & associate professionals,200.0,1789.0,8.94,4749,3522,6764,9910,2026M10,2025
+3131,3131 Power production plant operators,Technicians & associate professionals,0.0,149.0,inf,5434,4055,7122,863,2026M10,2025
+3132,3132 Incinerator and water treatment plant operators,Technicians & associate professionals,0.0,18.0,inf,4100,3208,5383,1317,2026M10,2025
+3133,3133 Chemical processing plant controllers,Technicians & associate professionals,10.0,1407.0,140.7,4186,2958,5997,1029,2026M10,2025
+3134,3134 Petroleum and natural gas refining plant operators,Technicians & associate professionals,0.0,8.0,inf,,,,23,2026M10,2025
+3135,3135 Metal production process controllers,Technicians & associate professionals,8.0,45.0,5.62,,,,653,2026M10,2025
+3139,3139 Process control technicians not elsewhere classified,Technicians & associate professionals,0.0,713.0,inf,4855,3320,6253,1564,2026M10,2025
+3141,3141 Life science technicians (excluding medical),Technicians & associate professionals,5.0,1746.0,349.2,3273,2570,4352,3517,2026M10,2025
+3142,3142 Agricultural technicians,Technicians & associate professionals,0.0,24.0,inf,3607,2963,4632,1188,2026M10,2025
+3143,3143 Forestry technicians,Technicians & associate professionals,0.0,298.0,inf,3888,3085,5222,468,2026M10,2025
+3151,3151 Ships' engineers,Technicians & associate professionals,0.0,43.0,inf,6351,4907,7926,490,2026M10,2025
+3152,3152 Ships's deck officers and pilots,Technicians & associate professionals,0.0,321.0,inf,6154,4134,8983,1113,2026M10,2025
+3153,3153 Aircraft pilots and related associate professionals,Technicians & associate professionals,0.0,85.0,inf,8281,5068,16257,1454,2026M10,2025
+3154,3154 Air traffic controllers,Technicians & associate professionals,0.0,6.0,inf,,,,276,2026M10,2025
+3155,3155 Air traffic safety electronics technicians,Technicians & associate professionals,0.0,5.0,inf,,,,46,2026M10,2025
+3211,3211 Medical imaging and therapeutic equipment technicians,Technicians & associate professionals,0.0,43.0,inf,3703,3165,4575,2451,2026M10,2025
+3212,3212 Medical and pathology laboratory technicians,Technicians & associate professionals,0.0,130.0,inf,3497,2968,4377,3619,2026M10,2025
+3213,3213 Pharmaceutical technicians and assistants,Technicians & associate professionals,0.0,365.0,inf,3666,2955,4296,3853,2026M10,2025
+3214,3214 Dental and prosthetist-orthotists technicians,Technicians & associate professionals,0.0,66.0,inf,3329,2500,4433,683,2026M10,2025
+3221,3221 Nurses,Technicians & associate professionals,0.0,20.0,inf,3729,3185,4678,57251,2026M10,2025
+3222,3222 Midwifery associate professionals,Technicians & associate professionals,0.0,61.0,inf,4221,3509,5098,1508,2026M10,2025
+3230,3230 Traditional and complementary medicine associate professionals,Technicians & associate professionals,0.0,51.0,inf,,,,2,2026M10,2025
+3240,3240 Veterinary technicians and assistants,Technicians & associate professionals,0.0,101.0,inf,,,,148,2026M10,2025
+3251,3251 Dental assistants and therapists,Technicians & associate professionals,18.0,482.0,26.78,3366,2966,3982,1340,2026M10,2025
+3254,3254 Dispensing opticians,Technicians & associate professionals,0.0,38.0,inf,3871,3210,4723,753,2026M10,2025
+3255,3255 Physiotherapy technicians and assistants,Technicians & associate professionals,0.0,443.0,inf,3275,2876,3713,5396,2026M10,2025
+3256,Avustavat hoitotyöntekijät,Technicians & associate professionals,0.0,0.0,,,,,,2026M10,2025
+3257,3257 Environmental and occupational health inspectors and associates,Technicians & associate professionals,0.0,89.0,inf,4295,3518,5382,1889,2026M10,2025
+3258,3258 Ambulance workers,Technicians & associate professionals,0.0,407.0,inf,4386,3238,5294,3290,2026M10,2025
+3259,3259 Health associate professionals not elsewhere classified,Technicians & associate professionals,0.0,275.0,inf,3308,2935,3867,1832,2026M10,2025
+3311,3311 Securities and finance dealers and brokers,Technicians & associate professionals,0.0,53.0,inf,5675,3267,10020,681,2026M10,2025
+3312,3312 Credit and loans officers,Technicians & associate professionals,0.0,210.0,inf,4865,3600,7886,3413,2026M10,2025
+3313,3313 Accounting associate professionals,Technicians & associate professionals,68.0,4873.0,71.66,3570,2714,4977,15024,2026M10,2025
+3314,"3314 Statistical, mathematical and related associate professionals",Technicians & associate professionals,0.0,74.0,inf,2418,1500,4823,323,2026M10,2025
+3315,3315 Valuers and loss assessors,Technicians & associate professionals,17.0,179.0,10.53,4698,3807,6503,450,2026M10,2025
+3321,3321 Insurance representatives,Technicians & associate professionals,14.0,127.0,9.07,4242,2860,6985,3220,2026M10,2025
+3322,3322 Commercial sales representatives,Technicians & associate professionals,434.0,2952.0,6.8,4701,3038,7127,33527,2026M10,2025
+3323,3323 Buyers,Technicians & associate professionals,9.0,779.0,86.56,4400,3300,6590,7644,2026M10,2025
+3324,3324 Trade brokers,Technicians & associate professionals,0.0,58.0,inf,4034,2465,8275,352,2026M10,2025
+3331,3331 Clearing and forwarding agents,Technicians & associate professionals,0.0,355.0,inf,3816,3000,5577,1872,2026M10,2025
+3332,3332 Conference and event planners,Technicians & associate professionals,110.0,273.0,2.48,3500,2686,4965,512,2026M10,2025
+3333,3333 Employment agents and contractors,Technicians & associate professionals,13.0,154.0,11.85,3424,3113,3935,2916,2026M10,2025
+3334,3334 Real estate agents and property managers,Technicians & associate professionals,84.0,944.0,11.24,4132,2850,6220,5878,2026M10,2025
+3339,3339 Business services agents not elsewhere classified,Technicians & associate professionals,11.0,606.0,55.09,4420,2901,7519,2926,2026M10,2025
+3341,3341 Office supervisors,Technicians & associate professionals,0.0,831.0,inf,4370,3173,6777,4544,2026M10,2025
+3342,3342 Legal secretaries,Technicians & associate professionals,0.0,70.0,inf,3122,2667,4133,1420,2026M10,2025
+3343,3343 Administrative and executive secretaries,Technicians & associate professionals,74.0,2870.0,38.78,3487,2787,4905,8449,2026M10,2025
+3344,3344 Medical secretaries,Technicians & associate professionals,5.0,544.0,108.8,2909,2649,3418,4945,2026M10,2025
+3351,3351 Customs and border inspectors,Technicians & associate professionals,6.0,125.0,20.83,4011,3123,5213,3635,2026M10,2025
+3352,3352 Government tax and excise officials,Technicians & associate professionals,0.0,79.0,inf,3233,2810,4854,2078,2026M10,2025
+3353,3353 Government social benefits officials,Technicians & associate professionals,0.0,86.0,inf,3315,2948,4331,5437,2026M10,2025
+3354,3354 Government licensing officials,Technicians & associate professionals,0.0,61.0,inf,3190,2711,3990,1114,2026M10,2025
+3355,3355 Police inspectors and detectives,Technicians & associate professionals,0.0,6.0,inf,,,,4848,2026M10,2025
+3359,3359 Regulatory government associate professionals not elsewhere classified,Technicians & associate professionals,0.0,55.0,inf,,,,276,2026M10,2025
+3411,3411 Legal and Related Associate Professionals,Technicians & associate professionals,0.0,205.0,inf,3993,2903,6691,6212,2026M10,2025
+3412,3412 Social work associate professionals,Technicians & associate professionals,282.0,6312.0,22.38,3381,2763,4196,27864,2026M10,2025
+3413,3413 Religious associate professionals,Technicians & associate professionals,0.0,131.0,inf,3224,2613,3713,3824,2026M10,2025
+3421,3421 Athletes and sports players,Technicians & associate professionals,0.0,211.0,inf,,,,672,2026M10,2025
+3422,"3422 Sports coaches, instructors and officials",Technicians & associate professionals,0.0,720.0,inf,3132,2220,4510,2077,2026M10,2025
+3423,3423 Fitness and recreation instructors and program leaders,Technicians & associate professionals,200.0,1821.0,9.1,2945,2239,4045,2219,2026M10,2025
+3431,3431 Photographers,Technicians & associate professionals,0.0,1121.0,inf,3915,2475,5345,466,2026M10,2025
+3432,3432 Interior designers and decorators,Technicians & associate professionals,7.0,1080.0,154.29,3129,2492,4715,623,2026M10,2025
+3433,"3433 Gallery, museum and library technicians",Technicians & associate professionals,0.0,60.0,inf,3029,2499,3873,523,2026M10,2025
+3434,3434 Chefs,Technicians & associate professionals,191.0,946.0,4.95,3640,2955,4686,1709,2026M10,2025
+3435,3435 Other artistic and cultural associate professionals,Technicians & associate professionals,8.0,746.0,93.25,3425,2537,4734,1562,2026M10,2025
+3511,3511 Information and communications technology operations technicians,Technicians & associate professionals,0.0,181.0,inf,4352,3168,5832,2782,2026M10,2025
+3512,3512 Information and communications technology user support technicians,Technicians & associate professionals,6.0,3471.0,578.5,3913,2807,5506,9959,2026M10,2025
+3513,3513 Computer network and systems technicians,Technicians & associate professionals,0.0,126.0,inf,4674,3570,6481,1877,2026M10,2025
+3514,3514 Web technicians,Technicians & associate professionals,0.0,66.0,inf,4369,3230,6236,943,2026M10,2025
+3521,3521 Broadcasting and audio-visual technicians,Technicians & associate professionals,0.0,1255.0,inf,3916,2823,5383,1042,2026M10,2025
+3522,3522 Telecommunications engineering technicians,Technicians & associate professionals,0.0,160.0,inf,4938,3468,6690,1292,2026M10,2025
+4110,4110 General office clerks,Clerical support workers,42.0,1641.0,39.07,3022,1834,5000,2728,2026M10,2025
+4120,4120 Secretaries (general),Clerical support workers,47.0,7168.0,152.51,3209,2509,4489,21119,2026M10,2025
+4131,4131 Typists and word processing operators,Clerical support workers,0.0,229.0,inf,2943,2687,3600,292,2026M10,2025
+4132,4132 Data entry clerks,Clerical support workers,0.0,128.0,inf,2948,2489,4000,164,2026M10,2025
+4211,4211 Bank tellers and related clerks,Clerical support workers,0.0,1010.0,inf,3410,2670,4666,8767,2026M10,2025
+4212,"4212 Bookmakers, croupiers and related gaming workers",Clerical support workers,0.0,58.0,inf,3573,2581,4977,168,2026M10,2025
+4213,4213 Pawnbrokers and money-lenders,Clerical support workers,0.0,0.0,,2982,2514,5047,130,2026M10,2025
+4214,4214 Debt-collectors and related workers,Clerical support workers,0.0,38.0,inf,3051,2572,4018,1117,2026M10,2025
+4221,4221 Travel consultants and clerks,Clerical support workers,23.0,1050.0,45.65,3481,2634,4477,927,2026M10,2025
+4222,4222 Contact centre information clerks,Clerical support workers,128.0,777.0,6.07,2834,2082,3642,1936,2026M10,2025
+4223,4223 Telephone switchboard operators,Clerical support workers,43.0,56.0,1.3,2855,2409,3599,866,2026M10,2025
+4224,4224 Hotel receptionists,Clerical support workers,71.0,1310.0,18.45,2918,2493,3929,1322,2026M10,2025
+4225,4225 Enquiry clerks,Clerical support workers,319.0,2671.0,8.37,3000,2278,3908,3642,2026M10,2025
+4226,4226 Receptionists (general),Clerical support workers,6.0,341.0,56.83,2944,2447,3584,2744,2026M10,2025
+4227,4227 Survey and market research interviewers,Clerical support workers,0.0,77.0,inf,3122,2251,4536,805,2026M10,2025
+4229,4229 Other client information clerks not elsewhere classified,Clerical support workers,48.0,9.0,0.19,3172,2521,4332,5739,2026M10,2025
+4311,4311 Accounting and bookkeeping clerks,Clerical support workers,6.0,1193.0,198.83,3252,2544,4322,7609,2026M10,2025
+4312,"4312 Statistical, finance and insurance clerks",Clerical support workers,13.0,797.0,61.31,3478,2748,4765,4879,2026M10,2025
+4313,4313 Payroll clerks,Clerical support workers,5.0,823.0,164.6,3241,2700,4131,4331,2026M10,2025
+4321,4321 Stock clerks,Clerical support workers,16.0,1182.0,73.88,3525,2620,5062,5941,2026M10,2025
+4322,4322 Production clerks,Clerical support workers,0.0,59.0,inf,3206,2500,4210,748,2026M10,2025
+4323,4323 Transport clerks,Clerical support workers,23.0,420.0,18.26,3867,2942,5222,5556,2026M10,2025
+4411,4411 Library clerks,Clerical support workers,0.0,557.0,inf,2840,2505,3228,2372,2026M10,2025
+4412,4412 Mail carriers,Clerical support workers,133.0,1739.0,13.08,2726,2351,3414,5722,2026M10,2025
+4413,"4413 Coding, proof-reading and related clerks",Clerical support workers,0.0,16.0,inf,3520,2500,5500,123,2026M10,2025
+4415,4415 Filing and copying clerks,Clerical support workers,0.0,36.0,inf,2941,2358,3718,209,2026M10,2025
+4416,4416 Personnel clerks,Clerical support workers,0.0,570.0,inf,3357,2743,4120,1359,2026M10,2025
+4419,4419 Clerical support workers not elsewhere classified,Clerical support workers,0.0,934.0,inf,3332,2309,5141,4816,2026M10,2025
+5111,5111 Travel attendants and travel stewards,Service & sales workers,0.0,132.0,inf,,,,1987,2026M10,2025
+5112,5112 Transport conductors,Service & sales workers,0.0,98.0,inf,,,,690,2026M10,2025
+5113,5113 Travel guides,Service & sales workers,115.0,707.0,6.15,2996,2128,4025,546,2026M10,2025
+5120,5120 Cooks,Service & sales workers,998.0,13116.0,13.14,2903,2345,3852,25457,2026M10,2025
+5131,5131 Waiters,Service & sales workers,935.0,5845.0,6.25,2690,1864,3891,5829,2026M10,2025
+5132,5132 Bartenders,Service & sales workers,84.0,1025.0,12.2,3171,2153,4438,436,2026M10,2025
+5141,5141 Hairdressers,Service & sales workers,240.0,3448.0,14.37,2359,1827,3080,1462,2026M10,2025
+5142,5142 Beauticians and related workers,Service & sales workers,150.0,3065.0,20.43,2507,1806,3628,418,2026M10,2025
+5151,"5151 Cleaning and housekeeping supervisors in offices, hotels and other establishments",Service & sales workers,31.0,362.0,11.68,,,,4408,2026M10,2025
+5152,5152 Domestic housekeepers,Service & sales workers,0.0,71.0,inf,,,,17,2026M10,2025
+5153,5153 Building caretakers,Service & sales workers,873.0,6049.0,6.93,3009,2315,4112,20341,2026M10,2025
+5161,"5161 Astrologers, fortune-tellers and related workers",Service & sales workers,0.0,5.0,inf,,,,1,2026M10,2025
+5163,5163 Undertakers and embalmers,Service & sales workers,0.0,75.0,inf,3000,2113,4537,289,2026M10,2025
+5164,5164 Pet groomers and animal care workers,Service & sales workers,23.0,1672.0,72.7,2559,2005,3305,1487,2026M10,2025
+5165,5165 Driving instructors,Service & sales workers,5.0,180.0,36.0,3216,2252,4279,480,2026M10,2025
+5169,5169 Personal services workers not elsewhere classified,Service & sales workers,0.0,34.0,inf,,,,104,2026M10,2025
+5211,5211 Stall and market salespersons,Service & sales workers,11.0,292.0,26.55,,,,107,2026M10,2025
+5212,5212 Street food salespersons,Service & sales workers,0.0,7.0,inf,,,,4,2026M10,2025
+5221,5221 Shop keepers,Service & sales workers,18.0,892.0,49.56,4035,2591,8320,136,2026M10,2025
+5222,5222 Shop supervisors,Service & sales workers,49.0,1050.0,21.43,3518,2741,5120,11729,2026M10,2025
+5223,5223 Shop sales assistants,Service & sales workers,1476.0,27724.0,18.78,2879,2342,4355,43529,2026M10,2025
+5230,5230 Cashiers and ticket clerks,Service & sales workers,8.0,713.0,89.12,2643,2176,3240,1245,2026M10,2025
+5241,5241 Fashion and other models,Service & sales workers,10.0,14.0,1.4,,,,10,2026M10,2025
+5242,5242 Sales demonstrators,Service & sales workers,8.0,64.0,8.0,3357,2493,4682,799,2026M10,2025
+5243,5243 Door to door salespersons,Service & sales workers,0.0,24.0,inf,,,,159,2026M10,2025
+5244,5244 Contact centre salespersons,Service & sales workers,94.0,419.0,4.46,2743,1797,4297,2786,2026M10,2025
+5245,5245 Service station attendants,Service & sales workers,18.0,197.0,10.94,2668,2117,3444,575,2026M10,2025
+5246,5246 Food service counter attendants,Service & sales workers,63.0,1172.0,18.6,2521,1783,3328,3902,2026M10,2025
+5249,5249 Sales workers not elsewhere classified,Service & sales workers,44.0,702.0,15.95,3273,2351,5717,1335,2026M10,2025
+5311,5311 Child care workers,Service & sales workers,667.0,9798.0,14.69,2687,2365,3038,31323,2026M10,2025
+5312,5312 Teachers' aides,Service & sales workers,121.0,6652.0,54.98,2587,2251,2973,8277,2026M10,2025
+5321,5321 Health care assistants,Service & sales workers,1765.0,18112.0,10.26,3347,2700,4073,66417,2026M10,2025
+5322,5322 Kodinhoitajat (kotipalvelutoiminta),Service & sales workers,693.0,4367.0,6.3,3381,2513,4105,14384,2026M10,2025
+5329,5329 Personal care workers in health services not elsewhere classified,Service & sales workers,17.0,1656.0,97.41,2822,2346,3338,8108,2026M10,2025
+5411,5411 Fire-fighters,Service & sales workers,47.0,111.0,2.36,4162,3671,4876,3483,2026M10,2025
+5412,5412 Police officers,Service & sales workers,5.0,122.0,24.4,,,,3637,2026M10,2025
+5413,5413 Prison guards,Service & sales workers,40.0,21.0,0.52,,,,1645,2026M10,2025
+5414,5414 Security guards,Service & sales workers,118.0,2529.0,21.43,2944,2302,4064,6584,2026M10,2025
+5419,5419 Protective services workers not elsewhere classified,Service & sales workers,141.0,561.0,3.98,2737,2091,3628,809,2026M10,2025
+6111,6111 Field crop and vegetable growers,Agricultural & forestry workers,0.0,50.0,inf,2499,1802,3676,489,2026M10,2025
+6112,6112 Tree and shrub crop growers,Agricultural & forestry workers,0.0,0.0,,,,,5,2026M10,2025
+6113,"6113 Gardeners, horticultural and nursery growers",Agricultural & forestry workers,7.0,3322.0,474.57,2544,1922,3587,6061,2026M10,2025
+6114,6114 Mixed crop growers,Agricultural & forestry workers,0.0,37.0,inf,,,,32,2026M10,2025
+6121,6121 Livestock and dairy producers,Agricultural & forestry workers,10.0,609.0,60.9,2787,1913,3703,2853,2026M10,2025
+6122,6122 Poultry producers,Agricultural & forestry workers,0.0,15.0,inf,2557,1993,3845,222,2026M10,2025
+6123,6123 Apiarists and sericulturists,Agricultural & forestry workers,0.0,7.0,inf,,,,8,2026M10,2025
+6129,6129 Fur and reindeer producers,Agricultural & forestry workers,0.0,110.0,inf,,,,179,2026M10,2025
+6130,6130 Mixed crop and animal producers,Agricultural & forestry workers,0.0,1063.0,inf,2545,1900,3600,638,2026M10,2025
+6210,6210 Forestry and related workers,Agricultural & forestry workers,0.0,511.0,inf,2757,1977,4041,1668,2026M10,2025
+6221,6221 Aquaculture workers,Agricultural & forestry workers,0.0,45.0,inf,3243,2314,4816,290,2026M10,2025
+6222,6222 Inland and coastal waters fishery workers,Agricultural & forestry workers,0.0,59.0,inf,,,,73,2026M10,2025
+6224,6224 Hunters and trappers,Agricultural & forestry workers,0.0,0.0,,,,,18,2026M10,2025
+7111,7111 House builders,Craft & trades workers,681.0,9512.0,13.97,3346,2514,4403,16240,2026M10,2025
+7112,7112 Bricklayers and related workers,Craft & trades workers,25.0,614.0,24.56,3895,2821,5494,408,2026M10,2025
+7113,"7113 Stonemasons, stone cutters, splitters and carvers",Craft & trades workers,21.0,386.0,18.38,3270,2428,5166,645,2026M10,2025
+7114,"7114 Concrete placers, concrete finishers and related workers",Craft & trades workers,167.0,779.0,4.66,3834,2820,5194,1355,2026M10,2025
+7115,7115 Carpenters and joiners,Craft & trades workers,792.0,6220.0,7.85,3525,2595,4620,10548,2026M10,2025
+7119,7119 Building frame and related trades workers not elsewhere classified,Craft & trades workers,463.0,1803.0,3.89,3230,2370,4459,5378,2026M10,2025
+7121,7121 Roofers,Craft & trades workers,90.0,587.0,6.52,3600,2693,4772,1974,2026M10,2025
+7122,7122 Floor layers and tile setters,Craft & trades workers,114.0,840.0,7.37,3764,2778,5436,1043,2026M10,2025
+7123,7123 Plasterers,Craft & trades workers,5.0,336.0,67.2,3496,2899,4831,521,2026M10,2025
+7124,7124 Insulation workers,Craft & trades workers,53.0,575.0,10.85,3500,2621,4680,2178,2026M10,2025
+7125,7125 Glaziers,Craft & trades workers,0.0,251.0,inf,3190,2450,4162,483,2026M10,2025
+7126,7126 Plumbers and pipe fitters,Craft & trades workers,574.0,3792.0,6.61,3759,2842,4901,10755,2026M10,2025
+7127,7127 Air conditioning and refrigeration mechanics,Craft & trades workers,182.0,730.0,4.01,3686,2735,4994,2626,2026M10,2025
+7131,7131 Painters and related workers,Craft & trades workers,80.0,4337.0,54.21,3303,2550,4137,3351,2026M10,2025
+7132,7132 Spray painters and varnishers,Craft & trades workers,118.0,2291.0,19.42,3158,2331,4460,2056,2026M10,2025
+7133,7133 Building structure cleaners,Craft & trades workers,397.0,580.0,1.46,3081,2162,4208,472,2026M10,2025
+7211,7211 Metal moulders and coremakers,Craft & trades workers,6.0,317.0,52.83,3352,2523,4590,908,2026M10,2025
+7212,7212 Welders and flamecutters,Craft & trades workers,1127.0,3896.0,3.46,3395,2601,4620,8699,2026M10,2025
+7213,7213 Sheet-metal workers,Craft & trades workers,227.0,2313.0,10.19,3451,2651,4539,3065,2026M10,2025
+7214,7214 Structural-metal preparers and erectors,Craft & trades workers,114.0,294.0,2.58,3409,2638,4414,1154,2026M10,2025
+7215,7215 Riggers and cable splicers,Craft & trades workers,0.0,55.0,inf,2947,2327,4346,104,2026M10,2025
+7221,"7221 Blacksmiths, hammersmiths and forging press workers",Craft & trades workers,0.0,178.0,inf,3485,2724,4570,49,2026M10,2025
+7222,7222 Toolmakers and related workers,Craft & trades workers,5.0,231.0,46.2,3303,2557,4413,3961,2026M10,2025
+7223,7223 Metal working machine tool setters and operators,Craft & trades workers,900.0,3140.0,3.49,3421,2604,4669,11705,2026M10,2025
+7224,"7224 Metal polishers, wheel grinders and tool sharpeners",Craft & trades workers,16.0,183.0,11.44,3175,2542,4386,914,2026M10,2025
+7231,7231 Motor vehicle mechanics and repairers,Craft & trades workers,1150.0,6391.0,5.56,3320,2415,4637,18917,2026M10,2025
+7232,7232 Aircraft engine mechanics and repairers,Craft & trades workers,7.0,213.0,30.43,4305,2941,6619,1082,2026M10,2025
+7233,7233 Agricultural and industrial machinery mechanics and repairers,Craft & trades workers,374.0,3429.0,9.17,3712,2819,5100,16765,2026M10,2025
+7234,7234 Bicycle and related repairers,Craft & trades workers,0.0,207.0,inf,2751,2100,3460,121,2026M10,2025
+7311,7311 Precision-instrument makers and repairers,Craft & trades workers,0.0,170.0,inf,3288,2597,5236,500,2026M10,2025
+7312,7312 Musical instrument makers and tuners,Craft & trades workers,0.0,34.0,inf,,,,24,2026M10,2025
+7313,7313 Jewellery and precious-metal workers,Craft & trades workers,0.0,305.0,inf,3139,2285,4358,144,2026M10,2025
+7314,7314 Potters and related workers,Craft & trades workers,0.0,19.0,inf,,,,5,2026M10,2025
+7315,"7315 Glass makers, cutters, grinders and finishers",Craft & trades workers,0.0,109.0,inf,3004,2264,3617,118,2026M10,2025
+7316,"7316 Sign writers, decorative painters, engravers and etchers",Craft & trades workers,0.0,19.0,inf,3102,2202,3948,45,2026M10,2025
+7317,"7317 Handicraft workers in wood, basketry and related materials",Craft & trades workers,8.0,162.0,20.25,,,,26,2026M10,2025
+7318,"7318 Handicraft workers in textile, leather and related materials",Craft & trades workers,0.0,187.0,inf,2444,1838,3600,68,2026M10,2025
+7319,7319 Handicraft workers not elsewhere classified,Craft & trades workers,0.0,214.0,inf,2506,1930,3334,85,2026M10,2025
+7321,7321 Pre-press technicians,Craft & trades workers,0.0,369.0,inf,3077,2460,4014,395,2026M10,2025
+7322,7322 Printers,Craft & trades workers,0.0,575.0,inf,3237,2490,4553,1265,2026M10,2025
+7323,7323 Print finishing and binding workers,Craft & trades workers,0.0,238.0,inf,2915,2339,3720,688,2026M10,2025
+7411,7411 Building and related electricians,Craft & trades workers,1210.0,6250.0,5.17,3803,3016,4936,10080,2026M10,2025
+7412,7412 Electrical mechanics and fitters,Craft & trades workers,133.0,993.0,7.47,3734,2684,5390,9194,2026M10,2025
+7413,7413 Electrical line installers and repairers,Craft & trades workers,0.0,124.0,inf,3896,2720,5389,1863,2026M10,2025
+7421,7421 Electronics and automation installers and repairers,Craft & trades workers,12.0,1518.0,126.5,3545,2572,5121,4841,2026M10,2025
+7422,7422 Information and communications technology installers and servicers,Craft & trades workers,56.0,2166.0,38.68,3736,2695,5226,3420,2026M10,2025
+7511,"7511 Butchers, fishmongers and related food preparers",Craft & trades workers,0.0,612.0,inf,3876,2774,5211,1875,2026M10,2025
+7512,"7512 Bakers, pastry-cooks and confectionery makers",Craft & trades workers,37.0,2015.0,54.46,2818,2232,3802,1593,2026M10,2025
+7513,7513 Dairy-products makers,Craft & trades workers,0.0,41.0,inf,4269,2701,5265,64,2026M10,2025
+7514,"7514 Fruit, vegetable and related preservers",Craft & trades workers,0.0,0.0,,2462,1739,3357,94,2026M10,2025
+7515,7515 Food and beverage tasters and graders,Craft & trades workers,0.0,28.0,inf,3576,2839,4641,109,2026M10,2025
+7516,7516 Tobacco preparers and tobacco products makers,Craft & trades workers,0.0,0.0,,,,,,2026M10,2025
+7521,7521 Wood treaters,Craft & trades workers,0.0,61.0,inf,3227,2537,4500,425,2026M10,2025
+7522,7522 Cabinet-makers and related workers,Craft & trades workers,20.0,1988.0,99.4,2980,2243,3876,1523,2026M10,2025
+7523,7523 Woodworking-machine tool setters and operators,Craft & trades workers,0.0,1185.0,inf,2921,2212,3838,1099,2026M10,2025
+7531,"7531 Tailors, dressmakers, furriers and hatters",Craft & trades workers,10.0,2431.0,243.1,2842,2150,3831,462,2026M10,2025
+7532,7532 Garment and related pattern-makers and cutters,Craft & trades workers,0.0,83.0,inf,3108,2026,3982,67,2026M10,2025
+7533,"7533 Sewing, embroidery and related workers",Craft & trades workers,0.0,440.0,inf,2562,1998,3468,292,2026M10,2025
+7534,7534 Upholsterers and related workers,Craft & trades workers,11.0,403.0,36.64,2796,2047,3807,369,2026M10,2025
+7535,"7535 Pelt dressers, tanners and fellmongers",Craft & trades workers,0.0,22.0,inf,3206,2375,4074,31,2026M10,2025
+7536,7536 Shoemakers and related workers,Craft & trades workers,0.0,177.0,inf,2896,2179,3919,71,2026M10,2025
+7541,7541 Underwater divers,Craft & trades workers,0.0,22.0,inf,5410,3078,7319,34,2026M10,2025
+7542,7542 Shotfirers and blasters,Craft & trades workers,0.0,37.0,inf,4327,3267,6062,142,2026M10,2025
+7543,7543 Product graders and testers (excluding foods and beverages),Craft & trades workers,5.0,463.0,92.6,3441,2715,4772,368,2026M10,2025
+7544,7544 Fumigators and other pest and weed controllers,Craft & trades workers,0.0,9.0,inf,2891,2400,4020,75,2026M10,2025
+7549,7549 Craft and related workers not elsewhere classified,Craft & trades workers,0.0,0.0,,3226,2424,5365,125,2026M10,2025
+8111,8111 Miners and quarriers,Plant & machine operators,13.0,391.0,30.08,4247,3179,5550,690,2026M10,2025
+8112,8112 Mineral and stone processing plant operators,Plant & machine operators,0.0,62.0,inf,4159,2902,5345,894,2026M10,2025
+8113,8113 Well drillers and borers and related workers,Plant & machine operators,0.0,72.0,inf,4171,2856,6668,723,2026M10,2025
+8114,"8114 Cement, stone and other mineral products machine operators",Plant & machine operators,179.0,621.0,3.47,3601,2783,4793,2912,2026M10,2025
+8121,8121 Metal processing plant operators,Plant & machine operators,50.0,172.0,3.44,3825,2564,5154,4516,2026M10,2025
+8122,"8122 Metal finishing, plating and coating machine operators",Plant & machine operators,49.0,321.0,6.55,3217,2534,4290,1327,2026M10,2025
+8131,8131 Chemical products plant and machine operators,Plant & machine operators,5.0,264.0,52.8,3607,2679,5152,5656,2026M10,2025
+8132,8132 Photographic products machine operators,Plant & machine operators,0.0,13.0,inf,2487,2018,3885,89,2026M10,2025
+8141,8141 Rubber products machine operators,Plant & machine operators,8.0,113.0,14.12,4148,2609,5780,965,2026M10,2025
+8142,8142 Plastic products machine operators,Plant & machine operators,20.0,696.0,34.8,3237,2488,4615,6413,2026M10,2025
+8143,8143 Paper products machine operators,Plant & machine operators,7.0,1100.0,157.14,3796,2628,5165,1108,2026M10,2025
+8151,"8151 Fibre preparing, spinning and winding machine operators",Plant & machine operators,0.0,10.0,inf,3064,2048,4486,46,2026M10,2025
+8152,8152 Weaving and knitting machine operators,Plant & machine operators,0.0,98.0,inf,3128,2297,4784,225,2026M10,2025
+8153,8153 Sewing machine operators,Plant & machine operators,0.0,504.0,inf,2480,1927,3655,715,2026M10,2025
+8154,"8154 Bleaching, dyeing and fabric cleaning machine operators",Plant & machine operators,0.0,106.0,inf,,,,26,2026M10,2025
+8155,8155 Fur and leather preparing machine operators,Plant & machine operators,0.0,0.0,,,,,18,2026M10,2025
+8156,8156 Shoemaking and related machine operators,Plant & machine operators,0.0,492.0,inf,2705,2038,3605,613,2026M10,2025
+8157,8157 Laundry machine operators,Plant & machine operators,29.0,437.0,15.07,2423,2019,3050,2165,2026M10,2025
+8159,"8159 Textile, fur and leather products machine operators not elsewhere classified",Plant & machine operators,0.0,41.0,inf,2739,2064,4633,157,2026M10,2025
+8160,8160 Food and related products machine operators,Plant & machine operators,372.0,2623.0,7.05,3177,2381,4321,12416,2026M10,2025
+8171,8171 Pulp and papermaking plant operators,Plant & machine operators,0.0,704.0,inf,5173,3785,6271,5626,2026M10,2025
+8172,8172 Wood processing plant operators,Plant & machine operators,10.0,2532.0,253.2,3350,2500,4303,4892,2026M10,2025
+8181,8181 Glass and ceramics plant operators,Plant & machine operators,0.0,102.0,inf,3472,2534,4630,1106,2026M10,2025
+8182,8182 Power-production and waste treatment plant workers,Plant & machine operators,0.0,20.0,inf,4134,2903,5605,1565,2026M10,2025
+8183,"8183 Packing, bottling and labelling machine operators",Plant & machine operators,6.0,220.0,36.67,3206,2421,4066,3484,2026M10,2025
+8189,8189 Stationary plant and machine operators not elsewhere classified,Plant & machine operators,0.0,301.0,inf,3420,2489,4572,1197,2026M10,2025
+8211,8211 Mechanical machinery assemblers,Plant & machine operators,209.0,2685.0,12.85,3196,2418,4257,11264,2026M10,2025
+8212,8212 Sähkö- ja elektroniikkalaitteiden kokoonpanijat,Plant & machine operators,200.0,1628.0,8.14,3022,2305,4369,6628,2026M10,2025
+8219,8219 Assemblers not elsewhere classified,Plant & machine operators,478.0,1821.0,3.81,2860,2214,3834,3870,2026M10,2025
+8311,8311 Locomotive engine drivers,Plant & machine operators,18.0,134.0,7.44,,,,1296,2026M10,2025
+8312,"8312 Railway brake, signal and switch operators",Plant & machine operators,0.0,77.0,inf,4118,3466,5518,478,2026M10,2025
+8321,8321 Motorcycle drivers,Plant & machine operators,0.0,99.0,inf,,,,6,2026M10,2025
+8322,"8322 Car, taxi and van drivers",Plant & machine operators,253.0,4391.0,17.36,,,,7398,2026M10,2025
+8331,8331 Bus and tram drivers,Plant & machine operators,61.0,2712.0,44.46,3610,2891,4546,9870,2026M10,2025
+8332,8332 Heavy truck and lorry drivers,Plant & machine operators,620.0,9052.0,14.6,3642,2834,4820,30578,2026M10,2025
+8341,8341 Mobile farm and forestry plant operators,Plant & machine operators,10.0,1526.0,152.6,3419,2500,4520,5045,2026M10,2025
+8342,8342 Earthmoving and related plant operators,Plant & machine operators,718.0,2241.0,3.12,3595,2689,5314,8611,2026M10,2025
+8343,"8343 Crane, hoist and related plant operators",Plant & machine operators,34.0,500.0,14.71,4254,3157,5762,1514,2026M10,2025
+8344,8344 Lifting truck operators,Plant & machine operators,23.0,1416.0,61.57,4126,2839,5619,3829,2026M10,2025
+8350,8350 Ships's deck crews and related workers,Plant & machine operators,0.0,319.0,inf,,,,1553,2026M10,2025
+9111,9111 Domestic cleaners and helpers,Elementary occupations,226.0,1551.0,6.86,2054,1575,2707,395,2026M10,2025
+9112,"9112 Office cleaners, etc.",Elementary occupations,1153.0,13634.0,11.82,2425,2011,3057,44163,2026M10,2025
+9122,9122 Vehicle cleaners,Elementary occupations,13.0,269.0,20.69,2548,1986,3540,496,2026M10,2025
+9123,9123 Ikkunanpesijät,Elementary occupations,0.0,63.0,inf,2940,1736,6319,35,2026M10,2025
+9129,9129 Other cleaning workers,Elementary occupations,42.0,55.0,1.31,2588,1982,3627,211,2026M10,2025
+9211,9211 Crop farm labourers,Elementary occupations,21.0,40.0,1.9,2255,1635,3626,868,2026M10,2025
+9212,9212 Livestock farm labourers,Elementary occupations,5.0,340.0,68.0,,,,23,2026M10,2025
+9213,9213 Mixed crop and livestock farm labourers,Elementary occupations,19.0,409.0,21.53,2140,1500,3113,113,2026M10,2025
+9214,9214 Garden and horticultural labourers,Elementary occupations,109.0,2167.0,19.88,2191,1886,2626,1655,2026M10,2025
+9215,9215 Forestry labourers,Elementary occupations,209.0,419.0,2.0,2840,1964,3947,249,2026M10,2025
+9216,9216 Fishery and aquaculture labourers,Elementary occupations,0.0,0.0,,,,,35,2026M10,2025
+9311,9311 Mining and quarrying labourers,Elementary occupations,0.0,0.0,,,,,9,2026M10,2025
+9312,9312 Civil engineering labourers,Elementary occupations,486.0,1238.0,2.55,3508,2514,5857,5574,2026M10,2025
+9313,9313 Building construction labourers,Elementary occupations,914.0,4077.0,4.46,,,,2920,2026M10,2025
+9321,9321 Hand packers,Elementary occupations,33.0,858.0,26.0,2575,1952,3564,538,2026M10,2025
+9329,9329 Manufacturing labourers not elsewhere classified,Elementary occupations,20.0,190.0,9.5,3403,2433,4823,1842,2026M10,2025
+9332,9332 Drivers of animal-drawn vehicles and machinery,Elementary occupations,12.0,7.0,0.58,,,,17,2026M10,2025
+9333,9333 Freight handlers,Elementary occupations,551.0,11283.0,20.48,2989,2349,4058,30617,2026M10,2025
+9334,9334 Shelf fillers,Elementary occupations,14.0,463.0,33.07,2631,1803,3560,279,2026M10,2025
+9411,9411 Fast food preparers,Elementary occupations,68.0,823.0,12.1,2293,1540,3098,1764,2026M10,2025
+9412,9412 Kitchen helpers,Elementary occupations,312.0,6502.0,20.84,2464,2016,2995,9815,2026M10,2025
+9510,9510 Street and related service workers,Elementary occupations,13.0,56.0,4.31,,,,105,2026M10,2025
+9520,9520 Street vendors (excluding food),Elementary occupations,0.0,6.0,inf,,,,5,2026M10,2025
+9611,9611 Garbage and recycling collectors,Elementary occupations,0.0,57.0,inf,3127,2409,4038,451,2026M10,2025
+9612,9612 Refuse sorters,Elementary occupations,11.0,408.0,37.09,2983,1996,4520,596,2026M10,2025
+9613,9613 Sweepers and related labourers,Elementary occupations,0.0,12.0,inf,2421,1473,3301,60,2026M10,2025
+9621,"9621 Messengers, package deliverers and luggage porters",Elementary occupations,0.0,303.0,inf,2716,1916,3859,530,2026M10,2025
+9622,9622 Odd job persons,Elementary occupations,10.0,1617.0,161.7,2328,1845,3842,492,2026M10,2025
+9623,9623 Meter readers and vending-machine collectors,Elementary occupations,0.0,0.0,,2483,2218,3845,78,2026M10,2025
+9629,9629 Elementary workers not elsewhere classified,Elementary occupations,19.0,319.0,16.79,2731,1650,4426,1570,2026M10,2025
