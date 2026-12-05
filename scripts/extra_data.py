@@ -9,6 +9,13 @@ Extra datasets for the Finland Job Market project.
      data/municipalities_monthly.csv    every municipality, last 36 months
                                         (in_southwest = Southwest Finland / Varsinais-Suomi)
 
+3. Foreign nationals living in Finland (StatFin tables 159t and 11rg, population structure):
+     data/foreign_population_by_area.csv     whole country, regions, municipalities, 2010-:
+                                             foreign citizens, born abroad, foreign-language speakers,
+                                             foreign background - numbers and % of population
+     data/foreign_unemployment_by_region.csv working-age (15-64) foreign citizens vs unemployed
+                                             foreign nationals, compared with the whole population
+
 2. Salaries by occupation (StatFin table 15au, Statistics Finland earnings statistics):
      data/salaries_by_occupation.csv    median, mean, 10th and 90th percentile monthly pay
      data/shortage_vs_pay.csv           latest month vacancies and jobseekers per occupation
@@ -172,8 +179,113 @@ def shortage_vs_pay(pay):
     print(f"  shortage_vs_pay: {out['median_pay'].notna().sum()} of {len(out)} occupations have pay data")
 
 
+# ------------------------------------------------------------------ 3. foreign nationals
+URL_FOREIGN = "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak/159t.px"
+URL_CITIZEN = "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/vaerak/11rg.px"
+FOREIGN_CONTENT = {
+    "vaerak-vaesto": "population",
+    "vaesto_kansa_ulk": "foreign_citizens",
+    "vaesto_svaltio_ulk": "born_abroad",
+    "vaesto_kieli_ulk": "foreign_language",
+    "vaesto_tausta_ulk": "foreign_background",
+    "vaesto_kansa_ulk_p": "foreign_citizens_pct",
+    "vaesto_svaltio_ulk_p": "born_abroad_pct",
+    "vaesto_kieli_ulk_p": "foreign_language_pct",
+    "vaesto_tausta_ulk_p": "foreign_background_pct",
+}
+WORKING_AGE = ["15-19", "20-24", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64"]
+FIRST_YEAR = 2010
+
+
+def foreign_population():
+    meta = get_metadata(URL_FOREIGN)
+    year = var_by(meta, lambda v: all(re.fullmatch(r"\d{4}", x) for x in v["values"]))
+    area = var_by(meta, lambda v: "SSS" in v["values"] and "MK01" in v["values"])
+    content = var_by(meta, lambda v: "vaesto_kansa_ulk" in v["values"])
+    years = [y for y in year["values"] if int(y) >= FIRST_YEAR]
+    areas = [a for a in area["values"] if a == "SSS" or re.fullmatch(r"MK\d\d", a) or a.startswith("KU")]
+    codes = [c for c in FOREIGN_CONTENT if c in content["values"]]
+    print(f"Pulling foreign population: {len(areas)} areas x {len(years)} years ...")
+    parts = []
+    for i in range(0, len(years), 4):
+        parts.append(query({year["code"]: years[i:i + 4], area["code"]: areas, content["code"]: codes}, URL_FOREIGN))
+        time.sleep(1.5)
+    df = pd.concat(parts, ignore_index=True)
+    df["measure"] = df[content["code"] + "_code"].map(FOREIGN_CONTENT)
+    df["value"] = pd.to_numeric(df["value"], errors="coerce")
+    df = df.rename(columns={area["code"] + "_code": "area_code", area["code"]: "area", year["code"] + "_code": "year"})
+    w = df.pivot_table(index=["area_code", "area", "year"], columns="measure", values="value",
+                       aggfunc="first").reset_index()
+    w.columns.name = None
+    w["year"] = w["year"].astype(int)
+    w["level"] = w["area_code"].map(lambda c: "Whole country" if c == "SSS" else "Region" if c.startswith("MK")
+                                    else "Municipality")
+    w["RegionName"] = w.apply(lambda r: "Whole country" if r["area_code"] == "SSS"
+                              else (str(r["area"]).split(" ", 1)[-1] if str(r["area"]).startswith("MK")
+                                    else r["area"]) if r["level"] == "Region" else None, axis=1)
+    w["municipality_code"] = w["area_code"].where(w["level"] == "Municipality").str[2:]
+    w["in_southwest"] = w["municipality_code"].isin(SOUTHWEST)
+    for c in FOREIGN_CONTENT.values():
+        if c in w and not c.endswith("_pct"):
+            w[c] = w[c].round().astype("Int64")
+    w.to_csv(DATA / "foreign_population_by_area.csv", index=False)
+    return w
+
+
+def foreign_unemployment():
+    meta = get_metadata(URL_CITIZEN)
+    year = var_by(meta, lambda v: all(re.fullmatch(r"\d{4}", x) for x in v["values"]))
+    area = var_by(meta, lambda v: "SSS" in v["values"] and "MK01" in v["values"])
+    nat = var_by(meta, lambda v: "ULK" in v["values"])
+    age = var_by(meta, lambda v: "15-19" in v["values"])
+    content = var_by(meta, lambda v: "vaerak-vaesto" in v["values"])
+    others = [v for v in meta if v not in (year, area, nat, age, content)]
+    sel = {year["code"]: [y for y in year["values"] if int(y) >= FIRST_YEAR],
+           area["code"]: [a for a in area["values"] if a == "SSS" or re.fullmatch(r"MK\d\d", a)],
+           nat["code"]: ["SSS", "ULK"], age["code"]: WORKING_AGE, content["code"]: ["vaerak-vaesto"]}
+    for v in others:
+        sel[v["code"]] = ["SSS"]
+    print("Pulling working-age population by citizenship ...")
+    df = query(sel, URL_CITIZEN)
+    df["value"] = pd.to_numeric(df["value"], errors="coerce")
+    df = df.rename(columns={area["code"] + "_code": "area_code", area["code"]: "area", year["code"] + "_code": "year",
+                            nat["code"] + "_code": "nat"})
+    pop = (df.groupby(["area_code", "area", "year", "nat"])["value"].sum().unstack("nat")
+           .rename(columns={"SSS": "population_15_64", "ULK": "foreign_citizens_15_64"}).reset_index())
+    pop["year"] = pop["year"].astype(int)
+    pop["RegionName"] = pop.apply(lambda r: "Whole country" if r["area_code"] == "SSS"
+                                  else str(r["area"]).split(" ", 1)[-1] if str(r["area"]).startswith("MK")
+                                  else r["area"], axis=1)
+
+    j = pd.read_csv(DATA / "jobseekers_by_area.csv")
+    j["year"] = j["month_code"].str[:4].astype(int)
+    avg = (j.groupby(["area_code", "year"])[["unemployed", "unemployed_foreign"]].mean()
+           .round().reset_index().rename(columns={"unemployed": "unemployed_avg",
+                                                  "unemployed_foreign": "unemployed_foreign_avg"}))
+    out = pop.merge(avg, on=["area_code", "year"], how="left")
+    out["foreign_unemployed_per_100"] = (out["unemployed_foreign_avg"] / out["foreign_citizens_15_64"] * 100).round(1)
+    out["finnish_unemployed_per_100"] = ((out["unemployed_avg"] - out["unemployed_foreign_avg"])
+                                         / (out["population_15_64"] - out["foreign_citizens_15_64"]) * 100).round(1)
+    out["all_unemployed_per_100"] = (out["unemployed_avg"] / out["population_15_64"] * 100).round(1)
+    months = j.groupby("year")["month_code"].nunique()
+    out["months_in_average"] = out["year"].map(months).astype("Int64")
+    for c in ["population_15_64", "foreign_citizens_15_64", "unemployed_avg", "unemployed_foreign_avg"]:
+        out[c] = out[c].round().astype("Int64")
+    out = out.sort_values(["RegionName", "year"])
+    out.to_csv(DATA / "foreign_unemployment_by_region.csv", index=False)
+    last = out[out["year"] == out["year"].max()].set_index("RegionName")
+    print(f"  {out['year'].max()}: unemployed per 100 working-age foreign citizens, whole country "
+          f"{last.loc['Whole country', 'foreign_unemployed_per_100']} vs Finnish citizens "
+          f"{last.loc['Whole country', 'finnish_unemployed_per_100']}")
+
+
 if __name__ == "__main__":
     jobseekers_by_area()
+    for step in (foreign_population, foreign_unemployment):
+        try:
+            step()
+        except Exception as e:                       # one source failing shouldn't stop the others
+            print(f"WARNING: {step.__name__} failed: {e}")
     pay = salaries()
     shortage_vs_pay(pay)
     print("Done.")

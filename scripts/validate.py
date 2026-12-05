@@ -94,6 +94,23 @@ for name in ["jobseekers_by_area.csv", "municipalities_monthly.csv"]:
             n = a.loc[a["in_southwest"], "municipality_code"].nunique()
             check(f"{name}: 27 Southwest Finland municipalities", n == 27, f"{n} found")
 
+if (DATA / "foreign_population_by_area.csv").exists():
+    fp = read("foreign_population_by_area.csv")
+    check("foreign population: foreign citizens <= population",
+          (fp["foreign_citizens"].fillna(0) <= fp["population"].fillna(0)).all())
+    pc = fp["foreign_citizens_pct"].dropna()
+    check("foreign population: shares between 0 and 100", pc.between(0, 100).all(), f"{pc.min()}–{pc.max()}")
+    check("foreign population: whole country, 19 regions and municipalities present",
+          set(fp["level"]) == {"Whole country", "Region", "Municipality"}
+          and fp.loc[fp["level"] == "Region", "area_code"].nunique() == 19)
+
+if (DATA / "foreign_unemployment_by_region.csv").exists():
+    fu = read("foreign_unemployment_by_region.csv")
+    r = fu["foreign_unemployed_per_100"].dropna()
+    check("foreign unemployment: rate between 0 and 100", r.between(0, 100).all(), f"{r.min()}–{r.max()}")
+    check("foreign unemployment: working-age foreign citizens <= working-age population",
+          (fu["foreign_citizens_15_64"] <= fu["population_15_64"]).all())
+
 if (DATA / "salaries_by_occupation.csv").exists():
     s = read("salaries_by_occupation.csv", dtype={"occupation_code": str})
     med = s["median_pay"].dropna()
