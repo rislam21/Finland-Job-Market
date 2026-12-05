@@ -59,8 +59,8 @@ ISCO_MAJOR = {
 
 
 # ---------------------------------------------------------------- API helpers
-def get_metadata():
-    r = requests.get(URL, timeout=30)
+def get_metadata(url=URL):
+    r = requests.get(url, timeout=30)
     r.raise_for_status()
     return r.json()["variables"]
 
@@ -87,7 +87,7 @@ def find_vars(variables):
     return roles
 
 
-def query(selection):
+def query(selection, url=URL):
     """selection: {variable_code: [values]} -> long DataFrame"""
     body = {
         "query": [
@@ -97,7 +97,7 @@ def query(selection):
         "response": {"format": "json-stat2"},
     }
     for _ in range(5):
-        r = requests.post(URL, json=body, timeout=120)
+        r = requests.post(url, json=body, timeout=120)
         if r.status_code == 429:          # rate limit: ~10 requests / 10 s
             time.sleep(15)
             continue
@@ -173,6 +173,28 @@ def main(make_plots=True):
     })), v)
     df1 = df1.drop(columns=["occupation_code", "occupation"])
     df1.to_csv(DATA / "vacancies_region_monthly.csv", index=False)
+
+    # ---- 1b. Vacancies without a fixed region (flexible / remote, abroad, unknown)
+    other = [r for r in ["MKJO", "MK90", "X"] if r in region["values"]]
+    if other:
+        print("Pulling vacancies by location type ...")
+        lt = tidy(query(base(**{
+            region["code"]: other,
+            occ["code"]: ["SSS"],
+            month["code"]: month["values"],
+        })), v)
+        lt = lt.pivot_table(index="month_code", columns="region_code", values="vacancies").rename(
+            columns={"MKJO": "flexible", "MK90": "abroad", "X": "unknown"})
+        tot = df1[df1["region_code"] == "SSS"].set_index("month_code")["vacancies"].rename("whole_country")
+        known = (df1[df1["region_code"] != "SSS"].groupby("month_code")["vacancies"].sum()
+                 .rename("known_region"))
+        lt = pd.concat([tot, known, lt], axis=1).reset_index().rename(columns={"index": "month_code"})
+        lt["date"] = pd.to_datetime(lt["month_code"].str.replace("M", "-"), format="%Y-%m")
+        lt["flexible_share_pct"] = (lt["flexible"] / lt["whole_country"] * 100).round(1)
+        for c in ["whole_country", "known_region", "flexible", "abroad", "unknown"]:
+            if c in lt:
+                lt[c] = lt[c].round().astype("Int64")
+        lt.to_csv(DATA / "vacancies_location_type.csv", index=False)
 
     # ---- 2. Region x occupation, last N months (one request per month)
     print(f"Pulling region x occupation for last {LAST_N_MONTHS} months ...")

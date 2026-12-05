@@ -20,6 +20,10 @@ The model with the lowest average error (MAPE) is used for the final forecast.
 Uncertainty: the 80% interval comes from the model's own backtest errors at each horizon
 (10th and 90th percentile), so it is as wide as the model has actually been wrong.
 
+Monitoring: every forecast is saved in data/forecast_history.csv (seeded once with the
+backtest forecasts, marked source=backtest; real monthly forecasts are source=live).
+data/forecast_accuracy.csv compares every past forecast with what really happened.
+
 Only needs numpy, pandas, scipy and scikit-learn.
 """
 
@@ -208,6 +212,58 @@ def main():
         out[c] = out[c].astype("Int64")
     out.to_csv(DATA / "forecast.csv", index=False)
     print("Done:", DATA / "forecast.csv")
+
+    update_monitoring(bt, best, q, out, panel)
+
+
+# ------------------------------------------------------------------ monitoring
+def update_monitoring(bt, best, q, fc_out, panel):
+    """Keep every forecast ever made and compare it with what really happened."""
+    path = DATA / "forecast_history.csv"
+    cols = ["origin", "RegionName", "date", "horizon", "forecast", "lower_80", "upper_80", "model", "source"]
+    if path.exists():
+        hist = pd.read_csv(path)
+    else:                                    # first run: seed with the backtest forecasts
+        b = bt[bt["model"] == best].copy()
+        b["lower_80"] = b["forecast"] * np.exp(b["horizon"].map(q[0.1]))
+        b["upper_80"] = b["forecast"] * np.exp(b["horizon"].map(q[0.9]))
+        b["origin"] = b["origin"].dt.strftime("%Y-%m-%d")
+        b["date"] = b["target"].dt.strftime("%Y-%m-%d")
+        b["model"] = best
+        b["source"] = "backtest"
+        for c in ["forecast", "lower_80", "upper_80"]:
+            b[c] = b[c].round()
+        hist = b[cols]
+
+    origin = panel.index[-1].strftime("%Y-%m-%d")
+    live = fc_out[fc_out["type"] == "Forecast"].copy()
+    live["origin"] = origin
+    live["horizon"] = live.groupby("RegionName").cumcount() + 1
+    live["source"] = "live"
+    live = live[cols]
+    hist = hist[~((hist["origin"] == origin) & (hist["source"] == "live"))]
+    hist = pd.concat([hist, live], ignore_index=True).sort_values(["source", "origin", "RegionName", "date"])
+    for c in ["forecast", "lower_80", "upper_80"]:
+        hist[c] = pd.to_numeric(hist[c]).round().astype("Int64")
+    hist.to_csv(path, index=False)
+
+    actual = (np.exp(panel).round().stack().rename("actual").reset_index()
+              .rename(columns={"level_1": "RegionName"}))
+    actual.columns = ["date", "RegionName", "actual"]
+    actual["date"] = actual["date"].dt.strftime("%Y-%m-%d")
+    acc = hist.merge(actual, on=["RegionName", "date"], how="inner")
+    acc["actual"] = acc["actual"].astype("Int64")
+    acc["error_pct"] = ((acc["forecast"] - acc["actual"]) / acc["actual"] * 100).astype(float).round(1)
+    acc["abs_error_pct"] = acc["error_pct"].abs()
+    acc["inside_80"] = (acc["actual"] >= acc["lower_80"]) & (acc["actual"] <= acc["upper_80"])
+    acc.to_csv(DATA / "forecast_accuracy.csv", index=False)
+
+    n_live = (acc["source"] == "live").sum()
+    print(f"Monitoring: {len(hist)} forecasts stored, {len(acc)} already comparable "
+          f"({n_live} from live forecasts).")
+    if n_live:
+        lv = acc[acc["source"] == "live"]
+        print(f"  live MAPE {lv['abs_error_pct'].mean():.1f}%, inside 80% range {lv['inside_80'].mean():.0%}")
 
 
 if __name__ == "__main__":
