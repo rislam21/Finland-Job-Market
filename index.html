@@ -100,6 +100,28 @@
     <div class="chart"><canvas id="groupsChart"></canvas></div>
   </section>
 
+  <section id="foreignSection">
+    <h2>Foreign nationals</h2>
+    <p class="lead" id="foreignLead">Foreign citizens living in Finland, and how many of them are unemployed jobseekers.</p>
+    <div class="grid2">
+      <div>
+        <h3 style="font-size:15px;margin:0 0 6px">Unemployed per 100 working-age (15–64) residents, <span id="fuYear"></span></h3>
+        <div class="chart tall"><canvas id="foreignRateChart"></canvas></div>
+        <p class="note">Yearly average of unemployed jobseekers (KEHA) divided by the working-age population (Statistics Finland, 31 Dec). Not an official unemployment rate: the population also includes students and others outside the labour force.</p>
+      </div>
+      <div>
+        <h3 style="font-size:15px;margin:0 0 6px" id="foreignTrendTitle">Foreign citizens living in the region</h3>
+        <div class="chart" style="height:250px"><canvas id="foreignTrendChart"></canvas></div>
+        <div style="display:flex;gap:8px;align-items:center;margin:12px 0 6px">
+          <label for="muniSearch"><b>Municipality</b></label>
+          <input id="muniSearch" placeholder="e.g. Kotka" style="font-size:15px;padding:6px 10px;border-radius:8px;border:1px solid #c7cbd1;flex:1">
+        </div>
+        <div style="max-height:260px;overflow:auto"><table id="foreignTable"></table></div>
+        <p class="note">* Unemployed foreign nationals at the end of the latest month (KEHA register). Top 25 by number of foreign citizens; type a name to find any municipality.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="paySection">
     <h2>Do shortage jobs pay more?</h2>
     <p class="lead">Each dot is an occupation with at least 50 vacancies (whole country, latest month). Low = few jobseekers per vacancy (shortage). Hover for names.</p>
@@ -162,7 +184,8 @@ let D = {};
 async function init() {
   const files = ["vacancies_region_monthly.csv", "forecast.csv", "web/accuracy_summary.csv", "web/occupations_latest.csv",
     "web/data_ai_monthly.csv", "jobseekers_by_area.csv", "municipalities_monthly.csv", "shortage_vs_pay.csv",
-    "vacancies_location_type.csv", "last_updated.csv", "forecast_models.csv"];
+    "vacancies_location_type.csv", "last_updated.csv", "forecast_models.csv",
+    "foreign_population_by_area.csv", "foreign_unemployment_by_region.csv"];
   const res = await Promise.all(files.map(load));
   files.forEach((f, i) => D[f.replace("web/", "").replace(".csv", "")] = res[i]);
   if (!D.vacancies_region_monthly) { document.getElementById("status").textContent = "Could not load data."; return; }
@@ -175,7 +198,8 @@ async function init() {
   sel.innerHTML = regions.map(r => `<option>${r}</option>`).join("");
   sel.addEventListener("change", () => regional(sel.value));
 
-  kpis(); trend(); regionChart(); flex(); pay(); munis();
+  kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic();
+  document.getElementById("muniSearch").addEventListener("input", e => foreignTable(e.target.value));
   regional("Whole country");
 }
 
@@ -279,6 +303,52 @@ function regional(region) {
       options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
         scales: { x: { ticks: { maxTicksLimit: 10 } }, y: { beginAtZero: true } } } });
   } else document.getElementById("groupsSection").classList.add("hidden");
+  foreignRegional(region);
+}
+
+function foreignStatic() {
+  const fu = D.foreign_unemployment_by_region, fp = D.foreign_population_by_area;
+  if (!fu || !fp) { document.getElementById("foreignSection").classList.add("hidden"); return; }
+  const y = Math.max(...fu.filter(r => r.foreign_unemployed_per_100 != null).map(r => r.year));
+  document.getElementById("fuYear").textContent = y;
+  const r = fu.filter(x => x.year === y && x.RegionName !== "Unknown").sort((a, b) => b.foreign_unemployed_per_100 - a.foreign_unemployed_per_100);
+  draw("foreignRateChart", { type: "bar", data: { labels: r.map(x => x.RegionName), datasets: [
+      { label: "Foreign citizens", data: series(r, "foreign_unemployed_per_100"), backgroundColor: r.map(x => x.RegionName === "Whole country" ? "#854F0B" : C.amber) },
+      { label: "Finnish citizens", data: series(r, "finnish_unemployed_per_100"), backgroundColor: C.blue2 }]},
+    options: { indexAxis: "y", maintainAspectRatio: false, scales: { x: { beginAtZero: true } },
+      plugins: { tooltip: { callbacks: { afterBody: c => { const x = r[c[0].dataIndex];
+        return `${fmt(x.unemployed_foreign_avg)} unemployed of ${fmt(x.foreign_citizens_15_64)} working-age foreign citizens`; } } } } } });
+  const w = fp.filter(x => x.area_code === "SSS").sort((a, b) => a.year - b.year), l = w[w.length - 1];
+  const wc = r.find(x => x.RegionName === "Whole country");
+  document.getElementById("foreignLead").textContent = `${fmt(l.foreign_citizens)} foreign citizens lived in Finland at the end of ${l.year} ` +
+    `(${l.foreign_citizens_pct} % of the population; ${l.foreign_language_pct} % speak a foreign language as their native language). ` +
+    (wc ? `In ${y}, there were ${wc.foreign_unemployed_per_100} unemployed jobseekers per 100 working-age foreign citizens, compared with ${wc.finnish_unemployed_per_100} for Finnish citizens.` : "");
+  foreignTable("");
+}
+
+function foreignRegional(region) {
+  const fp = D.foreign_population_by_area; if (!fp) return;
+  const w = fp.filter(x => x.RegionName === region).sort((a, b) => a.year - b.year);
+  document.getElementById("foreignTrendTitle").textContent = `Foreign citizens living in ${region === "Whole country" ? "Finland" : region}`;
+  draw("foreignTrendChart", { type: "bar", data: { labels: w.map(x => x.year), datasets: [
+      { label: "Foreign citizens", data: series(w, "foreign_citizens"), backgroundColor: C.amber, yAxisID: "y" },
+      { type: "line", label: "% of population", data: series(w, "foreign_citizens_pct"), borderColor: C.blue, borderWidth: 2, pointRadius: 2, yAxisID: "y1" }]},
+    options: { maintainAspectRatio: false, scales: { y: { beginAtZero: true }, y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "%" } } } } });
+}
+
+function foreignTable(q) {
+  const fp = D.foreign_population_by_area; if (!fp) return;
+  const y = Math.max(...fp.map(x => x.year));
+  const prev = Object.fromEntries(fp.filter(x => x.year === y - 3 && x.level === "Municipality").map(x => [x.area_code, x]));
+  const mu = Object.fromEntries((D.municipalities_monthly || []).filter(x => x.month_code === (D.municipalities_monthly || []).reduce((a, r) => r.month_code > a ? r.month_code : a, ""))
+    .map(x => ["KU" + String(x.municipality_code).padStart(3, "0"), x]));
+  let rows = fp.filter(x => x.year === y && x.level === "Municipality");
+  if (q) rows = rows.filter(x => String(x.area).toLowerCase().includes(q.toLowerCase()));
+  rows = rows.sort((a, b) => b.foreign_citizens - a.foreign_citizens).slice(0, q ? 50 : 25);
+  document.getElementById("foreignTable").innerHTML = `<tr><th>Municipality</th><th>Foreign citizens ${y}</th><th>% of pop.</th><th>vs ${y - 3}</th><th>Unemployed foreign*</th></tr>` +
+    rows.map(x => { const p = prev[x.area_code], c = p && p.foreign_citizens ? (x.foreign_citizens / p.foreign_citizens - 1) * 100 : NaN, m = mu[x.area_code];
+      return `<tr><td>${x.area}</td><td>${fmt(x.foreign_citizens)}</td><td>${x.foreign_citizens_pct} %</td><td>${pct(c, 0)}</td><td>${m ? fmt(m.unemployed_foreign) : "–"}</td></tr>`; }).join("") +
+    (rows.length ? "" : "<tr><td colspan=5>No municipality found</td></tr>");
 }
 
 function regionChart() {
