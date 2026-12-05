@@ -1,0 +1,241 @@
+RegionName,source,horizon,mape,inside_80,n
+Central Finland,backtest,1,10.3,80.0,44
+Central Finland,backtest,2,14.0,82.0,44
+Central Finland,backtest,3,16.6,80.0,44
+Central Finland,backtest,4,19.6,77.0,44
+Central Finland,backtest,5,20.8,73.0,44
+Central Finland,backtest,6,22.3,77.0,44
+Central Finland,backtest,7,22.5,77.0,44
+Central Finland,backtest,8,25.2,77.0,44
+Central Finland,backtest,9,26.0,77.0,44
+Central Finland,backtest,10,27.1,82.0,44
+Central Finland,backtest,11,29.2,77.0,44
+Central Finland,backtest,12,32.3,82.0,44
+Central Ostrobothnia,backtest,1,13.2,66.0,44
+Central Ostrobothnia,backtest,2,18.2,73.0,44
+Central Ostrobothnia,backtest,3,18.9,75.0,44
+Central Ostrobothnia,backtest,4,22.2,75.0,44
+Central Ostrobothnia,backtest,5,22.0,80.0,44
+Central Ostrobothnia,backtest,6,22.8,80.0,44
+Central Ostrobothnia,backtest,7,25.3,75.0,44
+Central Ostrobothnia,backtest,8,24.5,82.0,44
+Central Ostrobothnia,backtest,9,27.6,77.0,44
+Central Ostrobothnia,backtest,10,29.6,80.0,44
+Central Ostrobothnia,backtest,11,29.9,86.0,44
+Central Ostrobothnia,backtest,12,33.9,80.0,44
+Kainuu,backtest,1,9.5,80.0,44
+Kainuu,backtest,2,12.4,82.0,44
+Kainuu,backtest,3,15.3,82.0,44
+Kainuu,backtest,4,16.2,84.0,44
+Kainuu,backtest,5,17.2,86.0,44
+Kainuu,backtest,6,20.7,75.0,44
+Kainuu,backtest,7,19.3,84.0,44
+Kainuu,backtest,8,20.8,77.0,44
+Kainuu,backtest,9,25.4,73.0,44
+Kainuu,backtest,10,24.0,84.0,44
+Kainuu,backtest,11,25.5,77.0,44
+Kainuu,backtest,12,30.5,77.0,44
+Kanta-Häme,backtest,1,11.7,77.0,44
+Kanta-Häme,backtest,2,14.3,73.0,44
+Kanta-Häme,backtest,3,17.4,77.0,44
+Kanta-Häme,backtest,4,20.5,75.0,44
+Kanta-Häme,backtest,5,20.9,80.0,44
+Kanta-Häme,backtest,6,23.4,80.0,44
+Kanta-Häme,backtest,7,26.4,84.0,44
+Kanta-Häme,backtest,8,26.0,80.0,44
+Kanta-Häme,backtest,9,29.0,82.0,44
+Kanta-Häme,backtest,10,31.0,75.0,44
+Kanta-Häme,backtest,11,32.2,77.0,44
+Kanta-Häme,backtest,12,35.6,77.0,44
+Kymenlaakso,backtest,1,10.8,82.0,44
+Kymenlaakso,backtest,2,14.4,75.0,44
+Kymenlaakso,backtest,3,17.3,86.0,44
+Kymenlaakso,backtest,4,21.0,75.0,44
+Kymenlaakso,backtest,5,23.6,73.0,44
+Kymenlaakso,backtest,6,24.8,75.0,44
+Kymenlaakso,backtest,7,27.1,75.0,44
+Kymenlaakso,backtest,8,28.7,75.0,44
+Kymenlaakso,backtest,9,27.6,82.0,44
+Kymenlaakso,backtest,10,27.4,82.0,44
+Kymenlaakso,backtest,11,27.8,86.0,44
+Kymenlaakso,backtest,12,27.3,84.0,44
+Lapland,backtest,1,9.9,75.0,44
+Lapland,backtest,2,13.0,75.0,44
+Lapland,backtest,3,15.6,70.0,44
+Lapland,backtest,4,18.3,77.0,44
+Lapland,backtest,5,19.8,77.0,44
+Lapland,backtest,6,20.7,77.0,44
+Lapland,backtest,7,23.1,80.0,44
+Lapland,backtest,8,24.2,84.0,44
+Lapland,backtest,9,22.9,82.0,44
+Lapland,backtest,10,23.9,77.0,44
+Lapland,backtest,11,25.2,80.0,44
+Lapland,backtest,12,25.6,84.0,44
+North Karelia,backtest,1,12.7,70.0,44
+North Karelia,backtest,2,14.6,73.0,44
+North Karelia,backtest,3,18.0,84.0,44
+North Karelia,backtest,4,20.6,75.0,44
+North Karelia,backtest,5,20.7,80.0,44
+North Karelia,backtest,6,24.4,77.0,44
+North Karelia,backtest,7,25.6,84.0,44
+North Karelia,backtest,8,25.3,82.0,44
+North Karelia,backtest,9,27.9,82.0,44
+North Karelia,backtest,10,28.8,84.0,44
+North Karelia,backtest,11,29.1,82.0,44
+North Karelia,backtest,12,33.4,84.0,44
+North Ostrobothnia,backtest,1,8.3,91.0,44
+North Ostrobothnia,backtest,2,11.7,86.0,44
+North Ostrobothnia,backtest,3,14.1,84.0,44
+North Ostrobothnia,backtest,4,15.8,89.0,44
+North Ostrobothnia,backtest,5,18.0,84.0,44
+North Ostrobothnia,backtest,6,19.0,86.0,44
+North Ostrobothnia,backtest,7,19.6,89.0,44
+North Ostrobothnia,backtest,8,22.0,86.0,44
+North Ostrobothnia,backtest,9,22.8,91.0,44
+North Ostrobothnia,backtest,10,23.3,89.0,44
+North Ostrobothnia,backtest,11,26.3,84.0,44
+North Ostrobothnia,backtest,12,28.2,84.0,44
+North Savo,backtest,1,9.3,84.0,44
+North Savo,backtest,2,10.6,80.0,44
+North Savo,backtest,3,13.3,82.0,44
+North Savo,backtest,4,16.1,77.0,44
+North Savo,backtest,5,17.9,77.0,44
+North Savo,backtest,6,20.0,82.0,44
+North Savo,backtest,7,21.7,82.0,44
+North Savo,backtest,8,22.9,86.0,44
+North Savo,backtest,9,24.0,82.0,44
+North Savo,backtest,10,26.0,82.0,44
+North Savo,backtest,11,26.9,86.0,44
+North Savo,backtest,12,29.6,86.0,44
+Ostrobothnia,backtest,1,14.5,59.0,44
+Ostrobothnia,backtest,2,15.4,73.0,44
+Ostrobothnia,backtest,3,18.5,75.0,44
+Ostrobothnia,backtest,4,22.0,73.0,44
+Ostrobothnia,backtest,5,23.8,73.0,44
+Ostrobothnia,backtest,6,25.4,77.0,44
+Ostrobothnia,backtest,7,28.2,75.0,44
+Ostrobothnia,backtest,8,29.9,68.0,44
+Ostrobothnia,backtest,9,32.4,68.0,44
+Ostrobothnia,backtest,10,36.2,64.0,44
+Ostrobothnia,backtest,11,35.4,64.0,44
+Ostrobothnia,backtest,12,38.2,66.0,44
+Pirkanmaa,backtest,1,9.7,80.0,44
+Pirkanmaa,backtest,2,12.7,84.0,44
+Pirkanmaa,backtest,3,15.7,82.0,44
+Pirkanmaa,backtest,4,16.8,86.0,44
+Pirkanmaa,backtest,5,20.1,80.0,44
+Pirkanmaa,backtest,6,22.3,77.0,44
+Pirkanmaa,backtest,7,23.6,80.0,44
+Pirkanmaa,backtest,8,25.4,75.0,44
+Pirkanmaa,backtest,9,28.4,75.0,44
+Pirkanmaa,backtest,10,28.1,77.0,44
+Pirkanmaa,backtest,11,30.6,77.0,44
+Pirkanmaa,backtest,12,35.2,75.0,44
+Päijät-Häme,backtest,1,10.4,80.0,44
+Päijät-Häme,backtest,2,13.7,77.0,44
+Päijät-Häme,backtest,3,15.3,77.0,44
+Päijät-Häme,backtest,4,19.2,75.0,44
+Päijät-Häme,backtest,5,20.2,77.0,44
+Päijät-Häme,backtest,6,21.7,80.0,44
+Päijät-Häme,backtest,7,26.4,70.0,44
+Päijät-Häme,backtest,8,26.3,75.0,44
+Päijät-Häme,backtest,9,28.4,77.0,44
+Päijät-Häme,backtest,10,31.3,75.0,44
+Päijät-Häme,backtest,11,30.2,75.0,44
+Päijät-Häme,backtest,12,33.6,75.0,44
+Satakunta,backtest,1,10.3,84.0,44
+Satakunta,backtest,2,12.4,80.0,44
+Satakunta,backtest,3,16.9,77.0,44
+Satakunta,backtest,4,17.9,84.0,44
+Satakunta,backtest,5,20.8,77.0,44
+Satakunta,backtest,6,21.0,80.0,44
+Satakunta,backtest,7,22.1,84.0,44
+Satakunta,backtest,8,24.1,84.0,44
+Satakunta,backtest,9,25.8,80.0,44
+Satakunta,backtest,10,24.8,84.0,44
+Satakunta,backtest,11,27.5,80.0,44
+Satakunta,backtest,12,30.3,80.0,44
+South Karelia,backtest,1,10.2,82.0,44
+South Karelia,backtest,2,11.0,84.0,44
+South Karelia,backtest,3,12.1,89.0,44
+South Karelia,backtest,4,16.1,82.0,44
+South Karelia,backtest,5,15.7,91.0,44
+South Karelia,backtest,6,18.0,91.0,44
+South Karelia,backtest,7,22.4,80.0,44
+South Karelia,backtest,8,21.5,86.0,44
+South Karelia,backtest,9,22.3,86.0,44
+South Karelia,backtest,10,25.0,86.0,44
+South Karelia,backtest,11,25.1,93.0,44
+South Karelia,backtest,12,26.9,89.0,44
+South Ostrobothnia,backtest,1,9.5,82.0,44
+South Ostrobothnia,backtest,2,13.1,80.0,44
+South Ostrobothnia,backtest,3,14.3,82.0,44
+South Ostrobothnia,backtest,4,16.4,82.0,44
+South Ostrobothnia,backtest,5,18.9,84.0,44
+South Ostrobothnia,backtest,6,19.3,80.0,44
+South Ostrobothnia,backtest,7,20.3,82.0,44
+South Ostrobothnia,backtest,8,23.2,84.0,44
+South Ostrobothnia,backtest,9,25.7,82.0,44
+South Ostrobothnia,backtest,10,27.5,80.0,44
+South Ostrobothnia,backtest,11,29.2,80.0,44
+South Ostrobothnia,backtest,12,33.7,84.0,44
+South Savo,backtest,1,14.2,70.0,44
+South Savo,backtest,2,15.8,66.0,44
+South Savo,backtest,3,20.1,66.0,44
+South Savo,backtest,4,22.3,75.0,44
+South Savo,backtest,5,24.4,70.0,44
+South Savo,backtest,6,25.0,70.0,44
+South Savo,backtest,7,26.5,73.0,44
+South Savo,backtest,8,29.5,73.0,44
+South Savo,backtest,9,27.6,80.0,44
+South Savo,backtest,10,26.8,84.0,44
+South Savo,backtest,11,31.2,73.0,44
+South Savo,backtest,12,33.0,77.0,44
+Southwest Finland,backtest,1,8.3,91.0,44
+Southwest Finland,backtest,2,11.9,86.0,44
+Southwest Finland,backtest,3,15.3,86.0,44
+Southwest Finland,backtest,4,16.5,89.0,44
+Southwest Finland,backtest,5,19.1,84.0,44
+Southwest Finland,backtest,6,21.5,86.0,44
+Southwest Finland,backtest,7,22.4,84.0,44
+Southwest Finland,backtest,8,23.7,77.0,44
+Southwest Finland,backtest,9,26.4,82.0,44
+Southwest Finland,backtest,10,26.6,80.0,44
+Southwest Finland,backtest,11,29.4,82.0,44
+Southwest Finland,backtest,12,32.8,80.0,44
+Uusimaa,backtest,1,8.5,91.0,44
+Uusimaa,backtest,2,11.6,91.0,44
+Uusimaa,backtest,3,14.3,84.0,44
+Uusimaa,backtest,4,16.9,86.0,44
+Uusimaa,backtest,5,19.1,80.0,44
+Uusimaa,backtest,6,21.1,80.0,44
+Uusimaa,backtest,7,22.7,84.0,44
+Uusimaa,backtest,8,24.7,82.0,44
+Uusimaa,backtest,9,28.3,77.0,44
+Uusimaa,backtest,10,30.4,77.0,44
+Uusimaa,backtest,11,32.2,77.0,44
+Uusimaa,backtest,12,37.1,77.0,44
+Whole country,backtest,1,6.3,98.0,44
+Whole country,backtest,2,8.7,95.0,44
+Whole country,backtest,3,11.1,89.0,44
+Whole country,backtest,4,12.3,91.0,44
+Whole country,backtest,5,14.2,91.0,44
+Whole country,backtest,6,16.4,89.0,44
+Whole country,backtest,7,18.2,89.0,44
+Whole country,backtest,8,19.9,89.0,44
+Whole country,backtest,9,22.2,89.0,44
+Whole country,backtest,10,22.1,84.0,44
+Whole country,backtest,11,24.2,84.0,44
+Whole country,backtest,12,26.9,84.0,44
+Åland,backtest,1,12.5,80.0,44
+Åland,backtest,2,12.4,89.0,44
+Åland,backtest,3,19.7,73.0,44
+Åland,backtest,4,21.8,73.0,44
+Åland,backtest,5,18.8,84.0,44
+Åland,backtest,6,24.7,82.0,44
+Åland,backtest,7,26.4,75.0,44
+Åland,backtest,8,24.4,77.0,44
+Åland,backtest,9,27.5,77.0,44
+Åland,backtest,10,29.1,77.0,44
+Åland,backtest,11,27.3,80.0,44
+Åland,backtest,12,29.7,77.0,44

@@ -1,0 +1,481 @@
+month_code,vacancies,jobseekers,RegionName
+2024M11,129,9225,Whole country
+2024M12,105,9748,Whole country
+2025M01,130,10039,Whole country
+2025M02,179,10038,Whole country
+2025M03,179,10347,Whole country
+2025M04,139,10340,Whole country
+2025M05,128,10748,Whole country
+2025M06,96,11122,Whole country
+2025M07,45,11007,Whole country
+2025M08,84,11536,Whole country
+2025M09,63,11334,Whole country
+2025M10,81,11477,Whole country
+2025M11,88,11471,Whole country
+2025M12,76,11740,Whole country
+2026M01,106,12171,Whole country
+2026M02,85,11992,Whole country
+2026M03,157,12119,Whole country
+2026M04,207,11991,Whole country
+2026M05,256,12417,Whole country
+2026M06,233,12900,Whole country
+2026M07,89,12642,Whole country
+2026M08,117,13287,Whole country
+2026M09,104,12702,Whole country
+2026M10,119,12618,Whole country
+2024M11,24,523,Central Finland
+2024M12,14,565,Central Finland
+2025M01,0,543,Central Finland
+2025M02,10,563,Central Finland
+2025M03,20,587,Central Finland
+2025M04,13,587,Central Finland
+2025M05,14,626,Central Finland
+2025M06,6,649,Central Finland
+2025M07,0,640,Central Finland
+2025M08,0,657,Central Finland
+2025M09,0,648,Central Finland
+2025M10,0,663,Central Finland
+2025M11,7,644,Central Finland
+2025M12,0,648,Central Finland
+2026M01,0,651,Central Finland
+2026M02,0,657,Central Finland
+2026M03,0,672,Central Finland
+2026M04,0,653,Central Finland
+2026M05,0,692,Central Finland
+2026M06,0,719,Central Finland
+2026M07,0,728,Central Finland
+2026M08,0,775,Central Finland
+2026M09,0,753,Central Finland
+2026M10,0,738,Central Finland
+2024M11,0,55,Central Ostrobothnia
+2024M12,0,54,Central Ostrobothnia
+2025M01,0,59,Central Ostrobothnia
+2025M02,0,54,Central Ostrobothnia
+2025M03,0,63,Central Ostrobothnia
+2025M04,0,66,Central Ostrobothnia
+2025M05,0,61,Central Ostrobothnia
+2025M06,0,74,Central Ostrobothnia
+2025M07,0,67,Central Ostrobothnia
+2025M08,0,67,Central Ostrobothnia
+2025M09,0,64,Central Ostrobothnia
+2025M10,0,67,Central Ostrobothnia
+2025M11,0,74,Central Ostrobothnia
+2025M12,0,76,Central Ostrobothnia
+2026M01,0,83,Central Ostrobothnia
+2026M02,0,83,Central Ostrobothnia
+2026M03,0,84,Central Ostrobothnia
+2026M04,0,84,Central Ostrobothnia
+2026M05,0,81,Central Ostrobothnia
+2026M06,0,87,Central Ostrobothnia
+2026M07,0,79,Central Ostrobothnia
+2026M08,0,88,Central Ostrobothnia
+2026M09,0,78,Central Ostrobothnia
+2026M10,0,83,Central Ostrobothnia
+2024M11,0,84,Kainuu
+2024M12,0,83,Kainuu
+2025M01,0,88,Kainuu
+2025M02,0,92,Kainuu
+2025M03,0,94,Kainuu
+2025M04,0,93,Kainuu
+2025M05,0,104,Kainuu
+2025M06,0,107,Kainuu
+2025M07,0,99,Kainuu
+2025M08,0,113,Kainuu
+2025M09,0,102,Kainuu
+2025M10,0,104,Kainuu
+2025M11,0,105,Kainuu
+2025M12,0,106,Kainuu
+2026M01,0,93,Kainuu
+2026M02,0,94,Kainuu
+2026M03,0,99,Kainuu
+2026M04,0,101,Kainuu
+2026M05,0,102,Kainuu
+2026M06,0,110,Kainuu
+2026M07,0,100,Kainuu
+2026M08,0,107,Kainuu
+2026M09,0,92,Kainuu
+2026M10,0,90,Kainuu
+2024M11,0,207,Kanta-Häme
+2024M12,0,222,Kanta-Häme
+2025M01,0,248,Kanta-Häme
+2025M02,0,224,Kanta-Häme
+2025M03,0,219,Kanta-Häme
+2025M04,0,226,Kanta-Häme
+2025M05,0,224,Kanta-Häme
+2025M06,0,226,Kanta-Häme
+2025M07,0,232,Kanta-Häme
+2025M08,0,234,Kanta-Häme
+2025M09,0,236,Kanta-Häme
+2025M10,0,229,Kanta-Häme
+2025M11,0,230,Kanta-Häme
+2025M12,0,251,Kanta-Häme
+2026M01,0,260,Kanta-Häme
+2026M02,0,265,Kanta-Häme
+2026M03,5,264,Kanta-Häme
+2026M04,5,255,Kanta-Häme
+2026M05,0,267,Kanta-Häme
+2026M06,0,257,Kanta-Häme
+2026M07,0,254,Kanta-Häme
+2026M08,0,256,Kanta-Häme
+2026M09,0,242,Kanta-Häme
+2026M10,0,246,Kanta-Häme
+2024M11,0,146,Kymenlaakso
+2024M12,0,155,Kymenlaakso
+2025M01,0,160,Kymenlaakso
+2025M02,5,154,Kymenlaakso
+2025M03,0,162,Kymenlaakso
+2025M04,0,170,Kymenlaakso
+2025M05,0,188,Kymenlaakso
+2025M06,0,182,Kymenlaakso
+2025M07,0,174,Kymenlaakso
+2025M08,0,196,Kymenlaakso
+2025M09,0,185,Kymenlaakso
+2025M10,0,176,Kymenlaakso
+2025M11,0,176,Kymenlaakso
+2025M12,0,195,Kymenlaakso
+2026M01,0,198,Kymenlaakso
+2026M02,0,187,Kymenlaakso
+2026M03,0,188,Kymenlaakso
+2026M04,0,177,Kymenlaakso
+2026M05,0,188,Kymenlaakso
+2026M06,0,187,Kymenlaakso
+2026M07,0,194,Kymenlaakso
+2026M08,0,206,Kymenlaakso
+2026M09,0,202,Kymenlaakso
+2026M10,0,198,Kymenlaakso
+2024M11,0,107,Lapland
+2024M12,0,119,Lapland
+2025M01,0,113,Lapland
+2025M02,0,127,Lapland
+2025M03,0,127,Lapland
+2025M04,0,129,Lapland
+2025M05,0,130,Lapland
+2025M06,0,141,Lapland
+2025M07,0,145,Lapland
+2025M08,0,143,Lapland
+2025M09,0,151,Lapland
+2025M10,0,152,Lapland
+2025M11,0,155,Lapland
+2025M12,0,177,Lapland
+2026M01,0,185,Lapland
+2026M02,0,172,Lapland
+2026M03,0,181,Lapland
+2026M04,0,192,Lapland
+2026M05,0,196,Lapland
+2026M06,0,209,Lapland
+2026M07,0,184,Lapland
+2026M08,0,197,Lapland
+2026M09,0,177,Lapland
+2026M10,0,167,Lapland
+2024M11,0,258,North Karelia
+2024M12,0,270,North Karelia
+2025M01,0,254,North Karelia
+2025M02,0,255,North Karelia
+2025M03,0,261,North Karelia
+2025M04,6,251,North Karelia
+2025M05,6,268,North Karelia
+2025M06,0,282,North Karelia
+2025M07,0,276,North Karelia
+2025M08,0,295,North Karelia
+2025M09,0,279,North Karelia
+2025M10,0,296,North Karelia
+2025M11,0,281,North Karelia
+2025M12,0,298,North Karelia
+2026M01,0,304,North Karelia
+2026M02,0,303,North Karelia
+2026M03,11,297,North Karelia
+2026M04,12,306,North Karelia
+2026M05,0,306,North Karelia
+2026M06,0,331,North Karelia
+2026M07,0,321,North Karelia
+2026M08,0,329,North Karelia
+2026M09,0,310,North Karelia
+2026M10,0,321,North Karelia
+2024M11,0,790,North Ostrobothnia
+2024M12,0,825,North Ostrobothnia
+2025M01,0,870,North Ostrobothnia
+2025M02,9,879,North Ostrobothnia
+2025M03,0,903,North Ostrobothnia
+2025M04,0,921,North Ostrobothnia
+2025M05,0,945,North Ostrobothnia
+2025M06,6,1012,North Ostrobothnia
+2025M07,5,981,North Ostrobothnia
+2025M08,0,1042,North Ostrobothnia
+2025M09,0,1007,North Ostrobothnia
+2025M10,0,994,North Ostrobothnia
+2025M11,0,1020,North Ostrobothnia
+2025M12,0,1038,North Ostrobothnia
+2026M01,6,1077,North Ostrobothnia
+2026M02,5,1100,North Ostrobothnia
+2026M03,0,1105,North Ostrobothnia
+2026M04,0,1107,North Ostrobothnia
+2026M05,0,1175,North Ostrobothnia
+2026M06,0,1299,North Ostrobothnia
+2026M07,0,1242,North Ostrobothnia
+2026M08,0,1294,North Ostrobothnia
+2026M09,0,1228,North Ostrobothnia
+2026M10,0,1218,North Ostrobothnia
+2024M11,0,282,North Savo
+2024M12,0,288,North Savo
+2025M01,0,300,North Savo
+2025M02,12,273,North Savo
+2025M03,13,279,North Savo
+2025M04,11,286,North Savo
+2025M05,11,308,North Savo
+2025M06,12,319,North Savo
+2025M07,0,318,North Savo
+2025M08,5,325,North Savo
+2025M09,0,330,North Savo
+2025M10,0,343,North Savo
+2025M11,0,339,North Savo
+2025M12,7,360,North Savo
+2026M01,9,353,North Savo
+2026M02,7,337,North Savo
+2026M03,5,340,North Savo
+2026M04,11,336,North Savo
+2026M05,11,359,North Savo
+2026M06,0,370,North Savo
+2026M07,0,364,North Savo
+2026M08,0,377,North Savo
+2026M09,0,351,North Savo
+2026M10,0,362,North Savo
+2024M11,0,150,Ostrobothnia
+2024M12,0,165,Ostrobothnia
+2025M01,0,167,Ostrobothnia
+2025M02,5,165,Ostrobothnia
+2025M03,5,175,Ostrobothnia
+2025M04,0,174,Ostrobothnia
+2025M05,0,201,Ostrobothnia
+2025M06,0,208,Ostrobothnia
+2025M07,0,194,Ostrobothnia
+2025M08,0,202,Ostrobothnia
+2025M09,0,198,Ostrobothnia
+2025M10,0,192,Ostrobothnia
+2025M11,0,208,Ostrobothnia
+2025M12,0,240,Ostrobothnia
+2026M01,0,222,Ostrobothnia
+2026M02,0,181,Ostrobothnia
+2026M03,0,194,Ostrobothnia
+2026M04,0,194,Ostrobothnia
+2026M05,0,197,Ostrobothnia
+2026M06,0,199,Ostrobothnia
+2026M07,0,193,Ostrobothnia
+2026M08,0,199,Ostrobothnia
+2026M09,0,194,Ostrobothnia
+2026M10,0,191,Ostrobothnia
+2024M11,39,1140,Pirkanmaa
+2024M12,14,1218,Pirkanmaa
+2025M01,35,1232,Pirkanmaa
+2025M02,32,1229,Pirkanmaa
+2025M03,30,1252,Pirkanmaa
+2025M04,13,1267,Pirkanmaa
+2025M05,6,1297,Pirkanmaa
+2025M06,0,1352,Pirkanmaa
+2025M07,0,1380,Pirkanmaa
+2025M08,12,1464,Pirkanmaa
+2025M09,0,1388,Pirkanmaa
+2025M10,11,1428,Pirkanmaa
+2025M11,16,1396,Pirkanmaa
+2025M12,5,1377,Pirkanmaa
+2026M01,7,1466,Pirkanmaa
+2026M02,7,1433,Pirkanmaa
+2026M03,6,1430,Pirkanmaa
+2026M04,5,1396,Pirkanmaa
+2026M05,34,1461,Pirkanmaa
+2026M06,60,1482,Pirkanmaa
+2026M07,47,1508,Pirkanmaa
+2026M08,33,1548,Pirkanmaa
+2026M09,16,1451,Pirkanmaa
+2026M10,12,1449,Pirkanmaa
+2024M11,0,230,Päijät-Häme
+2024M12,0,247,Päijät-Häme
+2025M01,0,252,Päijät-Häme
+2025M02,0,242,Päijät-Häme
+2025M03,0,238,Päijät-Häme
+2025M04,0,237,Päijät-Häme
+2025M05,0,252,Päijät-Häme
+2025M06,0,266,Päijät-Häme
+2025M07,0,256,Päijät-Häme
+2025M08,0,270,Päijät-Häme
+2025M09,0,269,Päijät-Häme
+2025M10,0,283,Päijät-Häme
+2025M11,0,274,Päijät-Häme
+2025M12,0,288,Päijät-Häme
+2026M01,0,300,Päijät-Häme
+2026M02,0,292,Päijät-Häme
+2026M03,0,302,Päijät-Häme
+2026M04,0,302,Päijät-Häme
+2026M05,0,308,Päijät-Häme
+2026M06,0,325,Päijät-Häme
+2026M07,0,314,Päijät-Häme
+2026M08,0,337,Päijät-Häme
+2026M09,0,304,Päijät-Häme
+2026M10,0,316,Päijät-Häme
+2024M11,0,162,Satakunta
+2024M12,0,187,Satakunta
+2025M01,0,168,Satakunta
+2025M02,0,171,Satakunta
+2025M03,0,180,Satakunta
+2025M04,0,175,Satakunta
+2025M05,0,189,Satakunta
+2025M06,0,194,Satakunta
+2025M07,0,186,Satakunta
+2025M08,0,195,Satakunta
+2025M09,0,196,Satakunta
+2025M10,0,219,Satakunta
+2025M11,0,217,Satakunta
+2025M12,0,213,Satakunta
+2026M01,7,229,Satakunta
+2026M02,5,232,Satakunta
+2026M03,0,232,Satakunta
+2026M04,0,229,Satakunta
+2026M05,0,235,Satakunta
+2026M06,0,231,Satakunta
+2026M07,0,222,Satakunta
+2026M08,0,246,Satakunta
+2026M09,0,220,Satakunta
+2026M10,0,209,Satakunta
+2024M11,0,119,South Karelia
+2024M12,0,122,South Karelia
+2025M01,0,121,South Karelia
+2025M02,0,116,South Karelia
+2025M03,0,124,South Karelia
+2025M04,0,128,South Karelia
+2025M05,0,156,South Karelia
+2025M06,0,141,South Karelia
+2025M07,0,138,South Karelia
+2025M08,0,147,South Karelia
+2025M09,0,143,South Karelia
+2025M10,0,145,South Karelia
+2025M11,0,145,South Karelia
+2025M12,0,154,South Karelia
+2026M01,0,142,South Karelia
+2026M02,0,143,South Karelia
+2026M03,0,145,South Karelia
+2026M04,0,151,South Karelia
+2026M05,0,155,South Karelia
+2026M06,0,147,South Karelia
+2026M07,0,149,South Karelia
+2026M08,0,148,South Karelia
+2026M09,0,136,South Karelia
+2026M10,0,143,South Karelia
+2024M11,0,134,South Ostrobothnia
+2024M12,0,139,South Ostrobothnia
+2025M01,0,136,South Ostrobothnia
+2025M02,0,137,South Ostrobothnia
+2025M03,0,139,South Ostrobothnia
+2025M04,0,143,South Ostrobothnia
+2025M05,0,154,South Ostrobothnia
+2025M06,0,148,South Ostrobothnia
+2025M07,0,147,South Ostrobothnia
+2025M08,0,148,South Ostrobothnia
+2025M09,0,143,South Ostrobothnia
+2025M10,0,147,South Ostrobothnia
+2025M11,0,150,South Ostrobothnia
+2025M12,0,147,South Ostrobothnia
+2026M01,0,143,South Ostrobothnia
+2026M02,0,152,South Ostrobothnia
+2026M03,0,156,South Ostrobothnia
+2026M04,0,150,South Ostrobothnia
+2026M05,6,147,South Ostrobothnia
+2026M06,5,152,South Ostrobothnia
+2026M07,0,157,South Ostrobothnia
+2026M08,0,179,South Ostrobothnia
+2026M09,0,164,South Ostrobothnia
+2026M10,0,157,South Ostrobothnia
+2024M11,0,130,South Savo
+2024M12,0,143,South Savo
+2025M01,0,138,South Savo
+2025M02,0,135,South Savo
+2025M03,0,141,South Savo
+2025M04,0,133,South Savo
+2025M05,0,150,South Savo
+2025M06,0,148,South Savo
+2025M07,6,140,South Savo
+2025M08,0,149,South Savo
+2025M09,0,133,South Savo
+2025M10,0,140,South Savo
+2025M11,0,136,South Savo
+2025M12,0,160,South Savo
+2026M01,0,158,South Savo
+2026M02,0,156,South Savo
+2026M03,0,148,South Savo
+2026M04,0,148,South Savo
+2026M05,0,157,South Savo
+2026M06,0,153,South Savo
+2026M07,0,158,South Savo
+2026M08,0,167,South Savo
+2026M09,0,159,South Savo
+2026M10,0,161,South Savo
+2024M11,8,752,Southwest Finland
+2024M12,6,851,Southwest Finland
+2025M01,0,848,Southwest Finland
+2025M02,10,861,Southwest Finland
+2025M03,15,888,Southwest Finland
+2025M04,6,863,Southwest Finland
+2025M05,0,897,Southwest Finland
+2025M06,0,910,Southwest Finland
+2025M07,0,891,Southwest Finland
+2025M08,0,926,Southwest Finland
+2025M09,0,921,Southwest Finland
+2025M10,0,909,Southwest Finland
+2025M11,0,913,Southwest Finland
+2025M12,0,964,Southwest Finland
+2026M01,0,965,Southwest Finland
+2026M02,0,940,Southwest Finland
+2026M03,0,962,Southwest Finland
+2026M04,0,930,Southwest Finland
+2026M05,0,981,Southwest Finland
+2026M06,0,1026,Southwest Finland
+2026M07,0,991,Southwest Finland
+2026M08,5,1073,Southwest Finland
+2026M09,7,1025,Southwest Finland
+2026M10,6,1048,Southwest Finland
+2024M11,58,3941,Uusimaa
+2024M12,71,4081,Uusimaa
+2025M01,95,4326,Uusimaa
+2025M02,96,4344,Uusimaa
+2025M03,96,4503,Uusimaa
+2025M04,90,4481,Uusimaa
+2025M05,91,4585,Uusimaa
+2025M06,72,4753,Uusimaa
+2025M07,34,4726,Uusimaa
+2025M08,67,4946,Uusimaa
+2025M09,63,4921,Uusimaa
+2025M10,65,4965,Uusimaa
+2025M11,65,4994,Uusimaa
+2025M12,64,5035,Uusimaa
+2026M01,77,5327,Uusimaa
+2026M02,61,5250,Uusimaa
+2026M03,130,5303,Uusimaa
+2026M04,174,5264,Uusimaa
+2026M05,205,5393,Uusimaa
+2026M06,168,5599,Uusimaa
+2026M07,42,5466,Uusimaa
+2026M08,79,5734,Uusimaa
+2026M09,81,5589,Uusimaa
+2026M10,101,5496,Uusimaa
+2024M11,0,15,Åland
+2024M12,0,14,Åland
+2025M01,0,16,Åland
+2025M02,0,17,Åland
+2025M03,0,12,Åland
+2025M04,0,10,Åland
+2025M05,0,13,Åland
+2025M06,0,10,Åland
+2025M07,0,17,Åland
+2025M08,0,17,Åland
+2025M09,0,20,Åland
+2025M10,5,25,Åland
+2025M11,0,14,Åland
+2025M12,0,13,Åland
+2026M01,0,15,Åland
+2026M02,0,15,Åland
+2026M03,0,17,Åland
+2026M04,0,16,Åland
+2026M05,0,17,Åland
+2026M06,0,17,Åland
+2026M07,0,18,Åland
+2026M08,0,27,Åland
+2026M09,0,27,Åland
+2026M10,0,25,Åland
