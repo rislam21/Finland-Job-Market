@@ -24,6 +24,8 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 9. **30% of vacancies now have no fixed location.** Since the "flexible" location category appeared in 2025, its share has grown from 8.5% to 29.8% of all vacancies.
 10. **In Southwest Finland, Turku has the highest unemployment** (14.4%), and the rural municipalities around it the lowest (Rusko 5.6%, Sauvo 5.8%, Lieto 5.9%). Uusikaupunki had the biggest rise in a year (+29% unemployed).
 
+11. **Foreign citizens are unemployed much more often.** 432,654 foreign citizens lived in Finland at the end of 2025 (7.7% of the population, up from 4.2% in 2015). In 2025 there were 14.3 unemployed jobseekers per 100 working-age foreign citizens, against 8.7 for Finnish citizens. The gap is largest in Kymenlaakso (18.6 vs 10.3) and smallest in Lapland (10.0 vs 7.9). In South-East Finland the number of foreign citizens grew fastest since 2022: +34% in Kymenlaakso and +49% in South Karelia.
+
 > **Caveat:** many professional and tech jobs are advertised on other channels (LinkedIn, company sites, private job boards) and never reach the public employment services. These figures describe the public register, not the whole job market.
 
 ## 12-month forecast
@@ -77,6 +79,8 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 | `data/jobseekers_by_area.csv` | Whole country and regions, monthly since 2009: unemployment rate, under 25, over 50, long-term, foreign nationals, laid off (table 12r5) |
 | `data/municipalities_monthly.csv` | All municipalities, last 36 months, same measures; `in_southwest` marks the 27 municipalities of Southwest Finland |
 | `data/salaries_by_occupation.csv` | Median, mean, 10th and 90th percentile monthly pay by occupation (Statistics Finland table 15au) |
+| `data/foreign_population_by_area.csv` | Whole country, regions and municipalities, 2010–: foreign citizens, born abroad, foreign-language speakers, foreign background – numbers and % (table 159t) |
+| `data/foreign_unemployment_by_region.csv` | Working-age (15–64) foreign and Finnish citizens (table 11rg) vs yearly average unemployed jobseekers (KEHA) |
 | `data/shortage_vs_pay.csv` | Latest vacancies and jobseekers per occupation joined with median pay |
 | `data/web/` | Small summary files for the web dashboard |
 
@@ -84,7 +88,7 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 `.github/workflows/update-data.yml` runs on the 2nd, 10th and 20th of every month, and whenever the pipeline code changes:
 
 1. `finland_vacancies.py` downloads vacancies and jobseekers by region and occupation.
-2. `extra_data.py` downloads jobseeker groups, municipalities and salaries (if this source fails, the rest still updates).
+2. `extra_data.py` downloads jobseeker groups, municipalities, foreign population and salaries (if this source fails, the rest still updates).
 3. `forecast.py` re-runs the backtest, writes the forecast and updates the monitoring files.
 4. `validate.py` runs 30 data quality checks (continuous months, no negative values, regions add up, forecast ranges in order, salary percentiles in order, 27 Southwest Finland municipalities…). **If any check fails, the run stops and the old data stays.**
 5. `web_data.py` writes small summary files for the web dashboard.
@@ -118,7 +122,7 @@ Step-by-step build guides with every DAX measure:
 ```
 .github/workflows/update-data.yml   monthly automation (data + forecast)
 scripts/finland_vacancies.py        downloads data from the StatFin PxWeb API
-scripts/extra_data.py               jobseeker groups, municipalities, salaries
+scripts/extra_data.py               jobseeker groups, municipalities, foreign population, salaries
 scripts/forecast.py                 models, backtest, 12-month forecast and monitoring
 scripts/validate.py                 data quality checks (stop the pipeline if data looks wrong)
 scripts/web_data.py                 summary files for the web dashboard
