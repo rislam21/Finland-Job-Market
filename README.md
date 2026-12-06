@@ -28,6 +28,8 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 
 12. **Record numbers of graduates, especially in ICT.** 73,252 higher-education degrees were completed in 2025 (36,274 at universities of applied sciences and 36,978 at universities), 27% more than in 2022. ICT degrees rose 57% to 7,277. At the same time, UAS ICT graduates of 2023 had 14% unemployment one year after graduating (twice the 7% of 2021 graduates), while health and welfare graduates had only 2–4%. More ICT graduates are entering a market with fewer data and software vacancies.
 
+13. **Foreign graduates have nearly doubled.** 8,744 higher-education degrees (including doctorates) went to foreign citizens in 2025, 11.6% of all degrees and 91% more than in 2020. The share is highest in doctoral degrees (31%), ICT (27%) and university master's degrees (18%). The largest groups were citizens of China, Bangladesh, Pakistan, Sri Lanka and India. With 13,866 foreign new students in 2025, the number will keep growing. According to the Finnish National Agency for Education (Vipunen), about half of foreign graduates stay in Finland; 52% of the 2021 graduates were employed in Finland three years later.
+
 > **Caveat:** many professional and tech jobs are advertised on other channels (LinkedIn, company sites, private job boards) and never reach the public employment services. These figures describe the public register, not the whole job market.
 
 ## 12-month forecast
@@ -86,6 +88,8 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 | `data/graduates_by_field.csv` | New students, students and degrees at universities of applied sciences and universities, by field (31 fields), whole country and Southwest Finland, 2010– (table 12dc) |
 | `data/degrees_by_region.csv` | Degrees, students and new students for every region (all fields and ICT), built from municipality data with Statistics Finland's municipality–region classification |
 | `data/graduate_outcomes.csv` | Employed, studying, unemployed and other, 1 and 3 years after graduation, by degree level and field, whole country and all 19 regions (table 111l) |
+| `data/foreign_graduates.csv` | New students, students and degrees by citizenship (all, Finnish, foreign), degree level and field, 2020– (table 13sn) |
+| `data/foreign_graduates_by_country.csv` | The same by country of citizenship (all fields) |
 | `data/shortage_vs_pay.csv` | Latest vacancies and jobseekers per occupation joined with median pay |
 | `data/web/` | Small summary files for the web dashboard |
 
@@ -95,7 +99,7 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 1. `finland_vacancies.py` downloads vacancies and jobseekers by region and occupation.
 2. `extra_data.py` downloads jobseeker groups, municipalities, foreign population, graduates and salaries (if this source fails, the rest still updates).
 3. `forecast.py` re-runs the backtest, writes the forecast and updates the monitoring files.
-4. `validate.py` runs 48 data quality checks (continuous months, no negative values, regions add up, forecast ranges in order, salary percentiles in order, 27 Southwest Finland municipalities, graduate outcomes add up to all graduates…). **If any check fails, the run stops and the old data stays.**
+4. `validate.py` runs 51 data quality checks (continuous months, no negative values, regions add up, forecast ranges in order, salary percentiles in order, 27 Southwest Finland municipalities, graduate outcomes add up to all graduates…). **If any check fails, the run stops and the old data stays.**
 5. `web_data.py` writes small summary files for the web dashboard.
 6. The CSVs are committed only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
 
