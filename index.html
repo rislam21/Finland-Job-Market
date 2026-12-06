@@ -122,6 +122,31 @@
     </div>
   </section>
 
+  <section id="gradSection">
+    <h2>Graduates: new workers entering the market</h2>
+    <p class="lead" id="gradLead">Degrees completed at universities of applied sciences (AMK) and universities, and what graduates do one year later.</p>
+    <div class="toolbar" style="position:static;padding:0 0 8px">
+      <select id="gradArea"><option>Whole country</option><option>Southwest Finland</option></select>
+      <select id="gradLevel">
+        <option value="62">UAS (AMK) bachelor's</option><option value="71">UAS (AMK) master's</option>
+        <option value="63">University bachelor's</option><option value="72" selected>University master's</option>
+      </select>
+    </div>
+    <div class="grid2">
+      <div>
+        <h3 style="font-size:15px;margin:0 0 6px">Degrees completed per year</h3>
+        <div class="chart" style="height:250px"><canvas id="degreesChart"></canvas></div>
+        <h3 style="font-size:15px;margin:14px 0 6px">Unemployed one year after graduating, % (all fields)</h3>
+        <div class="chart" style="height:220px"><canvas id="gradTrendChart"></canvas></div>
+      </div>
+      <div>
+        <h3 style="font-size:15px;margin:0 0 6px" id="gradFieldTitle">Unemployed one year after graduating, by field</h3>
+        <div class="chart tall"><canvas id="gradFieldChart"></canvas></div>
+      </div>
+    </div>
+    <p class="note" id="gradNote">Source: Statistics Finland, students and qualifications (table 12dc) and transition from school to further education and work (table 111l). Southwest Finland: degrees by location of the institution, outcomes by the graduate's region of residence.</p>
+  </section>
+
   <section id="paySection">
     <h2>Do shortage jobs pay more?</h2>
     <p class="lead">Each dot is an occupation with at least 50 vacancies (whole country, latest month). Low = few jobseekers per vacancy (shortage). Hover for names.</p>
@@ -185,7 +210,8 @@ async function init() {
   const files = ["vacancies_region_monthly.csv", "forecast.csv", "web/accuracy_summary.csv", "web/occupations_latest.csv",
     "web/data_ai_monthly.csv", "jobseekers_by_area.csv", "municipalities_monthly.csv", "shortage_vs_pay.csv",
     "vacancies_location_type.csv", "last_updated.csv", "forecast_models.csv",
-    "foreign_population_by_area.csv", "foreign_unemployment_by_region.csv"];
+    "foreign_population_by_area.csv", "foreign_unemployment_by_region.csv",
+    "web/graduate_outcomes_summary.csv", "web/degrees_summary.csv"];
   const res = await Promise.all(files.map(load));
   files.forEach((f, i) => D[f.replace("web/", "").replace(".csv", "")] = res[i]);
   if (!D.vacancies_region_monthly) { document.getElementById("status").textContent = "Could not load data."; return; }
@@ -200,6 +226,8 @@ async function init() {
 
   kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic();
   document.getElementById("muniSearch").addEventListener("input", e => foreignTable(e.target.value));
+  ["gradArea", "gradLevel"].forEach(id => document.getElementById(id).addEventListener("change", graduates));
+  graduates();
   regional("Whole country");
 }
 
@@ -304,6 +332,47 @@ function regional(region) {
         scales: { x: { ticks: { maxTicksLimit: 10 } }, y: { beginAtZero: true } } } });
   } else document.getElementById("groupsSection").classList.add("hidden");
   foreignRegional(region);
+}
+
+function graduates() {
+  const go = D.graduate_outcomes_summary, ds = D.degrees_summary;
+  if (!go || !ds) { document.getElementById("gradSection").classList.add("hidden"); return; }
+  const area = document.getElementById("gradArea").value, lvl = document.getElementById("gradLevel").value;
+  const lvlName = document.getElementById("gradLevel").selectedOptions[0].text;
+  // degrees per year
+  const years = [...new Set(ds.map(r => r.year))].sort();
+  const sum = (sector, y, f) => ds.filter(r => r.area_name === area && r.sector === sector && r.year === y && (!f || Number(r.field_code) === f))
+    .reduce((a, r) => a + (r.degrees || 0), 0);
+  draw("degreesChart", { type: "bar", data: { labels: years, datasets: [
+      { label: "UAS (AMK)", data: years.map(y => sum("UAS (AMK)", y)), backgroundColor: C.teal },
+      { label: "University", data: years.map(y => sum("University", y)), backgroundColor: C.blue }]},
+    options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } } } });
+  const ly = years[years.length - 1], tot = y => sum("UAS (AMK)", y) + sum("University", y);
+  const ict = y => sum("UAS (AMK)", y, 61) + sum("University", y, 61);
+  // outcomes
+  const oy = Math.max(...go.map(r => r.year));
+  const f = go.filter(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code !== "SS" && r.graduates >= 20)
+    .sort((a, b) => b.unemployed_pct - a.unemployed_pct);
+  document.getElementById("gradFieldTitle").textContent = `${lvlName}: unemployed one year after graduating, by field (graduated ${oy - 1})`;
+  draw("gradFieldChart", { type: "bar", data: { labels: f.map(r => r.field), datasets: [
+      { label: "Unemployed %", data: series(f, "unemployed_pct"), backgroundColor: f.map(r => Number(r.field_code) === 6 ? C.orange : r.unemployed_pct >= 10 ? C.red : C.blue2) }]},
+    options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
+      tooltip: { callbacks: { afterLabel: c => { const r = f[c.dataIndex];
+        return `${fmt(r.graduates)} graduates · employed ${r.employed_pct} % · studying ${r.studying_pct ?? "–"} % · unemployed after 3 years ${r.unemployed_3y_pct ?? "–"} %`; } } } },
+      scales: { x: { beginAtZero: true, title: { display: true, text: "%" } } } } });
+  const levels = [["62", "UAS bachelor's", C.teal], ["71", "UAS master's", C.purple], ["63", "Univ. bachelor's", C.grey], ["72", "Univ. master's", C.blue]];
+  const ty = [...new Set(go.map(r => r.year))].sort();
+  draw("gradTrendChart", { type: "line", data: { labels: ty.map(y => y - 1), datasets: levels.map(([code, name, col]) => ({
+      label: name, data: ty.map(y => (go.find(r => r.year === y && r.RegionName === area && String(r.level_code) === code && r.field_code === "SS") || {}).unemployed_pct ?? null),
+      borderColor: col, borderWidth: code === lvl ? 3 : 1.5, pointRadius: 0 })) },
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+      scales: { x: { title: { display: true, text: "Year of graduation" }, ticks: { maxTicksLimit: 9 } }, y: { beginAtZero: true } } } });
+  const all = go.find(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code === "SS");
+  const ictRow = go.find(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code !== "SS" && Number(r.field_code) === 6);
+  document.getElementById("gradLead").textContent = `${area}: ${fmt(tot(ly))} higher-education degrees in ${ly} ` +
+    `(${pct((tot(ly) / tot(ly - 3) - 1) * 100, 0)} vs ${ly - 3}); ICT degrees ${fmt(ict(ly))} (${pct((ict(ly) / ict(ly - 3) - 1) * 100, 0)}). ` +
+    (all ? `Of ${lvlName} graduates of ${oy - 1}, ${all.unemployed_pct} % were unemployed a year later` +
+      (ictRow ? ` – in ICT ${ictRow.unemployed_pct} %.` : ".") : "");
 }
 
 function foreignStatic() {
