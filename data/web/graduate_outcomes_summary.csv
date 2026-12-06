@@ -1,0 +1,1504 @@
+year,RegionName,level_code,level,field_code,field,other_pct,studying_pct,graduates,employed_pct,employed_3y_pct,unemployed_pct,unemployed_3y_pct
+2007,Southwest Finland,62,University of applied sciences degree,01,Education,,12.0,25.0,80.0,60.0,8.0,20.0
+2007,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,5.0,7.0,162.0,72.0,81.0,16.0,10.0
+2007,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,8.0,13.0,92.0,,,
+2007,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",7.0,6.0,270.0,86.0,91.0,1.0,1.0
+2007,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",8.0,,13.0,85.0,,8.0,
+2007,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),2.0,2.0,243.0,88.0,91.0,7.0,3.0
+2007,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,3.0,322.0,93.0,93.0,4.0,2.0
+2007,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,3.0,40.0,88.0,93.0,8.0,
+2007,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,4.0,1.0,494.0,95.0,92.0,1.0,2.0
+2007,Southwest Finland,62,University of applied sciences degree,10,Services,4.0,2.0,140.0,92.0,90.0,2.0,2.0
+2007,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,1722.0,89.0,90.0,4.0,3.0
+2007,Southwest Finland,63,University bachelor degree,01,Education,,11.0,46.0,87.0,96.0,2.0,2.0
+2007,Southwest Finland,63,University bachelor degree,02,Arts and humanities,2.0,32.0,82.0,62.0,63.0,4.0,11.0
+2007,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",,50.0,26.0,46.0,83.0,4.0,8.0
+2007,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",,46.0,35.0,49.0,73.0,6.0,5.0
+2007,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,,6.0,,,,
+2007,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),,9.0,11.0,82.0,82.0,9.0,9.0
+2007,Southwest Finland,63,University bachelor degree,09,Health and welfare,,18.0,34.0,79.0,92.0,3.0,
+2007,Southwest Finland,63,University bachelor degree,10,Services,,,11.0,100.0,,,
+2007,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,28.0,251.0,67.0,81.0,4.0,5.0
+2007,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,2.0,,,,
+2007,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,15.0,,,,
+2007,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,,,17.0,,,,
+2007,Southwest Finland,72,Higher university degree (Master),01,Education,2.0,4.0,131.0,92.0,91.0,3.0,5.0
+2007,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,7.0,9.0,244.0,76.0,78.0,8.0,9.0
+2007,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",2.0,8.0,132.0,85.0,83.0,5.0,5.0
+2007,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",6.0,7.0,116.0,81.0,91.0,6.0,1.0
+2007,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,8.0,156.0,80.0,83.0,6.0,3.0
+2007,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),3.0,3.0,65.0,91.0,95.0,3.0,4.0
+2007,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,3.0,121.0,90.0,96.0,2.0,1.0
+2007,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,10.0,,,,
+2007,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,2.0,10.0,87.0,87.0,90.0,,
+2007,Southwest Finland,72,Higher university degree (Master),10,Services,4.0,4.0,24.0,,92.0,,
+2007,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,4.0,7.0,1086.0,84.0,87.0,5.0,4.0
+2007,Whole country,62,University of applied sciences degree,01,Education,2.0,10.0,261.0,82.0,85.0,6.0,6.0
+2007,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,7.0,1498.0,76.0,80.0,11.0,8.0
+2007,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",6.0,6.0,65.0,74.0,83.0,14.0,7.0
+2007,Whole country,62,University of applied sciences degree,04,"Business, administration and law",4.0,3.0,4323.0,88.0,90.0,4.0,3.0
+2007,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",2.0,10.0,52.0,81.0,88.0,8.0,
+2007,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),3.0,4.0,2396.0,88.0,90.0,6.0,4.0
+2007,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,3.0,3777.0,92.0,93.0,3.0,2.0
+2007,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,6.0,604.0,83.0,85.0,9.0,7.0
+2007,Whole country,62,University of applied sciences degree,09,Health and welfare,4.0,2.0,5584.0,92.0,90.0,2.0,2.0
+2007,Whole country,62,University of applied sciences degree,10,Services,4.0,3.0,1774.0,87.0,89.0,5.0,3.0
+2007,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,20334.0,89.0,89.0,4.0,3.0
+2007,Whole country,63,University bachelor degree,01,Education,3.0,14.0,542.0,82.0,88.0,1.0,2.0
+2007,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,34.0,763.0,62.0,74.0,2.0,6.0
+2007,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,31.0,337.0,66.0,78.0,2.0,5.0
+2007,Whole country,63,University bachelor degree,04,"Business, administration and law",2.0,28.0,195.0,69.0,82.0,2.0,1.0
+2007,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,42.0,50.0,54.0,76.0,4.0,3.0
+2007,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),2.0,14.0,101.0,82.0,88.0,2.0,4.0
+2007,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",,,5.0,,,,
+2007,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,50.0,10.0,50.0,,,
+2007,Whole country,63,University bachelor degree,09,Health and welfare,1.0,7.0,402.0,91.0,93.0,0.0,2.0
+2007,Whole country,63,University bachelor degree,10,Services,,,103.0,100.0,97.0,,3.0
+2007,Whole country,63,University bachelor degree,SS,Field of education total,2.0,23.0,2508.0,74.0,83.0,2.0,4.0
+2007,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",3.0,,62.0,97.0,93.0,,7.0
+2007,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,24.0,100.0,,,
+2007,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,3.0,,60.0,97.0,95.0,,3.0
+2007,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,3.0,,146.0,97.0,95.0,,3.0
+2007,Whole country,72,Higher university degree (Master),01,Education,3.0,2.0,1612.0,91.0,89.0,3.0,3.0
+2007,Whole country,72,Higher university degree (Master),02,Arts and humanities,7.0,8.0,2349.0,78.0,81.0,7.0,5.0
+2007,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,5.0,1664.0,86.0,87.0,4.0,4.0
+2007,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,3.0,1780.0,91.0,93.0,2.0,2.0
+2007,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,8.0,1109.0,80.0,83.0,7.0,5.0
+2007,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),2.0,3.0,1079.0,93.0,94.0,2.0,2.0
+2007,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",2.0,2.0,1853.0,94.0,95.0,2.0,1.0
+2007,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",5.0,2.0,265.0,90.0,85.0,3.0,4.0
+2007,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,7.0,922.0,90.0,91.0,1.0,0.0
+2007,Whole country,72,Higher university degree (Master),10,Services,1.0,1.0,279.0,96.0,96.0,1.0,0.0
+2007,Whole country,72,Higher university degree (Master),SS,Field of education total,4.0,5.0,12912.0,88.0,89.0,4.0,3.0
+2008,Southwest Finland,62,University of applied sciences degree,01,Education,4.0,4.0,25.0,92.0,79.0,,7.0
+2008,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,6.0,6.0,145.0,76.0,73.0,12.0,14.0
+2008,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",7.0,,14.0,93.0,90.0,,
+2008,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",3.0,3.0,240.0,90.0,92.0,4.0,2.0
+2008,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",9.0,18.0,11.0,73.0,,,13.0
+2008,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),2.0,3.0,174.0,87.0,93.0,7.0,2.0
+2008,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,3.0,348.0,91.0,94.0,4.0,3.0
+2008,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",5.0,,41.0,90.0,87.0,5.0,7.0
+2008,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,543.0,94.0,92.0,2.0,2.0
+2008,Southwest Finland,62,University of applied sciences degree,10,Services,6.0,4.0,143.0,87.0,89.0,3.0,
+2008,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,1684.0,90.0,90.0,4.0,3.0
+2008,Southwest Finland,63,University bachelor degree,01,Education,,28.0,67.0,69.0,86.0,3.0,
+2008,Southwest Finland,63,University bachelor degree,02,Arts and humanities,,37.0,110.0,59.0,76.0,4.0,
+2008,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",,54.0,41.0,,76.0,2.0,6.0
+2008,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",3.0,42.0,33.0,52.0,94.0,3.0,
+2008,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,64.0,28.0,,83.0,,
+2008,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),6.0,19.0,16.0,75.0,,,
+2008,Southwest Finland,63,University bachelor degree,09,Health and welfare,,3.0,31.0,97.0,100.0,,
+2008,Southwest Finland,63,University bachelor degree,10,Services,,10.0,10.0,90.0,100.0,,
+2008,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,35.0,336.0,62.0,85.0,2.0,1.0
+2008,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,1.0,,,,
+2008,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,3.0,,,,
+2008,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,8.0,,,,
+2008,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,,,12.0,100.0,,,
+2008,Southwest Finland,72,Higher university degree (Master),01,Education,3.0,8.0,147.0,84.0,96.0,4.0,2.0
+2008,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,10.0,16.0,214.0,62.0,80.0,12.0,7.0
+2008,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,8.0,130.0,82.0,89.0,4.0,2.0
+2008,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",2.0,3.0,156.0,92.0,90.0,4.0,3.0
+2008,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,13.0,163.0,77.0,75.0,4.0,4.0
+2008,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),2.0,,92.0,95.0,93.0,3.0,
+2008,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,3.0,98.0,94.0,99.0,,
+2008,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,7.0,,80.0,,
+2008,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,,10.0,117.0,88.0,89.0,2.0,
+2008,Southwest Finland,72,Higher university degree (Master),10,Services,,,20.0,95.0,95.0,5.0,
+2008,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,4.0,9.0,1144.0,82.0,87.0,5.0,3.0
+2008,Whole country,62,University of applied sciences degree,01,Education,2.0,5.0,222.0,87.0,87.0,6.0,5.0
+2008,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,6.0,1559.0,78.0,78.0,11.0,8.0
+2008,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",3.0,8.0,62.0,74.0,76.0,15.0,7.0
+2008,Whole country,62,University of applied sciences degree,04,"Business, administration and law",3.0,3.0,4005.0,89.0,90.0,5.0,3.0
+2008,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",11.0,14.0,28.0,68.0,58.0,7.0,17.0
+2008,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),2.0,3.0,2072.0,89.0,92.0,6.0,4.0
+2008,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,3.0,3927.0,90.0,92.0,5.0,3.0
+2008,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,6.0,579.0,83.0,87.0,8.0,6.0
+2008,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,5893.0,93.0,91.0,2.0,2.0
+2008,Whole country,62,University of applied sciences degree,10,Services,4.0,3.0,1707.0,89.0,90.0,4.0,3.0
+2008,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,20054.0,89.0,90.0,5.0,3.0
+2008,Whole country,63,University bachelor degree,01,Education,3.0,19.0,605.0,77.0,90.0,1.0,1.0
+2008,Whole country,63,University bachelor degree,02,Arts and humanities,2.0,33.0,1092.0,64.0,74.0,2.0,5.0
+2008,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",2.0,33.0,510.0,64.0,84.0,2.0,4.0
+2008,Whole country,63,University bachelor degree,04,"Business, administration and law",5.0,31.0,252.0,62.0,88.0,2.0,6.0
+2008,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,47.0,139.0,50.0,72.0,3.0,6.0
+2008,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,21.0,154.0,77.0,90.0,1.0,6.0
+2008,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",7.0,14.0,14.0,79.0,,,
+2008,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,30.0,27.0,70.0,70.0,,
+2008,Whole country,63,University bachelor degree,09,Health and welfare,1.0,6.0,400.0,93.0,92.0,0.0,1.0
+2008,Whole country,63,University bachelor degree,10,Services,,4.0,69.0,96.0,98.0,,
+2008,Whole country,63,University bachelor degree,SS,Field of education total,2.0,26.0,3262.0,70.0,85.0,1.0,3.0
+2008,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",4.0,,85.0,94.0,92.0,2.0,8.0
+2008,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,9.0,,,,
+2008,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",1.0,2.0,100.0,93.0,100.0,4.0,
+2008,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,,156.0,99.0,96.0,,
+2008,Whole country,71,Higher university of applied sciences degree (Master),10,Services,,,6.0,,,,
+2008,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,356.0,96.0,96.0,2.0,2.0
+2008,Whole country,72,Higher university degree (Master),01,Education,3.0,2.0,1676.0,91.0,91.0,4.0,3.0
+2008,Whole country,72,Higher university degree (Master),02,Arts and humanities,7.0,7.0,2433.0,79.0,81.0,8.0,6.0
+2008,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",4.0,4.0,1563.0,86.0,88.0,5.0,3.0
+2008,Whole country,72,Higher university degree (Master),04,"Business, administration and law",3.0,2.0,1962.0,93.0,92.0,3.0,3.0
+2008,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,9.0,1144.0,80.0,83.0,6.0,4.0
+2008,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),2.0,2.0,1111.0,94.0,95.0,3.0,2.0
+2008,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",2.0,2.0,2032.0,94.0,95.0,2.0,1.0
+2008,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",5.0,4.0,257.0,85.0,85.0,6.0,3.0
+2008,Whole country,72,Higher university degree (Master),09,Health and welfare,1.0,5.0,1093.0,94.0,93.0,1.0,0.0
+2008,Whole country,72,Higher university degree (Master),10,Services,1.0,1.0,302.0,96.0,95.0,2.0,2.0
+2008,Whole country,72,Higher university degree (Master),SS,Field of education total,4.0,4.0,13573.0,88.0,89.0,4.0,3.0
+2009,Southwest Finland,62,University of applied sciences degree,01,Education,,11.0,19.0,89.0,72.0,,8.0
+2009,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,9.0,7.0,150.0,65.0,76.0,19.0,15.0
+2009,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,10.0,10.0,,,,15.0
+2009,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",2.0,6.0,341.0,87.0,85.0,4.0,5.0
+2009,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",7.0,7.0,15.0,73.0,77.0,13.0,8.0
+2009,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),3.0,5.0,194.0,79.0,81.0,13.0,10.0
+2009,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",3.0,5.0,403.0,84.0,87.0,8.0,9.0
+2009,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,,34.0,94.0,88.0,3.0,5.0
+2009,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,567.0,93.0,92.0,2.0,3.0
+2009,Southwest Finland,62,University of applied sciences degree,10,Services,3.0,2.0,149.0,91.0,87.0,5.0,8.0
+2009,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,1882.0,86.0,86.0,7.0,7.0
+2009,Southwest Finland,63,University bachelor degree,01,Education,1.0,27.0,92.0,70.0,87.0,2.0,4.0
+2009,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,35.0,331.0,62.0,79.0,2.0,5.0
+2009,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",2.0,36.0,128.0,58.0,73.0,4.0,8.0
+2009,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",3.0,33.0,106.0,62.0,88.0,2.0,3.0
+2009,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,40.0,67.0,58.0,,1.0,
+2009,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),2.0,18.0,44.0,75.0,73.0,5.0,9.0
+2009,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,,4.0,,,,
+2009,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,3.0,,,,
+2009,Southwest Finland,63,University bachelor degree,09,Health and welfare,,5.0,39.0,95.0,91.0,,
+2009,Southwest Finland,63,University bachelor degree,10,Services,,,6.0,,91.0,,
+2009,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,32.0,820.0,64.0,83.0,2.0,4.0
+2009,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,,3.0,,,,
+2009,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,8.0,,,,
+2009,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,27.0,100.0,100.0,,
+2009,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,8.0,,,,
+2009,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,,,46.0,100.0,100.0,,
+2009,Southwest Finland,72,Higher university degree (Master),01,Education,4.0,4.0,207.0,88.0,92.0,4.0,2.0
+2009,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,8.0,9.0,388.0,72.0,82.0,11.0,7.0
+2009,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,8.0,229.0,79.0,85.0,8.0,5.0
+2009,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",2.0,2.0,268.0,91.0,86.0,5.0,3.0
+2009,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",4.0,9.0,313.0,78.0,84.0,8.0,6.0
+2009,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),,2.0,144.0,92.0,92.0,6.0,5.0
+2009,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,1.0,82.0,87.0,87.0,9.0,3.0
+2009,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,5.0,20.0,90.0,90.0,5.0,10.0
+2009,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,3.0,7.0,99.0,90.0,92.0,,
+2009,Southwest Finland,72,Higher university degree (Master),10,Services,,,27.0,100.0,100.0,,
+2009,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,4.0,6.0,1777.0,83.0,87.0,7.0,4.0
+2009,Whole country,62,University of applied sciences degree,01,Education,2.0,7.0,217.0,88.0,82.0,3.0,7.0
+2009,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,8.0,1652.0,72.0,77.0,15.0,10.0
+2009,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",8.0,10.0,40.0,75.0,73.0,8.0,9.0
+2009,Whole country,62,University of applied sciences degree,04,"Business, administration and law",4.0,4.0,4088.0,85.0,88.0,6.0,5.0
+2009,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",5.0,9.0,43.0,70.0,80.0,16.0,8.0
+2009,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),3.0,4.0,1956.0,80.0,86.0,13.0,8.0
+2009,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,5.0,4024.0,82.0,87.0,11.0,8.0
+2009,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,5.0,540.0,82.0,81.0,10.0,9.0
+2009,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,6141.0,92.0,91.0,3.0,2.0
+2009,Whole country,62,University of applied sciences degree,10,Services,4.0,3.0,1834.0,87.0,87.0,5.0,6.0
+2009,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,20535.0,85.0,87.0,7.0,6.0
+2009,Whole country,63,University bachelor degree,01,Education,2.0,22.0,976.0,75.0,89.0,2.0,3.0
+2009,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,32.0,2652.0,64.0,75.0,2.0,5.0
+2009,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",2.0,28.0,1346.0,69.0,79.0,2.0,4.0
+2009,Whole country,63,University bachelor degree,04,"Business, administration and law",2.0,29.0,893.0,67.0,85.0,1.0,4.0
+2009,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,42.0,610.0,56.0,66.0,1.0,11.0
+2009,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),2.0,15.0,462.0,81.0,86.0,3.0,4.0
+2009,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",3.0,39.0,175.0,57.0,,1.0,
+2009,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",2.0,25.0,200.0,70.0,50.0,3.0,10.0
+2009,Whole country,63,University bachelor degree,09,Health and welfare,1.0,8.0,446.0,90.0,95.0,1.0,1.0
+2009,Whole country,63,University bachelor degree,10,Services,1.0,12.0,91.0,86.0,95.0,1.0,
+2009,Whole country,63,University bachelor degree,SS,Field of education total,2.0,28.0,7851.0,69.0,84.0,2.0,4.0
+2009,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,12.0,,,,
+2009,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,6.0,,17.0,82.0,,12.0,
+2009,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,2.0,131.0,90.0,98.0,7.0,
+2009,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,23.0,100.0,,,
+2009,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",2.0,,145.0,95.0,91.0,3.0,4.0
+2009,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,7.0,29.0,93.0,,,
+2009,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,,273.0,98.0,98.0,1.0,
+2009,Whole country,71,Higher university of applied sciences degree (Master),10,Services,,,43.0,100.0,,,
+2009,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,673.0,96.0,97.0,3.0,1.0
+2009,Whole country,72,Higher university degree (Master),01,Education,4.0,3.0,2530.0,88.0,91.0,4.0,4.0
+2009,Whole country,72,Higher university degree (Master),02,Arts and humanities,6.0,5.0,3942.0,80.0,83.0,9.0,6.0
+2009,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,4.0,2884.0,86.0,89.0,6.0,4.0
+2009,Whole country,72,Higher university degree (Master),04,"Business, administration and law",3.0,3.0,3750.0,90.0,92.0,4.0,2.0
+2009,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,7.0,2153.0,80.0,84.0,8.0,5.0
+2009,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),3.0,1.0,1770.0,91.0,93.0,5.0,3.0
+2009,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,3.0,1994.0,88.0,91.0,6.0,5.0
+2009,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",6.0,3.0,576.0,85.0,90.0,6.0,5.0
+2009,Whole country,72,Higher university degree (Master),09,Health and welfare,3.0,4.0,1256.0,93.0,92.0,1.0,1.0
+2009,Whole country,72,Higher university degree (Master),10,Services,1.0,1.0,394.0,95.0,97.0,3.0,1.0
+2009,Whole country,72,Higher university degree (Master),SS,Field of education total,4.0,4.0,21249.0,86.0,89.0,6.0,4.0
+2010,Southwest Finland,62,University of applied sciences degree,01,Education,,7.0,14.0,79.0,67.0,14.0,13.0
+2010,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,5.0,5.0,128.0,78.0,73.0,11.0,13.0
+2010,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,6.0,,,,
+2010,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",5.0,4.0,230.0,85.0,90.0,6.0,3.0
+2010,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",6.0,,16.0,88.0,36.0,6.0,9.0
+2010,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),3.0,6.0,125.0,86.0,83.0,5.0,11.0
+2010,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,3.0,286.0,87.0,90.0,7.0,5.0
+2010,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",6.0,12.0,33.0,76.0,89.0,6.0,5.0
+2010,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,513.0,94.0,93.0,2.0,2.0
+2010,Southwest Finland,62,University of applied sciences degree,10,Services,5.0,5.0,100.0,84.0,86.0,6.0,4.0
+2010,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,4.0,4.0,1451.0,88.0,87.0,5.0,5.0
+2010,Southwest Finland,63,University bachelor degree,01,Education,1.0,32.0,104.0,66.0,91.0,1.0,2.0
+2010,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,39.0,192.0,60.0,64.0,1.0,7.0
+2010,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",,31.0,71.0,,86.0,,3.0
+2010,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",1.0,36.0,116.0,62.0,77.0,1.0,7.0
+2010,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,40.0,55.0,,69.0,4.0,12.0
+2010,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),5.0,19.0,21.0,76.0,93.0,,
+2010,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,25.0,12.0,,,,
+2010,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,3.0,,,,
+2010,Southwest Finland,63,University bachelor degree,09,Health and welfare,,10.0,49.0,90.0,97.0,,
+2010,Southwest Finland,63,University bachelor degree,10,Services,,,15.0,100.0,100.0,,
+2010,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,33.0,638.0,66.0,79.0,1.0,5.0
+2010,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,3.0,,,,
+2010,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,,10.0,,,,
+2010,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,16.0,100.0,,,
+2010,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,3.0,,,,
+2010,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,20.0,100.0,,,
+2010,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,7.0,,,,
+2010,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,,,59.0,100.0,100.0,,
+2010,Southwest Finland,72,Higher university degree (Master),01,Education,1.0,5.0,85.0,89.0,95.0,5.0,2.0
+2010,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,6.0,6.0,170.0,76.0,76.0,11.0,7.0
+2010,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",1.0,4.0,96.0,94.0,81.0,1.0,9.0
+2010,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",6.0,4.0,101.0,88.0,92.0,2.0,3.0
+2010,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,7.0,119.0,80.0,82.0,8.0,7.0
+2010,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),7.0,2.0,55.0,87.0,90.0,4.0,2.0
+2010,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,2.0,91.0,89.0,86.0,5.0,4.0
+2010,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,5.0,,,,
+2010,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,1.0,2.0,124.0,97.0,91.0,,1.0
+2010,Southwest Finland,72,Higher university degree (Master),10,Services,,,13.0,100.0,95.0,,
+2010,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,4.0,4.0,859.0,87.0,86.0,5.0,5.0
+2010,Whole country,62,University of applied sciences degree,01,Education,1.0,8.0,221.0,82.0,85.0,9.0,6.0
+2010,Whole country,62,University of applied sciences degree,02,Arts and humanities,6.0,8.0,1456.0,73.0,78.0,12.0,9.0
+2010,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",10.0,13.0,52.0,62.0,74.0,15.0,10.0
+2010,Whole country,62,University of applied sciences degree,04,"Business, administration and law",5.0,5.0,3850.0,85.0,88.0,5.0,4.0
+2010,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",8.0,6.0,49.0,82.0,57.0,4.0,11.0
+2010,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,6.0,1740.0,81.0,88.0,9.0,6.0
+2010,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,6.0,3725.0,84.0,90.0,8.0,5.0
+2010,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,7.0,532.0,80.0,86.0,10.0,5.0
+2010,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,6130.0,93.0,92.0,2.0,2.0
+2010,Whole country,62,University of applied sciences degree,10,Services,5.0,4.0,1699.0,86.0,87.0,5.0,4.0
+2010,Whole country,62,University of applied sciences degree,SS,Field of education total,4.0,5.0,19454.0,86.0,89.0,6.0,4.0
+2010,Whole country,63,University bachelor degree,01,Education,1.0,25.0,836.0,74.0,87.0,0.0,2.0
+2010,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,37.0,1687.0,61.0,73.0,1.0,5.0
+2010,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,34.0,877.0,64.0,78.0,1.0,5.0
+2010,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,31.0,770.0,68.0,79.0,1.0,3.0
+2010,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",0.0,45.0,441.0,53.0,71.0,2.0,8.0
+2010,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),2.0,21.0,301.0,76.0,91.0,1.0,
+2010,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",,32.0,397.0,67.0,71.0,1.0,
+2010,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,34.0,118.0,66.0,77.0,,8.0
+2010,Whole country,63,University bachelor degree,09,Health and welfare,1.0,10.0,425.0,88.0,91.0,0.0,1.0
+2010,Whole country,63,University bachelor degree,10,Services,,7.0,168.0,93.0,96.0,,
+2010,Whole country,63,University bachelor degree,SS,Field of education total,1.0,31.0,6020.0,68.0,81.0,1.0,4.0
+2010,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,14.0,100.0,,,
+2010,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,3.0,,33.0,94.0,,3.0,
+2010,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",0.0,1.0,221.0,96.0,90.0,3.0,4.0
+2010,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,51.0,100.0,,,
+2010,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",2.0,1.0,225.0,96.0,94.0,1.0,4.0
+2010,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,21.0,100.0,,,
+2010,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,,0.0,290.0,99.0,96.0,1.0,2.0
+2010,Whole country,71,Higher university of applied sciences degree (Master),10,Services,1.0,,74.0,97.0,,1.0,
+2010,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,929.0,97.0,94.0,1.0,3.0
+2010,Whole country,72,Higher university degree (Master),01,Education,3.0,2.0,924.0,92.0,91.0,3.0,3.0
+2010,Whole country,72,Higher university degree (Master),02,Arts and humanities,8.0,5.0,1799.0,79.0,83.0,8.0,6.0
+2010,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",4.0,4.0,1132.0,86.0,88.0,5.0,4.0
+2010,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,2.0,1302.0,90.0,93.0,4.0,3.0
+2010,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,6.0,726.0,81.0,83.0,8.0,8.0
+2010,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),3.0,2.0,821.0,92.0,93.0,2.0,3.0
+2010,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,3.0,2027.0,90.0,92.0,4.0,2.0
+2010,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",3.0,7.0,147.0,83.0,88.0,7.0,5.0
+2010,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,2.0,1036.0,96.0,94.0,0.0,1.0
+2010,Whole country,72,Higher university degree (Master),10,Services,1.0,1.0,209.0,95.0,98.0,2.0,0.0
+2010,Whole country,72,Higher university degree (Master),SS,Field of education total,4.0,3.0,10123.0,88.0,89.0,5.0,4.0
+2011,Southwest Finland,62,University of applied sciences degree,01,Education,,18.0,17.0,65.0,79.0,18.0,11.0
+2011,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,7.0,6.0,148.0,62.0,74.0,25.0,9.0
+2011,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,4.0,,90.0,,
+2011,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",2.0,5.0,255.0,87.0,90.0,6.0,3.0
+2011,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,,9.0,,73.0,,7.0
+2011,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),6.0,6.0,155.0,79.0,84.0,9.0,8.0
+2011,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",3.0,6.0,319.0,85.0,92.0,6.0,3.0
+2011,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,3.0,38.0,79.0,91.0,16.0,6.0
+2011,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,593.0,94.0,92.0,1.0,1.0
+2011,Southwest Finland,62,University of applied sciences degree,10,Services,6.0,4.0,106.0,84.0,91.0,7.0,5.0
+2011,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,4.0,4.0,1644.0,86.0,89.0,7.0,4.0
+2011,Southwest Finland,63,University bachelor degree,01,Education,,31.0,85.0,69.0,88.0,,2.0
+2011,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,36.0,181.0,61.0,72.0,1.0,6.0
+2011,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",2.0,30.0,110.0,68.0,72.0,,7.0
+2011,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",1.0,27.0,100.0,72.0,78.0,,6.0
+2011,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,51.0,69.0,48.0,76.0,1.0,3.0
+2011,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),,29.0,41.0,71.0,91.0,,2.0
+2011,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,35.0,20.0,65.0,,,
+2011,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,4.0,,,,
+2011,Southwest Finland,63,University bachelor degree,09,Health and welfare,,6.0,35.0,94.0,97.0,,3.0
+2011,Southwest Finland,63,University bachelor degree,10,Services,,7.0,14.0,93.0,,,
+2011,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,32.0,659.0,67.0,77.0,0.0,5.0
+2011,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,4.0,,,,
+2011,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,,12.0,100.0,,,
+2011,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,1.0,,,,
+2011,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",4.0,,23.0,96.0,,,
+2011,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,2.0,,,,
+2011,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,59.0,,100.0,,
+2011,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,9.0,,,,
+2011,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,,110.0,99.0,100.0,,
+2011,Southwest Finland,72,Higher university degree (Master),01,Education,6.0,2.0,113.0,90.0,88.0,2.0,5.0
+2011,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,8.0,7.0,223.0,72.0,75.0,13.0,10.0
+2011,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",7.0,4.0,100.0,80.0,86.0,9.0,5.0
+2011,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",4.0,3.0,137.0,88.0,94.0,4.0,3.0
+2011,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,9.0,113.0,76.0,83.0,9.0,6.0
+2011,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),10.0,2.0,81.0,86.0,96.0,1.0,1.0
+2011,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,4.0,126.0,88.0,90.0,5.0,3.0
+2011,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,14.0,100.0,95.0,,
+2011,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,1.0,3.0,116.0,96.0,94.0,1.0,
+2011,Southwest Finland,72,Higher university degree (Master),10,Services,,,5.0,,96.0,,
+2011,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,6.0,4.0,1028.0,84.0,86.0,6.0,5.0
+2011,Whole country,62,University of applied sciences degree,01,Education,2.0,7.0,227.0,83.0,85.0,7.0,8.0
+2011,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,7.0,1565.0,72.0,78.0,16.0,9.0
+2011,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",12.0,4.0,26.0,,80.0,12.0,8.0
+2011,Whole country,62,University of applied sciences degree,04,"Business, administration and law",4.0,4.0,3821.0,87.0,88.0,5.0,3.0
+2011,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",3.0,3.0,30.0,87.0,65.0,7.0,9.0
+2011,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,5.0,1742.0,81.0,88.0,10.0,6.0
+2011,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,5.0,3866.0,87.0,90.0,6.0,4.0
+2011,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",4.0,6.0,523.0,82.0,85.0,8.0,6.0
+2011,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,6422.0,93.0,92.0,2.0,2.0
+2011,Whole country,62,University of applied sciences degree,10,Services,4.0,4.0,1656.0,87.0,88.0,5.0,3.0
+2011,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,19878.0,87.0,89.0,6.0,4.0
+2011,Whole country,63,University bachelor degree,01,Education,1.0,25.0,895.0,72.0,87.0,1.0,3.0
+2011,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,37.0,1753.0,61.0,75.0,1.0,6.0
+2011,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,30.0,1043.0,69.0,81.0,0.0,4.0
+2011,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,24.0,772.0,73.0,83.0,1.0,3.0
+2011,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",2.0,44.0,551.0,52.0,73.0,2.0,5.0
+2011,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,18.0,402.0,80.0,88.0,1.0,2.0
+2011,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,31.0,626.0,68.0,87.0,0.0,5.0
+2011,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,38.0,194.0,61.0,83.0,,6.0
+2011,Whole country,63,University bachelor degree,09,Health and welfare,1.0,6.0,393.0,92.0,92.0,1.0,3.0
+2011,Whole country,63,University bachelor degree,10,Services,,5.0,171.0,95.0,91.0,1.0,1.0
+2011,Whole country,63,University bachelor degree,SS,Field of education total,1.0,29.0,6800.0,69.0,81.0,1.0,4.0
+2011,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,9.0,,,,8.0
+2011,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,44.0,95.0,94.0,5.0,6.0
+2011,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",1.0,1.0,250.0,96.0,95.0,2.0,1.0
+2011,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),2.0,2.0,62.0,95.0,100.0,2.0,
+2011,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",2.0,1.0,291.0,96.0,97.0,1.0,1.0
+2011,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,28.0,,93.0,4.0,
+2011,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,0.0,450.0,98.0,99.0,0.0,
+2011,Whole country,71,Higher university of applied sciences degree (Master),10,Services,3.0,,100.0,96.0,100.0,1.0,
+2011,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,1234.0,97.0,97.0,1.0,1.0
+2011,Whole country,72,Higher university degree (Master),01,Education,4.0,1.0,1182.0,92.0,90.0,3.0,3.0
+2011,Whole country,72,Higher university degree (Master),02,Arts and humanities,7.0,5.0,2122.0,79.0,82.0,9.0,7.0
+2011,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,4.0,1348.0,87.0,89.0,5.0,4.0
+2011,Whole country,72,Higher university degree (Master),04,"Business, administration and law",3.0,2.0,1789.0,92.0,91.0,3.0,3.0
+2011,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",4.0,6.0,960.0,83.0,83.0,7.0,6.0
+2011,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),5.0,2.0,1585.0,89.0,92.0,3.0,3.0
+2011,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,2.0,3275.0,91.0,92.0,4.0,2.0
+2011,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",4.0,4.0,291.0,86.0,88.0,5.0,5.0
+2011,Whole country,72,Higher university degree (Master),09,Health and welfare,1.0,2.0,1092.0,96.0,94.0,1.0,1.0
+2011,Whole country,72,Higher university degree (Master),10,Services,8.0,3.0,110.0,87.0,95.0,2.0,2.0
+2011,Whole country,72,Higher university degree (Master),SS,Field of education total,4.0,3.0,13754.0,88.0,89.0,5.0,4.0
+2012,Southwest Finland,62,University of applied sciences degree,01,Education,9.0,,11.0,91.0,79.0,,7.0
+2012,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,5.0,5.0,140.0,70.0,77.0,20.0,8.0
+2012,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,8.0,,,,
+2012,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",2.0,5.0,304.0,86.0,87.0,7.0,4.0
+2012,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",8.0,8.0,12.0,67.0,100.0,17.0,
+2012,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),10.0,10.0,125.0,65.0,87.0,15.0,8.0
+2012,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",3.0,5.0,334.0,85.0,90.0,6.0,4.0
+2012,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",2.0,4.0,46.0,85.0,70.0,9.0,12.0
+2012,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,584.0,94.0,92.0,3.0,2.0
+2012,Southwest Finland,62,University of applied sciences degree,10,Services,6.0,3.0,138.0,82.0,83.0,9.0,4.0
+2012,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,1702.0,85.0,88.0,7.0,4.0
+2012,Southwest Finland,63,University bachelor degree,01,Education,3.0,24.0,98.0,72.0,89.0,,3.0
+2012,Southwest Finland,63,University bachelor degree,02,Arts and humanities,,40.0,215.0,57.0,65.0,2.0,7.0
+2012,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",2.0,36.0,122.0,62.0,78.0,,4.0
+2012,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",1.0,32.0,111.0,67.0,78.0,,6.0
+2012,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,46.0,84.0,,70.0,2.0,4.0
+2012,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),,42.0,31.0,58.0,100.0,,
+2012,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,36.0,22.0,,92.0,,
+2012,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2012,Southwest Finland,63,University bachelor degree,09,Health and welfare,,12.0,43.0,86.0,96.0,2.0,
+2012,Southwest Finland,63,University bachelor degree,10,Services,,,11.0,100.0,100.0,,
+2012,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,35.0,738.0,63.0,78.0,1.0,4.0
+2012,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,3.0,,,,
+2012,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,,28.0,93.0,100.0,7.0,
+2012,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,1.0,,,,
+2012,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,26.0,,94.0,4.0,6.0
+2012,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2012,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,2.0,,42.0,95.0,100.0,2.0,
+2012,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,8.0,,12.0,92.0,,,
+2012,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,,113.0,95.0,98.0,4.0,2.0
+2012,Southwest Finland,72,Higher university degree (Master),01,Education,1.0,1.0,136.0,93.0,92.0,4.0,4.0
+2012,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,9.0,7.0,223.0,71.0,77.0,13.0,11.0
+2012,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",2.0,7.0,140.0,84.0,94.0,6.0,1.0
+2012,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",6.0,3.0,143.0,85.0,88.0,6.0,2.0
+2012,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",4.0,8.0,113.0,81.0,88.0,6.0,4.0
+2012,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),7.0,,57.0,88.0,90.0,5.0,2.0
+2012,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",2.0,2.0,66.0,95.0,92.0,2.0,3.0
+2012,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,2.0,,,,
+2012,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,1.0,4.0,113.0,96.0,99.0,,
+2012,Southwest Finland,72,Higher university degree (Master),10,Services,,,23.0,100.0,100.0,,
+2012,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,4.0,5.0,1016.0,85.0,89.0,6.0,4.0
+2012,Whole country,62,University of applied sciences degree,01,Education,3.0,4.0,223.0,84.0,87.0,9.0,6.0
+2012,Whole country,62,University of applied sciences degree,02,Arts and humanities,6.0,7.0,1575.0,70.0,77.0,17.0,11.0
+2012,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",6.0,4.0,49.0,78.0,79.0,12.0,17.0
+2012,Whole country,62,University of applied sciences degree,04,"Business, administration and law",4.0,4.0,4103.0,86.0,88.0,6.0,4.0
+2012,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",10.0,5.0,40.0,75.0,84.0,10.0,4.0
+2012,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,5.0,1498.0,79.0,85.0,11.0,8.0
+2012,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,3988.0,87.0,89.0,7.0,5.0
+2012,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",4.0,5.0,538.0,81.0,86.0,9.0,5.0
+2012,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,1.0,6889.0,93.0,92.0,3.0,2.0
+2012,Whole country,62,University of applied sciences degree,10,Services,4.0,3.0,1703.0,87.0,86.0,5.0,4.0
+2012,Whole country,62,University of applied sciences degree,SS,Field of education total,4.0,3.0,20606.0,87.0,88.0,7.0,5.0
+2012,Whole country,63,University bachelor degree,01,Education,1.0,27.0,883.0,71.0,88.0,1.0,3.0
+2012,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,38.0,1788.0,59.0,71.0,2.0,7.0
+2012,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",2.0,34.0,1104.0,63.0,79.0,1.0,6.0
+2012,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,30.0,871.0,69.0,86.0,1.0,3.0
+2012,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,42.0,587.0,56.0,71.0,1.0,10.0
+2012,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,21.0,506.0,76.0,89.0,1.0,3.0
+2012,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",0.0,27.0,719.0,72.0,89.0,1.0,4.0
+2012,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,38.0,187.0,61.0,83.0,,6.0
+2012,Whole country,63,University bachelor degree,09,Health and welfare,2.0,11.0,441.0,86.0,94.0,1.0,1.0
+2012,Whole country,63,University bachelor degree,10,Services,1.0,5.0,157.0,94.0,98.0,,2.0
+2012,Whole country,63,University bachelor degree,SS,Field of education total,1.0,31.0,7243.0,67.0,81.0,1.0,5.0
+2012,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,19.0,100.0,93.0,,
+2012,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,3.0,2.0,66.0,85.0,91.0,11.0,6.0
+2012,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,1.0,291.0,94.0,97.0,3.0,1.0
+2012,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),1.0,,80.0,94.0,98.0,5.0,
+2012,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",0.0,1.0,344.0,96.0,95.0,3.0,3.0
+2012,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,39.0,100.0,100.0,,
+2012,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,,547.0,99.0,97.0,1.0,1.0
+2012,Whole country,71,Higher university of applied sciences degree (Master),10,Services,2.0,,116.0,94.0,100.0,4.0,
+2012,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,0.0,1502.0,96.0,97.0,3.0,2.0
+2012,Whole country,72,Higher university degree (Master),01,Education,3.0,2.0,1350.0,90.0,91.0,5.0,4.0
+2012,Whole country,72,Higher university degree (Master),02,Arts and humanities,8.0,4.0,2237.0,77.0,80.0,11.0,9.0
+2012,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,4.0,1643.0,86.0,89.0,5.0,3.0
+2012,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,2.0,1883.0,90.0,91.0,4.0,3.0
+2012,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,4.0,1010.0,84.0,85.0,8.0,5.0
+2012,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),6.0,2.0,752.0,85.0,91.0,6.0,3.0
+2012,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,2.0,1527.0,91.0,92.0,4.0,3.0
+2012,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",6.0,4.0,233.0,82.0,86.0,9.0,4.0
+2012,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,1.0,1149.0,95.0,96.0,1.0,1.0
+2012,Whole country,72,Higher university degree (Master),10,Services,1.0,1.0,274.0,95.0,98.0,3.0,1.0
+2012,Whole country,72,Higher university degree (Master),SS,Field of education total,5.0,3.0,12058.0,87.0,89.0,6.0,4.0
+2013,Southwest Finland,62,University of applied sciences degree,01,Education,13.0,7.0,15.0,,71.0,27.0,18.0
+2013,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,3.0,4.0,122.0,73.0,69.0,20.0,16.0
+2013,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,9.0,,,,
+2013,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",4.0,6.0,347.0,80.0,91.0,10.0,4.0
+2013,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,10.0,10.0,70.0,,20.0,
+2013,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),5.0,4.0,110.0,73.0,80.0,19.0,10.0
+2013,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,3.0,401.0,84.0,86.0,10.0,5.0
+2013,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,6.0,34.0,88.0,79.0,6.0,11.0
+2013,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,628.0,93.0,94.0,3.0,2.0
+2013,Southwest Finland,62,University of applied sciences degree,10,Services,5.0,6.0,120.0,76.0,82.0,13.0,6.0
+2013,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,1796.0,84.0,87.0,9.0,5.0
+2013,Southwest Finland,63,University bachelor degree,01,Education,,20.0,103.0,79.0,89.0,1.0,6.0
+2013,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,40.0,218.0,56.0,68.0,3.0,14.0
+2013,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",2.0,49.0,112.0,46.0,76.0,3.0,9.0
+2013,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",1.0,37.0,112.0,62.0,86.0,1.0,5.0
+2013,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,52.0,81.0,46.0,77.0,1.0,12.0
+2013,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),,22.0,45.0,73.0,83.0,4.0,5.0
+2013,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,45.0,22.0,,84.0,,16.0
+2013,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,4.0,,,,
+2013,Southwest Finland,63,University bachelor degree,09,Health and welfare,,6.0,36.0,94.0,97.0,,3.0
+2013,Southwest Finland,63,University bachelor degree,10,Services,,,16.0,100.0,,,
+2013,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,36.0,749.0,61.0,80.0,2.0,9.0
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,1.0,,,,
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,5.0,,,,
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,,27.0,,100.0,4.0,
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,1.0,,,,
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,1.0,,,,
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",3.0,,32.0,88.0,91.0,9.0,9.0
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,2.0,61.0,93.0,97.0,5.0,2.0
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,9.0,,,,
+2013,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,138.0,93.0,96.0,6.0,3.0
+2013,Southwest Finland,72,Higher university degree (Master),01,Education,5.0,1.0,146.0,88.0,91.0,5.0,1.0
+2013,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,11.0,6.0,269.0,66.0,74.0,17.0,14.0
+2013,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",1.0,6.0,139.0,82.0,81.0,11.0,9.0
+2013,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",5.0,,156.0,90.0,87.0,4.0,4.0
+2013,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",4.0,5.0,128.0,77.0,83.0,15.0,5.0
+2013,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),12.0,6.0,69.0,78.0,89.0,4.0,4.0
+2013,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",,2.0,57.0,96.0,87.0,2.0,9.0
+2013,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,7.0,,93.0,,7.0
+2013,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,2.0,2.0,136.0,95.0,95.0,1.0,
+2013,Southwest Finland,72,Higher university degree (Master),10,Services,18.0,,11.0,82.0,,,
+2013,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,6.0,4.0,1118.0,82.0,85.0,9.0,7.0
+2013,Whole country,62,University of applied sciences degree,01,Education,7.0,5.0,198.0,80.0,90.0,9.0,5.0
+2013,Whole country,62,University of applied sciences degree,02,Arts and humanities,6.0,6.0,1579.0,69.0,75.0,18.0,13.0
+2013,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",8.0,2.0,53.0,72.0,84.0,19.0,4.0
+2013,Whole country,62,University of applied sciences degree,04,"Business, administration and law",4.0,4.0,4244.0,85.0,87.0,7.0,5.0
+2013,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",3.0,18.0,40.0,58.0,93.0,23.0,7.0
+2013,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),5.0,5.0,1459.0,76.0,83.0,14.0,9.0
+2013,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,5.0,4126.0,84.0,88.0,10.0,7.0
+2013,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,5.0,506.0,79.0,84.0,14.0,9.0
+2013,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,7212.0,91.0,91.0,4.0,3.0
+2013,Whole country,62,University of applied sciences degree,10,Services,4.0,4.0,1729.0,84.0,87.0,9.0,5.0
+2013,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,21146.0,85.0,87.0,8.0,6.0
+2013,Whole country,63,University bachelor degree,01,Education,1.0,26.0,952.0,71.0,86.0,1.0,5.0
+2013,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,36.0,1667.0,61.0,69.0,2.0,11.0
+2013,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,34.0,1104.0,64.0,79.0,1.0,7.0
+2013,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,32.0,876.0,66.0,86.0,1.0,4.0
+2013,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,45.0,541.0,53.0,72.0,1.0,9.0
+2013,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,23.0,482.0,72.0,85.0,3.0,5.0
+2013,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",0.0,27.0,826.0,72.0,86.0,0.0,6.0
+2013,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,36.0,181.0,63.0,83.0,1.0,10.0
+2013,Whole country,63,University bachelor degree,09,Health and welfare,0.0,10.0,447.0,88.0,92.0,2.0,2.0
+2013,Whole country,63,University bachelor degree,10,Services,,3.0,167.0,96.0,94.0,1.0,2.0
+2013,Whole country,63,University bachelor degree,SS,Field of education total,1.0,30.0,7243.0,67.0,80.0,1.0,7.0
+2013,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,19.0,95.0,,5.0,
+2013,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,3.0,70.0,87.0,93.0,10.0,7.0
+2013,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",1.0,1.0,335.0,93.0,93.0,4.0,4.0
+2013,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,3.0,,,,
+2013,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),3.0,1.0,78.0,95.0,82.0,1.0,10.0
+2013,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",1.0,1.0,387.0,94.0,96.0,5.0,2.0
+2013,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",3.0,,34.0,94.0,89.0,3.0,7.0
+2013,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,0.0,0.0,630.0,97.0,97.0,2.0,2.0
+2013,Whole country,71,Higher university of applied sciences degree (Master),10,Services,2.0,2.0,132.0,93.0,96.0,3.0,2.0
+2013,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,1688.0,95.0,95.0,4.0,3.0
+2013,Whole country,72,Higher university degree (Master),01,Education,4.0,2.0,1518.0,89.0,90.0,5.0,3.0
+2013,Whole country,72,Higher university degree (Master),02,Arts and humanities,7.0,6.0,2423.0,74.0,79.0,13.0,10.0
+2013,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",3.0,4.0,1735.0,86.0,86.0,7.0,5.0
+2013,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,2.0,2148.0,90.0,91.0,5.0,4.0
+2013,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,6.0,1095.0,78.0,82.0,9.0,7.0
+2013,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),8.0,3.0,742.0,82.0,90.0,6.0,4.0
+2013,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,2.0,1843.0,91.0,90.0,5.0,5.0
+2013,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",8.0,3.0,259.0,80.0,88.0,10.0,3.0
+2013,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,3.0,1140.0,94.0,94.0,1.0,1.0
+2013,Whole country,72,Higher university degree (Master),10,Services,4.0,2.0,139.0,90.0,87.0,4.0,5.0
+2013,Whole country,72,Higher university degree (Master),SS,Field of education total,5.0,3.0,13042.0,85.0,88.0,7.0,5.0
+2014,Southwest Finland,62,University of applied sciences degree,01,Education,,,18.0,67.0,90.0,33.0,
+2014,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,3.0,7.0,144.0,63.0,69.0,28.0,19.0
+2014,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,3.0,,,,
+2014,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",3.0,6.0,361.0,81.0,85.0,10.0,6.0
+2014,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,10.0,20.0,55.0,,35.0,8.0
+2014,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),2.0,9.0,139.0,78.0,68.0,11.0,14.0
+2014,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,5.0,385.0,88.0,88.0,6.0,7.0
+2014,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",8.0,,26.0,85.0,85.0,8.0,4.0
+2014,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,602.0,93.0,92.0,3.0,3.0
+2014,Southwest Finland,62,University of applied sciences degree,10,Services,4.0,6.0,122.0,84.0,88.0,7.0,5.0
+2014,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,2.0,5.0,1820.0,84.0,85.0,9.0,7.0
+2014,Southwest Finland,63,University bachelor degree,01,Education,,31.0,100.0,69.0,82.0,,7.0
+2014,Southwest Finland,63,University bachelor degree,02,Arts and humanities,2.0,45.0,174.0,51.0,70.0,2.0,15.0
+2014,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",,37.0,117.0,61.0,70.0,3.0,9.0
+2014,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",1.0,30.0,138.0,69.0,82.0,,8.0
+2014,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,56.0,79.0,44.0,64.0,,10.0
+2014,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),,33.0,52.0,65.0,81.0,2.0,6.0
+2014,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,33.0,30.0,67.0,81.0,,10.0
+2014,Southwest Finland,63,University bachelor degree,09,Health and welfare,,11.0,54.0,89.0,95.0,,
+2014,Southwest Finland,63,University bachelor degree,10,Services,,8.0,13.0,,,,
+2014,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,36.0,758.0,63.0,75.0,1.0,10.0
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,1.0,,,,
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,8.0,,,,
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",3.0,5.0,40.0,88.0,86.0,5.0,4.0
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,6.0,,,,
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",2.0,,45.0,96.0,92.0,2.0,4.0
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,58.0,100.0,93.0,,7.0
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,8.0,,13.0,,,,8.0
+2014,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,1.0,172.0,95.0,91.0,2.0,5.0
+2014,Southwest Finland,72,Higher university degree (Master),01,Education,4.0,1.0,125.0,85.0,90.0,10.0,6.0
+2014,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,7.0,6.0,292.0,67.0,70.0,20.0,14.0
+2014,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",7.0,1.0,133.0,85.0,85.0,8.0,4.0
+2014,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",5.0,2.0,172.0,84.0,85.0,10.0,6.0
+2014,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",7.0,8.0,166.0,76.0,78.0,8.0,10.0
+2014,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),10.0,1.0,78.0,78.0,92.0,10.0,2.0
+2014,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",5.0,,60.0,88.0,91.0,7.0,3.0
+2014,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",9.0,,11.0,,,9.0,
+2014,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,,4.0,131.0,96.0,93.0,,4.0
+2014,Southwest Finland,72,Higher university degree (Master),10,Services,,,16.0,100.0,96.0,,
+2014,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,6.0,4.0,1184.0,80.0,84.0,11.0,7.0
+2014,Whole country,62,University of applied sciences degree,01,Education,2.0,6.0,261.0,79.0,82.0,14.0,14.0
+2014,Whole country,62,University of applied sciences degree,02,Arts and humanities,4.0,8.0,1617.0,67.0,71.0,21.0,15.0
+2014,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",3.0,5.0,62.0,68.0,69.0,24.0,12.0
+2014,Whole country,62,University of applied sciences degree,04,"Business, administration and law",5.0,5.0,4265.0,81.0,85.0,9.0,6.0
+2014,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",4.0,12.0,57.0,54.0,63.0,30.0,8.0
+2014,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,5.0,1535.0,74.0,80.0,17.0,10.0
+2014,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,4327.0,83.0,87.0,11.0,8.0
+2014,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",5.0,6.0,546.0,77.0,80.0,13.0,12.0
+2014,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,7220.0,90.0,90.0,5.0,4.0
+2014,Whole country,62,University of applied sciences degree,10,Services,4.0,4.0,1735.0,83.0,87.0,8.0,5.0
+2014,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,21626.0,83.0,86.0,10.0,7.0
+2014,Whole country,63,University bachelor degree,01,Education,1.0,29.0,1009.0,69.0,85.0,1.0,5.0
+2014,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,37.0,1677.0,59.0,71.0,3.0,12.0
+2014,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,35.0,1127.0,62.0,75.0,2.0,8.0
+2014,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,28.0,941.0,70.0,84.0,1.0,5.0
+2014,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,45.0,566.0,53.0,71.0,1.0,10.0
+2014,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,22.0,489.0,76.0,84.0,2.0,5.0
+2014,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",0.0,29.0,853.0,69.0,82.0,1.0,9.0
+2014,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,41.0,176.0,59.0,88.0,,4.0
+2014,Whole country,63,University bachelor degree,09,Health and welfare,1.0,14.0,451.0,84.0,91.0,1.0,3.0
+2014,Whole country,63,University bachelor degree,10,Services,1.0,6.0,174.0,94.0,94.0,,2.0
+2014,Whole country,63,University bachelor degree,SS,Field of education total,1.0,31.0,7465.0,66.0,79.0,2.0,8.0
+2014,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,9.0,,100.0,,
+2014,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,62.0,87.0,88.0,13.0,8.0
+2014,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,1.0,404.0,91.0,90.0,6.0,5.0
+2014,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),1.0,,103.0,96.0,92.0,3.0,5.0
+2014,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",0.0,0.0,406.0,95.0,95.0,4.0,3.0
+2014,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",3.0,,29.0,83.0,82.0,14.0,13.0
+2014,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,0.0,735.0,96.0,97.0,2.0,1.0
+2014,Whole country,71,Higher university of applied sciences degree (Master),10,Services,3.0,,167.0,93.0,95.0,4.0,2.0
+2014,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,0.0,1915.0,94.0,94.0,4.0,3.0
+2014,Whole country,72,Higher university degree (Master),01,Education,3.0,2.0,1473.0,88.0,89.0,7.0,5.0
+2014,Whole country,72,Higher university degree (Master),02,Arts and humanities,7.0,4.0,2587.0,72.0,77.0,16.0,11.0
+2014,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",4.0,3.0,1778.0,85.0,86.0,7.0,6.0
+2014,Whole country,72,Higher university degree (Master),04,"Business, administration and law",5.0,2.0,2368.0,87.0,90.0,7.0,4.0
+2014,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,7.0,1158.0,77.0,84.0,11.0,7.0
+2014,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),9.0,3.0,856.0,80.0,86.0,8.0,5.0
+2014,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",5.0,2.0,1871.0,86.0,90.0,7.0,5.0
+2014,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",8.0,1.0,313.0,81.0,83.0,10.0,7.0
+2014,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,3.0,1150.0,94.0,94.0,2.0,2.0
+2014,Whole country,72,Higher university degree (Master),10,Services,2.0,2.0,295.0,92.0,91.0,4.0,5.0
+2014,Whole country,72,Higher university degree (Master),SS,Field of education total,5.0,3.0,13849.0,83.0,87.0,9.0,6.0
+2015,Southwest Finland,62,University of applied sciences degree,01,Education,9.0,,11.0,73.0,67.0,18.0,20.0
+2015,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,10.0,3.0,133.0,54.0,72.0,33.0,15.0
+2015,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,1.0,,,,
+2015,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",5.0,4.0,357.0,79.0,87.0,11.0,5.0
+2015,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,18.0,17.0,35.0,70.0,47.0,10.0
+2015,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,9.0,135.0,59.0,77.0,28.0,16.0
+2015,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,5.0,402.0,84.0,88.0,9.0,6.0
+2015,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,2.0,43.0,91.0,79.0,7.0,12.0
+2015,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,708.0,90.0,90.0,6.0,5.0
+2015,Southwest Finland,62,University of applied sciences degree,10,Services,7.0,3.0,132.0,81.0,71.0,9.0,14.0
+2015,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,1939.0,81.0,85.0,12.0,7.0
+2015,Southwest Finland,63,University bachelor degree,01,Education,1.0,31.0,94.0,67.0,83.0,1.0,6.0
+2015,Southwest Finland,63,University bachelor degree,02,Arts and humanities,4.0,39.0,202.0,55.0,64.0,2.0,14.0
+2015,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,41.0,113.0,58.0,72.0,,10.0
+2015,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",,34.0,172.0,65.0,82.0,1.0,5.0
+2015,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",2.0,58.0,99.0,37.0,65.0,3.0,14.0
+2015,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),,26.0,47.0,70.0,89.0,4.0,7.0
+2015,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,35.0,23.0,,76.0,,19.0
+2015,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,9.0,,,,
+2015,Southwest Finland,63,University bachelor degree,09,Health and welfare,,11.0,44.0,89.0,85.0,,
+2015,Southwest Finland,63,University bachelor degree,10,Services,,,2.0,,94.0,,
+2015,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,37.0,805.0,60.0,74.0,1.0,10.0
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,1.0,,,,
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,6.0,,,,
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,,45.0,98.0,,2.0,4.0
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,6.0,,,,
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,3.0,38.0,92.0,88.0,5.0,
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,5.0,,,,
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,2.0,,57.0,96.0,97.0,2.0,3.0
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,4.0,,23.0,91.0,,4.0,
+2015,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,181.0,94.0,93.0,3.0,4.0
+2015,Southwest Finland,72,Higher university degree (Master),01,Education,5.0,1.0,152.0,82.0,80.0,11.0,12.0
+2015,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,8.0,6.0,292.0,67.0,71.0,19.0,17.0
+2015,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,1.0,143.0,80.0,80.0,14.0,12.0
+2015,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",2.0,3.0,144.0,88.0,91.0,8.0,5.0
+2015,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",7.0,9.0,130.0,66.0,79.0,18.0,10.0
+2015,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),11.0,3.0,65.0,75.0,81.0,11.0,9.0
+2015,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,8.0,77.0,77.0,93.0,12.0,4.0
+2015,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,16.0,,,6.0,
+2015,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,2.0,2.0,128.0,95.0,97.0,1.0,
+2015,Southwest Finland,72,Higher university degree (Master),10,Services,9.0,,11.0,82.0,82.0,9.0,18.0
+2015,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,6.0,4.0,1158.0,78.0,82.0,13.0,10.0
+2015,Whole country,62,University of applied sciences degree,01,Education,3.0,9.0,215.0,75.0,79.0,13.0,13.0
+2015,Whole country,62,University of applied sciences degree,02,Arts and humanities,7.0,8.0,1581.0,62.0,69.0,23.0,18.0
+2015,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",6.0,3.0,67.0,63.0,63.0,28.0,17.0
+2015,Whole country,62,University of applied sciences degree,04,"Business, administration and law",5.0,5.0,4341.0,81.0,85.0,9.0,6.0
+2015,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",2.0,14.0,50.0,58.0,68.0,26.0,15.0
+2015,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),5.0,6.0,1533.0,70.0,78.0,19.0,12.0
+2015,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",3.0,5.0,4274.0,81.0,86.0,12.0,7.0
+2015,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,5.0,519.0,74.0,78.0,18.0,14.0
+2015,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,7320.0,90.0,90.0,6.0,4.0
+2015,Whole country,62,University of applied sciences degree,10,Services,5.0,3.0,1792.0,83.0,83.0,8.0,7.0
+2015,Whole country,62,University of applied sciences degree,SS,Field of education total,4.0,4.0,21692.0,82.0,85.0,11.0,7.0
+2015,Whole country,63,University bachelor degree,01,Education,2.0,25.0,1029.0,71.0,86.0,2.0,5.0
+2015,Whole country,63,University bachelor degree,02,Arts and humanities,2.0,38.0,1797.0,58.0,69.0,2.0,12.0
+2015,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,33.0,1220.0,64.0,77.0,1.0,8.0
+2015,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,31.0,1207.0,67.0,83.0,1.0,5.0
+2015,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,49.0,611.0,48.0,68.0,2.0,15.0
+2015,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),2.0,22.0,502.0,73.0,84.0,4.0,8.0
+2015,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,32.0,1065.0,66.0,85.0,1.0,7.0
+2015,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,34.0,186.0,64.0,81.0,1.0,10.0
+2015,Whole country,63,University bachelor degree,09,Health and welfare,1.0,14.0,483.0,83.0,90.0,2.0,2.0
+2015,Whole country,63,University bachelor degree,10,Services,,27.0,52.0,73.0,96.0,,2.0
+2015,Whole country,63,University bachelor degree,SS,Field of education total,1.0,32.0,8152.0,65.0,79.0,2.0,8.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,15.0,80.0,89.0,20.0,11.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,2.0,,63.0,83.0,86.0,16.0,9.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,1.0,499.0,89.0,91.0,8.0,6.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,2.0,122.0,91.0,88.0,7.0,8.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",0.0,1.0,420.0,95.0,93.0,3.0,5.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,27.0,96.0,94.0,4.0,3.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,2.0,0.0,744.0,97.0,97.0,1.0,2.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),10,Services,1.0,,165.0,93.0,92.0,6.0,6.0
+2015,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,2055.0,94.0,93.0,5.0,4.0
+2015,Whole country,72,Higher university degree (Master),01,Education,4.0,2.0,1512.0,87.0,86.0,8.0,7.0
+2015,Whole country,72,Higher university degree (Master),02,Arts and humanities,7.0,4.0,2577.0,71.0,76.0,18.0,14.0
+2015,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,3.0,1927.0,82.0,87.0,11.0,7.0
+2015,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,2.0,2357.0,87.0,91.0,6.0,5.0
+2015,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,6.0,1047.0,74.0,81.0,14.0,9.0
+2015,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),9.0,2.0,862.0,82.0,83.0,8.0,6.0
+2015,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",5.0,2.0,1996.0,86.0,90.0,7.0,5.0
+2015,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",7.0,3.0,282.0,78.0,79.0,12.0,10.0
+2015,Whole country,72,Higher university degree (Master),09,Health and welfare,3.0,1.0,1243.0,95.0,95.0,2.0,2.0
+2015,Whole country,72,Higher university degree (Master),10,Services,2.0,0.0,208.0,90.0,89.0,7.0,7.0
+2015,Whole country,72,Higher university degree (Master),SS,Field of education total,5.0,3.0,14011.0,82.0,86.0,10.0,7.0
+2016,Southwest Finland,62,University of applied sciences degree,01,Education,6.0,6.0,16.0,81.0,78.0,6.0,17.0
+2016,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,4.0,5.0,168.0,73.0,64.0,18.0,25.0
+2016,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,8.0,,,,
+2016,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",4.0,5.0,354.0,83.0,87.0,8.0,5.0
+2016,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,6.0,17.0,65.0,72.0,29.0,11.0
+2016,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),5.0,4.0,121.0,80.0,82.0,11.0,10.0
+2016,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,391.0,87.0,89.0,7.0,6.0
+2016,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,3.0,36.0,81.0,77.0,17.0,8.0
+2016,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,645.0,92.0,90.0,4.0,4.0
+2016,Southwest Finland,62,University of applied sciences degree,10,Services,4.0,6.0,161.0,80.0,85.0,10.0,5.0
+2016,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,1917.0,85.0,86.0,8.0,7.0
+2016,Southwest Finland,63,University bachelor degree,01,Education,1.0,26.0,137.0,73.0,86.0,,7.0
+2016,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,45.0,283.0,52.0,60.0,2.0,18.0
+2016,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",,40.0,157.0,58.0,79.0,2.0,6.0
+2016,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",1.0,40.0,219.0,59.0,84.0,,4.0
+2016,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,45.0,137.0,53.0,65.0,1.0,11.0
+2016,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),2.0,20.0,41.0,73.0,81.0,5.0,4.0
+2016,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,36.0,42.0,64.0,78.0,,7.0
+2016,Southwest Finland,63,University bachelor degree,09,Health and welfare,,8.0,39.0,92.0,88.0,,2.0
+2016,Southwest Finland,63,University bachelor degree,10,Services,,5.0,20.0,90.0,,5.0,
+2016,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,37.0,1075.0,61.0,76.0,1.0,8.0
+2016,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,2.0,,,,
+2016,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",5.0,2.0,43.0,84.0,93.0,9.0,3.0
+2016,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,2.0,,,,
+2016,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,37.0,95.0,96.0,5.0,2.0
+2016,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2016,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,,67.0,97.0,96.0,1.0,
+2016,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,5.0,,100.0,,
+2016,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,1.0,157.0,92.0,95.0,5.0,1.0
+2016,Southwest Finland,72,Higher university degree (Master),01,Education,4.0,,132.0,83.0,87.0,14.0,8.0
+2016,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,11.0,6.0,309.0,59.0,71.0,24.0,14.0
+2016,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,3.0,147.0,82.0,86.0,10.0,6.0
+2016,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",2.0,1.0,166.0,89.0,86.0,8.0,5.0
+2016,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,7.0,142.0,75.0,83.0,11.0,4.0
+2016,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),8.0,2.0,88.0,84.0,79.0,6.0,5.0
+2016,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,3.0,70.0,87.0,92.0,7.0,2.0
+2016,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,15.0,93.0,91.0,7.0,
+2016,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,3.0,1.0,149.0,93.0,98.0,3.0,
+2016,Southwest Finland,72,Higher university degree (Master),10,Services,,,18.0,100.0,100.0,,
+2016,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,6.0,3.0,1236.0,79.0,83.0,12.0,7.0
+2016,Whole country,62,University of applied sciences degree,01,Education,2.0,5.0,209.0,83.0,76.0,10.0,12.0
+2016,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,7.0,1597.0,68.0,70.0,20.0,17.0
+2016,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",5.0,5.0,60.0,65.0,74.0,25.0,11.0
+2016,Whole country,62,University of applied sciences degree,04,"Business, administration and law",6.0,5.0,4391.0,81.0,84.0,8.0,6.0
+2016,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",3.0,18.0,61.0,57.0,63.0,21.0,13.0
+2016,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),5.0,4.0,1504.0,76.0,77.0,15.0,13.0
+2016,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,4423.0,83.0,88.0,10.0,7.0
+2016,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",4.0,5.0,518.0,76.0,80.0,14.0,10.0
+2016,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,7662.0,89.0,89.0,6.0,5.0
+2016,Whole country,62,University of applied sciences degree,10,Services,5.0,4.0,2004.0,82.0,84.0,9.0,7.0
+2016,Whole country,62,University of applied sciences degree,SS,Field of education total,4.0,4.0,22429.0,83.0,85.0,9.0,7.0
+2016,Whole country,63,University bachelor degree,01,Education,1.0,28.0,1214.0,70.0,83.0,1.0,7.0
+2016,Whole country,63,University bachelor degree,02,Arts and humanities,2.0,40.0,1987.0,56.0,67.0,2.0,14.0
+2016,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,34.0,1447.0,64.0,80.0,1.0,7.0
+2016,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,32.0,1515.0,66.0,85.0,1.0,6.0
+2016,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,46.0,869.0,51.0,70.0,1.0,13.0
+2016,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,21.0,610.0,76.0,89.0,2.0,3.0
+2016,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",0.0,35.0,1337.0,64.0,89.0,1.0,4.0
+2016,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,33.0,221.0,65.0,85.0,1.0,8.0
+2016,Whole country,63,University bachelor degree,09,Health and welfare,1.0,12.0,458.0,85.0,88.0,2.0,4.0
+2016,Whole country,63,University bachelor degree,10,Services,,12.0,198.0,87.0,95.0,1.0,2.0
+2016,Whole country,63,University bachelor degree,SS,Field of education total,1.0,33.0,9856.0,64.0,80.0,2.0,8.0
+2016,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,17.0,94.0,,6.0,
+2016,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,2.0,66.0,83.0,81.0,15.0,15.0
+2016,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,2.0,521.0,91.0,91.0,6.0,4.0
+2016,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,3.0,,,,
+2016,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),1.0,1.0,133.0,95.0,91.0,3.0,4.0
+2016,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",1.0,1.0,480.0,95.0,97.0,3.0,3.0
+2016,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",2.0,2.0,52.0,92.0,93.0,4.0,7.0
+2016,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,0.0,862.0,97.0,97.0,2.0,2.0
+2016,Whole country,71,Higher university of applied sciences degree (Master),10,Services,2.0,1.0,154.0,95.0,95.0,3.0,2.0
+2016,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,2288.0,94.0,95.0,4.0,3.0
+2016,Whole country,72,Higher university degree (Master),01,Education,4.0,2.0,1585.0,85.0,87.0,9.0,7.0
+2016,Whole country,72,Higher university degree (Master),02,Arts and humanities,7.0,4.0,2673.0,71.0,75.0,18.0,14.0
+2016,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,3.0,1970.0,83.0,89.0,9.0,6.0
+2016,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,2.0,2400.0,89.0,89.0,5.0,5.0
+2016,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,4.0,1105.0,75.0,82.0,15.0,8.0
+2016,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),10.0,2.0,931.0,82.0,82.0,6.0,6.0
+2016,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,2.0,1998.0,89.0,89.0,6.0,5.0
+2016,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",8.0,2.0,286.0,83.0,84.0,7.0,5.0
+2016,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,1.0,1224.0,94.0,95.0,3.0,2.0
+2016,Whole country,72,Higher university degree (Master),10,Services,2.0,0.0,331.0,93.0,96.0,4.0,2.0
+2016,Whole country,72,Higher university degree (Master),SS,Field of education total,5.0,3.0,14503.0,83.0,86.0,9.0,7.0
+2017,Southwest Finland,62,University of applied sciences degree,01,Education,,27.0,15.0,53.0,90.0,20.0,
+2017,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,7.0,6.0,176.0,69.0,74.0,19.0,14.0
+2017,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,11.0,82.0,,18.0,
+2017,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",3.0,5.0,353.0,85.0,87.0,7.0,6.0
+2017,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,10.0,10.0,90.0,80.0,,13.0
+2017,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),3.0,7.0,90.0,72.0,79.0,18.0,11.0
+2017,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,4.0,401.0,92.0,91.0,4.0,3.0
+2017,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,6.0,32.0,81.0,86.0,13.0,7.0
+2017,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,1.0,720.0,93.0,92.0,3.0,3.0
+2017,Southwest Finland,62,University of applied sciences degree,10,Services,4.0,2.0,81.0,84.0,87.0,10.0,4.0
+2017,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,4.0,1889.0,87.0,88.0,7.0,5.0
+2017,Southwest Finland,63,University bachelor degree,01,Education,,32.0,129.0,67.0,88.0,1.0,5.0
+2017,Southwest Finland,63,University bachelor degree,02,Arts and humanities,2.0,45.0,260.0,50.0,66.0,2.0,9.0
+2017,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,45.0,193.0,54.0,83.0,,4.0
+2017,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",1.0,30.0,197.0,68.0,87.0,2.0,4.0
+2017,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",2.0,44.0,126.0,52.0,78.0,2.0,7.0
+2017,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,23.0,73.0,75.0,83.0,,9.0
+2017,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",2.0,38.0,47.0,60.0,87.0,,
+2017,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2017,Southwest Finland,63,University bachelor degree,09,Health and welfare,3.0,11.0,37.0,84.0,95.0,3.0,
+2017,Southwest Finland,63,University bachelor degree,10,Services,,8.0,12.0,,,,
+2017,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,37.0,1075.0,60.0,80.0,1.0,6.0
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,6.0,,16.0,69.0,,25.0,
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,2.0,,,,
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,,38.0,97.0,96.0,3.0,4.0
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,1.0,,,,
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,4.0,,,,
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",3.0,,37.0,97.0,100.0,,
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,66.0,100.0,96.0,,2.0
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,7.0,,87.0,,9.0
+2017,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,,172.0,96.0,96.0,3.0,3.0
+2017,Southwest Finland,72,Higher university degree (Master),01,Education,5.0,3.0,142.0,86.0,86.0,6.0,9.0
+2017,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,6.0,3.0,259.0,76.0,78.0,15.0,11.0
+2017,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",6.0,5.0,127.0,82.0,86.0,7.0,9.0
+2017,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",6.0,4.0,180.0,83.0,88.0,6.0,4.0
+2017,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",7.0,7.0,161.0,78.0,76.0,8.0,10.0
+2017,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),7.0,1.0,75.0,87.0,87.0,5.0,6.0
+2017,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",2.0,1.0,100.0,92.0,95.0,5.0,3.0
+2017,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,13.0,,94.0,,6.0
+2017,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,,2.0,105.0,98.0,95.0,,
+2017,Southwest Finland,72,Higher university degree (Master),10,Services,,,15.0,100.0,91.0,,9.0
+2017,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,5.0,4.0,1177.0,84.0,85.0,8.0,7.0
+2017,Whole country,62,University of applied sciences degree,01,Education,4.0,7.0,201.0,75.0,76.0,13.0,8.0
+2017,Whole country,62,University of applied sciences degree,02,Arts and humanities,7.0,6.0,1433.0,69.0,74.0,18.0,14.0
+2017,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",2.0,5.0,64.0,70.0,74.0,23.0,18.0
+2017,Whole country,62,University of applied sciences degree,04,"Business, administration and law",6.0,4.0,4421.0,84.0,85.0,6.0,6.0
+2017,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",2.0,13.0,46.0,74.0,72.0,11.0,15.0
+2017,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),6.0,5.0,1483.0,79.0,82.0,11.0,9.0
+2017,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,4341.0,87.0,90.0,6.0,4.0
+2017,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,7.0,486.0,76.0,84.0,14.0,7.0
+2017,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,7706.0,91.0,91.0,5.0,4.0
+2017,Whole country,62,University of applied sciences degree,10,Services,5.0,3.0,1634.0,87.0,88.0,5.0,4.0
+2017,Whole country,62,University of applied sciences degree,SS,Field of education total,4.0,4.0,21815.0,86.0,87.0,7.0,5.0
+2017,Whole country,63,University bachelor degree,01,Education,1.0,30.0,1264.0,67.0,86.0,1.0,4.0
+2017,Whole country,63,University bachelor degree,02,Arts and humanities,2.0,39.0,1978.0,58.0,72.0,1.0,9.0
+2017,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,34.0,1429.0,63.0,81.0,1.0,6.0
+2017,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,29.0,1613.0,69.0,87.0,1.0,3.0
+2017,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,46.0,818.0,51.0,70.0,2.0,12.0
+2017,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),2.0,23.0,793.0,74.0,85.0,1.0,6.0
+2017,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,31.0,1562.0,67.0,91.0,1.0,3.0
+2017,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,33.0,255.0,65.0,89.0,1.0,3.0
+2017,Whole country,63,University bachelor degree,09,Health and welfare,1.0,14.0,419.0,84.0,92.0,1.0,3.0
+2017,Whole country,63,University bachelor degree,10,Services,,9.0,200.0,91.0,80.0,,14.0
+2017,Whole country,63,University bachelor degree,SS,Field of education total,1.0,32.0,10331.0,65.0,82.0,1.0,6.0
+2017,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,20.0,100.0,100.0,,
+2017,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,7.0,,89.0,80.0,95.0,13.0,2.0
+2017,Whole country,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,7.0,,,,
+2017,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",1.0,2.0,550.0,92.0,91.0,5.0,5.0
+2017,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,1.0,,,,
+2017,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),1.0,1.0,162.0,94.0,95.0,4.0,4.0
+2017,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",1.0,0.0,475.0,96.0,96.0,2.0,3.0
+2017,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,33.0,91.0,96.0,9.0,4.0
+2017,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,0.0,933.0,99.0,97.0,0.0,1.0
+2017,Whole country,71,Higher university of applied sciences degree (Master),10,Services,1.0,2.0,177.0,93.0,93.0,5.0,4.0
+2017,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,2447.0,95.0,95.0,3.0,3.0
+2017,Whole country,72,Higher university degree (Master),01,Education,5.0,2.0,1512.0,89.0,88.0,4.0,6.0
+2017,Whole country,72,Higher university degree (Master),02,Arts and humanities,8.0,4.0,2484.0,76.0,80.0,13.0,11.0
+2017,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,2.0,1908.0,87.0,88.0,6.0,6.0
+2017,Whole country,72,Higher university degree (Master),04,"Business, administration and law",5.0,2.0,2452.0,89.0,90.0,4.0,4.0
+2017,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",7.0,4.0,1056.0,79.0,83.0,11.0,7.0
+2017,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),7.0,1.0,959.0,87.0,86.0,5.0,4.0
+2017,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,1.0,2268.0,91.0,91.0,4.0,3.0
+2017,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",4.0,2.0,298.0,86.0,84.0,7.0,8.0
+2017,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,1.0,1272.0,95.0,96.0,1.0,1.0
+2017,Whole country,72,Higher university degree (Master),10,Services,3.0,2.0,230.0,92.0,94.0,4.0,2.0
+2017,Whole country,72,Higher university degree (Master),SS,Field of education total,5.0,2.0,14439.0,86.0,87.0,6.0,5.0
+2018,Southwest Finland,62,University of applied sciences degree,01,Education,,,15.0,87.0,,13.0,19.0
+2018,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,2.0,5.0,132.0,73.0,78.0,20.0,10.0
+2018,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,12.0,,,25.0,
+2018,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",3.0,4.0,360.0,90.0,88.0,3.0,4.0
+2018,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,,3.0,,82.0,,
+2018,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),5.0,4.0,91.0,82.0,82.0,8.0,5.0
+2018,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,4.0,391.0,94.0,95.0,2.0,2.0
+2018,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,13.0,32.0,78.0,97.0,6.0,
+2018,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,3.0,1.0,780.0,92.0,94.0,3.0,2.0
+2018,Southwest Finland,62,University of applied sciences degree,10,Services,,4.0,91.0,90.0,87.0,5.0,5.0
+2018,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,2.0,3.0,1907.0,90.0,90.0,5.0,4.0
+2018,Southwest Finland,63,University bachelor degree,01,Education,1.0,24.0,173.0,73.0,86.0,2.0,2.0
+2018,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,50.0,272.0,48.0,67.0,1.0,10.0
+2018,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,40.0,191.0,59.0,79.0,,5.0
+2018,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",2.0,34.0,226.0,63.0,84.0,1.0,3.0
+2018,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",2.0,47.0,156.0,49.0,76.0,2.0,6.0
+2018,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,28.0,69.0,70.0,92.0,1.0,5.0
+2018,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,46.0,41.0,54.0,92.0,,
+2018,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,6.0,,,,
+2018,Southwest Finland,63,University bachelor degree,09,Health and welfare,2.0,6.0,47.0,91.0,95.0,,
+2018,Southwest Finland,63,University bachelor degree,10,Services,,,11.0,100.0,95.0,,
+2018,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,38.0,1192.0,60.0,79.0,1.0,5.0
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,1.0,,,,
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,15.0,80.0,,20.0,
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,3.0,,,,
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",3.0,,38.0,92.0,90.0,5.0,7.0
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,1.0,,,,
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,1.0,,,,
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",3.0,,31.0,,95.0,,3.0
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,,83.0,96.0,97.0,2.0,3.0
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,9.0,,,,
+2018,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,,183.0,94.0,94.0,4.0,5.0
+2018,Southwest Finland,72,Higher university degree (Master),01,Education,7.0,1.0,144.0,86.0,86.0,6.0,8.0
+2018,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,5.0,6.0,194.0,75.0,76.0,13.0,10.0
+2018,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,5.0,165.0,84.0,90.0,5.0,3.0
+2018,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",4.0,2.0,164.0,90.0,93.0,4.0,4.0
+2018,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,6.0,141.0,79.0,82.0,9.0,7.0
+2018,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),8.0,5.0,76.0,76.0,85.0,11.0,3.0
+2018,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",2.0,3.0,103.0,94.0,91.0,1.0,1.0
+2018,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,8.0,,100.0,,
+2018,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,3.0,3.0,143.0,94.0,97.0,,
+2018,Southwest Finland,72,Higher university degree (Master),10,Services,,,11.0,91.0,89.0,9.0,
+2018,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,5.0,4.0,1149.0,85.0,86.0,6.0,5.0
+2018,Whole country,62,University of applied sciences degree,01,Education,4.0,5.0,194.0,80.0,81.0,10.0,7.0
+2018,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,5.0,1210.0,75.0,76.0,15.0,11.0
+2018,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",3.0,8.0,72.0,69.0,72.0,19.0,17.0
+2018,Whole country,62,University of applied sciences degree,04,"Business, administration and law",5.0,4.0,4479.0,87.0,86.0,4.0,4.0
+2018,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",3.0,15.0,40.0,75.0,70.0,8.0,5.0
+2018,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,3.0,1410.0,83.0,85.0,9.0,6.0
+2018,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,4127.0,90.0,92.0,4.0,4.0
+2018,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",2.0,5.0,465.0,83.0,85.0,10.0,9.0
+2018,Whole country,62,University of applied sciences degree,09,Health and welfare,3.0,1.0,8407.0,93.0,93.0,3.0,2.0
+2018,Whole country,62,University of applied sciences degree,10,Services,4.0,3.0,1752.0,88.0,86.0,5.0,4.0
+2018,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,22156.0,89.0,88.0,5.0,4.0
+2018,Whole country,63,University bachelor degree,01,Education,1.0,31.0,1481.0,67.0,86.0,1.0,3.0
+2018,Whole country,63,University bachelor degree,02,Arts and humanities,3.0,43.0,2038.0,54.0,71.0,1.0,8.0
+2018,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",2.0,35.0,1563.0,62.0,81.0,1.0,4.0
+2018,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,29.0,1855.0,69.0,87.0,1.0,3.0
+2018,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",2.0,44.0,921.0,54.0,77.0,1.0,7.0
+2018,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,24.0,674.0,73.0,88.0,2.0,4.0
+2018,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,34.0,1315.0,65.0,89.0,1.0,3.0
+2018,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,37.0,289.0,63.0,87.0,,5.0
+2018,Whole country,63,University bachelor degree,09,Health and welfare,2.0,11.0,526.0,85.0,90.0,2.0,2.0
+2018,Whole country,63,University bachelor degree,10,Services,0.0,12.0,240.0,86.0,96.0,1.0,2.0
+2018,Whole country,63,University bachelor degree,SS,Field of education total,2.0,33.0,10903.0,64.0,83.0,1.0,5.0
+2018,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,24.0,100.0,100.0,,
+2018,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,4.0,1.0,132.0,85.0,97.0,11.0,2.0
+2018,Whole country,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,7.0,,,,
+2018,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",3.0,1.0,592.0,92.0,94.0,5.0,3.0
+2018,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,3.0,,,,
+2018,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),3.0,1.0,187.0,93.0,94.0,4.0,3.0
+2018,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",1.0,,472.0,98.0,96.0,1.0,2.0
+2018,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,2.0,66.0,92.0,96.0,6.0,2.0
+2018,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,0.0,980.0,97.0,97.0,2.0,2.0
+2018,Whole country,71,Higher university of applied sciences degree (Master),10,Services,3.0,,221.0,92.0,95.0,5.0,5.0
+2018,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,0.0,2684.0,95.0,96.0,3.0,2.0
+2018,Whole country,72,Higher university degree (Master),01,Education,4.0,1.0,1488.0,91.0,89.0,4.0,5.0
+2018,Whole country,72,Higher university degree (Master),02,Arts and humanities,8.0,3.0,2223.0,78.0,81.0,11.0,9.0
+2018,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,2.0,1954.0,88.0,90.0,5.0,3.0
+2018,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,1.0,2500.0,91.0,93.0,4.0,2.0
+2018,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,4.0,1168.0,82.0,84.0,8.0,7.0
+2018,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),6.0,2.0,869.0,88.0,86.0,4.0,3.0
+2018,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,1.0,2336.0,92.0,93.0,3.0,2.0
+2018,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",7.0,1.0,302.0,88.0,87.0,5.0,3.0
+2018,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,2.0,1255.0,94.0,95.0,2.0,1.0
+2018,Whole country,72,Higher university degree (Master),10,Services,3.0,1.0,322.0,93.0,93.0,3.0,4.0
+2018,Whole country,72,Higher university degree (Master),SS,Field of education total,5.0,2.0,14417.0,88.0,89.0,5.0,4.0
+2019,Southwest Finland,62,University of applied sciences degree,01,Education,,,16.0,100.0,73.0,,7.0
+2019,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,3.0,8.0,117.0,73.0,80.0,17.0,10.0
+2019,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,11.0,91.0,91.0,9.0,
+2019,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",3.0,4.0,396.0,88.0,89.0,6.0,3.0
+2019,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,,9.0,,100.0,,
+2019,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,1.0,108.0,84.0,73.0,11.0,11.0
+2019,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,4.0,411.0,93.0,95.0,2.0,2.0
+2019,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,3.0,33.0,91.0,78.0,6.0,6.0
+2019,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,853.0,93.0,92.0,3.0,3.0
+2019,Southwest Finland,62,University of applied sciences degree,10,Services,4.0,5.0,98.0,85.0,89.0,6.0,5.0
+2019,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,2.0,3.0,2052.0,90.0,89.0,5.0,4.0
+2019,Southwest Finland,63,University bachelor degree,01,Education,3.0,21.0,148.0,76.0,85.0,,5.0
+2019,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,45.0,268.0,52.0,70.0,2.0,9.0
+2019,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,50.0,187.0,49.0,76.0,1.0,7.0
+2019,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",,36.0,274.0,63.0,86.0,1.0,4.0
+2019,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,52.0,176.0,46.0,75.0,2.0,8.0
+2019,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,22.0,93.0,72.0,81.0,5.0,1.0
+2019,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,47.0,62.0,52.0,89.0,2.0,2.0
+2019,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,7.0,,,,
+2019,Southwest Finland,63,University bachelor degree,09,Health and welfare,,12.0,43.0,88.0,83.0,,
+2019,Southwest Finland,63,University bachelor degree,10,Services,,,18.0,100.0,,,
+2019,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,38.0,1276.0,59.0,79.0,1.0,6.0
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,4.0,,,,
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,4.0,4.0,23.0,83.0,,9.0,25.0
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,1.0,73.0,97.0,97.0,1.0,3.0
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,2.0,,,,
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,5.0,,,,
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,45.0,100.0,95.0,,
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,,134.0,97.0,95.0,1.0,
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,12.0,100.0,,,
+2019,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,298.0,96.0,94.0,2.0,3.0
+2019,Southwest Finland,72,Higher university degree (Master),01,Education,5.0,1.0,147.0,88.0,86.0,6.0,4.0
+2019,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,9.0,3.0,234.0,77.0,82.0,12.0,5.0
+2019,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,1.0,157.0,89.0,90.0,5.0,7.0
+2019,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",8.0,4.0,169.0,84.0,88.0,4.0,4.0
+2019,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,7.0,171.0,81.0,82.0,7.0,6.0
+2019,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),10.0,3.0,92.0,84.0,85.0,3.0,5.0
+2019,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",6.0,4.0,113.0,84.0,96.0,5.0,4.0
+2019,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",8.0,,13.0,,92.0,15.0,8.0
+2019,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,3.0,3.0,119.0,93.0,95.0,2.0,
+2019,Southwest Finland,72,Higher university degree (Master),10,Services,,,18.0,94.0,100.0,6.0,
+2019,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,6.0,3.0,1233.0,84.0,87.0,6.0,5.0
+2019,Whole country,62,University of applied sciences degree,01,Education,4.0,7.0,228.0,79.0,82.0,10.0,8.0
+2019,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,5.0,1147.0,74.0,76.0,16.0,11.0
+2019,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",4.0,1.0,76.0,80.0,84.0,14.0,5.0
+2019,Whole country,62,University of applied sciences degree,04,"Business, administration and law",5.0,4.0,4619.0,86.0,87.0,5.0,4.0
+2019,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",5.0,3.0,37.0,68.0,76.0,24.0,9.0
+2019,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),3.0,3.0,1674.0,87.0,84.0,8.0,6.0
+2019,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,4617.0,90.0,92.0,4.0,4.0
+2019,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,3.0,502.0,84.0,83.0,9.0,9.0
+2019,Whole country,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,8728.0,93.0,91.0,3.0,3.0
+2019,Whole country,62,University of applied sciences degree,10,Services,4.0,3.0,1776.0,88.0,88.0,6.0,4.0
+2019,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,23404.0,89.0,88.0,5.0,4.0
+2019,Whole country,63,University bachelor degree,01,Education,1.0,23.0,1447.0,75.0,89.0,1.0,3.0
+2019,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,41.0,1885.0,56.0,73.0,2.0,8.0
+2019,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,36.0,1541.0,61.0,83.0,1.0,6.0
+2019,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,32.0,1898.0,67.0,89.0,1.0,2.0
+2019,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,48.0,978.0,50.0,75.0,1.0,8.0
+2019,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,27.0,798.0,70.0,88.0,2.0,2.0
+2019,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,34.0,1427.0,64.0,89.0,1.0,3.0
+2019,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",0.0,37.0,224.0,62.0,81.0,1.0,6.0
+2019,Whole country,63,University bachelor degree,09,Health and welfare,2.0,21.0,555.0,76.0,88.0,1.0,1.0
+2019,Whole country,63,University bachelor degree,10,Services,1.0,13.0,227.0,85.0,97.0,1.0,2.0
+2019,Whole country,63,University bachelor degree,SS,Field of education total,1.0,34.0,10981.0,64.0,84.0,1.0,5.0
+2019,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,33.0,94.0,100.0,6.0,
+2019,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,3.0,1.0,180.0,88.0,85.0,8.0,10.0
+2019,Whole country,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,5.0,,,,
+2019,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,1.0,704.0,95.0,94.0,3.0,3.0
+2019,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,5.0,,,,
+2019,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),2.0,,172.0,94.0,96.0,5.0,1.0
+2019,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",1.0,1.0,562.0,96.0,97.0,2.0,2.0
+2019,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,2.0,45.0,96.0,91.0,2.0,9.0
+2019,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,2.0,1.0,1098.0,96.0,96.0,2.0,1.0
+2019,Whole country,71,Higher university of applied sciences degree (Master),10,Services,1.0,1.0,243.0,95.0,93.0,3.0,3.0
+2019,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,3047.0,95.0,95.0,3.0,2.0
+2019,Whole country,72,Higher university degree (Master),01,Education,5.0,2.0,1719.0,89.0,90.0,4.0,4.0
+2019,Whole country,72,Higher university degree (Master),02,Arts and humanities,8.0,3.0,2200.0,78.0,82.0,11.0,8.0
+2019,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",4.0,2.0,2000.0,90.0,91.0,4.0,3.0
+2019,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,2.0,2606.0,91.0,92.0,3.0,3.0
+2019,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",6.0,3.0,1125.0,83.0,84.0,8.0,6.0
+2019,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),6.0,2.0,996.0,89.0,88.0,3.0,3.0
+2019,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,2.0,2051.0,92.0,93.0,3.0,2.0
+2019,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",5.0,1.0,308.0,89.0,89.0,5.0,3.0
+2019,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,2.0,1308.0,95.0,94.0,1.0,1.0
+2019,Whole country,72,Higher university degree (Master),10,Services,1.0,1.0,272.0,94.0,91.0,4.0,5.0
+2019,Whole country,72,Higher university degree (Master),SS,Field of education total,5.0,2.0,14585.0,88.0,89.0,5.0,4.0
+2020,Southwest Finland,62,University of applied sciences degree,01,Education,,13.0,16.0,81.0,93.0,6.0,7.0
+2020,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,8.0,3.0,132.0,70.0,72.0,20.0,18.0
+2020,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,5.0,,,,17.0
+2020,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",2.0,6.0,376.0,84.0,85.0,8.0,6.0
+2020,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,,8.0,,,,
+2020,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),3.0,6.0,140.0,79.0,80.0,12.0,9.0
+2020,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,3.0,468.0,82.0,84.0,13.0,13.0
+2020,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,3.0,37.0,89.0,88.0,5.0,9.0
+2020,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,3.0,2.0,833.0,92.0,92.0,3.0,3.0
+2020,Southwest Finland,62,University of applied sciences degree,10,Services,3.0,4.0,110.0,75.0,85.0,18.0,12.0
+2020,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,2125.0,85.0,86.0,9.0,7.0
+2020,Southwest Finland,63,University bachelor degree,01,Education,1.0,27.0,126.0,70.0,81.0,2.0,7.0
+2020,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,48.0,275.0,49.0,65.0,2.0,14.0
+2020,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",,43.0,161.0,56.0,77.0,1.0,7.0
+2020,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",,36.0,250.0,63.0,86.0,0.0,4.0
+2020,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,53.0,165.0,43.0,78.0,3.0,7.0
+2020,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),4.0,28.0,82.0,67.0,89.0,1.0,2.0
+2020,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",2.0,49.0,47.0,49.0,70.0,,15.0
+2020,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,5.0,,,,
+2020,Southwest Finland,63,University bachelor degree,09,Health and welfare,,15.0,40.0,83.0,91.0,3.0,2.0
+2020,Southwest Finland,63,University bachelor degree,10,Services,,8.0,12.0,,91.0,,9.0
+2020,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,40.0,1163.0,57.0,78.0,2.0,8.0
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,2.0,,,,
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,23.0,,13.0,69.0,,8.0,13.0
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,1.0,,,,
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,3.0,59.0,85.0,84.0,10.0,5.0
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,1.0,,,,
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,6.0,,,,
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,2.0,47.0,89.0,77.0,9.0,19.0
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,3.0,,,,
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,107.0,98.0,95.0,2.0,
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,10.0,100.0,,,
+2020,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,1.0,249.0,92.0,88.0,6.0,7.0
+2020,Southwest Finland,72,Higher university degree (Master),01,Education,2.0,3.0,164.0,90.0,92.0,4.0,1.0
+2020,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,5.0,3.0,258.0,79.0,77.0,12.0,13.0
+2020,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",5.0,5.0,147.0,82.0,88.0,7.0,3.0
+2020,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",4.0,4.0,229.0,84.0,88.0,7.0,7.0
+2020,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",7.0,4.0,128.0,83.0,84.0,6.0,4.0
+2020,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),2.0,5.0,81.0,89.0,83.0,4.0,5.0
+2020,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",2.0,4.0,114.0,77.0,81.0,18.0,16.0
+2020,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,9.0,11.0,91.0,,,
+2020,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,1.0,1.0,170.0,97.0,94.0,1.0,4.0
+2020,Southwest Finland,72,Higher university degree (Master),10,Services,4.0,,27.0,96.0,100.0,,
+2020,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,4.0,4.0,1329.0,85.0,86.0,7.0,6.0
+2020,Whole country,62,University of applied sciences degree,01,Education,5.0,9.0,171.0,68.0,77.0,17.0,12.0
+2020,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,6.0,1176.0,70.0,73.0,19.0,14.0
+2020,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",6.0,7.0,69.0,74.0,82.0,13.0,11.0
+2020,Whole country,62,University of applied sciences degree,04,"Business, administration and law",5.0,4.0,4555.0,83.0,84.0,8.0,7.0
+2020,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",7.0,17.0,46.0,67.0,70.0,9.0,10.0
+2020,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,3.0,1784.0,81.0,84.0,11.0,8.0
+2020,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,4733.0,85.0,88.0,8.0,7.0
+2020,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,4.0,487.0,80.0,85.0,13.0,8.0
+2020,Whole country,62,University of applied sciences degree,09,Health and welfare,2.0,1.0,8524.0,93.0,91.0,4.0,3.0
+2020,Whole country,62,University of applied sciences degree,10,Services,4.0,3.0,1790.0,79.0,81.0,14.0,11.0
+2020,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,23335.0,86.0,87.0,8.0,6.0
+2020,Whole country,63,University bachelor degree,01,Education,2.0,28.0,1454.0,68.0,85.0,2.0,4.0
+2020,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,47.0,1899.0,49.0,66.0,3.0,14.0
+2020,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,38.0,1507.0,60.0,81.0,1.0,6.0
+2020,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,34.0,1880.0,65.0,86.0,1.0,6.0
+2020,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,50.0,940.0,47.0,78.0,2.0,7.0
+2020,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,29.0,775.0,68.0,85.0,2.0,4.0
+2020,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,36.0,1385.0,62.0,86.0,2.0,6.0
+2020,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,42.0,241.0,57.0,84.0,1.0,8.0
+2020,Whole country,63,University bachelor degree,09,Health and welfare,1.0,21.0,507.0,78.0,88.0,0.0,4.0
+2020,Whole country,63,University bachelor degree,10,Services,0.0,14.0,224.0,85.0,93.0,,4.0
+2020,Whole country,63,University bachelor degree,SS,Field of education total,1.0,36.0,10812.0,61.0,81.0,2.0,7.0
+2020,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,3.0,34.0,97.0,96.0,,
+2020,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,6.0,1.0,200.0,86.0,83.0,9.0,11.0
+2020,Whole country,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,1.0,,,,
+2020,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,1.0,747.0,90.0,91.0,6.0,5.0
+2020,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,2.0,,,,
+2020,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),1.0,1.0,185.0,95.0,93.0,3.0,4.0
+2020,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",2.0,1.0,537.0,92.0,94.0,5.0,5.0
+2020,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,47.0,96.0,95.0,4.0,5.0
+2020,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,1.0,1239.0,96.0,96.0,2.0,1.0
+2020,Whole country,71,Higher university of applied sciences degree (Master),10,Services,,0.0,244.0,91.0,85.0,9.0,11.0
+2020,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,1.0,3236.0,93.0,93.0,4.0,4.0
+2020,Whole country,72,Higher university degree (Master),01,Education,4.0,2.0,1750.0,89.0,89.0,5.0,4.0
+2020,Whole country,72,Higher university degree (Master),02,Arts and humanities,8.0,3.0,2444.0,75.0,79.0,14.0,10.0
+2020,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",3.0,2.0,2026.0,89.0,88.0,6.0,4.0
+2020,Whole country,72,Higher university degree (Master),04,"Business, administration and law",4.0,2.0,2760.0,89.0,90.0,5.0,4.0
+2020,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,3.0,1120.0,83.0,84.0,8.0,5.0
+2020,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),6.0,2.0,1071.0,88.0,89.0,4.0,4.0
+2020,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,2.0,2219.0,88.0,90.0,6.0,5.0
+2020,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",4.0,2.0,332.0,88.0,87.0,6.0,4.0
+2020,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,1.0,1409.0,95.0,94.0,1.0,2.0
+2020,Whole country,72,Higher university degree (Master),10,Services,3.0,1.0,357.0,93.0,95.0,4.0,3.0
+2020,Whole country,72,Higher university degree (Master),SS,Field of education total,4.0,2.0,15488.0,87.0,88.0,6.0,5.0
+2021,Southwest Finland,62,University of applied sciences degree,01,Education,10.0,10.0,21.0,81.0,75.0,,6.0
+2021,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,3.0,3.0,129.0,72.0,82.0,22.0,11.0
+2021,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,9.0,,91.0,,9.0
+2021,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",2.0,2.0,437.0,91.0,87.0,5.0,4.0
+2021,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,,2.0,,,,
+2021,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,8.0,138.0,80.0,86.0,7.0,7.0
+2021,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,2.0,435.0,91.0,93.0,6.0,3.0
+2021,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,5.0,43.0,88.0,82.0,7.0,12.0
+2021,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,3.0,1.0,742.0,93.0,92.0,3.0,2.0
+2021,Southwest Finland,62,University of applied sciences degree,10,Services,2.0,3.0,89.0,87.0,92.0,8.0,1.0
+2021,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,2.0,2.0,2045.0,90.0,90.0,6.0,4.0
+2021,Southwest Finland,63,University bachelor degree,01,Education,1.0,26.0,164.0,73.0,88.0,1.0,4.0
+2021,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,56.0,267.0,42.0,70.0,0.0,10.0
+2021,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,42.0,180.0,57.0,78.0,1.0,5.0
+2021,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",0.0,39.0,271.0,59.0,87.0,1.0,2.0
+2021,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,61.0,186.0,38.0,72.0,,8.0
+2021,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),,41.0,69.0,58.0,81.0,1.0,8.0
+2021,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,39.0,49.0,,81.0,,10.0
+2021,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,25.0,12.0,,,,
+2021,Southwest Finland,63,University bachelor degree,09,Health and welfare,,30.0,37.0,70.0,93.0,,
+2021,Southwest Finland,63,University bachelor degree,10,Services,,,16.0,100.0,94.0,,
+2021,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,44.0,1251.0,55.0,80.0,1.0,6.0
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,2.0,,,,
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,20.0,,15.0,60.0,100.0,20.0,
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",4.0,,97.0,93.0,96.0,3.0,3.0
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,1.0,,,,
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,8.0,,,,
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",2.0,,61.0,97.0,96.0,2.0,2.0
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,1.0,,,,
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,3.0,1.0,117.0,96.0,95.0,1.0,1.0
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,9.0,,11.0,,100.0,,
+2021,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,4.0,0.0,313.0,93.0,96.0,3.0,2.0
+2021,Southwest Finland,72,Higher university degree (Master),01,Education,4.0,1.0,181.0,88.0,87.0,7.0,4.0
+2021,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,8.0,3.0,278.0,76.0,83.0,12.0,7.0
+2021,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",6.0,2.0,193.0,87.0,90.0,6.0,3.0
+2021,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",2.0,2.0,247.0,90.0,90.0,6.0,4.0
+2021,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,2.0,157.0,84.0,84.0,9.0,6.0
+2021,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),3.0,3.0,102.0,90.0,85.0,4.0,2.0
+2021,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",,,117.0,97.0,92.0,3.0,3.0
+2021,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,20.0,95.0,100.0,5.0,
+2021,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,2.0,5.0,144.0,92.0,93.0,1.0,2.0
+2021,Southwest Finland,72,Higher university degree (Master),10,Services,,,22.0,95.0,89.0,5.0,
+2021,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,4.0,2.0,1461.0,87.0,88.0,7.0,4.0
+2021,Whole country,62,University of applied sciences degree,01,Education,4.0,9.0,226.0,76.0,80.0,11.0,9.0
+2021,Whole country,62,University of applied sciences degree,02,Arts and humanities,6.0,4.0,1185.0,71.0,81.0,19.0,11.0
+2021,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",5.0,7.0,56.0,66.0,88.0,21.0,7.0
+2021,Whole country,62,University of applied sciences degree,04,"Business, administration and law",5.0,3.0,5042.0,87.0,87.0,5.0,4.0
+2021,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,5.0,41.0,80.0,73.0,15.0,11.0
+2021,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),5.0,4.0,1746.0,83.0,89.0,8.0,6.0
+2021,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,3.0,4502.0,90.0,93.0,5.0,3.0
+2021,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",3.0,3.0,471.0,83.0,86.0,11.0,8.0
+2021,Whole country,62,University of applied sciences degree,09,Health and welfare,2.0,1.0,8293.0,94.0,92.0,2.0,2.0
+2021,Whole country,62,University of applied sciences degree,10,Services,3.0,3.0,1918.0,88.0,87.0,6.0,5.0
+2021,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,3.0,23480.0,89.0,90.0,5.0,4.0
+2021,Whole country,63,University bachelor degree,01,Education,1.0,32.0,1662.0,67.0,88.0,1.0,4.0
+2021,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,45.0,1919.0,51.0,71.0,3.0,9.0
+2021,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,37.0,1772.0,61.0,81.0,1.0,5.0
+2021,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,31.0,2102.0,68.0,89.0,0.0,3.0
+2021,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,46.0,1267.0,51.0,76.0,1.0,5.0
+2021,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,27.0,943.0,72.0,86.0,1.0,3.0
+2021,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,35.0,1481.0,64.0,88.0,0.0,3.0
+2021,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,39.0,350.0,58.0,87.0,1.0,3.0
+2021,Whole country,63,University bachelor degree,09,Health and welfare,0.0,24.0,543.0,75.0,88.0,1.0,2.0
+2021,Whole country,63,University bachelor degree,10,Services,,15.0,257.0,84.0,93.0,1.0,3.0
+2021,Whole country,63,University bachelor degree,SS,Field of education total,1.0,35.0,12296.0,63.0,83.0,1.0,5.0
+2021,Whole country,71,Higher university of applied sciences degree (Master),01,Education,3.0,3.0,40.0,88.0,97.0,8.0,
+2021,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,6.0,1.0,233.0,89.0,90.0,4.0,6.0
+2021,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,1.0,933.0,94.0,94.0,2.0,3.0
+2021,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,2.0,,,,
+2021,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),2.0,1.0,220.0,94.0,92.0,3.0,4.0
+2021,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",2.0,1.0,598.0,95.0,97.0,1.0,2.0
+2021,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",2.0,5.0,44.0,89.0,93.0,5.0,
+2021,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,2.0,0.0,1318.0,97.0,96.0,1.0,1.0
+2021,Whole country,71,Higher university of applied sciences degree (Master),10,Services,2.0,0.0,324.0,93.0,94.0,5.0,3.0
+2021,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,1.0,3712.0,95.0,95.0,2.0,2.0
+2021,Whole country,72,Higher university degree (Master),01,Education,3.0,1.0,1952.0,92.0,89.0,4.0,3.0
+2021,Whole country,72,Higher university degree (Master),02,Arts and humanities,8.0,4.0,3008.0,77.0,82.0,11.0,8.0
+2021,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",3.0,2.0,2315.0,91.0,91.0,5.0,3.0
+2021,Whole country,72,Higher university degree (Master),04,"Business, administration and law",3.0,1.0,3287.0,92.0,92.0,4.0,3.0
+2021,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,2.0,1421.0,86.0,86.0,7.0,5.0
+2021,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),4.0,1.0,1337.0,92.0,90.0,3.0,3.0
+2021,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,1.0,2247.0,94.0,93.0,3.0,2.0
+2021,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",5.0,2.0,465.0,88.0,91.0,6.0,3.0
+2021,Whole country,72,Higher university degree (Master),09,Health and welfare,1.0,2.0,1446.0,95.0,93.0,2.0,1.0
+2021,Whole country,72,Higher university degree (Master),10,Services,2.0,1.0,307.0,94.0,94.0,3.0,1.0
+2021,Whole country,72,Higher university degree (Master),SS,Field of education total,4.0,2.0,17785.0,89.0,90.0,5.0,3.0
+2022,Southwest Finland,62,University of applied sciences degree,01,Education,,,6.0,,100.0,,
+2022,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,12.0,7.0,118.0,64.0,76.0,17.0,16.0
+2022,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,6.0,,,,
+2022,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",2.0,3.0,408.0,91.0,90.0,4.0,3.0
+2022,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,,5.0,,,,
+2022,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),2.0,3.0,120.0,91.0,87.0,5.0,4.0
+2022,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,2.0,413.0,93.0,93.0,4.0,5.0
+2022,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,,21.0,95.0,84.0,5.0,5.0
+2022,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,2.0,2.0,712.0,93.0,94.0,3.0,2.0
+2022,Southwest Finland,62,University of applied sciences degree,10,Services,2.0,2.0,95.0,87.0,85.0,8.0,6.0
+2022,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,2.0,3.0,1904.0,90.0,91.0,5.0,4.0
+2022,Southwest Finland,63,University bachelor degree,01,Education,,19.0,187.0,80.0,88.0,1.0,6.0
+2022,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,47.0,285.0,51.0,74.0,1.0,8.0
+2022,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,37.0,185.0,62.0,87.0,1.0,3.0
+2022,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",,31.0,361.0,68.0,90.0,1.0,4.0
+2022,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,47.0,203.0,53.0,81.0,0.0,8.0
+2022,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,24.0,111.0,75.0,81.0,,5.0
+2022,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,33.0,42.0,,89.0,,
+2022,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,6.0,,,,
+2022,Southwest Finland,63,University bachelor degree,09,Health and welfare,2.0,17.0,42.0,81.0,95.0,,
+2022,Southwest Finland,63,University bachelor degree,10,Services,,,8.0,,100.0,,
+2022,Southwest Finland,63,University bachelor degree,SS,Field of education total,0.0,35.0,1430.0,64.0,84.0,1.0,5.0
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,4.0,,,,
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,16.0,94.0,77.0,6.0,23.0
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,1.0,,,,
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",,,83.0,99.0,93.0,1.0,5.0
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,1.0,,,,
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,5.0,,,,
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",1.0,,74.0,97.0,96.0,1.0,
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,4.0,,,,
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,2.0,,119.0,97.0,96.0,1.0,1.0
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,18.0,,100.0,,
+2022,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,,325.0,98.0,95.0,1.0,3.0
+2022,Southwest Finland,72,Higher university degree (Master),01,Education,3.0,2.0,151.0,89.0,90.0,7.0,6.0
+2022,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,3.0,4.0,235.0,84.0,82.0,9.0,9.0
+2022,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",3.0,1.0,191.0,91.0,90.0,5.0,4.0
+2022,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",2.0,1.0,273.0,91.0,92.0,5.0,2.0
+2022,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",2.0,2.0,156.0,87.0,87.0,9.0,2.0
+2022,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),2.0,,94.0,93.0,88.0,5.0,6.0
+2022,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",1.0,1.0,117.0,96.0,95.0,3.0,3.0
+2022,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,9.0,,100.0,,
+2022,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,2.0,2.0,166.0,96.0,96.0,,
+2022,Southwest Finland,72,Higher university degree (Master),10,Services,,,14.0,100.0,96.0,,4.0
+2022,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,2.0,2.0,1406.0,90.0,90.0,5.0,4.0
+2022,Whole country,62,University of applied sciences degree,01,Education,5.0,6.0,189.0,81.0,79.0,8.0,10.0
+2022,Whole country,62,University of applied sciences degree,02,Arts and humanities,7.0,4.0,1062.0,72.0,78.0,17.0,13.0
+2022,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",4.0,,28.0,75.0,87.0,21.0,7.0
+2022,Whole country,62,University of applied sciences degree,04,"Business, administration and law",4.0,3.0,5043.0,89.0,88.0,5.0,4.0
+2022,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",5.0,3.0,40.0,90.0,86.0,3.0,
+2022,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),3.0,3.0,1781.0,87.0,88.0,7.0,6.0
+2022,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,3.0,4373.0,91.0,92.0,5.0,4.0
+2022,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,2.0,425.0,89.0,88.0,8.0,6.0
+2022,Whole country,62,University of applied sciences degree,09,Health and welfare,2.0,1.0,8564.0,94.0,92.0,2.0,2.0
+2022,Whole country,62,University of applied sciences degree,10,Services,2.0,3.0,1838.0,89.0,89.0,6.0,4.0
+2022,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,2.0,23343.0,90.0,90.0,5.0,4.0
+2022,Whole country,63,University bachelor degree,01,Education,1.0,25.0,1863.0,72.0,87.0,1.0,4.0
+2022,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,43.0,1885.0,53.0,73.0,2.0,8.0
+2022,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",0.0,35.0,1674.0,64.0,85.0,1.0,4.0
+2022,Whole country,63,University bachelor degree,04,"Business, administration and law",0.0,29.0,2339.0,70.0,90.0,1.0,2.0
+2022,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,46.0,1143.0,53.0,77.0,1.0,6.0
+2022,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),0.0,25.0,1014.0,74.0,86.0,1.0,3.0
+2022,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,34.0,1797.0,64.0,88.0,1.0,3.0
+2022,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,42.0,237.0,57.0,87.0,0.0,4.0
+2022,Whole country,63,University bachelor degree,09,Health and welfare,1.0,19.0,508.0,79.0,90.0,1.0,1.0
+2022,Whole country,63,University bachelor degree,10,Services,,16.0,258.0,84.0,94.0,,3.0
+2022,Whole country,63,University bachelor degree,SS,Field of education total,1.0,33.0,12718.0,65.0,84.0,1.0,4.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),01,Education,3.0,3.0,68.0,91.0,94.0,3.0,3.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,1.0,2.0,298.0,92.0,88.0,5.0,7.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),03,"Social sciences, journalism and information",,,1.0,,,,
+2022,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",1.0,1.0,1047.0,94.0,93.0,3.0,3.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,3.0,,,,
+2022,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),2.0,0.0,262.0,95.0,97.0,3.0,2.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",1.0,0.0,681.0,97.0,96.0,2.0,1.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",2.0,,49.0,96.0,89.0,2.0,4.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,0.0,1466.0,98.0,96.0,1.0,1.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),10,Services,2.0,1.0,320.0,96.0,96.0,1.0,2.0
+2022,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,1.0,4195.0,96.0,95.0,2.0,2.0
+2022,Whole country,72,Higher university degree (Master),01,Education,3.0,2.0,1730.0,91.0,90.0,5.0,4.0
+2022,Whole country,72,Higher university degree (Master),02,Arts and humanities,6.0,3.0,2213.0,82.0,82.0,9.0,8.0
+2022,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",2.0,2.0,2116.0,92.0,91.0,3.0,3.0
+2022,Whole country,72,Higher university degree (Master),04,"Business, administration and law",2.0,1.0,2974.0,95.0,93.0,3.0,2.0
+2022,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,3.0,1049.0,86.0,88.0,6.0,4.0
+2022,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),3.0,1.0,1034.0,93.0,92.0,3.0,2.0
+2022,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,1.0,2215.0,94.0,94.0,3.0,2.0
+2022,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",7.0,2.0,244.0,89.0,90.0,2.0,3.0
+2022,Whole country,72,Higher university degree (Master),09,Health and welfare,2.0,1.0,1472.0,96.0,94.0,1.0,1.0
+2022,Whole country,72,Higher university degree (Master),10,Services,1.0,,215.0,93.0,95.0,5.0,1.0
+2022,Whole country,72,Higher university degree (Master),SS,Field of education total,3.0,1.0,15262.0,91.0,91.0,4.0,3.0
+2023,Southwest Finland,62,University of applied sciences degree,01,Education,10.0,10.0,10.0,60.0,80.0,20.0,15.0
+2023,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,5.0,4.0,100.0,65.0,77.0,26.0,19.0
+2023,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,2.0,,,,
+2023,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",2.0,2.0,429.0,90.0,88.0,7.0,5.0
+2023,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,,5.0,,,,
+2023,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),6.0,2.0,129.0,83.0,83.0,9.0,7.0
+2023,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,2.0,444.0,91.0,92.0,6.0,5.0
+2023,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,3.0,30.0,93.0,88.0,3.0,5.0
+2023,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,1.0,3.0,724.0,94.0,94.0,2.0,2.0
+2023,Southwest Finland,62,University of applied sciences degree,10,Services,2.0,1.0,92.0,90.0,91.0,7.0,1.0
+2023,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,2.0,3.0,1965.0,90.0,90.0,6.0,5.0
+2023,Southwest Finland,63,University bachelor degree,01,Education,1.0,23.0,195.0,76.0,87.0,1.0,4.0
+2023,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,43.0,268.0,53.0,69.0,3.0,9.0
+2023,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,44.0,192.0,55.0,80.0,,7.0
+2023,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",,33.0,270.0,67.0,92.0,,3.0
+2023,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",,44.0,204.0,53.0,76.0,2.0,8.0
+2023,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),2.0,27.0,104.0,70.0,84.0,1.0,10.0
+2023,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,26.0,47.0,70.0,86.0,4.0,8.0
+2023,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,3.0,,100.0,,
+2023,Southwest Finland,63,University bachelor degree,09,Health and welfare,,23.0,56.0,77.0,95.0,,3.0
+2023,Southwest Finland,63,University bachelor degree,10,Services,,,8.0,,100.0,,
+2023,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,35.0,1347.0,63.0,82.0,1.0,6.0
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,4.0,,,,
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,23.0,83.0,87.0,17.0,
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",4.0,,113.0,96.0,96.0,1.0,3.0
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,14.0,,,,
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,65.0,97.0,97.0,3.0,2.0
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,5.0,,,,
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,3.0,1.0,120.0,94.0,97.0,3.0,
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,17.0,100.0,100.0,,
+2023,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,0.0,361.0,95.0,96.0,3.0,1.0
+2023,Southwest Finland,72,Higher university degree (Master),01,Education,3.0,2.0,181.0,90.0,90.0,6.0,3.0
+2023,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,5.0,5.0,215.0,80.0,81.0,10.0,9.0
+2023,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",3.0,2.0,155.0,87.0,91.0,8.0,4.0
+2023,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",1.0,0.0,272.0,94.0,91.0,4.0,5.0
+2023,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",3.0,5.0,193.0,85.0,88.0,8.0,4.0
+2023,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),2.0,,83.0,93.0,92.0,5.0,5.0
+2023,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",1.0,,109.0,94.0,95.0,5.0,3.0
+2023,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",8.0,,13.0,85.0,100.0,8.0,
+2023,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,1.0,1.0,173.0,99.0,93.0,,3.0
+2023,Southwest Finland,72,Higher university degree (Master),10,Services,,,21.0,100.0,82.0,,
+2023,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,3.0,2.0,1415.0,90.0,89.0,6.0,5.0
+2023,Whole country,62,University of applied sciences degree,01,Education,5.0,7.0,135.0,77.0,80.0,10.0,10.0
+2023,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,5.0,1107.0,69.0,75.0,21.0,15.0
+2023,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",4.0,8.0,24.0,75.0,77.0,13.0,13.0
+2023,Whole country,62,University of applied sciences degree,04,"Business, administration and law",3.0,3.0,4883.0,87.0,87.0,7.0,5.0
+2023,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",2.0,10.0,42.0,81.0,78.0,7.0,12.0
+2023,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,2.0,1735.0,85.0,84.0,9.0,9.0
+2023,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,3.0,4403.0,88.0,90.0,8.0,6.0
+2023,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",2.0,3.0,486.0,84.0,89.0,11.0,4.0
+2023,Whole country,62,University of applied sciences degree,09,Health and welfare,2.0,1.0,8060.0,95.0,93.0,2.0,2.0
+2023,Whole country,62,University of applied sciences degree,10,Services,3.0,2.0,1643.0,88.0,89.0,7.0,4.0
+2023,Whole country,62,University of applied sciences degree,SS,Field of education total,3.0,2.0,22518.0,89.0,89.0,7.0,5.0
+2023,Whole country,63,University bachelor degree,01,Education,1.0,27.0,1878.0,71.0,87.0,1.0,5.0
+2023,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,43.0,1724.0,53.0,70.0,2.0,9.0
+2023,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,35.0,1607.0,63.0,82.0,1.0,6.0
+2023,Whole country,63,University bachelor degree,04,"Business, administration and law",0.0,30.0,2115.0,69.0,90.0,1.0,3.0
+2023,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,44.0,1132.0,54.0,75.0,1.0,8.0
+2023,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,29.0,1029.0,68.0,83.0,1.0,6.0
+2023,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,37.0,1867.0,61.0,87.0,1.0,5.0
+2023,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",0.0,39.0,238.0,60.0,86.0,0.0,4.0
+2023,Whole country,63,University bachelor degree,09,Health and welfare,1.0,20.0,568.0,78.0,88.0,0.0,2.0
+2023,Whole country,63,University bachelor degree,10,Services,,19.0,270.0,81.0,93.0,,2.0
+2023,Whole country,63,University bachelor degree,SS,Field of education total,1.0,34.0,12428.0,64.0,83.0,1.0,5.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),01,Education,,,40.0,98.0,95.0,3.0,5.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,2.0,1.0,252.0,85.0,89.0,11.0,5.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,0.0,1169.0,95.0,93.0,3.0,4.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,3.0,,,,
+2023,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),1.0,1.0,241.0,96.0,94.0,2.0,3.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",4.0,1.0,732.0,93.0,96.0,2.0,2.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",3.0,,76.0,96.0,91.0,1.0,7.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,2.0,1.0,1650.0,96.0,97.0,1.0,1.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),10,Services,3.0,1.0,347.0,94.0,92.0,3.0,5.0
+2023,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,1.0,4510.0,94.0,94.0,3.0,3.0
+2023,Whole country,72,Higher university degree (Master),01,Education,3.0,1.0,1733.0,92.0,91.0,4.0,4.0
+2023,Whole country,72,Higher university degree (Master),02,Arts and humanities,7.0,3.0,2100.0,78.0,81.0,12.0,9.0
+2023,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",3.0,2.0,1953.0,91.0,92.0,4.0,3.0
+2023,Whole country,72,Higher university degree (Master),04,"Business, administration and law",2.0,1.0,2728.0,93.0,92.0,3.0,3.0
+2023,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,2.0,1148.0,86.0,87.0,7.0,5.0
+2023,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),6.0,1.0,1146.0,89.0,91.0,5.0,3.0
+2023,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",3.0,1.0,2153.0,92.0,93.0,4.0,3.0
+2023,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",7.0,1.0,251.0,89.0,92.0,3.0,3.0
+2023,Whole country,72,Higher university degree (Master),09,Health and welfare,1.0,1.0,1501.0,96.0,95.0,1.0,2.0
+2023,Whole country,72,Higher university degree (Master),10,Services,1.0,2.0,286.0,95.0,94.0,2.0,1.0
+2023,Whole country,72,Higher university degree (Master),SS,Field of education total,4.0,2.0,14999.0,90.0,90.0,5.0,4.0
+2024,Southwest Finland,62,University of applied sciences degree,01,Education,,,9.0,,,,
+2024,Southwest Finland,62,University of applied sciences degree,02,Arts and humanities,3.0,2.0,113.0,64.0,66.0,32.0,16.0
+2024,Southwest Finland,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,2.0,,,,
+2024,Southwest Finland,62,University of applied sciences degree,04,"Business, administration and law",1.0,4.0,487.0,88.0,89.0,7.0,6.0
+2024,Southwest Finland,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",,,8.0,,,,
+2024,Southwest Finland,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),4.0,5.0,141.0,79.0,86.0,13.0,9.0
+2024,Southwest Finland,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",1.0,3.0,453.0,89.0,91.0,7.0,7.0
+2024,Southwest Finland,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",,,18.0,94.0,95.0,6.0,
+2024,Southwest Finland,62,University of applied sciences degree,09,Health and welfare,1.0,1.0,763.0,94.0,92.0,4.0,3.0
+2024,Southwest Finland,62,University of applied sciences degree,10,Services,4.0,1.0,113.0,86.0,91.0,10.0,4.0
+2024,Southwest Finland,62,University of applied sciences degree,SS,Field of education total,1.0,3.0,2107.0,88.0,89.0,8.0,6.0
+2024,Southwest Finland,63,University bachelor degree,01,Education,2.0,23.0,186.0,72.0,90.0,3.0,4.0
+2024,Southwest Finland,63,University bachelor degree,02,Arts and humanities,1.0,49.0,259.0,47.0,69.0,4.0,11.0
+2024,Southwest Finland,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,41.0,202.0,56.0,80.0,1.0,5.0
+2024,Southwest Finland,63,University bachelor degree,04,"Business, administration and law",1.0,33.0,307.0,65.0,88.0,1.0,5.0
+2024,Southwest Finland,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,59.0,216.0,38.0,83.0,2.0,7.0
+2024,Southwest Finland,63,University bachelor degree,06,Information and Communication Technologies (ICT),,30.0,135.0,68.0,87.0,1.0,6.0
+2024,Southwest Finland,63,University bachelor degree,07,"Engineering, manufacturing and construction",,46.0,82.0,52.0,80.0,1.0,7.0
+2024,Southwest Finland,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",,,6.0,,,,
+2024,Southwest Finland,63,University bachelor degree,09,Health and welfare,,22.0,58.0,78.0,88.0,,
+2024,Southwest Finland,63,University bachelor degree,10,Services,,,20.0,100.0,,,
+2024,Southwest Finland,63,University bachelor degree,SS,Field of education total,1.0,39.0,1471.0,58.0,82.0,2.0,6.0
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),01,Education,,,6.0,,,,
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),02,Arts and humanities,,,17.0,94.0,69.0,6.0,13.0
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,1.0,129.0,94.0,96.0,3.0,2.0
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,1.0,,,,
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),,,19.0,100.0,,,
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",,,82.0,94.0,95.0,6.0,5.0
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,5.0,,,,
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),09,Health and welfare,,,147.0,99.0,95.0,1.0,2.0
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),10,Services,,,20.0,100.0,,,6.0
+2024,Southwest Finland,71,Higher university of applied sciences degree (Master),SS,Field of education total,1.0,0.0,426.0,96.0,94.0,3.0,4.0
+2024,Southwest Finland,72,Higher university degree (Master),01,Education,2.0,1.0,186.0,90.0,93.0,7.0,4.0
+2024,Southwest Finland,72,Higher university degree (Master),02,Arts and humanities,6.0,3.0,222.0,77.0,85.0,14.0,9.0
+2024,Southwest Finland,72,Higher university degree (Master),03,"Social sciences, journalism and information",2.0,2.0,190.0,88.0,91.0,8.0,3.0
+2024,Southwest Finland,72,Higher university degree (Master),04,"Business, administration and law",2.0,2.0,254.0,88.0,94.0,7.0,1.0
+2024,Southwest Finland,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",5.0,3.0,206.0,85.0,91.0,6.0,4.0
+2024,Southwest Finland,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),5.0,3.0,108.0,85.0,94.0,7.0,6.0
+2024,Southwest Finland,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",2.0,1.0,140.0,89.0,90.0,8.0,7.0
+2024,Southwest Finland,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",,,20.0,95.0,,5.0,
+2024,Southwest Finland,72,Higher university degree (Master),09,Health and welfare,1.0,3.0,160.0,94.0,96.0,3.0,1.0
+2024,Southwest Finland,72,Higher university degree (Master),10,Services,,,26.0,100.0,93.0,,7.0
+2024,Southwest Finland,72,Higher university degree (Master),SS,Field of education total,3.0,2.0,1512.0,87.0,91.0,8.0,4.0
+2024,Whole country,62,University of applied sciences degree,01,Education,3.0,9.0,180.0,78.0,82.0,9.0,8.0
+2024,Whole country,62,University of applied sciences degree,02,Arts and humanities,5.0,5.0,1160.0,65.0,70.0,26.0,18.0
+2024,Whole country,62,University of applied sciences degree,03,"Social sciences, journalism and information",,,25.0,68.0,79.0,32.0,14.0
+2024,Whole country,62,University of applied sciences degree,04,"Business, administration and law",3.0,4.0,5161.0,85.0,87.0,8.0,6.0
+2024,Whole country,62,University of applied sciences degree,05,"Natural sciences, mathematics and statistics",10.0,2.0,49.0,78.0,85.0,10.0,8.0
+2024,Whole country,62,University of applied sciences degree,06,Information and Communication Technologies (ICT),5.0,4.0,1921.0,77.0,86.0,14.0,8.0
+2024,Whole country,62,University of applied sciences degree,07,"Engineering, manufacturing and construction",2.0,4.0,4462.0,86.0,89.0,9.0,7.0
+2024,Whole country,62,University of applied sciences degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,4.0,473.0,85.0,89.0,10.0,7.0
+2024,Whole country,62,University of applied sciences degree,09,Health and welfare,1.0,1.0,8939.0,93.0,93.0,4.0,3.0
+2024,Whole country,62,University of applied sciences degree,10,Services,3.0,2.0,1780.0,88.0,90.0,7.0,4.0
+2024,Whole country,62,University of applied sciences degree,SS,Field of education total,2.0,3.0,24150.0,87.0,89.0,8.0,6.0
+2024,Whole country,63,University bachelor degree,01,Education,1.0,27.0,2119.0,70.0,87.0,2.0,5.0
+2024,Whole country,63,University bachelor degree,02,Arts and humanities,1.0,45.0,1785.0,51.0,70.0,3.0,13.0
+2024,Whole country,63,University bachelor degree,03,"Social sciences, journalism and information",1.0,38.0,1705.0,59.0,83.0,2.0,7.0
+2024,Whole country,63,University bachelor degree,04,"Business, administration and law",1.0,32.0,2418.0,66.0,87.0,1.0,5.0
+2024,Whole country,63,University bachelor degree,05,"Natural sciences, mathematics and statistics",1.0,48.0,1155.0,49.0,76.0,1.0,9.0
+2024,Whole country,63,University bachelor degree,06,Information and Communication Technologies (ICT),1.0,31.0,1167.0,66.0,84.0,3.0,6.0
+2024,Whole country,63,University bachelor degree,07,"Engineering, manufacturing and construction",1.0,38.0,2014.0,60.0,84.0,1.0,7.0
+2024,Whole country,63,University bachelor degree,08,"Agriculture, forestry, fisheries and veterinary",1.0,44.0,229.0,54.0,86.0,2.0,4.0
+2024,Whole country,63,University bachelor degree,09,Health and welfare,1.0,17.0,574.0,80.0,90.0,1.0,2.0
+2024,Whole country,63,University bachelor degree,10,Services,0.0,14.0,255.0,84.0,93.0,1.0,2.0
+2024,Whole country,63,University bachelor degree,SS,Field of education total,1.0,35.0,13421.0,62.0,83.0,2.0,7.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),01,Education,3.0,2.0,59.0,92.0,96.0,3.0,4.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),02,Arts and humanities,3.0,1.0,245.0,89.0,90.0,7.0,8.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),04,"Business, administration and law",2.0,1.0,1378.0,92.0,95.0,6.0,3.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),05,"Natural sciences, mathematics and statistics",,,3.0,,,,
+2024,Whole country,71,Higher university of applied sciences degree (Master),06,Information and Communication Technologies (ICT),1.0,1.0,282.0,95.0,95.0,3.0,2.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),07,"Engineering, manufacturing and construction",4.0,1.0,803.0,92.0,96.0,3.0,3.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),08,"Agriculture, forestry, fisheries and veterinary",2.0,,66.0,95.0,92.0,3.0,2.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),09,Health and welfare,1.0,1.0,1878.0,97.0,97.0,1.0,2.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),10,Services,2.0,,316.0,96.0,96.0,2.0,2.0
+2024,Whole country,71,Higher university of applied sciences degree (Master),SS,Field of education total,2.0,1.0,5030.0,94.0,95.0,3.0,3.0
+2024,Whole country,72,Higher university degree (Master),01,Education,2.0,2.0,1877.0,90.0,91.0,6.0,4.0
+2024,Whole country,72,Higher university degree (Master),02,Arts and humanities,6.0,4.0,2217.0,75.0,83.0,15.0,8.0
+2024,Whole country,72,Higher university degree (Master),03,"Social sciences, journalism and information",3.0,2.0,2313.0,88.0,92.0,7.0,4.0
+2024,Whole country,72,Higher university degree (Master),04,"Business, administration and law",2.0,2.0,2866.0,92.0,94.0,4.0,3.0
+2024,Whole country,72,Higher university degree (Master),05,"Natural sciences, mathematics and statistics",4.0,4.0,1226.0,84.0,89.0,9.0,4.0
+2024,Whole country,72,Higher university degree (Master),06,Information and Communication Technologies (ICT),4.0,2.0,1346.0,87.0,91.0,7.0,4.0
+2024,Whole country,72,Higher university degree (Master),07,"Engineering, manufacturing and construction",4.0,1.0,2567.0,90.0,92.0,5.0,5.0
+2024,Whole country,72,Higher university degree (Master),08,"Agriculture, forestry, fisheries and veterinary",5.0,0.0,285.0,89.0,88.0,5.0,5.0
+2024,Whole country,72,Higher university degree (Master),09,Health and welfare,1.0,2.0,1573.0,95.0,96.0,2.0,1.0
+2024,Whole country,72,Higher university degree (Master),10,Services,1.0,1.0,361.0,94.0,94.0,4.0,3.0
+2024,Whole country,72,Higher university degree (Master),SS,Field of education total,3.0,2.0,16631.0,88.0,91.0,7.0,4.0

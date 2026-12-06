@@ -51,6 +51,23 @@ def main():
     s["mape"] = s["mape"].round(1)
     s["inside_80"] = (s["inside_80"] * 100).round(0)
     s.to_csv(WEB / "accuracy_summary.csv", index=False)
+    if (DATA / "graduate_outcomes.csv").exists():
+        go = pd.read_csv(DATA / "graduate_outcomes.csv", dtype={"field_code": str, "level_code": str})
+        go = go[go["level_code"].isin(["62", "63", "71", "72"]) & (go["field_code"] != "99")]
+        names = {"tutkinto1vaiemmin": "graduates", "tyollinen1vpaastayhtosuus": "employed_pct",
+                 "opiskelija1vpaastaosuus": "studying_pct", "tyoton1vpaastaosuus": "unemployed_pct",
+                 "muu1vpaastaosuus": "other_pct", "tyollinen3vpaastayhtosuus": "employed_3y_pct",
+                 "tyoton3vpaastaosuus": "unemployed_3y_pct"}
+        w = (go[go["measure_code"].isin(names)].pivot_table(
+            index=["year", "RegionName", "level_code", "level", "field_code", "field"], columns="measure_code",
+            values="value").rename(columns=names).reset_index())
+        w.columns.name = None
+        w["level"] = w["level"].str.replace(r"^\d+ ", "", regex=True)
+        w.to_csv(WEB / "graduate_outcomes_summary.csv", index=False)
+    if (DATA / "graduates_by_field.csv").exists():
+        gr = pd.read_csv(DATA / "graduates_by_field.csv", dtype={"field_code": str})
+        gs = gr.groupby(["area_name", "year", "sector", "field_code", "field"])["degrees"].sum().reset_index()
+        gs.to_csv(WEB / "degrees_summary.csv", index=False)
     print(f"web data: {len(ol)} occupation rows, {len(da)} data/AI rows, {len(s)} accuracy rows")
 
 

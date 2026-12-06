@@ -111,6 +111,25 @@ if (DATA / "foreign_unemployment_by_region.csv").exists():
     check("foreign unemployment: working-age foreign citizens <= working-age population",
           (fu["foreign_citizens_15_64"] <= fu["population_15_64"]).all())
 
+if (DATA / "graduates_by_field.csv").exists():
+    gr = read("graduates_by_field.csv", dtype={"field_code": str})
+    check("graduates: no negative counts", (gr[["new_students", "students", "degrees"]].fillna(0) >= 0).all().all())
+    tot = gr.groupby(["area_name", "year"])["degrees"].sum().unstack("area_name")
+    check("graduates: Southwest Finland <= whole country", (tot["Southwest Finland"] <= tot["Whole country"]).all())
+    check("graduates: more than 40,000 higher-education degrees a year nationally",
+          (tot["Whole country"] > 40000).all(), f"min {tot['Whole country'].min()}")
+
+if (DATA / "graduate_outcomes.csv").exists():
+    go = read("graduate_outcomes.csv", dtype={"field_code": str, "level_code": str})
+    shares = go[go["measure_code"].str.endswith("osuus")]["value"].dropna()
+    check("graduate outcomes: shares between 0 and 100", shares.between(0, 100).all())
+    k = go[(go["field_code"] == "SS") & (go["RegionName"] == "Whole country")].pivot_table(
+        index=["year", "level_code"], columns="measure_code", values="value")
+    parts = k[["tyollinen1vpaastayht", "opiskelija1vpaasta", "tyoton1vpaasta", "muu1vpaasta"]].sum(axis=1)
+    diff = (parts - k["tutkinto1vaiemmin"]).abs() / k["tutkinto1vaiemmin"]
+    check("graduate outcomes: employed + students + unemployed + others = all graduates", (diff.dropna() < 0.02).all(),
+          f"max difference {diff.max():.1%}")
+
 if (DATA / "salaries_by_occupation.csv").exists():
     s = read("salaries_by_occupation.csv", dtype={"occupation_code": str})
     med = s["median_pay"].dropna()
