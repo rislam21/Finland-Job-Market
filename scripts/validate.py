@@ -129,14 +129,16 @@ if (DATA / "degrees_by_region.csv").exists():
 
 if (DATA / "graduate_outcomes.csv").exists():
     go = read("graduate_outcomes.csv", dtype={"field_code": str, "level_code": str})
-    shares = go[go["measure_code"].str.endswith("osuus")]["value"].dropna()
-    check("graduate outcomes: shares between 0 and 100", shares.between(0, 100).all())
-    k = go[(go["field_code"] == "SS") & (go["RegionName"] == "Whole country")].pivot_table(
-        index=["year", "level_code"], columns="measure_code", values="value")
-    parts = k[["tyollinen1vpaastayht", "opiskelija1vpaasta", "tyoton1vpaasta", "muu1vpaasta"]].sum(axis=1)
-    diff = (parts - k["tutkinto1vaiemmin"]).abs() / k["tutkinto1vaiemmin"]
-    check("graduate outcomes: employed + students + unemployed + others = all graduates", (diff.dropna() < 0.02).all(),
-          f"max difference {diff.max():.1%}")
+    pct_cols = [c for c in go.columns if "_pct_" in c]
+    check("graduate outcomes: shares between 0 and 100", go[pct_cols].stack().dropna().between(0, 100).all())
+    k = go[(go["field_code"] == "SS")].dropna(subset=["graduates_1y", "employed_1y", "students_1y",
+                                                     "unemployed_1y", "other_1y"])
+    parts = k[["employed_1y", "students_1y", "unemployed_1y", "other_1y"]].sum(axis=1)
+    diff = ((parts - k["graduates_1y"]).abs() / k["graduates_1y"]).max()
+    check("graduate outcomes: employed + students + unemployed + others = all graduates", diff < 0.02,
+          f"max difference {diff:.1%}")
+    check("graduate outcomes: whole country and 19 regions", go["RegionName"].nunique() >= 20,
+          f"{go['RegionName'].nunique()} areas")
 
 if (DATA / "salaries_by_occupation.csv").exists():
     s = read("salaries_by_occupation.csv", dtype={"occupation_code": str})

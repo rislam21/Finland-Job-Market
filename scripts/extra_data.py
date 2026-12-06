@@ -398,6 +398,20 @@ def degrees_by_region():
     print(f"  degrees_by_region: {g['RegionName'].nunique()} areas")
 
 
+# measure codes of table 111l -> column names (1y/3y = one/three years after graduation)
+OUTCOME_NAMES = {}
+for _y in ("1", "3"):
+    for _code, _name in [("tutkinto{y}vaiemmin", "graduates"), ("tyollinen{y}vpaastayht", "employed"),
+                         ("tyollinen{y}vpaasta", "full_time_employed"),
+                         ("tyollinenopiskelija{y}vpaasta", "employed_students"),
+                         ("opiskelija{y}vpaasta", "students"), ("tyoton{y}vpaasta", "unemployed"),
+                         ("muu{y}vpaasta", "other")]:
+        OUTCOME_NAMES[_code.format(y=_y)] = f"{_name}_{_y}y"
+        OUTCOME_NAMES[_code.format(y=_y) + "osuus"] = f"{_name}_pct_{_y}y"
+OUTCOME_NAMES["tyollinen1vpaastayhtosuus"] = "employed_pct_1y"
+OUTCOME_NAMES["tyollinen3vpaastayhtosuus"] = "employed_pct_3y"
+
+
 def graduate_outcomes():
     meta = get_metadata(URL_OUTCOME)
     year = var_by(meta, lambda v: all(re.fullmatch(r"\d{4}", x) for x in v["values"]))
@@ -429,9 +443,18 @@ def graduate_outcomes():
     names = region_names()
     df["RegionName"] = df["region_code"].map(lambda c: "Whole country" if c == "SS" else names.get("MK" + c, c))
     df["value"] = pd.to_numeric(df["value"], errors="coerce")
-    keep = ["year", "RegionName", "level_code", "level", "field_code", "field", "measure_code", "measure", "value"]
-    df[keep].to_csv(DATA / "graduate_outcomes.csv", index=False)
-    print(f"  {len(df)} rows")
+    df["measure"] = df["measure_code"].map(OUTCOME_NAMES)
+    # wide format: one row per year, region, degree level and field (keeps the file small)
+    w = df.pivot_table(index=["year", "RegionName", "level_code", "level", "field_code", "field"],
+                       columns="measure", values="value", aggfunc="first").reset_index()
+    w.columns.name = None
+    w["level"] = w["level"].str.replace(r"^\d+ ", "", regex=True)
+    w["year"] = w["year"].astype(int)
+    for c in w.columns:
+        if c.endswith(("_1y", "_3y")):
+            w[c] = w[c].round().astype("Int64")
+    w.to_csv(DATA / "graduate_outcomes.csv", index=False)
+    print(f"  graduate_outcomes: {len(w)} rows, {w['RegionName'].nunique()} areas")
 
 
 if __name__ == "__main__":
