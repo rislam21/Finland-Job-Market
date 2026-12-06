@@ -16,6 +16,14 @@ Extra datasets for the Finland Job Market project.
      data/foreign_unemployment_by_region.csv working-age (15-64) foreign citizens vs unemployed
                                              foreign nationals, compared with the whole population
 
+4. Graduates (Statistics Finland: students and qualifications 12dc, transition to work 111l):
+     data/graduates_by_field.csv       new students, students and degrees at universities of applied
+                                       sciences (AMK) and universities, by field, whole country and
+                                       Southwest Finland (by location of the institution), 2010-
+     data/graduate_outcomes.csv        what graduates do 1 and 3 years after graduating (employed,
+                                       studying, unemployed...), by degree level and field,
+                                       whole country and Southwest Finland (by region of residence)
+
 2. Salaries by occupation (StatFin table 15au, Statistics Finland earnings statistics):
      data/salaries_by_occupation.csv    median, mean, 10th and 90th percentile monthly pay
      data/shortage_vs_pay.csv           latest month vacancies and jobseekers per occupation
@@ -279,9 +287,88 @@ def foreign_unemployment():
           f"{last.loc['Whole country', 'finnish_unemployed_per_100']}")
 
 
+# ------------------------------------------------------------------ 4. graduates
+URL_GRAD = "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/opiskt/12dc.px"
+URL_OUTCOME = "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/sijk/111l.px"
+HIGHER_ED = {"41": "UAS bachelor's", "42": "UAS bachelor's (adult education)", "46": "UAS master's",
+             "51": "University bachelor's and master's"}
+GRAD_CONTENT = {"opiskt-aloit_1a": "new_students", "opiskt-opp_1a": "students", "opiskt-tutk_1a": "degrees"}
+
+
+def graduates():
+    meta = get_metadata(URL_GRAD)
+    year = var_by(meta, lambda v: all(re.fullmatch(r"\d{4}", x) for x in v["values"]))
+    area = var_by(meta, lambda v: "SSS" in v["values"] and any(x.startswith("KU") for x in v["values"]))
+    field = var_by(meta, lambda v: "061" in v["values"])
+    etype = var_by(meta, lambda v: "51" in v["values"] and "41" in v["values"])
+    content = var_by(meta, lambda v: "opiskt-tutk_1a" in v["values"])
+    sw = [a for a in area["values"] if a.startswith("KU") and a[2:] in SOUTHWEST]
+    years = [y for y in year["values"] if int(y) >= FIRST_YEAR]
+    fields = [f for f in field["values"] if f != "SSS"]
+    print(f"Pulling graduates: {len(years)} years, {len(sw)} Southwest Finland municipalities ...")
+    parts = []
+    for i in range(0, len(years), 3):
+        parts.append(query({year["code"]: years[i:i + 3], area["code"]: ["SSS"] + sw, field["code"]: fields,
+                            etype["code"]: [t for t in HIGHER_ED if t in etype["values"]],
+                            content["code"]: list(GRAD_CONTENT)}, URL_GRAD))
+        time.sleep(1.5)
+    df = pd.concat(parts, ignore_index=True)
+    df["value"] = pd.to_numeric(df["value"], errors="coerce").fillna(0)
+    df["area_name"] = df[area["code"] + "_code"].map(lambda c: "Whole country" if c == "SSS" else "Southwest Finland")
+    df["measure"] = df[content["code"] + "_code"].map(GRAD_CONTENT)
+    df = df.rename(columns={year["code"] + "_code": "year", field["code"] + "_code": "field_code",
+                            field["code"]: "field", etype["code"] + "_code": "type_code"})
+    g = (df.groupby(["area_name", "year", "type_code", "field_code", "field", "measure"])["value"].sum()
+         .unstack("measure").reset_index())
+    g.columns.name = None
+    g["type"] = g["type_code"].map(HIGHER_ED)
+    g["sector"] = g["type_code"].map(lambda t: "University" if t == "51" else "UAS (AMK)")
+    g["year"] = g["year"].astype(int)
+    g["broad_field_code"] = g["field_code"].str[:2]
+    for c in GRAD_CONTENT.values():
+        g[c] = g[c].round().astype("Int64")
+    g.to_csv(DATA / "graduates_by_field.csv", index=False)
+    last = g[(g["year"] == g["year"].max())]
+    print("  degrees", g["year"].max(), last.groupby(["area_name", "sector"])["degrees"].sum().to_dict())
+
+
+def graduate_outcomes():
+    meta = get_metadata(URL_OUTCOME)
+    year = var_by(meta, lambda v: all(re.fullmatch(r"\d{4}", x) for x in v["values"]))
+    level = var_by(meta, lambda v: "63" in v["values"] and "72" in v["values"])
+    region = var_by(meta, lambda v: "SS" in v["values"] and "02" in v["values"] and "19" in v["values"])
+    field = var_by(meta, lambda v: "06" in v["values"] and "10" in v["values"] and v is not region)
+    content = var_by(meta, lambda v: v["code"] == "contentscode")
+    others = [v for v in meta if v not in (year, level, region, field, content)]
+    levels = [l for l in ["62", "63", "71", "72", "82"] if l in level["values"]]
+    sel = {year["code"]: year["values"], level["code"]: levels, region["code"]: ["SS", "02"],
+           field["code"]: field["values"], content["code"]: content["values"]}
+    for v in others:
+        sel[v["code"]] = ["S"] if "S" in v["values"] else [v["values"][0]]
+    print("Pulling graduate outcomes ...")
+    for c, t in zip(content["values"], content["valueTexts"]):
+        print(f"  content {c}: {t}")
+    parts = []
+    years = year["values"]
+    for i in range(0, len(years), 6):
+        sel[year["code"]] = years[i:i + 6]
+        parts.append(query(dict(sel), URL_OUTCOME))
+        time.sleep(1.5)
+    df = pd.concat(parts, ignore_index=True)
+    df = df.rename(columns={year["code"] + "_code": "year", level["code"] + "_code": "level_code",
+                            level["code"]: "level", region["code"] + "_code": "region_code",
+                            field["code"] + "_code": "field_code", field["code"]: "field",
+                            content["code"] + "_code": "measure_code", content["code"]: "measure"})
+    df["RegionName"] = df["region_code"].map({"SS": "Whole country", "02": "Southwest Finland"})
+    df["value"] = pd.to_numeric(df["value"], errors="coerce")
+    keep = ["year", "RegionName", "level_code", "level", "field_code", "field", "measure_code", "measure", "value"]
+    df[keep].to_csv(DATA / "graduate_outcomes.csv", index=False)
+    print(f"  {len(df)} rows")
+
+
 if __name__ == "__main__":
     jobseekers_by_area()
-    for step in (foreign_population, foreign_unemployment):
+    for step in (foreign_population, foreign_unemployment, graduates, graduate_outcomes):
         try:
             step()
         except Exception as e:                       # one source failing shouldn't stop the others
