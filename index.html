@@ -67,6 +67,11 @@
   .about-text ol, .about-text ul { padding-left:20px; margin:6px 0; }
   .about-text li { margin-bottom:5px; }
   #sources td, #sources th { text-align:left; vertical-align:top; }
+  .dl { display:block; margin:4px 0 0 auto; font-size:12.5px; padding:3px 9px; color:var(--blue); border-color:#c9dbef; background:#f7fafd; }
+  .dl:hover { background:var(--blue); color:#fff; }
+  #files td, #files th { text-align:left; vertical-align:top; }
+  #files td:first-child { word-break:break-all; min-width:120px; }
+  #files td:nth-child(3), #files th:nth-child(3) { white-space:nowrap; text-align:right; }
   .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
@@ -102,6 +107,7 @@
     <a href="#pay" data-i18n="nav_pay">Pay</a>
     <a href="#regions" data-i18n="nav_regions">Regions</a>
     <a href="#southwest" data-i18n="nav_southwest">Southwest Finland</a>
+    <a href="#download" data-i18n="nav_download">Download data</a>
     <a href="#about" data-i18n="nav_about">About &amp; contact</a>
   </nav>
 </div></div>
@@ -284,6 +290,9 @@
         <div data-i18n-html="limits_text"></div>
       </div>
     </div>
+    <h3 id="download" style="margin-top:20px" data-i18n="files_h">Download the full data</h3>
+    <p class="note" style="margin-top:0" data-i18n-html="files_lead"></p>
+    <div class="scroll" style="max-height:none;overflow-x:auto"><table id="files"></table></div>
   </section>
 </main>
 
@@ -304,8 +313,31 @@ const FIELDS = { 6:["ICT", "ICT (tieto- ja viestintätekniikka)"], 9:["Health an
   1:["Education", "Kasvatusalat"], 5:["Natural sciences, mathematics and statistics", "Luonnontieteet"],
   2:["Arts and humanities", "Taiteet ja kulttuurialat"], 3:["Social sciences, journalism and information", "Yhteiskunnalliset alat"],
   8:["Agriculture, forestry, fisheries and veterinary", "Maa- ja metsätalousalat"], 10:["Services", "Palvelualat"] };
+const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by region, monthly since 2009","Avoimet paikat ja työnhakijat alueittain, kuukausittain 2009–","225 kB"],
+  ["vacancies_region_occupation.csv","Vacancies and jobseekers by region and occupation, last 24 months","Avoimet paikat ja työnhakijat alueittain ja ammateittain, 24 kk","22.2 MB"],
+  ["vacancies_location_type.csv","Remote/flexible and abroad vacancies","Etä-/joustavat ja ulkomaiset paikat","10 kB"],
+  ["jobseekers_by_area.csv","Jobseeker groups by region (since 2009) and municipality","Työnhakijaryhmät alueittain (2009–) ja kunnittain","540 kB"],
+  ["municipalities_monthly.csv","All municipalities, last 36 months","Kaikki kunnat, 36 kk","948 kB"],
+  ["forecast.csv","12-month forecast with 80% range, all models","12 kk:n ennuste ja 80 %:n väli, kaikki mallit","48 kB"],
+  ["forecast_models.csv","Backtest accuracy of each model","Mallien testitarkkuus","1 kB"],
+  ["forecast_backtest.csv","Backtest summary by region and model","Testin yhteenveto alueittain ja malleittain","32 kB"],
+  ["forecast_history.csv","Every forecast ever made (backtest + live)","Kaikki tehdyt ennusteet (testi + live)","759 kB"],
+  ["forecast_accuracy.csv","Forecasts compared with actual values","Ennusteet verrattuna toteutuneisiin","956 kB"],
+  ["salaries_by_occupation.csv","Monthly pay by occupation","Kuukausipalkat ammateittain","65 kB"],
+  ["shortage_vs_pay.csv","Competition vs pay by occupation","Kilpailu vs palkka ammateittain","48 kB"],
+  ["foreign_population_by_area.csv","Foreign population by region and municipality","Ulkomaalaisväestö alueittain ja kunnittain","428 kB"],
+  ["foreign_unemployment_by_region.csv","Employment and unemployment of foreign nationals","Ulkomaalaisten työllisyys ja työttömyys","25 kB"],
+  ["graduates_by_field.csv","Degrees by field and level, Finland and Southwest Finland","Tutkinnot aloittain ja asteittain, koko maa ja Varsinais-Suomi","385 kB"],
+  ["degrees_by_region.csv","Degrees, new students and students by region","Tutkinnot, uudet opiskelijat ja opiskelijat alueittain","68 kB"],
+  ["graduate_outcomes.csv","What graduates do 1 and 3 years later, all regions","Valmistuneiden tilanne 1 ja 3 v myöhemmin, kaikki alueet","2.4 MB"],
+  ["foreign_graduates.csv","Graduates by citizenship, level and field","Valmistuneet kansalaisuuden, asteen ja alan mukaan","90 kB"],
+  ["foreign_graduates_by_country.csv","Foreign graduates by country","Ulkomaalaiset valmistuneet maittain","166 kB"],
+  ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  nav_download:"Download data", dl_csv:"⬇ CSV", dl_title:"Download the data shown in this chart", dl_source:"Source: KEHA Centre and Statistics Finland (CC BY 4.0) via",
+  files_h:"Download the full data", f_file:"File", f_size:"Size",
+  files_lead:"The <b>⬇ CSV</b> button under each chart downloads exactly what the chart shows (for the selected region). Below are the complete files, updated every month. You can also <a href=\"https://github.com/rislam21/Finland-Job-Market/archive/refs/heads/main.zip\">download everything as one ZIP</a> (code + data). Free to use under CC BY 4.0; please credit KEHA Centre and Statistics Finland.",
   nav_about:"About & contact", contact_me:"About me and contact",
   about_h:"About this project and me", about_lead:"Who built this, how it works and where the data comes from.",
   me_role:"Data & AI Engineer · MSc student in Data Analytics, University of Turku · Turku, Finland",
@@ -382,6 +414,9 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  nav_download:"Lataa data", dl_csv:"⬇ CSV", dl_title:"Lataa tämän kaavion tiedot", dl_source:"Lähde: KEHA-keskus ja Tilastokeskus (CC BY 4.0), sivu",
+  files_h:"Lataa koko aineisto", f_file:"Tiedosto", f_size:"Koko",
+  files_lead:"Kunkin kaavion alla oleva <b>⬇ CSV</b>-painike lataa juuri kaaviossa näkyvät tiedot (valitulta alueelta). Alla ovat täydelliset tiedostot, jotka päivittyvät kuukausittain. Voit myös <a href=\"https://github.com/rislam21/Finland-Job-Market/archive/refs/heads/main.zip\">ladata kaiken yhtenä ZIP-tiedostona</a> (koodi + data). Vapaasti käytettävissä CC BY 4.0 -lisenssillä; mainitse lähteeksi KEHA-keskus ja Tilastokeskus.",
   nav_about:"Tietoa & yhteystiedot", contact_me:"Tietoa minusta ja yhteystiedot",
   about_h:"Tietoa projektista ja minusta", about_lead:"Kuka tämän teki, miten se toimii ja mistä data tulee.",
   me_role:"Data- ja tekoälyinsinööri · maisteriopiskelija (Data Analytics), Turun yliopisto · Turku",
@@ -478,7 +513,46 @@ Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
 Chart.defaults.color = "#5f6670";
 Chart.defaults.plugins.legend.labels.boxWidth = 12;
 const charts = {};
-function draw(id, config) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), config); }
+function draw(id, config) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), config); addDownload(id); }
+
+// ------------------------------------------------------------------ CSV download of the data behind each chart
+function addDownload(id) {
+  const box = document.getElementById(id).parentElement;
+  if (box.nextElementSibling && box.nextElementSibling.classList.contains("dl")) return;
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "dl"; b.textContent = t("dl_csv"); b.title = t("dl_title");
+  b.onclick = () => downloadChart(id);
+  box.after(b);
+}
+const csvCell = v => { if (v == null || (typeof v === "number" && isNaN(v))) return ""; const s = typeof v === "number" && !Number.isInteger(v) ? String(+v.toFixed(3)) : String(v); return /[",\n;]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+function chartRows(c) {
+  const sets = c.data.datasets.filter(d => d.data && d.data.length);
+  const name = (d, i) => d.label || (sets.length > 1 ? "series_" + (i + 1) : "value");
+  if (sets.length && sets[0].data.some(v => v && typeof v === "object")) {        // scatter-type points
+    const keys = [...new Set(sets.flatMap(d => d.data.flatMap(v => v && typeof v === "object" ? Object.keys(v) : [])))];
+    const axis = k => (k === "x" || k === "y") && c.options.scales?.[k]?.title?.text || k;
+    const head = (sets.length > 1 ? ["series"] : []).concat(keys.map(axis));
+    const rows = sets.flatMap((d, i) => d.data.filter(v => v).map(v => (sets.length > 1 ? [name(d, i)] : []).concat(keys.map(k => v[k]))));
+    return [head, ...rows];
+  }
+  const labels = c.data.labels || sets[0].data.map((_, i) => i + 1);
+  const xTitle = (c.options.indexAxis === "y" ? c.options.scales?.y : c.options.scales?.x)?.title?.text;
+  const kind = labels.every(l => /^\d{4}$/.test(String(l))) ? "year" : labels.every(l => /^\d{4}-\d\d$/.test(String(l))) ? "month" : "category";
+  const head = [xTitle || kind].concat(sets.map(name));
+  return [head, ...labels.map((l, i) => [Array.isArray(l) ? l.join(" ") : l].concat(sets.map(d => d.data[i])))];
+}
+function downloadChart(id) {
+  const c = charts[id]; if (!c) return;
+  const rows = chartRows(c);
+  const meta = [["# " + (c.options.plugins?.title?.text || id)], ["# " + t("region") + ": " + rn(state.region)],
+                ["# " + t("dl_source") + " " + location.href]];
+  const csv = "\ufeff" + meta.concat(rows).map(r => r.map(csvCell).join(",")).join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+  const slug = String(state.region).toLowerCase().replace(/[^a-z0-9äöå]+/g, "-");
+  a.download = id.replace(/Chart$/, "") + "_" + slug + "_" + new Date().toISOString().slice(0, 10) + ".csv";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
 const ym = s => String(s).replace("M", "-").slice(0, 7);
 const series = (rows, key) => rows.map(r => r[key]);
 const sortRegions = list => list.sort((a, b) => a === "Whole country" ? -1 : b === "Whole country" ? 1 : rn(a).localeCompare(rn(b), "fi"));
@@ -515,6 +589,10 @@ function applyStatic() {
   const src = $("sources");
   if (src) src.innerHTML = `<tr><th>${t("src_source")}</th><th>${t("src_what")}</th><th>${t("src_freq")}</th></tr>` +
     t("sources_rows").map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+  document.querySelectorAll(".dl").forEach(b => { b.textContent = t("dl_csv"); b.title = t("dl_title"); });
+  const fl = $("files");
+  if (fl) fl.innerHTML = `<tr><th>${t("f_file")}</th><th>${t("src_what")}</th><th>${t("f_size")}</th></tr>` +
+    FILES.map(f => `<tr><td><a href="data/${f[0]}" download>${f[0]}</a></td><td>${LANG === "fi" ? f[2] : f[1]}</td><td>${f[3]}</td></tr>`).join("");
   $("lang-en").classList.toggle("on", LANG === "en"); $("lang-fi").classList.toggle("on", LANG === "fi");
 }
 
@@ -824,11 +902,11 @@ function foreignGraduates() {
 function pay() {
   const s = (D.shortage_vs_pay || []).filter(r => r.vacancies >= 50 && r.median_pay > 0 && r.jobseekers > 0);
   if (!s.length) { $("pay").classList.add("hidden"); return; }
-  const pts = s.map(r => ({ x: r.median_pay, y: r.jobseekers / r.vacancies, name: String(r.occupation).replace(/^\d{4} /, ""), v: r.vacancies }));
+  const pts = s.map(r => ({ x: r.median_pay, y: r.jobseekers / r.vacancies, occupation: String(r.occupation).replace(/^\d{4} /, ""), vacancies: r.vacancies }));
   draw("payChart", { type: "scatter", data: { datasets: [{ data: pts,
-      backgroundColor: pts.map(p => p.y < 3 ? C.red : p.y < 10 ? C.amber : C.blue2), pointRadius: pts.map(p => Math.max(3, Math.min(10, Math.sqrt(p.v) / 4))) }]},
+      backgroundColor: pts.map(p => p.y < 3 ? C.red : p.y < 10 ? C.amber : C.blue2), pointRadius: pts.map(p => Math.max(3, Math.min(10, Math.sqrt(p.vacancies) / 4))) }]},
     options: { maintainAspectRatio: false, plugins: { legend: { display: false },
-      tooltip: { callbacks: { label: c => t("pay_tt", { n: c.raw.name, p: fmt(c.raw.x), r: num(c.raw.y), v: fmt(c.raw.v) }) } } },
+      tooltip: { callbacks: { label: c => t("pay_tt", { n: c.raw.occupation, p: fmt(c.raw.x), r: num(c.raw.y), v: fmt(c.raw.vacancies) }) } } },
       scales: { x: { title: { display: true, text: t("pay_x") } }, y: { type: "logarithmic", title: { display: true, text: t("pay_y") } } } } });
   const top = [...s].sort((a, b) => a.jobseekers / a.vacancies - b.jobseekers / b.vacancies).slice(0, 12), h = t("pay_th");
   $("shortageTable").innerHTML = `<tr>${h.map(x => `<th>${x}</th>`).join("")}</tr>` +
