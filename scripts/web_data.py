@@ -54,15 +54,10 @@ def main():
     if (DATA / "graduate_outcomes.csv").exists():
         go = pd.read_csv(DATA / "graduate_outcomes.csv", dtype={"field_code": str, "level_code": str})
         go = go[go["level_code"].isin(["62", "63", "71", "72"]) & (go["field_code"] != "99")]
-        names = {"tutkinto1vaiemmin": "graduates", "tyollinen1vpaastayhtosuus": "employed_pct",
-                 "opiskelija1vpaastaosuus": "studying_pct", "tyoton1vpaastaosuus": "unemployed_pct",
-                 "muu1vpaastaosuus": "other_pct", "tyollinen3vpaastayhtosuus": "employed_3y_pct",
-                 "tyoton3vpaastaosuus": "unemployed_3y_pct"}
-        w = (go[go["measure_code"].isin(names)].pivot_table(
-            index=["year", "RegionName", "level_code", "level", "field_code", "field"], columns="measure_code",
-            values="value").rename(columns=names).reset_index())
-        w.columns.name = None
-        w["level"] = w["level"].str.replace(r"^\d+ ", "", regex=True)
+        cols = {"graduates_1y": "graduates", "employed_pct_1y": "employed_pct", "students_pct_1y": "studying_pct",
+                "unemployed_pct_1y": "unemployed_pct", "other_pct_1y": "other_pct",
+                "employed_pct_3y": "employed_3y_pct", "unemployed_pct_3y": "unemployed_3y_pct"}
+        w = go[["year", "RegionName", "level_code", "level", "field_code", "field"] + list(cols)].rename(columns=cols)
         w.to_csv(WEB / "graduate_outcomes_summary.csv", index=False)
     if (DATA / "degrees_by_region.csv").exists():
         dr = pd.read_csv(DATA / "degrees_by_region.csv")
