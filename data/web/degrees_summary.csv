@@ -1,1921 +1,1281 @@
-area_name,year,sector,field_code,field,degrees
-Southwest Finland,2010,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2010,UAS (AMK),011,Education,20
-Southwest Finland,2010,UAS (AMK),021,Arts,213
-Southwest Finland,2010,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2010,UAS (AMK),023,Languages,15
-Southwest Finland,2010,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2010,UAS (AMK),032,Journalism and information,6
-Southwest Finland,2010,UAS (AMK),041,Business and administration,253
-Southwest Finland,2010,UAS (AMK),042,Law,0
-Southwest Finland,2010,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2010,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2010,UAS (AMK),052,Environment,10
-Southwest Finland,2010,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2010,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2010,UAS (AMK),061,Information and Communication Technologies (ICT),172
-Southwest Finland,2010,UAS (AMK),071,Engineering and engineering trades,231
-Southwest Finland,2010,UAS (AMK),072,Manufacturing and processing,0
-Southwest Finland,2010,UAS (AMK),073,Architecture and construction,105
-Southwest Finland,2010,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2010,UAS (AMK),081,Agriculture,0
-Southwest Finland,2010,UAS (AMK),082,Forestry,0
-Southwest Finland,2010,UAS (AMK),083,Fisheries,18
-Southwest Finland,2010,UAS (AMK),084,Veterinary,0
-Southwest Finland,2010,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2010,UAS (AMK),091,Health,515
-Southwest Finland,2010,UAS (AMK),092,Welfare,140
-Southwest Finland,2010,UAS (AMK),101,Personal services,85
-Southwest Finland,2010,UAS (AMK),103,Security services,0
-Southwest Finland,2010,UAS (AMK),104,Transport services,21
-Southwest Finland,2010,UAS (AMK),X,Unknown,0
-Southwest Finland,2010,University,001,Basic programmes and qualifications,0
-Southwest Finland,2010,University,011,Education,224
-Southwest Finland,2010,University,021,Arts,34
-Southwest Finland,2010,University,022,Humanities (except languages),292
-Southwest Finland,2010,University,023,Languages,422
-Southwest Finland,2010,University,031,Social and behavioural sciences,403
-Southwest Finland,2010,University,032,Journalism and information,34
-Southwest Finland,2010,University,041,Business and administration,363
-Southwest Finland,2010,University,042,Law,261
-Southwest Finland,2010,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2010,University,051,Biological and related sciences,145
-Southwest Finland,2010,University,052,Environment,10
-Southwest Finland,2010,University,053,Physical sciences,175
-Southwest Finland,2010,University,054,Mathematics and statistics,49
-Southwest Finland,2010,University,061,Information and Communication Technologies (ICT),196
-Southwest Finland,2010,University,071,Engineering and engineering trades,68
-Southwest Finland,2010,University,072,Manufacturing and processing,0
-Southwest Finland,2010,University,073,Architecture and construction,0
-Southwest Finland,2010,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2010,University,081,Agriculture,0
-Southwest Finland,2010,University,082,Forestry,0
-Southwest Finland,2010,University,083,Fisheries,0
-Southwest Finland,2010,University,084,Veterinary,0
-Southwest Finland,2010,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2010,University,091,Health,264
-Southwest Finland,2010,University,092,Welfare,0
-Southwest Finland,2010,University,101,Personal services,0
-Southwest Finland,2010,University,103,Security services,0
-Southwest Finland,2010,University,104,Transport services,0
-Southwest Finland,2010,University,X,Unknown,0
-Southwest Finland,2011,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2011,UAS (AMK),011,Education,31
-Southwest Finland,2011,UAS (AMK),021,Arts,196
-Southwest Finland,2011,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2011,UAS (AMK),023,Languages,18
-Southwest Finland,2011,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2011,UAS (AMK),032,Journalism and information,15
-Southwest Finland,2011,UAS (AMK),041,Business and administration,287
-Southwest Finland,2011,UAS (AMK),042,Law,0
-Southwest Finland,2011,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2011,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2011,UAS (AMK),052,Environment,24
-Southwest Finland,2011,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2011,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2011,UAS (AMK),061,Information and Communication Technologies (ICT),141
-Southwest Finland,2011,UAS (AMK),071,Engineering and engineering trades,230
-Southwest Finland,2011,UAS (AMK),072,Manufacturing and processing,0
-Southwest Finland,2011,UAS (AMK),073,Architecture and construction,78
-Southwest Finland,2011,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2011,UAS (AMK),081,Agriculture,0
-Southwest Finland,2011,UAS (AMK),082,Forestry,0
-Southwest Finland,2011,UAS (AMK),083,Fisheries,11
-Southwest Finland,2011,UAS (AMK),084,Veterinary,0
-Southwest Finland,2011,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2011,UAS (AMK),091,Health,493
-Southwest Finland,2011,UAS (AMK),092,Welfare,132
-Southwest Finland,2011,UAS (AMK),101,Personal services,110
-Southwest Finland,2011,UAS (AMK),103,Security services,0
-Southwest Finland,2011,UAS (AMK),104,Transport services,19
-Southwest Finland,2011,UAS (AMK),X,Unknown,0
-Southwest Finland,2011,University,001,Basic programmes and qualifications,0
-Southwest Finland,2011,University,011,Education,260
-Southwest Finland,2011,University,021,Arts,39
-Southwest Finland,2011,University,022,Humanities (except languages),322
-Southwest Finland,2011,University,023,Languages,476
-Southwest Finland,2011,University,031,Social and behavioural sciences,489
-Southwest Finland,2011,University,032,Journalism and information,37
-Southwest Finland,2011,University,041,Business and administration,360
-Southwest Finland,2011,University,042,Law,271
-Southwest Finland,2011,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2011,University,051,Biological and related sciences,166
-Southwest Finland,2011,University,052,Environment,3
-Southwest Finland,2011,University,053,Physical sciences,155
-Southwest Finland,2011,University,054,Mathematics and statistics,70
-Southwest Finland,2011,University,061,Information and Communication Technologies (ICT),181
-Southwest Finland,2011,University,071,Engineering and engineering trades,74
-Southwest Finland,2011,University,072,Manufacturing and processing,0
-Southwest Finland,2011,University,073,Architecture and construction,0
-Southwest Finland,2011,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2011,University,081,Agriculture,0
-Southwest Finland,2011,University,082,Forestry,0
-Southwest Finland,2011,University,083,Fisheries,0
-Southwest Finland,2011,University,084,Veterinary,0
-Southwest Finland,2011,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2011,University,091,Health,252
-Southwest Finland,2011,University,092,Welfare,0
-Southwest Finland,2011,University,101,Personal services,0
-Southwest Finland,2011,University,103,Security services,0
-Southwest Finland,2011,University,104,Transport services,0
-Southwest Finland,2011,University,X,Unknown,0
-Southwest Finland,2012,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2012,UAS (AMK),011,Education,29
-Southwest Finland,2012,UAS (AMK),021,Arts,191
-Southwest Finland,2012,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2012,UAS (AMK),023,Languages,19
-Southwest Finland,2012,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2012,UAS (AMK),032,Journalism and information,16
-Southwest Finland,2012,UAS (AMK),041,Business and administration,340
-Southwest Finland,2012,UAS (AMK),042,Law,0
-Southwest Finland,2012,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2012,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2012,UAS (AMK),052,Environment,14
-Southwest Finland,2012,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2012,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2012,UAS (AMK),061,Information and Communication Technologies (ICT),116
-Southwest Finland,2012,UAS (AMK),071,Engineering and engineering trades,293
-Southwest Finland,2012,UAS (AMK),072,Manufacturing and processing,0
-Southwest Finland,2012,UAS (AMK),073,Architecture and construction,118
-Southwest Finland,2012,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2012,UAS (AMK),081,Agriculture,0
-Southwest Finland,2012,UAS (AMK),082,Forestry,0
-Southwest Finland,2012,UAS (AMK),083,Fisheries,17
-Southwest Finland,2012,UAS (AMK),084,Veterinary,0
-Southwest Finland,2012,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2012,UAS (AMK),091,Health,574
-Southwest Finland,2012,UAS (AMK),092,Welfare,148
-Southwest Finland,2012,UAS (AMK),101,Personal services,115
-Southwest Finland,2012,UAS (AMK),103,Security services,0
-Southwest Finland,2012,UAS (AMK),104,Transport services,35
-Southwest Finland,2012,UAS (AMK),X,Unknown,0
-Southwest Finland,2012,University,001,Basic programmes and qualifications,0
-Southwest Finland,2012,University,011,Education,269
-Southwest Finland,2012,University,021,Arts,43
-Southwest Finland,2012,University,022,Humanities (except languages),283
-Southwest Finland,2012,University,023,Languages,496
-Southwest Finland,2012,University,031,Social and behavioural sciences,486
-Southwest Finland,2012,University,032,Journalism and information,38
-Southwest Finland,2012,University,041,Business and administration,398
-Southwest Finland,2012,University,042,Law,293
-Southwest Finland,2012,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2012,University,051,Biological and related sciences,152
-Southwest Finland,2012,University,052,Environment,6
-Southwest Finland,2012,University,053,Physical sciences,169
-Southwest Finland,2012,University,054,Mathematics and statistics,73
-Southwest Finland,2012,University,061,Information and Communication Technologies (ICT),202
-Southwest Finland,2012,University,071,Engineering and engineering trades,71
-Southwest Finland,2012,University,072,Manufacturing and processing,0
-Southwest Finland,2012,University,073,Architecture and construction,0
-Southwest Finland,2012,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2012,University,081,Agriculture,0
-Southwest Finland,2012,University,082,Forestry,0
-Southwest Finland,2012,University,083,Fisheries,0
-Southwest Finland,2012,University,084,Veterinary,0
-Southwest Finland,2012,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2012,University,091,Health,264
-Southwest Finland,2012,University,092,Welfare,0
-Southwest Finland,2012,University,101,Personal services,0
-Southwest Finland,2012,University,103,Security services,0
-Southwest Finland,2012,University,104,Transport services,0
-Southwest Finland,2012,University,X,Unknown,0
-Southwest Finland,2013,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2013,UAS (AMK),011,Education,32
-Southwest Finland,2013,UAS (AMK),021,Arts,191
-Southwest Finland,2013,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2013,UAS (AMK),023,Languages,24
-Southwest Finland,2013,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2013,UAS (AMK),032,Journalism and information,0
-Southwest Finland,2013,UAS (AMK),041,Business and administration,429
-Southwest Finland,2013,UAS (AMK),042,Law,0
-Southwest Finland,2013,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2013,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2013,UAS (AMK),052,Environment,19
-Southwest Finland,2013,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2013,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2013,UAS (AMK),061,Information and Communication Technologies (ICT),147
-Southwest Finland,2013,UAS (AMK),071,Engineering and engineering trades,266
-Southwest Finland,2013,UAS (AMK),072,Manufacturing and processing,0
-Southwest Finland,2013,UAS (AMK),073,Architecture and construction,129
-Southwest Finland,2013,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2013,UAS (AMK),081,Agriculture,0
-Southwest Finland,2013,UAS (AMK),082,Forestry,0
-Southwest Finland,2013,UAS (AMK),083,Fisheries,14
-Southwest Finland,2013,UAS (AMK),084,Veterinary,0
-Southwest Finland,2013,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2013,UAS (AMK),091,Health,512
-Southwest Finland,2013,UAS (AMK),092,Welfare,159
-Southwest Finland,2013,UAS (AMK),101,Personal services,121
-Southwest Finland,2013,UAS (AMK),103,Security services,0
-Southwest Finland,2013,UAS (AMK),104,Transport services,24
-Southwest Finland,2013,UAS (AMK),X,Unknown,0
-Southwest Finland,2013,University,001,Basic programmes and qualifications,0
-Southwest Finland,2013,University,011,Education,257
-Southwest Finland,2013,University,021,Arts,51
-Southwest Finland,2013,University,022,Humanities (except languages),301
-Southwest Finland,2013,University,023,Languages,483
-Southwest Finland,2013,University,031,Social and behavioural sciences,466
-Southwest Finland,2013,University,032,Journalism and information,32
-Southwest Finland,2013,University,041,Business and administration,515
-Southwest Finland,2013,University,042,Law,296
-Southwest Finland,2013,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2013,University,051,Biological and related sciences,188
-Southwest Finland,2013,University,052,Environment,16
-Southwest Finland,2013,University,053,Physical sciences,174
-Southwest Finland,2013,University,054,Mathematics and statistics,90
-Southwest Finland,2013,University,061,Information and Communication Technologies (ICT),211
-Southwest Finland,2013,University,071,Engineering and engineering trades,59
-Southwest Finland,2013,University,072,Manufacturing and processing,0
-Southwest Finland,2013,University,073,Architecture and construction,0
-Southwest Finland,2013,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2013,University,081,Agriculture,0
-Southwest Finland,2013,University,082,Forestry,0
-Southwest Finland,2013,University,083,Fisheries,0
-Southwest Finland,2013,University,084,Veterinary,0
-Southwest Finland,2013,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2013,University,091,Health,250
-Southwest Finland,2013,University,092,Welfare,0
-Southwest Finland,2013,University,101,Personal services,0
-Southwest Finland,2013,University,103,Security services,0
-Southwest Finland,2013,University,104,Transport services,0
-Southwest Finland,2013,University,X,Unknown,0
-Southwest Finland,2014,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2014,UAS (AMK),011,Education,14
-Southwest Finland,2014,UAS (AMK),021,Arts,161
-Southwest Finland,2014,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2014,UAS (AMK),023,Languages,25
-Southwest Finland,2014,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2014,UAS (AMK),032,Journalism and information,0
-Southwest Finland,2014,UAS (AMK),041,Business and administration,391
-Southwest Finland,2014,UAS (AMK),042,Law,0
-Southwest Finland,2014,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2014,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2014,UAS (AMK),052,Environment,21
-Southwest Finland,2014,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2014,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2014,UAS (AMK),061,Information and Communication Technologies (ICT),138
-Southwest Finland,2014,UAS (AMK),071,Engineering and engineering trades,268
-Southwest Finland,2014,UAS (AMK),072,Manufacturing and processing,0
-Southwest Finland,2014,UAS (AMK),073,Architecture and construction,130
-Southwest Finland,2014,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2014,UAS (AMK),081,Agriculture,0
-Southwest Finland,2014,UAS (AMK),082,Forestry,0
-Southwest Finland,2014,UAS (AMK),083,Fisheries,15
-Southwest Finland,2014,UAS (AMK),084,Veterinary,0
-Southwest Finland,2014,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2014,UAS (AMK),091,Health,617
-Southwest Finland,2014,UAS (AMK),092,Welfare,133
-Southwest Finland,2014,UAS (AMK),101,Personal services,122
-Southwest Finland,2014,UAS (AMK),103,Security services,0
-Southwest Finland,2014,UAS (AMK),104,Transport services,21
-Southwest Finland,2014,UAS (AMK),X,Unknown,0
-Southwest Finland,2014,University,001,Basic programmes and qualifications,0
-Southwest Finland,2014,University,011,Education,272
-Southwest Finland,2014,University,021,Arts,45
-Southwest Finland,2014,University,022,Humanities (except languages),306
-Southwest Finland,2014,University,023,Languages,548
-Southwest Finland,2014,University,031,Social and behavioural sciences,455
-Southwest Finland,2014,University,032,Journalism and information,41
-Southwest Finland,2014,University,041,Business and administration,556
-Southwest Finland,2014,University,042,Law,323
-Southwest Finland,2014,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2014,University,051,Biological and related sciences,186
-Southwest Finland,2014,University,052,Environment,11
-Southwest Finland,2014,University,053,Physical sciences,173
-Southwest Finland,2014,University,054,Mathematics and statistics,59
-Southwest Finland,2014,University,061,Information and Communication Technologies (ICT),229
-Southwest Finland,2014,University,071,Engineering and engineering trades,75
-Southwest Finland,2014,University,072,Manufacturing and processing,0
-Southwest Finland,2014,University,073,Architecture and construction,0
-Southwest Finland,2014,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2014,University,081,Agriculture,0
-Southwest Finland,2014,University,082,Forestry,0
-Southwest Finland,2014,University,083,Fisheries,0
-Southwest Finland,2014,University,084,Veterinary,0
-Southwest Finland,2014,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2014,University,091,Health,287
-Southwest Finland,2014,University,092,Welfare,0
-Southwest Finland,2014,University,101,Personal services,0
-Southwest Finland,2014,University,103,Security services,0
-Southwest Finland,2014,University,104,Transport services,0
-Southwest Finland,2014,University,X,Unknown,0
-Southwest Finland,2015,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2015,UAS (AMK),011,Education,29
-Southwest Finland,2015,UAS (AMK),021,Arts,193
-Southwest Finland,2015,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2015,UAS (AMK),023,Languages,36
-Southwest Finland,2015,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2015,UAS (AMK),032,Journalism and information,24
-Southwest Finland,2015,UAS (AMK),041,Business and administration,380
-Southwest Finland,2015,UAS (AMK),042,Law,0
-Southwest Finland,2015,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2015,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2015,UAS (AMK),052,Environment,28
-Southwest Finland,2015,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2015,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2015,UAS (AMK),061,Information and Communication Technologies (ICT),136
-Southwest Finland,2015,UAS (AMK),071,Engineering and engineering trades,267
-Southwest Finland,2015,UAS (AMK),072,Manufacturing and processing,0
-Southwest Finland,2015,UAS (AMK),073,Architecture and construction,113
-Southwest Finland,2015,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2015,UAS (AMK),081,Agriculture,0
-Southwest Finland,2015,UAS (AMK),082,Forestry,0
-Southwest Finland,2015,UAS (AMK),083,Fisheries,7
-Southwest Finland,2015,UAS (AMK),084,Veterinary,0
-Southwest Finland,2015,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2015,UAS (AMK),091,Health,526
-Southwest Finland,2015,UAS (AMK),092,Welfare,206
-Southwest Finland,2015,UAS (AMK),101,Personal services,120
-Southwest Finland,2015,UAS (AMK),103,Security services,0
-Southwest Finland,2015,UAS (AMK),104,Transport services,45
-Southwest Finland,2015,UAS (AMK),X,Unknown,0
-Southwest Finland,2015,University,001,Basic programmes and qualifications,0
-Southwest Finland,2015,University,011,Education,285
-Southwest Finland,2015,University,021,Arts,57
-Southwest Finland,2015,University,022,Humanities (except languages),347
-Southwest Finland,2015,University,023,Languages,553
-Southwest Finland,2015,University,031,Social and behavioural sciences,480
-Southwest Finland,2015,University,032,Journalism and information,22
-Southwest Finland,2015,University,041,Business and administration,614
-Southwest Finland,2015,University,042,Law,349
-Southwest Finland,2015,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2015,University,051,Biological and related sciences,210
-Southwest Finland,2015,University,052,Environment,10
-Southwest Finland,2015,University,053,Physical sciences,189
-Southwest Finland,2015,University,054,Mathematics and statistics,78
-Southwest Finland,2015,University,061,Information and Communication Technologies (ICT),227
-Southwest Finland,2015,University,071,Engineering and engineering trades,85
-Southwest Finland,2015,University,072,Manufacturing and processing,0
-Southwest Finland,2015,University,073,Architecture and construction,0
-Southwest Finland,2015,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2015,University,081,Agriculture,0
-Southwest Finland,2015,University,082,Forestry,0
-Southwest Finland,2015,University,083,Fisheries,0
-Southwest Finland,2015,University,084,Veterinary,0
-Southwest Finland,2015,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2015,University,091,Health,272
-Southwest Finland,2015,University,092,Welfare,0
-Southwest Finland,2015,University,101,Personal services,0
-Southwest Finland,2015,University,103,Security services,0
-Southwest Finland,2015,University,104,Transport services,0
-Southwest Finland,2015,University,X,Unknown,0
-Southwest Finland,2016,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2016,UAS (AMK),011,Education,10
-Southwest Finland,2016,UAS (AMK),021,Arts,213
-Southwest Finland,2016,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2016,UAS (AMK),023,Languages,19
-Southwest Finland,2016,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2016,UAS (AMK),032,Journalism and information,39
-Southwest Finland,2016,UAS (AMK),041,Business and administration,368
-Southwest Finland,2016,UAS (AMK),042,Law,0
-Southwest Finland,2016,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2016,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2016,UAS (AMK),052,Environment,12
-Southwest Finland,2016,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2016,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2016,UAS (AMK),061,Information and Communication Technologies (ICT),94
-Southwest Finland,2016,UAS (AMK),071,Engineering and engineering trades,269
-Southwest Finland,2016,UAS (AMK),072,Manufacturing and processing,1
-Southwest Finland,2016,UAS (AMK),073,Architecture and construction,101
-Southwest Finland,2016,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2016,UAS (AMK),081,Agriculture,0
-Southwest Finland,2016,UAS (AMK),082,Forestry,0
-Southwest Finland,2016,UAS (AMK),083,Fisheries,9
-Southwest Finland,2016,UAS (AMK),084,Veterinary,0
-Southwest Finland,2016,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2016,UAS (AMK),091,Health,599
-Southwest Finland,2016,UAS (AMK),092,Welfare,208
-Southwest Finland,2016,UAS (AMK),101,Personal services,37
-Southwest Finland,2016,UAS (AMK),103,Security services,0
-Southwest Finland,2016,UAS (AMK),104,Transport services,31
-Southwest Finland,2016,UAS (AMK),X,Unknown,0
-Southwest Finland,2016,University,001,Basic programmes and qualifications,0
-Southwest Finland,2016,University,011,Education,262
-Southwest Finland,2016,University,021,Arts,39
-Southwest Finland,2016,University,022,Humanities (except languages),324
-Southwest Finland,2016,University,023,Languages,499
-Southwest Finland,2016,University,031,Social and behavioural sciences,494
-Southwest Finland,2016,University,032,Journalism and information,45
-Southwest Finland,2016,University,041,Business and administration,604
-Southwest Finland,2016,University,042,Law,347
-Southwest Finland,2016,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2016,University,051,Biological and related sciences,194
-Southwest Finland,2016,University,052,Environment,6
-Southwest Finland,2016,University,053,Physical sciences,206
-Southwest Finland,2016,University,054,Mathematics and statistics,100
-Southwest Finland,2016,University,061,Information and Communication Technologies (ICT),290
-Southwest Finland,2016,University,071,Engineering and engineering trades,73
-Southwest Finland,2016,University,072,Manufacturing and processing,0
-Southwest Finland,2016,University,073,Architecture and construction,0
-Southwest Finland,2016,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2016,University,081,Agriculture,0
-Southwest Finland,2016,University,082,Forestry,0
-Southwest Finland,2016,University,083,Fisheries,0
-Southwest Finland,2016,University,084,Veterinary,0
-Southwest Finland,2016,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2016,University,091,Health,249
-Southwest Finland,2016,University,092,Welfare,0
-Southwest Finland,2016,University,101,Personal services,0
-Southwest Finland,2016,University,103,Security services,0
-Southwest Finland,2016,University,104,Transport services,0
-Southwest Finland,2016,University,X,Unknown,0
-Southwest Finland,2017,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2017,UAS (AMK),011,Education,24
-Southwest Finland,2017,UAS (AMK),021,Arts,184
-Southwest Finland,2017,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2017,UAS (AMK),023,Languages,38
-Southwest Finland,2017,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2017,UAS (AMK),032,Journalism and information,24
-Southwest Finland,2017,UAS (AMK),041,Business and administration,407
-Southwest Finland,2017,UAS (AMK),042,Law,0
-Southwest Finland,2017,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2017,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2017,UAS (AMK),052,Environment,4
-Southwest Finland,2017,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2017,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2017,UAS (AMK),061,Information and Communication Technologies (ICT),87
-Southwest Finland,2017,UAS (AMK),071,Engineering and engineering trades,283
-Southwest Finland,2017,UAS (AMK),072,Manufacturing and processing,5
-Southwest Finland,2017,UAS (AMK),073,Architecture and construction,74
-Southwest Finland,2017,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2017,UAS (AMK),081,Agriculture,0
-Southwest Finland,2017,UAS (AMK),082,Forestry,0
-Southwest Finland,2017,UAS (AMK),083,Fisheries,8
-Southwest Finland,2017,UAS (AMK),084,Veterinary,0
-Southwest Finland,2017,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2017,UAS (AMK),091,Health,651
-Southwest Finland,2017,UAS (AMK),092,Welfare,277
-Southwest Finland,2017,UAS (AMK),101,Personal services,35
-Southwest Finland,2017,UAS (AMK),103,Security services,0
-Southwest Finland,2017,UAS (AMK),104,Transport services,22
-Southwest Finland,2017,UAS (AMK),X,Unknown,0
-Southwest Finland,2017,University,001,Basic programmes and qualifications,0
-Southwest Finland,2017,University,011,Education,315
-Southwest Finland,2017,University,021,Arts,56
-Southwest Finland,2017,University,022,Humanities (except languages),237
-Southwest Finland,2017,University,023,Languages,397
-Southwest Finland,2017,University,031,Social and behavioural sciences,491
-Southwest Finland,2017,University,032,Journalism and information,35
-Southwest Finland,2017,University,041,Business and administration,636
-Southwest Finland,2017,University,042,Law,330
-Southwest Finland,2017,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2017,University,051,Biological and related sciences,191
-Southwest Finland,2017,University,052,Environment,3
-Southwest Finland,2017,University,053,Physical sciences,180
-Southwest Finland,2017,University,054,Mathematics and statistics,92
-Southwest Finland,2017,University,061,Information and Communication Technologies (ICT),276
-Southwest Finland,2017,University,071,Engineering and engineering trades,80
-Southwest Finland,2017,University,072,Manufacturing and processing,0
-Southwest Finland,2017,University,073,Architecture and construction,0
-Southwest Finland,2017,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2017,University,081,Agriculture,0
-Southwest Finland,2017,University,082,Forestry,0
-Southwest Finland,2017,University,083,Fisheries,0
-Southwest Finland,2017,University,084,Veterinary,0
-Southwest Finland,2017,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2017,University,091,Health,267
-Southwest Finland,2017,University,092,Welfare,0
-Southwest Finland,2017,University,101,Personal services,0
-Southwest Finland,2017,University,103,Security services,0
-Southwest Finland,2017,University,104,Transport services,0
-Southwest Finland,2017,University,X,Unknown,0
-Southwest Finland,2018,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2018,UAS (AMK),011,Education,24
-Southwest Finland,2018,UAS (AMK),021,Arts,171
-Southwest Finland,2018,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2018,UAS (AMK),023,Languages,27
-Southwest Finland,2018,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2018,UAS (AMK),032,Journalism and information,24
-Southwest Finland,2018,UAS (AMK),041,Business and administration,426
-Southwest Finland,2018,UAS (AMK),042,Law,0
-Southwest Finland,2018,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2018,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2018,UAS (AMK),052,Environment,5
-Southwest Finland,2018,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2018,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2018,UAS (AMK),061,Information and Communication Technologies (ICT),117
-Southwest Finland,2018,UAS (AMK),071,Engineering and engineering trades,299
-Southwest Finland,2018,UAS (AMK),072,Manufacturing and processing,17
-Southwest Finland,2018,UAS (AMK),073,Architecture and construction,93
-Southwest Finland,2018,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2018,UAS (AMK),081,Agriculture,0
-Southwest Finland,2018,UAS (AMK),082,Forestry,0
-Southwest Finland,2018,UAS (AMK),083,Fisheries,1
-Southwest Finland,2018,UAS (AMK),084,Veterinary,0
-Southwest Finland,2018,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2018,UAS (AMK),091,Health,787
-Southwest Finland,2018,UAS (AMK),092,Welfare,271
-Southwest Finland,2018,UAS (AMK),101,Personal services,14
-Southwest Finland,2018,UAS (AMK),103,Security services,0
-Southwest Finland,2018,UAS (AMK),104,Transport services,45
-Southwest Finland,2018,UAS (AMK),X,Unknown,0
-Southwest Finland,2018,University,001,Basic programmes and qualifications,0
-Southwest Finland,2018,University,011,Education,268
-Southwest Finland,2018,University,021,Arts,50
-Southwest Finland,2018,University,022,Humanities (except languages),278
-Southwest Finland,2018,University,023,Languages,454
-Southwest Finland,2018,University,031,Social and behavioural sciences,513
-Southwest Finland,2018,University,032,Journalism and information,36
-Southwest Finland,2018,University,041,Business and administration,651
-Southwest Finland,2018,University,042,Law,376
-Southwest Finland,2018,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2018,University,051,Biological and related sciences,209
-Southwest Finland,2018,University,052,Environment,2
-Southwest Finland,2018,University,053,Physical sciences,190
-Southwest Finland,2018,University,054,Mathematics and statistics,81
-Southwest Finland,2018,University,061,Information and Communication Technologies (ICT),349
-Southwest Finland,2018,University,071,Engineering and engineering trades,114
-Southwest Finland,2018,University,072,Manufacturing and processing,0
-Southwest Finland,2018,University,073,Architecture and construction,0
-Southwest Finland,2018,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2018,University,081,Agriculture,0
-Southwest Finland,2018,University,082,Forestry,0
-Southwest Finland,2018,University,083,Fisheries,0
-Southwest Finland,2018,University,084,Veterinary,0
-Southwest Finland,2018,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2018,University,091,Health,275
-Southwest Finland,2018,University,092,Welfare,0
-Southwest Finland,2018,University,101,Personal services,0
-Southwest Finland,2018,University,103,Security services,0
-Southwest Finland,2018,University,104,Transport services,0
-Southwest Finland,2018,University,X,Unknown,0
-Southwest Finland,2019,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2019,UAS (AMK),011,Education,23
-Southwest Finland,2019,UAS (AMK),021,Arts,175
-Southwest Finland,2019,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2019,UAS (AMK),023,Languages,40
-Southwest Finland,2019,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2019,UAS (AMK),032,Journalism and information,15
-Southwest Finland,2019,UAS (AMK),041,Business and administration,457
-Southwest Finland,2019,UAS (AMK),042,Law,0
-Southwest Finland,2019,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2019,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2019,UAS (AMK),052,Environment,1
-Southwest Finland,2019,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2019,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2019,UAS (AMK),061,Information and Communication Technologies (ICT),167
-Southwest Finland,2019,UAS (AMK),071,Engineering and engineering trades,349
-Southwest Finland,2019,UAS (AMK),072,Manufacturing and processing,32
-Southwest Finland,2019,UAS (AMK),073,Architecture and construction,103
-Southwest Finland,2019,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2019,UAS (AMK),081,Agriculture,0
-Southwest Finland,2019,UAS (AMK),082,Forestry,0
-Southwest Finland,2019,UAS (AMK),083,Fisheries,1
-Southwest Finland,2019,UAS (AMK),084,Veterinary,0
-Southwest Finland,2019,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2019,UAS (AMK),091,Health,689
-Southwest Finland,2019,UAS (AMK),092,Welfare,260
-Southwest Finland,2019,UAS (AMK),101,Personal services,13
-Southwest Finland,2019,UAS (AMK),103,Security services,0
-Southwest Finland,2019,UAS (AMK),104,Transport services,32
-Southwest Finland,2019,UAS (AMK),X,Unknown,0
-Southwest Finland,2019,University,001,Basic programmes and qualifications,0
-Southwest Finland,2019,University,011,Education,290
-Southwest Finland,2019,University,021,Arts,58
-Southwest Finland,2019,University,022,Humanities (except languages),267
-Southwest Finland,2019,University,023,Languages,423
-Southwest Finland,2019,University,031,Social and behavioural sciences,478
-Southwest Finland,2019,University,032,Journalism and information,35
-Southwest Finland,2019,University,041,Business and administration,622
-Southwest Finland,2019,University,042,Law,326
-Southwest Finland,2019,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2019,University,051,Biological and related sciences,203
-Southwest Finland,2019,University,052,Environment,1
-Southwest Finland,2019,University,053,Physical sciences,154
-Southwest Finland,2019,University,054,Mathematics and statistics,66
-Southwest Finland,2019,University,061,Information and Communication Technologies (ICT),305
-Southwest Finland,2019,University,071,Engineering and engineering trades,107
-Southwest Finland,2019,University,072,Manufacturing and processing,0
-Southwest Finland,2019,University,073,Architecture and construction,0
-Southwest Finland,2019,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2019,University,081,Agriculture,0
-Southwest Finland,2019,University,082,Forestry,0
-Southwest Finland,2019,University,083,Fisheries,0
-Southwest Finland,2019,University,084,Veterinary,0
-Southwest Finland,2019,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2019,University,091,Health,300
-Southwest Finland,2019,University,092,Welfare,0
-Southwest Finland,2019,University,101,Personal services,0
-Southwest Finland,2019,University,103,Security services,0
-Southwest Finland,2019,University,104,Transport services,0
-Southwest Finland,2019,University,X,Unknown,0
-Southwest Finland,2020,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2020,UAS (AMK),011,Education,26
-Southwest Finland,2020,UAS (AMK),021,Arts,173
-Southwest Finland,2020,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2020,UAS (AMK),023,Languages,29
-Southwest Finland,2020,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2020,UAS (AMK),032,Journalism and information,15
-Southwest Finland,2020,UAS (AMK),041,Business and administration,579
-Southwest Finland,2020,UAS (AMK),042,Law,0
-Southwest Finland,2020,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2020,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2020,UAS (AMK),052,Environment,1
-Southwest Finland,2020,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2020,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2020,UAS (AMK),061,Information and Communication Technologies (ICT),149
-Southwest Finland,2020,UAS (AMK),071,Engineering and engineering trades,311
-Southwest Finland,2020,UAS (AMK),072,Manufacturing and processing,33
-Southwest Finland,2020,UAS (AMK),073,Architecture and construction,111
-Southwest Finland,2020,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2020,UAS (AMK),081,Agriculture,0
-Southwest Finland,2020,UAS (AMK),082,Forestry,0
-Southwest Finland,2020,UAS (AMK),083,Fisheries,0
-Southwest Finland,2020,UAS (AMK),084,Veterinary,0
-Southwest Finland,2020,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2020,UAS (AMK),091,Health,646
-Southwest Finland,2020,UAS (AMK),092,Welfare,239
-Southwest Finland,2020,UAS (AMK),101,Personal services,2
-Southwest Finland,2020,UAS (AMK),103,Security services,0
-Southwest Finland,2020,UAS (AMK),104,Transport services,27
-Southwest Finland,2020,UAS (AMK),X,Unknown,0
-Southwest Finland,2020,University,001,Basic programmes and qualifications,0
-Southwest Finland,2020,University,011,Education,298
-Southwest Finland,2020,University,021,Arts,30
-Southwest Finland,2020,University,022,Humanities (except languages),247
-Southwest Finland,2020,University,023,Languages,501
-Southwest Finland,2020,University,031,Social and behavioural sciences,560
-Southwest Finland,2020,University,032,Journalism and information,32
-Southwest Finland,2020,University,041,Business and administration,699
-Southwest Finland,2020,University,042,Law,432
-Southwest Finland,2020,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",6
-Southwest Finland,2020,University,051,Biological and related sciences,227
-Southwest Finland,2020,University,052,Environment,1
-Southwest Finland,2020,University,053,Physical sciences,163
-Southwest Finland,2020,University,054,Mathematics and statistics,86
-Southwest Finland,2020,University,061,Information and Communication Technologies (ICT),307
-Southwest Finland,2020,University,071,Engineering and engineering trades,115
-Southwest Finland,2020,University,072,Manufacturing and processing,0
-Southwest Finland,2020,University,073,Architecture and construction,0
-Southwest Finland,2020,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2020,University,081,Agriculture,0
-Southwest Finland,2020,University,082,Forestry,0
-Southwest Finland,2020,University,083,Fisheries,0
-Southwest Finland,2020,University,084,Veterinary,0
-Southwest Finland,2020,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2020,University,091,Health,271
-Southwest Finland,2020,University,092,Welfare,0
-Southwest Finland,2020,University,101,Personal services,0
-Southwest Finland,2020,University,103,Security services,0
-Southwest Finland,2020,University,104,Transport services,0
-Southwest Finland,2020,University,X,Unknown,0
-Southwest Finland,2021,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2021,UAS (AMK),011,Education,25
-Southwest Finland,2021,UAS (AMK),021,Arts,158
-Southwest Finland,2021,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2021,UAS (AMK),023,Languages,24
-Southwest Finland,2021,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2021,UAS (AMK),032,Journalism and information,12
-Southwest Finland,2021,UAS (AMK),041,Business and administration,516
-Southwest Finland,2021,UAS (AMK),042,Law,0
-Southwest Finland,2021,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2021,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2021,UAS (AMK),052,Environment,0
-Southwest Finland,2021,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2021,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2021,UAS (AMK),061,Information and Communication Technologies (ICT),130
-Southwest Finland,2021,UAS (AMK),071,Engineering and engineering trades,324
-Southwest Finland,2021,UAS (AMK),072,Manufacturing and processing,47
-Southwest Finland,2021,UAS (AMK),073,Architecture and construction,118
-Southwest Finland,2021,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2021,UAS (AMK),081,Agriculture,0
-Southwest Finland,2021,UAS (AMK),082,Forestry,0
-Southwest Finland,2021,UAS (AMK),083,Fisheries,0
-Southwest Finland,2021,UAS (AMK),084,Veterinary,0
-Southwest Finland,2021,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2021,UAS (AMK),091,Health,636
-Southwest Finland,2021,UAS (AMK),092,Welfare,239
-Southwest Finland,2021,UAS (AMK),101,Personal services,3
-Southwest Finland,2021,UAS (AMK),103,Security services,0
-Southwest Finland,2021,UAS (AMK),104,Transport services,26
-Southwest Finland,2021,UAS (AMK),X,Unknown,0
-Southwest Finland,2021,University,001,Basic programmes and qualifications,0
-Southwest Finland,2021,University,011,Education,274
-Southwest Finland,2021,University,021,Arts,38
-Southwest Finland,2021,University,022,Humanities (except languages),242
-Southwest Finland,2021,University,023,Languages,395
-Southwest Finland,2021,University,031,Social and behavioural sciences,489
-Southwest Finland,2021,University,032,Journalism and information,19
-Southwest Finland,2021,University,041,Business and administration,649
-Southwest Finland,2021,University,042,Law,373
-Southwest Finland,2021,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2021,University,051,Biological and related sciences,233
-Southwest Finland,2021,University,052,Environment,1
-Southwest Finland,2021,University,053,Physical sciences,168
-Southwest Finland,2021,University,054,Mathematics and statistics,70
-Southwest Finland,2021,University,061,Information and Communication Technologies (ICT),310
-Southwest Finland,2021,University,071,Engineering and engineering trades,139
-Southwest Finland,2021,University,072,Manufacturing and processing,0
-Southwest Finland,2021,University,073,Architecture and construction,0
-Southwest Finland,2021,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2021,University,081,Agriculture,0
-Southwest Finland,2021,University,082,Forestry,0
-Southwest Finland,2021,University,083,Fisheries,0
-Southwest Finland,2021,University,084,Veterinary,0
-Southwest Finland,2021,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2021,University,091,Health,291
-Southwest Finland,2021,University,092,Welfare,0
-Southwest Finland,2021,University,101,Personal services,0
-Southwest Finland,2021,University,103,Security services,0
-Southwest Finland,2021,University,104,Transport services,0
-Southwest Finland,2021,University,X,Unknown,0
-Southwest Finland,2022,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2022,UAS (AMK),011,Education,24
-Southwest Finland,2022,UAS (AMK),021,Arts,136
-Southwest Finland,2022,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2022,UAS (AMK),023,Languages,31
-Southwest Finland,2022,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2022,UAS (AMK),032,Journalism and information,3
-Southwest Finland,2022,UAS (AMK),041,Business and administration,557
-Southwest Finland,2022,UAS (AMK),042,Law,0
-Southwest Finland,2022,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2022,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2022,UAS (AMK),052,Environment,0
-Southwest Finland,2022,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2022,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2022,UAS (AMK),061,Information and Communication Technologies (ICT),154
-Southwest Finland,2022,UAS (AMK),071,Engineering and engineering trades,326
-Southwest Finland,2022,UAS (AMK),072,Manufacturing and processing,50
-Southwest Finland,2022,UAS (AMK),073,Architecture and construction,119
-Southwest Finland,2022,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2022,UAS (AMK),081,Agriculture,0
-Southwest Finland,2022,UAS (AMK),082,Forestry,0
-Southwest Finland,2022,UAS (AMK),083,Fisheries,0
-Southwest Finland,2022,UAS (AMK),084,Veterinary,0
-Southwest Finland,2022,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2022,UAS (AMK),091,Health,623
-Southwest Finland,2022,UAS (AMK),092,Welfare,249
-Southwest Finland,2022,UAS (AMK),101,Personal services,1
-Southwest Finland,2022,UAS (AMK),103,Security services,0
-Southwest Finland,2022,UAS (AMK),104,Transport services,37
-Southwest Finland,2022,UAS (AMK),X,Unknown,0
-Southwest Finland,2022,University,001,Basic programmes and qualifications,0
-Southwest Finland,2022,University,011,Education,289
-Southwest Finland,2022,University,021,Arts,40
-Southwest Finland,2022,University,022,Humanities (except languages),209
-Southwest Finland,2022,University,023,Languages,381
-Southwest Finland,2022,University,031,Social and behavioural sciences,463
-Southwest Finland,2022,University,032,Journalism and information,31
-Southwest Finland,2022,University,041,Business and administration,556
-Southwest Finland,2022,University,042,Law,316
-Southwest Finland,2022,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2022,University,051,Biological and related sciences,244
-Southwest Finland,2022,University,052,Environment,2
-Southwest Finland,2022,University,053,Physical sciences,201
-Southwest Finland,2022,University,054,Mathematics and statistics,78
-Southwest Finland,2022,University,061,Information and Communication Technologies (ICT),283
-Southwest Finland,2022,University,071,Engineering and engineering trades,128
-Southwest Finland,2022,University,072,Manufacturing and processing,3
-Southwest Finland,2022,University,073,Architecture and construction,0
-Southwest Finland,2022,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2022,University,081,Agriculture,0
-Southwest Finland,2022,University,082,Forestry,0
-Southwest Finland,2022,University,083,Fisheries,0
-Southwest Finland,2022,University,084,Veterinary,0
-Southwest Finland,2022,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2022,University,091,Health,335
-Southwest Finland,2022,University,092,Welfare,0
-Southwest Finland,2022,University,101,Personal services,0
-Southwest Finland,2022,University,103,Security services,0
-Southwest Finland,2022,University,104,Transport services,0
-Southwest Finland,2022,University,X,Unknown,0
-Southwest Finland,2023,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2023,UAS (AMK),011,Education,30
-Southwest Finland,2023,UAS (AMK),021,Arts,176
-Southwest Finland,2023,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2023,UAS (AMK),023,Languages,23
-Southwest Finland,2023,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2023,UAS (AMK),032,Journalism and information,4
-Southwest Finland,2023,UAS (AMK),041,Business and administration,641
-Southwest Finland,2023,UAS (AMK),042,Law,0
-Southwest Finland,2023,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2023,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2023,UAS (AMK),052,Environment,0
-Southwest Finland,2023,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2023,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2023,UAS (AMK),061,Information and Communication Technologies (ICT),148
-Southwest Finland,2023,UAS (AMK),071,Engineering and engineering trades,350
-Southwest Finland,2023,UAS (AMK),072,Manufacturing and processing,72
-Southwest Finland,2023,UAS (AMK),073,Architecture and construction,115
-Southwest Finland,2023,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2023,UAS (AMK),081,Agriculture,0
-Southwest Finland,2023,UAS (AMK),082,Forestry,0
-Southwest Finland,2023,UAS (AMK),083,Fisheries,0
-Southwest Finland,2023,UAS (AMK),084,Veterinary,0
-Southwest Finland,2023,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2023,UAS (AMK),091,Health,678
-Southwest Finland,2023,UAS (AMK),092,Welfare,251
-Southwest Finland,2023,UAS (AMK),101,Personal services,1
-Southwest Finland,2023,UAS (AMK),103,Security services,0
-Southwest Finland,2023,UAS (AMK),104,Transport services,31
-Southwest Finland,2023,UAS (AMK),X,Unknown,0
-Southwest Finland,2023,University,001,Basic programmes and qualifications,0
-Southwest Finland,2023,University,011,Education,265
-Southwest Finland,2023,University,021,Arts,36
-Southwest Finland,2023,University,022,Humanities (except languages),218
-Southwest Finland,2023,University,023,Languages,394
-Southwest Finland,2023,University,031,Social and behavioural sciences,522
-Southwest Finland,2023,University,032,Journalism and information,25
-Southwest Finland,2023,University,041,Business and administration,581
-Southwest Finland,2023,University,042,Law,371
-Southwest Finland,2023,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",18
-Southwest Finland,2023,University,051,Biological and related sciences,256
-Southwest Finland,2023,University,052,Environment,0
-Southwest Finland,2023,University,053,Physical sciences,183
-Southwest Finland,2023,University,054,Mathematics and statistics,82
-Southwest Finland,2023,University,061,Information and Communication Technologies (ICT),375
-Southwest Finland,2023,University,071,Engineering and engineering trades,175
-Southwest Finland,2023,University,072,Manufacturing and processing,21
-Southwest Finland,2023,University,073,Architecture and construction,0
-Southwest Finland,2023,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2023,University,081,Agriculture,0
-Southwest Finland,2023,University,082,Forestry,0
-Southwest Finland,2023,University,083,Fisheries,0
-Southwest Finland,2023,University,084,Veterinary,0
-Southwest Finland,2023,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2023,University,091,Health,280
-Southwest Finland,2023,University,092,Welfare,0
-Southwest Finland,2023,University,101,Personal services,0
-Southwest Finland,2023,University,103,Security services,0
-Southwest Finland,2023,University,104,Transport services,0
-Southwest Finland,2023,University,X,Unknown,0
-Southwest Finland,2024,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2024,UAS (AMK),011,Education,33
-Southwest Finland,2024,UAS (AMK),021,Arts,195
-Southwest Finland,2024,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2024,UAS (AMK),023,Languages,0
-Southwest Finland,2024,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2024,UAS (AMK),032,Journalism and information,17
-Southwest Finland,2024,UAS (AMK),041,Business and administration,607
-Southwest Finland,2024,UAS (AMK),042,Law,0
-Southwest Finland,2024,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2024,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2024,UAS (AMK),052,Environment,0
-Southwest Finland,2024,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2024,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2024,UAS (AMK),061,Information and Communication Technologies (ICT),235
-Southwest Finland,2024,UAS (AMK),071,Engineering and engineering trades,389
-Southwest Finland,2024,UAS (AMK),072,Manufacturing and processing,66
-Southwest Finland,2024,UAS (AMK),073,Architecture and construction,131
-Southwest Finland,2024,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2024,UAS (AMK),081,Agriculture,0
-Southwest Finland,2024,UAS (AMK),082,Forestry,0
-Southwest Finland,2024,UAS (AMK),083,Fisheries,0
-Southwest Finland,2024,UAS (AMK),084,Veterinary,0
-Southwest Finland,2024,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2024,UAS (AMK),091,Health,727
-Southwest Finland,2024,UAS (AMK),092,Welfare,293
-Southwest Finland,2024,UAS (AMK),101,Personal services,0
-Southwest Finland,2024,UAS (AMK),103,Security services,0
-Southwest Finland,2024,UAS (AMK),104,Transport services,40
-Southwest Finland,2024,UAS (AMK),X,Unknown,0
-Southwest Finland,2024,University,001,Basic programmes and qualifications,0
-Southwest Finland,2024,University,011,Education,268
-Southwest Finland,2024,University,021,Arts,37
-Southwest Finland,2024,University,022,Humanities (except languages),220
-Southwest Finland,2024,University,023,Languages,428
-Southwest Finland,2024,University,031,Social and behavioural sciences,539
-Southwest Finland,2024,University,032,Journalism and information,35
-Southwest Finland,2024,University,041,Business and administration,618
-Southwest Finland,2024,University,042,Law,332
-Southwest Finland,2024,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",11
-Southwest Finland,2024,University,051,Biological and related sciences,260
-Southwest Finland,2024,University,052,Environment,5
-Southwest Finland,2024,University,053,Physical sciences,222
-Southwest Finland,2024,University,054,Mathematics and statistics,70
-Southwest Finland,2024,University,061,Information and Communication Technologies (ICT),460
-Southwest Finland,2024,University,071,Engineering and engineering trades,204
-Southwest Finland,2024,University,072,Manufacturing and processing,34
-Southwest Finland,2024,University,073,Architecture and construction,0
-Southwest Finland,2024,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2024,University,081,Agriculture,0
-Southwest Finland,2024,University,082,Forestry,0
-Southwest Finland,2024,University,083,Fisheries,0
-Southwest Finland,2024,University,084,Veterinary,0
-Southwest Finland,2024,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2024,University,091,Health,341
-Southwest Finland,2024,University,092,Welfare,0
-Southwest Finland,2024,University,101,Personal services,0
-Southwest Finland,2024,University,103,Security services,0
-Southwest Finland,2024,University,104,Transport services,0
-Southwest Finland,2024,University,X,Unknown,0
-Southwest Finland,2025,UAS (AMK),001,Basic programmes and qualifications,0
-Southwest Finland,2025,UAS (AMK),011,Education,34
-Southwest Finland,2025,UAS (AMK),021,Arts,183
-Southwest Finland,2025,UAS (AMK),022,Humanities (except languages),0
-Southwest Finland,2025,UAS (AMK),023,Languages,0
-Southwest Finland,2025,UAS (AMK),031,Social and behavioural sciences,0
-Southwest Finland,2025,UAS (AMK),032,Journalism and information,17
-Southwest Finland,2025,UAS (AMK),041,Business and administration,625
-Southwest Finland,2025,UAS (AMK),042,Law,0
-Southwest Finland,2025,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Southwest Finland,2025,UAS (AMK),051,Biological and related sciences,0
-Southwest Finland,2025,UAS (AMK),052,Environment,0
-Southwest Finland,2025,UAS (AMK),053,Physical sciences,0
-Southwest Finland,2025,UAS (AMK),054,Mathematics and statistics,0
-Southwest Finland,2025,UAS (AMK),061,Information and Communication Technologies (ICT),245
-Southwest Finland,2025,UAS (AMK),071,Engineering and engineering trades,432
-Southwest Finland,2025,UAS (AMK),072,Manufacturing and processing,96
-Southwest Finland,2025,UAS (AMK),073,Architecture and construction,151
-Southwest Finland,2025,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2025,UAS (AMK),081,Agriculture,0
-Southwest Finland,2025,UAS (AMK),082,Forestry,0
-Southwest Finland,2025,UAS (AMK),083,Fisheries,0
-Southwest Finland,2025,UAS (AMK),084,Veterinary,0
-Southwest Finland,2025,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2025,UAS (AMK),091,Health,772
-Southwest Finland,2025,UAS (AMK),092,Welfare,332
-Southwest Finland,2025,UAS (AMK),101,Personal services,0
-Southwest Finland,2025,UAS (AMK),103,Security services,0
-Southwest Finland,2025,UAS (AMK),104,Transport services,30
-Southwest Finland,2025,UAS (AMK),X,Unknown,0
-Southwest Finland,2025,University,001,Basic programmes and qualifications,0
-Southwest Finland,2025,University,011,Education,323
-Southwest Finland,2025,University,021,Arts,44
-Southwest Finland,2025,University,022,Humanities (except languages),258
-Southwest Finland,2025,University,023,Languages,393
-Southwest Finland,2025,University,031,Social and behavioural sciences,586
-Southwest Finland,2025,University,032,Journalism and information,41
-Southwest Finland,2025,University,041,Business and administration,598
-Southwest Finland,2025,University,042,Law,384
-Southwest Finland,2025,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",16
-Southwest Finland,2025,University,051,Biological and related sciences,253
-Southwest Finland,2025,University,052,Environment,4
-Southwest Finland,2025,University,053,Physical sciences,261
-Southwest Finland,2025,University,054,Mathematics and statistics,59
-Southwest Finland,2025,University,061,Information and Communication Technologies (ICT),523
-Southwest Finland,2025,University,071,Engineering and engineering trades,218
-Southwest Finland,2025,University,072,Manufacturing and processing,54
-Southwest Finland,2025,University,073,Architecture and construction,0
-Southwest Finland,2025,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Southwest Finland,2025,University,081,Agriculture,0
-Southwest Finland,2025,University,082,Forestry,0
-Southwest Finland,2025,University,083,Fisheries,0
-Southwest Finland,2025,University,084,Veterinary,0
-Southwest Finland,2025,University,090,Broad programmes and qualifications involving health and welfare,0
-Southwest Finland,2025,University,091,Health,342
-Southwest Finland,2025,University,092,Welfare,0
-Southwest Finland,2025,University,101,Personal services,0
-Southwest Finland,2025,University,103,Security services,0
-Southwest Finland,2025,University,104,Transport services,0
-Southwest Finland,2025,University,X,Unknown,0
-Whole country,2010,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2010,UAS (AMK),011,Education,270
-Whole country,2010,UAS (AMK),021,Arts,1647
-Whole country,2010,UAS (AMK),022,Humanities (except languages),0
-Whole country,2010,UAS (AMK),023,Languages,43
-Whole country,2010,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2010,UAS (AMK),032,Journalism and information,27
-Whole country,2010,UAS (AMK),041,Business and administration,4292
-Whole country,2010,UAS (AMK),042,Law,0
-Whole country,2010,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2010,UAS (AMK),051,Biological and related sciences,0
-Whole country,2010,UAS (AMK),052,Environment,31
-Whole country,2010,UAS (AMK),053,Physical sciences,0
-Whole country,2010,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2010,UAS (AMK),061,Information and Communication Technologies (ICT),1873
-Whole country,2010,UAS (AMK),071,Engineering and engineering trades,2847
-Whole country,2010,UAS (AMK),072,Manufacturing and processing,154
-Whole country,2010,UAS (AMK),073,Architecture and construction,1284
-Whole country,2010,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2010,UAS (AMK),081,Agriculture,317
-Whole country,2010,UAS (AMK),082,Forestry,233
-Whole country,2010,UAS (AMK),083,Fisheries,18
-Whole country,2010,UAS (AMK),084,Veterinary,0
-Whole country,2010,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2010,UAS (AMK),091,Health,4945
-Whole country,2010,UAS (AMK),092,Welfare,2090
-Whole country,2010,UAS (AMK),101,Personal services,1688
-Whole country,2010,UAS (AMK),103,Security services,69
-Whole country,2010,UAS (AMK),104,Transport services,71
-Whole country,2010,UAS (AMK),X,Unknown,0
-Whole country,2010,University,001,Basic programmes and qualifications,0
-Whole country,2010,University,011,Education,2729
-Whole country,2010,University,021,Arts,1040
-Whole country,2010,University,022,Humanities (except languages),1438
-Whole country,2010,University,023,Languages,2441
-Whole country,2010,University,031,Social and behavioural sciences,3014
-Whole country,2010,University,032,Journalism and information,323
-Whole country,2010,University,041,Business and administration,2754
-Whole country,2010,University,042,Law,1012
-Whole country,2010,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",74
-Whole country,2010,University,051,Biological and related sciences,687
-Whole country,2010,University,052,Environment,168
-Whole country,2010,University,053,Physical sciences,885
-Whole country,2010,University,054,Mathematics and statistics,422
-Whole country,2010,University,061,Information and Communication Technologies (ICT),2350
-Whole country,2010,University,071,Engineering and engineering trades,3617
-Whole country,2010,University,072,Manufacturing and processing,309
-Whole country,2010,University,073,Architecture and construction,844
-Whole country,2010,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",7
-Whole country,2010,University,081,Agriculture,284
-Whole country,2010,University,082,Forestry,244
-Whole country,2010,University,083,Fisheries,0
-Whole country,2010,University,084,Veterinary,126
-Whole country,2010,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2010,University,091,Health,1687
-Whole country,2010,University,092,Welfare,0
-Whole country,2010,University,101,Personal services,229
-Whole country,2010,University,103,Security services,125
-Whole country,2010,University,104,Transport services,0
-Whole country,2010,University,X,Unknown,0
-Whole country,2011,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2011,UAS (AMK),011,Education,281
-Whole country,2011,UAS (AMK),021,Arts,1657
-Whole country,2011,UAS (AMK),022,Humanities (except languages),0
-Whole country,2011,UAS (AMK),023,Languages,61
-Whole country,2011,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2011,UAS (AMK),032,Journalism and information,50
-Whole country,2011,UAS (AMK),041,Business and administration,4621
-Whole country,2011,UAS (AMK),042,Law,0
-Whole country,2011,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2011,UAS (AMK),051,Biological and related sciences,0
-Whole country,2011,UAS (AMK),052,Environment,44
-Whole country,2011,UAS (AMK),053,Physical sciences,0
-Whole country,2011,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2011,UAS (AMK),061,Information and Communication Technologies (ICT),1671
-Whole country,2011,UAS (AMK),071,Engineering and engineering trades,2918
-Whole country,2011,UAS (AMK),072,Manufacturing and processing,141
-Whole country,2011,UAS (AMK),073,Architecture and construction,1392
-Whole country,2011,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2011,UAS (AMK),081,Agriculture,348
-Whole country,2011,UAS (AMK),082,Forestry,230
-Whole country,2011,UAS (AMK),083,Fisheries,11
-Whole country,2011,UAS (AMK),084,Veterinary,0
-Whole country,2011,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2011,UAS (AMK),091,Health,5334
-Whole country,2011,UAS (AMK),092,Welfare,2237
-Whole country,2011,UAS (AMK),101,Personal services,1721
-Whole country,2011,UAS (AMK),103,Security services,110
-Whole country,2011,UAS (AMK),104,Transport services,71
-Whole country,2011,UAS (AMK),X,Unknown,0
-Whole country,2011,University,001,Basic programmes and qualifications,0
-Whole country,2011,University,011,Education,3067
-Whole country,2011,University,021,Arts,1170
-Whole country,2011,University,022,Humanities (except languages),1426
-Whole country,2011,University,023,Languages,2505
-Whole country,2011,University,031,Social and behavioural sciences,3217
-Whole country,2011,University,032,Journalism and information,407
-Whole country,2011,University,041,Business and administration,3011
-Whole country,2011,University,042,Law,1023
-Whole country,2011,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",54
-Whole country,2011,University,051,Biological and related sciences,720
-Whole country,2011,University,052,Environment,158
-Whole country,2011,University,053,Physical sciences,945
-Whole country,2011,University,054,Mathematics and statistics,451
-Whole country,2011,University,061,Information and Communication Technologies (ICT),1651
-Whole country,2011,University,071,Engineering and engineering trades,2620
-Whole country,2011,University,072,Manufacturing and processing,223
-Whole country,2011,University,073,Architecture and construction,608
-Whole country,2011,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",2
-Whole country,2011,University,081,Agriculture,265
-Whole country,2011,University,082,Forestry,167
-Whole country,2011,University,083,Fisheries,0
-Whole country,2011,University,084,Veterinary,116
-Whole country,2011,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2011,University,091,Health,1749
-Whole country,2011,University,092,Welfare,0
-Whole country,2011,University,101,Personal services,234
-Whole country,2011,University,103,Security services,265
-Whole country,2011,University,104,Transport services,0
-Whole country,2011,University,X,Unknown,0
-Whole country,2012,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2012,UAS (AMK),011,Education,255
-Whole country,2012,UAS (AMK),021,Arts,1691
-Whole country,2012,UAS (AMK),022,Humanities (except languages),0
-Whole country,2012,UAS (AMK),023,Languages,62
-Whole country,2012,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2012,UAS (AMK),032,Journalism and information,56
-Whole country,2012,UAS (AMK),041,Business and administration,4917
-Whole country,2012,UAS (AMK),042,Law,0
-Whole country,2012,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2012,UAS (AMK),051,Biological and related sciences,0
-Whole country,2012,UAS (AMK),052,Environment,51
-Whole country,2012,UAS (AMK),053,Physical sciences,0
-Whole country,2012,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2012,UAS (AMK),061,Information and Communication Technologies (ICT),1637
-Whole country,2012,UAS (AMK),071,Engineering and engineering trades,2996
-Whole country,2012,UAS (AMK),072,Manufacturing and processing,161
-Whole country,2012,UAS (AMK),073,Architecture and construction,1524
-Whole country,2012,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2012,UAS (AMK),081,Agriculture,313
-Whole country,2012,UAS (AMK),082,Forestry,222
-Whole country,2012,UAS (AMK),083,Fisheries,17
-Whole country,2012,UAS (AMK),084,Veterinary,0
-Whole country,2012,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2012,UAS (AMK),091,Health,5657
-Whole country,2012,UAS (AMK),092,Welfare,2391
-Whole country,2012,UAS (AMK),101,Personal services,1751
-Whole country,2012,UAS (AMK),103,Security services,109
-Whole country,2012,UAS (AMK),104,Transport services,104
-Whole country,2012,UAS (AMK),X,Unknown,0
-Whole country,2012,University,001,Basic programmes and qualifications,0
-Whole country,2012,University,011,Education,3305
-Whole country,2012,University,021,Arts,1122
-Whole country,2012,University,022,Humanities (except languages),1454
-Whole country,2012,University,023,Languages,2552
-Whole country,2012,University,031,Social and behavioural sciences,3392
-Whole country,2012,University,032,Journalism and information,392
-Whole country,2012,University,041,Business and administration,3357
-Whole country,2012,University,042,Law,1043
-Whole country,2012,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",55
-Whole country,2012,University,051,Biological and related sciences,702
-Whole country,2012,University,052,Environment,165
-Whole country,2012,University,053,Physical sciences,847
-Whole country,2012,University,054,Mathematics and statistics,522
-Whole country,2012,University,061,Information and Communication Technologies (ICT),1596
-Whole country,2012,University,071,Engineering and engineering trades,2833
-Whole country,2012,University,072,Manufacturing and processing,235
-Whole country,2012,University,073,Architecture and construction,700
-Whole country,2012,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",6
-Whole country,2012,University,081,Agriculture,270
-Whole country,2012,University,082,Forestry,163
-Whole country,2012,University,083,Fisheries,0
-Whole country,2012,University,084,Veterinary,121
-Whole country,2012,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2012,University,091,Health,1775
-Whole country,2012,University,092,Welfare,0
-Whole country,2012,University,101,Personal services,237
-Whole country,2012,University,103,Security services,125
-Whole country,2012,University,104,Transport services,0
-Whole country,2012,University,X,Unknown,0
-Whole country,2013,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2013,UAS (AMK),011,Education,308
-Whole country,2013,UAS (AMK),021,Arts,1730
-Whole country,2013,UAS (AMK),022,Humanities (except languages),0
-Whole country,2013,UAS (AMK),023,Languages,70
-Whole country,2013,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2013,UAS (AMK),032,Journalism and information,63
-Whole country,2013,UAS (AMK),041,Business and administration,5052
-Whole country,2013,UAS (AMK),042,Law,0
-Whole country,2013,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2013,UAS (AMK),051,Biological and related sciences,0
-Whole country,2013,UAS (AMK),052,Environment,59
-Whole country,2013,UAS (AMK),053,Physical sciences,0
-Whole country,2013,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2013,UAS (AMK),061,Information and Communication Technologies (ICT),1734
-Whole country,2013,UAS (AMK),071,Engineering and engineering trades,3102
-Whole country,2013,UAS (AMK),072,Manufacturing and processing,133
-Whole country,2013,UAS (AMK),073,Architecture and construction,1698
-Whole country,2013,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2013,UAS (AMK),081,Agriculture,357
-Whole country,2013,UAS (AMK),082,Forestry,221
-Whole country,2013,UAS (AMK),083,Fisheries,14
-Whole country,2013,UAS (AMK),084,Veterinary,0
-Whole country,2013,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2013,UAS (AMK),091,Health,5906
-Whole country,2013,UAS (AMK),092,Welfare,2371
-Whole country,2013,UAS (AMK),101,Personal services,1794
-Whole country,2013,UAS (AMK),103,Security services,118
-Whole country,2013,UAS (AMK),104,Transport services,103
-Whole country,2013,UAS (AMK),X,Unknown,0
-Whole country,2013,University,001,Basic programmes and qualifications,0
-Whole country,2013,University,011,Education,3218
-Whole country,2013,University,021,Arts,1174
-Whole country,2013,University,022,Humanities (except languages),1513
-Whole country,2013,University,023,Languages,2603
-Whole country,2013,University,031,Social and behavioural sciences,3300
-Whole country,2013,University,032,Journalism and information,393
-Whole country,2013,University,041,Business and administration,3621
-Whole country,2013,University,042,Law,1043
-Whole country,2013,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",39
-Whole country,2013,University,051,Biological and related sciences,712
-Whole country,2013,University,052,Environment,185
-Whole country,2013,University,053,Physical sciences,928
-Whole country,2013,University,054,Mathematics and statistics,496
-Whole country,2013,University,061,Information and Communication Technologies (ICT),1738
-Whole country,2013,University,071,Engineering and engineering trades,2854
-Whole country,2013,University,072,Manufacturing and processing,264
-Whole country,2013,University,073,Architecture and construction,715
-Whole country,2013,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",10
-Whole country,2013,University,081,Agriculture,295
-Whole country,2013,University,082,Forestry,179
-Whole country,2013,University,083,Fisheries,0
-Whole country,2013,University,084,Veterinary,142
-Whole country,2013,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2013,University,091,Health,1795
-Whole country,2013,University,092,Welfare,0
-Whole country,2013,University,101,Personal services,244
-Whole country,2013,University,103,Security services,299
-Whole country,2013,University,104,Transport services,0
-Whole country,2013,University,X,Unknown,0
-Whole country,2014,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2014,UAS (AMK),011,Education,283
-Whole country,2014,UAS (AMK),021,Arts,1680
-Whole country,2014,UAS (AMK),022,Humanities (except languages),0
-Whole country,2014,UAS (AMK),023,Languages,68
-Whole country,2014,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2014,UAS (AMK),032,Journalism and information,70
-Whole country,2014,UAS (AMK),041,Business and administration,5199
-Whole country,2014,UAS (AMK),042,Law,0
-Whole country,2014,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2014,UAS (AMK),051,Biological and related sciences,0
-Whole country,2014,UAS (AMK),052,Environment,55
-Whole country,2014,UAS (AMK),053,Physical sciences,0
-Whole country,2014,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2014,UAS (AMK),061,Information and Communication Technologies (ICT),1743
-Whole country,2014,UAS (AMK),071,Engineering and engineering trades,3107
-Whole country,2014,UAS (AMK),072,Manufacturing and processing,140
-Whole country,2014,UAS (AMK),073,Architecture and construction,1631
-Whole country,2014,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2014,UAS (AMK),081,Agriculture,358
-Whole country,2014,UAS (AMK),082,Forestry,198
-Whole country,2014,UAS (AMK),083,Fisheries,15
-Whole country,2014,UAS (AMK),084,Veterinary,0
-Whole country,2014,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2014,UAS (AMK),091,Health,5997
-Whole country,2014,UAS (AMK),092,Welfare,2372
-Whole country,2014,UAS (AMK),101,Personal services,1849
-Whole country,2014,UAS (AMK),103,Security services,120
-Whole country,2014,UAS (AMK),104,Transport services,117
-Whole country,2014,UAS (AMK),X,Unknown,0
-Whole country,2014,University,001,Basic programmes and qualifications,0
-Whole country,2014,University,011,Education,3279
-Whole country,2014,University,021,Arts,1234
-Whole country,2014,University,022,Humanities (except languages),1573
-Whole country,2014,University,023,Languages,2646
-Whole country,2014,University,031,Social and behavioural sciences,3470
-Whole country,2014,University,032,Journalism and information,445
-Whole country,2014,University,041,Business and administration,3742
-Whole country,2014,University,042,Law,1129
-Whole country,2014,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",49
-Whole country,2014,University,051,Biological and related sciences,677
-Whole country,2014,University,052,Environment,184
-Whole country,2014,University,053,Physical sciences,910
-Whole country,2014,University,054,Mathematics and statistics,435
-Whole country,2014,University,061,Information and Communication Technologies (ICT),1737
-Whole country,2014,University,071,Engineering and engineering trades,3054
-Whole country,2014,University,072,Manufacturing and processing,264
-Whole country,2014,University,073,Architecture and construction,801
-Whole country,2014,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",10
-Whole country,2014,University,081,Agriculture,304
-Whole country,2014,University,082,Forestry,171
-Whole country,2014,University,083,Fisheries,0
-Whole country,2014,University,084,Veterinary,119
-Whole country,2014,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2014,University,091,Health,1864
-Whole country,2014,University,092,Welfare,0
-Whole country,2014,University,101,Personal services,257
-Whole country,2014,University,103,Security services,206
-Whole country,2014,University,104,Transport services,0
-Whole country,2014,University,X,Unknown,0
-Whole country,2015,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2015,UAS (AMK),011,Education,285
-Whole country,2015,UAS (AMK),021,Arts,1677
-Whole country,2015,UAS (AMK),022,Humanities (except languages),0
-Whole country,2015,UAS (AMK),023,Languages,85
-Whole country,2015,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2015,UAS (AMK),032,Journalism and information,65
-Whole country,2015,UAS (AMK),041,Business and administration,5344
-Whole country,2015,UAS (AMK),042,Law,0
-Whole country,2015,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2015,UAS (AMK),051,Biological and related sciences,0
-Whole country,2015,UAS (AMK),052,Environment,72
-Whole country,2015,UAS (AMK),053,Physical sciences,0
-Whole country,2015,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2015,UAS (AMK),061,Information and Communication Technologies (ICT),1773
-Whole country,2015,UAS (AMK),071,Engineering and engineering trades,3298
-Whole country,2015,UAS (AMK),072,Manufacturing and processing,165
-Whole country,2015,UAS (AMK),073,Architecture and construction,1675
-Whole country,2015,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2015,UAS (AMK),081,Agriculture,357
-Whole country,2015,UAS (AMK),082,Forestry,224
-Whole country,2015,UAS (AMK),083,Fisheries,7
-Whole country,2015,UAS (AMK),084,Veterinary,0
-Whole country,2015,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2015,UAS (AMK),091,Health,6256
-Whole country,2015,UAS (AMK),092,Welfare,2595
-Whole country,2015,UAS (AMK),101,Personal services,2014
-Whole country,2015,UAS (AMK),103,Security services,152
-Whole country,2015,UAS (AMK),104,Transport services,131
-Whole country,2015,UAS (AMK),X,Unknown,0
-Whole country,2015,University,001,Basic programmes and qualifications,0
-Whole country,2015,University,011,Education,3662
-Whole country,2015,University,021,Arts,1397
-Whole country,2015,University,022,Humanities (except languages),1545
-Whole country,2015,University,023,Languages,2666
-Whole country,2015,University,031,Social and behavioural sciences,3729
-Whole country,2015,University,032,Journalism and information,429
-Whole country,2015,University,041,Business and administration,4087
-Whole country,2015,University,042,Law,1165
-Whole country,2015,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",95
-Whole country,2015,University,051,Biological and related sciences,749
-Whole country,2015,University,052,Environment,208
-Whole country,2015,University,053,Physical sciences,1011
-Whole country,2015,University,054,Mathematics and statistics,510
-Whole country,2015,University,061,Information and Communication Technologies (ICT),1950
-Whole country,2015,University,071,Engineering and engineering trades,3130
-Whole country,2015,University,072,Manufacturing and processing,298
-Whole country,2015,University,073,Architecture and construction,946
-Whole country,2015,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",15
-Whole country,2015,University,081,Agriculture,303
-Whole country,2015,University,082,Forestry,169
-Whole country,2015,University,083,Fisheries,0
-Whole country,2015,University,084,Veterinary,139
-Whole country,2015,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2015,University,091,Health,1898
-Whole country,2015,University,092,Welfare,0
-Whole country,2015,University,101,Personal services,254
-Whole country,2015,University,103,Security services,337
-Whole country,2015,University,104,Transport services,0
-Whole country,2015,University,X,Unknown,0
-Whole country,2016,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2016,UAS (AMK),011,Education,273
-Whole country,2016,UAS (AMK),021,Arts,1603
-Whole country,2016,UAS (AMK),022,Humanities (except languages),0
-Whole country,2016,UAS (AMK),023,Languages,72
-Whole country,2016,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2016,UAS (AMK),032,Journalism and information,72
-Whole country,2016,UAS (AMK),041,Business and administration,5424
-Whole country,2016,UAS (AMK),042,Law,0
-Whole country,2016,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2016,UAS (AMK),051,Biological and related sciences,0
-Whole country,2016,UAS (AMK),052,Environment,58
-Whole country,2016,UAS (AMK),053,Physical sciences,0
-Whole country,2016,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2016,UAS (AMK),061,Information and Communication Technologies (ICT),1760
-Whole country,2016,UAS (AMK),071,Engineering and engineering trades,3336
-Whole country,2016,UAS (AMK),072,Manufacturing and processing,130
-Whole country,2016,UAS (AMK),073,Architecture and construction,1587
-Whole country,2016,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2016,UAS (AMK),081,Agriculture,334
-Whole country,2016,UAS (AMK),082,Forestry,186
-Whole country,2016,UAS (AMK),083,Fisheries,9
-Whole country,2016,UAS (AMK),084,Veterinary,0
-Whole country,2016,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2016,UAS (AMK),091,Health,6312
-Whole country,2016,UAS (AMK),092,Welfare,2620
-Whole country,2016,UAS (AMK),101,Personal services,1661
-Whole country,2016,UAS (AMK),103,Security services,185
-Whole country,2016,UAS (AMK),104,Transport services,91
-Whole country,2016,UAS (AMK),X,Unknown,0
-Whole country,2016,University,001,Basic programmes and qualifications,0
-Whole country,2016,University,011,Education,3432
-Whole country,2016,University,021,Arts,1257
-Whole country,2016,University,022,Humanities (except languages),1533
-Whole country,2016,University,023,Languages,2440
-Whole country,2016,University,031,Social and behavioural sciences,3502
-Whole country,2016,University,032,Journalism and information,414
-Whole country,2016,University,041,Business and administration,3836
-Whole country,2016,University,042,Law,1218
-Whole country,2016,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",65
-Whole country,2016,University,051,Biological and related sciences,681
-Whole country,2016,University,052,Environment,207
-Whole country,2016,University,053,Physical sciences,980
-Whole country,2016,University,054,Mathematics and statistics,501
-Whole country,2016,University,061,Information and Communication Technologies (ICT),2128
-Whole country,2016,University,071,Engineering and engineering trades,3442
-Whole country,2016,University,072,Manufacturing and processing,268
-Whole country,2016,University,073,Architecture and construction,1006
-Whole country,2016,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",7
-Whole country,2016,University,081,Agriculture,318
-Whole country,2016,University,082,Forestry,182
-Whole country,2016,University,083,Fisheries,0
-Whole country,2016,University,084,Veterinary,149
-Whole country,2016,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2016,University,091,Health,1801
-Whole country,2016,University,092,Welfare,0
-Whole country,2016,University,101,Personal services,243
-Whole country,2016,University,103,Security services,241
-Whole country,2016,University,104,Transport services,0
-Whole country,2016,University,X,Unknown,0
-Whole country,2017,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2017,UAS (AMK),011,Education,269
-Whole country,2017,UAS (AMK),021,Arts,1367
-Whole country,2017,UAS (AMK),022,Humanities (except languages),0
-Whole country,2017,UAS (AMK),023,Languages,80
-Whole country,2017,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2017,UAS (AMK),032,Journalism and information,83
-Whole country,2017,UAS (AMK),041,Business and administration,5495
-Whole country,2017,UAS (AMK),042,Law,0
-Whole country,2017,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2017,UAS (AMK),051,Biological and related sciences,0
-Whole country,2017,UAS (AMK),052,Environment,48
-Whole country,2017,UAS (AMK),053,Physical sciences,0
-Whole country,2017,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2017,UAS (AMK),061,Information and Communication Technologies (ICT),1698
-Whole country,2017,UAS (AMK),071,Engineering and engineering trades,3178
-Whole country,2017,UAS (AMK),072,Manufacturing and processing,142
-Whole country,2017,UAS (AMK),073,Architecture and construction,1497
-Whole country,2017,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2017,UAS (AMK),081,Agriculture,319
-Whole country,2017,UAS (AMK),082,Forestry,214
-Whole country,2017,UAS (AMK),083,Fisheries,8
-Whole country,2017,UAS (AMK),084,Veterinary,0
-Whole country,2017,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2017,UAS (AMK),091,Health,6901
-Whole country,2017,UAS (AMK),092,Welfare,2892
-Whole country,2017,UAS (AMK),101,Personal services,1571
-Whole country,2017,UAS (AMK),103,Security services,441
-Whole country,2017,UAS (AMK),104,Transport services,101
-Whole country,2017,UAS (AMK),X,Unknown,0
-Whole country,2017,University,001,Basic programmes and qualifications,0
-Whole country,2017,University,011,Education,3633
-Whole country,2017,University,021,Arts,1136
-Whole country,2017,University,022,Humanities (except languages),1343
-Whole country,2017,University,023,Languages,2269
-Whole country,2017,University,031,Social and behavioural sciences,3570
-Whole country,2017,University,032,Journalism and information,427
-Whole country,2017,University,041,Business and administration,4004
-Whole country,2017,University,042,Law,1312
-Whole country,2017,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",78
-Whole country,2017,University,051,Biological and related sciences,722
-Whole country,2017,University,052,Environment,192
-Whole country,2017,University,053,Physical sciences,946
-Whole country,2017,University,054,Mathematics and statistics,524
-Whole country,2017,University,061,Information and Communication Technologies (ICT),1748
-Whole country,2017,University,071,Engineering and engineering trades,3046
-Whole country,2017,University,072,Manufacturing and processing,83
-Whole country,2017,University,073,Architecture and construction,894
-Whole country,2017,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",5
-Whole country,2017,University,081,Agriculture,315
-Whole country,2017,University,082,Forestry,195
-Whole country,2017,University,083,Fisheries,0
-Whole country,2017,University,084,Veterinary,147
-Whole country,2017,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2017,University,091,Health,1928
-Whole country,2017,University,092,Welfare,0
-Whole country,2017,University,101,Personal services,287
-Whole country,2017,University,103,Security services,327
-Whole country,2017,University,104,Transport services,0
-Whole country,2017,University,X,Unknown,0
-Whole country,2018,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2018,UAS (AMK),011,Education,306
-Whole country,2018,UAS (AMK),021,Arts,1353
-Whole country,2018,UAS (AMK),022,Humanities (except languages),0
-Whole country,2018,UAS (AMK),023,Languages,75
-Whole country,2018,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2018,UAS (AMK),032,Journalism and information,85
-Whole country,2018,UAS (AMK),041,Business and administration,5735
-Whole country,2018,UAS (AMK),042,Law,0
-Whole country,2018,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2018,UAS (AMK),051,Biological and related sciences,0
-Whole country,2018,UAS (AMK),052,Environment,49
-Whole country,2018,UAS (AMK),053,Physical sciences,0
-Whole country,2018,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2018,UAS (AMK),061,Information and Communication Technologies (ICT),1953
-Whole country,2018,UAS (AMK),071,Engineering and engineering trades,3517
-Whole country,2018,UAS (AMK),072,Manufacturing and processing,208
-Whole country,2018,UAS (AMK),073,Architecture and construction,1660
-Whole country,2018,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2018,UAS (AMK),081,Agriculture,356
-Whole country,2018,UAS (AMK),082,Forestry,213
-Whole country,2018,UAS (AMK),083,Fisheries,1
-Whole country,2018,UAS (AMK),084,Veterinary,0
-Whole country,2018,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2018,UAS (AMK),091,Health,7263
-Whole country,2018,UAS (AMK),092,Welfare,3051
-Whole country,2018,UAS (AMK),101,Personal services,1588
-Whole country,2018,UAS (AMK),103,Security services,434
-Whole country,2018,UAS (AMK),104,Transport services,118
-Whole country,2018,UAS (AMK),X,Unknown,0
-Whole country,2018,University,001,Basic programmes and qualifications,0
-Whole country,2018,University,011,Education,3706
-Whole country,2018,University,021,Arts,1175
-Whole country,2018,University,022,Humanities (except languages),1316
-Whole country,2018,University,023,Languages,2086
-Whole country,2018,University,031,Social and behavioural sciences,3554
-Whole country,2018,University,032,Journalism and information,364
-Whole country,2018,University,041,Business and administration,4015
-Whole country,2018,University,042,Law,1284
-Whole country,2018,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",67
-Whole country,2018,University,051,Biological and related sciences,737
-Whole country,2018,University,052,Environment,211
-Whole country,2018,University,053,Physical sciences,922
-Whole country,2018,University,054,Mathematics and statistics,456
-Whole country,2018,University,061,Information and Communication Technologies (ICT),2012
-Whole country,2018,University,071,Engineering and engineering trades,3054
-Whole country,2018,University,072,Manufacturing and processing,64
-Whole country,2018,University,073,Architecture and construction,740
-Whole country,2018,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",8
-Whole country,2018,University,081,Agriculture,277
-Whole country,2018,University,082,Forestry,179
-Whole country,2018,University,083,Fisheries,0
-Whole country,2018,University,084,Veterinary,133
-Whole country,2018,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2018,University,091,Health,2000
-Whole country,2018,University,092,Welfare,0
-Whole country,2018,University,101,Personal services,264
-Whole country,2018,University,103,Security services,264
-Whole country,2018,University,104,Transport services,0
-Whole country,2018,University,X,Unknown,0
-Whole country,2019,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2019,UAS (AMK),011,Education,247
-Whole country,2019,UAS (AMK),021,Arts,1378
-Whole country,2019,UAS (AMK),022,Humanities (except languages),0
-Whole country,2019,UAS (AMK),023,Languages,94
-Whole country,2019,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2019,UAS (AMK),032,Journalism and information,73
-Whole country,2019,UAS (AMK),041,Business and administration,5713
-Whole country,2019,UAS (AMK),042,Law,0
-Whole country,2019,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2019,UAS (AMK),051,Biological and related sciences,0
-Whole country,2019,UAS (AMK),052,Environment,54
-Whole country,2019,UAS (AMK),053,Physical sciences,0
-Whole country,2019,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2019,UAS (AMK),061,Information and Communication Technologies (ICT),2092
-Whole country,2019,UAS (AMK),071,Engineering and engineering trades,3623
-Whole country,2019,UAS (AMK),072,Manufacturing and processing,187
-Whole country,2019,UAS (AMK),073,Architecture and construction,1690
-Whole country,2019,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2019,UAS (AMK),081,Agriculture,349
-Whole country,2019,UAS (AMK),082,Forestry,215
-Whole country,2019,UAS (AMK),083,Fisheries,1
-Whole country,2019,UAS (AMK),084,Veterinary,0
-Whole country,2019,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2019,UAS (AMK),091,Health,7313
-Whole country,2019,UAS (AMK),092,Welfare,2914
-Whole country,2019,UAS (AMK),101,Personal services,1510
-Whole country,2019,UAS (AMK),103,Security services,528
-Whole country,2019,UAS (AMK),104,Transport services,118
-Whole country,2019,UAS (AMK),X,Unknown,0
-Whole country,2019,University,001,Basic programmes and qualifications,0
-Whole country,2019,University,011,Education,3727
-Whole country,2019,University,021,Arts,1410
-Whole country,2019,University,022,Humanities (except languages),1330
-Whole country,2019,University,023,Languages,2187
-Whole country,2019,University,031,Social and behavioural sciences,3501
-Whole country,2019,University,032,Journalism and information,413
-Whole country,2019,University,041,Business and administration,4114
-Whole country,2019,University,042,Law,1360
-Whole country,2019,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",61
-Whole country,2019,University,051,Biological and related sciences,735
-Whole country,2019,University,052,Environment,225
-Whole country,2019,University,053,Physical sciences,919
-Whole country,2019,University,054,Mathematics and statistics,436
-Whole country,2019,University,061,Information and Communication Technologies (ICT),2154
-Whole country,2019,University,071,Engineering and engineering trades,3178
-Whole country,2019,University,072,Manufacturing and processing,55
-Whole country,2019,University,073,Architecture and construction,800
-Whole country,2019,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2019,University,081,Agriculture,352
-Whole country,2019,University,082,Forestry,183
-Whole country,2019,University,083,Fisheries,0
-Whole country,2019,University,084,Veterinary,135
-Whole country,2019,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2019,University,091,Health,1998
-Whole country,2019,University,092,Welfare,0
-Whole country,2019,University,101,Personal services,275
-Whole country,2019,University,103,Security services,343
-Whole country,2019,University,104,Transport services,0
-Whole country,2019,University,X,Unknown,0
-Whole country,2020,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2020,UAS (AMK),011,Education,320
-Whole country,2020,UAS (AMK),021,Arts,1451
-Whole country,2020,UAS (AMK),022,Humanities (except languages),0
-Whole country,2020,UAS (AMK),023,Languages,68
-Whole country,2020,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2020,UAS (AMK),032,Journalism and information,59
-Whole country,2020,UAS (AMK),041,Business and administration,6443
-Whole country,2020,UAS (AMK),042,Law,0
-Whole country,2020,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2020,UAS (AMK),051,Biological and related sciences,0
-Whole country,2020,UAS (AMK),052,Environment,45
-Whole country,2020,UAS (AMK),053,Physical sciences,0
-Whole country,2020,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2020,UAS (AMK),061,Information and Communication Technologies (ICT),2069
-Whole country,2020,UAS (AMK),071,Engineering and engineering trades,3379
-Whole country,2020,UAS (AMK),072,Manufacturing and processing,230
-Whole country,2020,UAS (AMK),073,Architecture and construction,1721
-Whole country,2020,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2020,UAS (AMK),081,Agriculture,338
-Whole country,2020,UAS (AMK),082,Forestry,195
-Whole country,2020,UAS (AMK),083,Fisheries,0
-Whole country,2020,UAS (AMK),084,Veterinary,0
-Whole country,2020,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2020,UAS (AMK),091,Health,6927
-Whole country,2020,UAS (AMK),092,Welfare,3113
-Whole country,2020,UAS (AMK),101,Personal services,1688
-Whole country,2020,UAS (AMK),103,Security services,580
-Whole country,2020,UAS (AMK),104,Transport services,109
-Whole country,2020,UAS (AMK),X,Unknown,0
-Whole country,2020,University,001,Basic programmes and qualifications,0
-Whole country,2020,University,011,Education,4176
-Whole country,2020,University,021,Arts,1244
-Whole country,2020,University,022,Humanities (except languages),1651
-Whole country,2020,University,023,Languages,2661
-Whole country,2020,University,031,Social and behavioural sciences,4071
-Whole country,2020,University,032,Journalism and information,446
-Whole country,2020,University,041,Business and administration,4480
-Whole country,2020,University,042,Law,1868
-Whole country,2020,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",87
-Whole country,2020,University,051,Biological and related sciences,908
-Whole country,2020,University,052,Environment,384
-Whole country,2020,University,053,Physical sciences,1063
-Whole country,2020,University,054,Mathematics and statistics,608
-Whole country,2020,University,061,Information and Communication Technologies (ICT),2602
-Whole country,2020,University,071,Engineering and engineering trades,3162
-Whole country,2020,University,072,Manufacturing and processing,68
-Whole country,2020,University,073,Architecture and construction,867
-Whole country,2020,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",2
-Whole country,2020,University,081,Agriculture,554
-Whole country,2020,University,082,Forestry,212
-Whole country,2020,University,083,Fisheries,0
-Whole country,2020,University,084,Veterinary,145
-Whole country,2020,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2020,University,091,Health,2038
-Whole country,2020,University,092,Welfare,0
-Whole country,2020,University,101,Personal services,310
-Whole country,2020,University,103,Security services,290
-Whole country,2020,University,104,Transport services,0
-Whole country,2020,University,X,Unknown,0
-Whole country,2021,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2021,UAS (AMK),011,Education,291
-Whole country,2021,UAS (AMK),021,Arts,1380
-Whole country,2021,UAS (AMK),022,Humanities (except languages),0
-Whole country,2021,UAS (AMK),023,Languages,63
-Whole country,2021,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2021,UAS (AMK),032,Journalism and information,32
-Whole country,2021,UAS (AMK),041,Business and administration,6558
-Whole country,2021,UAS (AMK),042,Law,0
-Whole country,2021,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2021,UAS (AMK),051,Biological and related sciences,0
-Whole country,2021,UAS (AMK),052,Environment,46
-Whole country,2021,UAS (AMK),053,Physical sciences,0
-Whole country,2021,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2021,UAS (AMK),061,Information and Communication Technologies (ICT),2167
-Whole country,2021,UAS (AMK),071,Engineering and engineering trades,3511
-Whole country,2021,UAS (AMK),072,Manufacturing and processing,201
-Whole country,2021,UAS (AMK),073,Architecture and construction,1608
-Whole country,2021,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2021,UAS (AMK),081,Agriculture,306
-Whole country,2021,UAS (AMK),082,Forestry,195
-Whole country,2021,UAS (AMK),083,Fisheries,0
-Whole country,2021,UAS (AMK),084,Veterinary,0
-Whole country,2021,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2021,UAS (AMK),091,Health,7284
-Whole country,2021,UAS (AMK),092,Welfare,3170
-Whole country,2021,UAS (AMK),101,Personal services,1570
-Whole country,2021,UAS (AMK),103,Security services,587
-Whole country,2021,UAS (AMK),104,Transport services,112
-Whole country,2021,UAS (AMK),X,Unknown,0
-Whole country,2021,University,001,Basic programmes and qualifications,0
-Whole country,2021,University,011,Education,3786
-Whole country,2021,University,021,Arts,1190
-Whole country,2021,University,022,Humanities (except languages),1189
-Whole country,2021,University,023,Languages,1982
-Whole country,2021,University,031,Social and behavioural sciences,3640
-Whole country,2021,University,032,Journalism and information,350
-Whole country,2021,University,041,Business and administration,4262
-Whole country,2021,University,042,Law,1457
-Whole country,2021,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",50
-Whole country,2021,University,051,Biological and related sciences,765
-Whole country,2021,University,052,Environment,239
-Whole country,2021,University,053,Physical sciences,858
-Whole country,2021,University,054,Mathematics and statistics,421
-Whole country,2021,University,061,Information and Communication Technologies (ICT),2275
-Whole country,2021,University,071,Engineering and engineering trades,3343
-Whole country,2021,University,072,Manufacturing and processing,77
-Whole country,2021,University,073,Architecture and construction,797
-Whole country,2021,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2021,University,081,Agriculture,241
-Whole country,2021,University,082,Forestry,160
-Whole country,2021,University,083,Fisheries,0
-Whole country,2021,University,084,Veterinary,126
-Whole country,2021,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2021,University,091,Health,1964
-Whole country,2021,University,092,Welfare,0
-Whole country,2021,University,101,Personal services,259
-Whole country,2021,University,103,Security services,231
-Whole country,2021,University,104,Transport services,0
-Whole country,2021,University,X,Unknown,0
-Whole country,2022,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2022,UAS (AMK),011,Education,217
-Whole country,2022,UAS (AMK),021,Arts,1378
-Whole country,2022,UAS (AMK),022,Humanities (except languages),0
-Whole country,2022,UAS (AMK),023,Languages,80
-Whole country,2022,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2022,UAS (AMK),032,Journalism and information,26
-Whole country,2022,UAS (AMK),041,Business and administration,6501
-Whole country,2022,UAS (AMK),042,Law,0
-Whole country,2022,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2022,UAS (AMK),051,Biological and related sciences,0
-Whole country,2022,UAS (AMK),052,Environment,50
-Whole country,2022,UAS (AMK),053,Physical sciences,0
-Whole country,2022,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2022,UAS (AMK),061,Information and Communication Technologies (ICT),2121
-Whole country,2022,UAS (AMK),071,Engineering and engineering trades,3565
-Whole country,2022,UAS (AMK),072,Manufacturing and processing,228
-Whole country,2022,UAS (AMK),073,Architecture and construction,1583
-Whole country,2022,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2022,UAS (AMK),081,Agriculture,345
-Whole country,2022,UAS (AMK),082,Forestry,245
-Whole country,2022,UAS (AMK),083,Fisheries,0
-Whole country,2022,UAS (AMK),084,Veterinary,0
-Whole country,2022,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2022,UAS (AMK),091,Health,6981
-Whole country,2022,UAS (AMK),092,Welfare,3113
-Whole country,2022,UAS (AMK),101,Personal services,1487
-Whole country,2022,UAS (AMK),103,Security services,508
-Whole country,2022,UAS (AMK),104,Transport services,106
-Whole country,2022,UAS (AMK),X,Unknown,0
-Whole country,2022,University,001,Basic programmes and qualifications,0
-Whole country,2022,University,011,Education,3797
-Whole country,2022,University,021,Arts,1155
-Whole country,2022,University,022,Humanities (except languages),1108
-Whole country,2022,University,023,Languages,1811
-Whole country,2022,University,031,Social and behavioural sciences,3396
-Whole country,2022,University,032,Journalism and information,356
-Whole country,2022,University,041,Business and administration,3898
-Whole country,2022,University,042,Law,1302
-Whole country,2022,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",48
-Whole country,2022,University,051,Biological and related sciences,833
-Whole country,2022,University,052,Environment,267
-Whole country,2022,University,053,Physical sciences,864
-Whole country,2022,University,054,Mathematics and statistics,418
-Whole country,2022,University,061,Information and Communication Technologies (ICT),2506
-Whole country,2022,University,071,Engineering and engineering trades,3311
-Whole country,2022,University,072,Manufacturing and processing,92
-Whole country,2022,University,073,Architecture and construction,838
-Whole country,2022,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2022,University,081,Agriculture,236
-Whole country,2022,University,082,Forestry,175
-Whole country,2022,University,083,Fisheries,0
-Whole country,2022,University,084,Veterinary,119
-Whole country,2022,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2022,University,091,Health,2034
-Whole country,2022,University,092,Welfare,0
-Whole country,2022,University,101,Personal services,272
-Whole country,2022,University,103,Security services,294
-Whole country,2022,University,104,Transport services,0
-Whole country,2022,University,X,Unknown,0
-Whole country,2023,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2023,UAS (AMK),011,Education,287
-Whole country,2023,UAS (AMK),021,Arts,1440
-Whole country,2023,UAS (AMK),022,Humanities (except languages),0
-Whole country,2023,UAS (AMK),023,Languages,80
-Whole country,2023,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2023,UAS (AMK),032,Journalism and information,26
-Whole country,2023,UAS (AMK),041,Business and administration,7131
-Whole country,2023,UAS (AMK),042,Law,0
-Whole country,2023,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2023,UAS (AMK),051,Biological and related sciences,0
-Whole country,2023,UAS (AMK),052,Environment,62
-Whole country,2023,UAS (AMK),053,Physical sciences,0
-Whole country,2023,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2023,UAS (AMK),061,Information and Communication Technologies (ICT),2368
-Whole country,2023,UAS (AMK),071,Engineering and engineering trades,3695
-Whole country,2023,UAS (AMK),072,Manufacturing and processing,204
-Whole country,2023,UAS (AMK),073,Architecture and construction,1575
-Whole country,2023,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2023,UAS (AMK),081,Agriculture,334
-Whole country,2023,UAS (AMK),082,Forestry,239
-Whole country,2023,UAS (AMK),083,Fisheries,0
-Whole country,2023,UAS (AMK),084,Veterinary,0
-Whole country,2023,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2023,UAS (AMK),091,Health,7816
-Whole country,2023,UAS (AMK),092,Welfare,3463
-Whole country,2023,UAS (AMK),101,Personal services,1551
-Whole country,2023,UAS (AMK),103,Security services,568
-Whole country,2023,UAS (AMK),104,Transport services,118
-Whole country,2023,UAS (AMK),X,Unknown,0
-Whole country,2023,University,001,Basic programmes and qualifications,0
-Whole country,2023,University,011,Education,4184
-Whole country,2023,University,021,Arts,1335
-Whole country,2023,University,022,Humanities (except languages),1176
-Whole country,2023,University,023,Languages,1753
-Whole country,2023,University,031,Social and behavioural sciences,3782
-Whole country,2023,University,032,Journalism and information,417
-Whole country,2023,University,041,Business and administration,4208
-Whole country,2023,University,042,Law,1409
-Whole country,2023,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",71
-Whole country,2023,University,051,Biological and related sciences,840
-Whole country,2023,University,052,Environment,261
-Whole country,2023,University,053,Physical sciences,911
-Whole country,2023,University,054,Mathematics and statistics,437
-Whole country,2023,University,061,Information and Communication Technologies (ICT),2839
-Whole country,2023,University,071,Engineering and engineering trades,3766
-Whole country,2023,University,072,Manufacturing and processing,124
-Whole country,2023,University,073,Architecture and construction,916
-Whole country,2023,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2023,University,081,Agriculture,236
-Whole country,2023,University,082,Forestry,148
-Whole country,2023,University,083,Fisheries,0
-Whole country,2023,University,084,Veterinary,145
-Whole country,2023,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2023,University,091,Health,2045
-Whole country,2023,University,092,Welfare,0
-Whole country,2023,University,101,Personal services,261
-Whole country,2023,University,103,Security services,363
-Whole country,2023,University,104,Transport services,0
-Whole country,2023,University,X,Unknown,0
-Whole country,2024,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2024,UAS (AMK),011,Education,286
-Whole country,2024,UAS (AMK),021,Arts,1622
-Whole country,2024,UAS (AMK),022,Humanities (except languages),0
-Whole country,2024,UAS (AMK),023,Languages,61
-Whole country,2024,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2024,UAS (AMK),032,Journalism and information,41
-Whole country,2024,UAS (AMK),041,Business and administration,7632
-Whole country,2024,UAS (AMK),042,Law,0
-Whole country,2024,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2024,UAS (AMK),051,Biological and related sciences,0
-Whole country,2024,UAS (AMK),052,Environment,82
-Whole country,2024,UAS (AMK),053,Physical sciences,0
-Whole country,2024,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2024,UAS (AMK),061,Information and Communication Technologies (ICT),2847
-Whole country,2024,UAS (AMK),071,Engineering and engineering trades,4135
-Whole country,2024,UAS (AMK),072,Manufacturing and processing,214
-Whole country,2024,UAS (AMK),073,Architecture and construction,1767
-Whole country,2024,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2024,UAS (AMK),081,Agriculture,363
-Whole country,2024,UAS (AMK),082,Forestry,274
-Whole country,2024,UAS (AMK),083,Fisheries,0
-Whole country,2024,UAS (AMK),084,Veterinary,0
-Whole country,2024,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2024,UAS (AMK),091,Health,8422
-Whole country,2024,UAS (AMK),092,Welfare,3775
-Whole country,2024,UAS (AMK),101,Personal services,1534
-Whole country,2024,UAS (AMK),103,Security services,559
-Whole country,2024,UAS (AMK),104,Transport services,158
-Whole country,2024,UAS (AMK),X,Unknown,0
-Whole country,2024,University,001,Basic programmes and qualifications,0
-Whole country,2024,University,011,Education,4282
-Whole country,2024,University,021,Arts,1338
-Whole country,2024,University,022,Humanities (except languages),1162
-Whole country,2024,University,023,Languages,1924
-Whole country,2024,University,031,Social and behavioural sciences,4078
-Whole country,2024,University,032,Journalism and information,437
-Whole country,2024,University,041,Business and administration,4587
-Whole country,2024,University,042,Law,1343
-Whole country,2024,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",69
-Whole country,2024,University,051,Biological and related sciences,967
-Whole country,2024,University,052,Environment,303
-Whole country,2024,University,053,Physical sciences,1017
-Whole country,2024,University,054,Mathematics and statistics,443
-Whole country,2024,University,061,Information and Communication Technologies (ICT),3413
-Whole country,2024,University,071,Engineering and engineering trades,4299
-Whole country,2024,University,072,Manufacturing and processing,171
-Whole country,2024,University,073,Architecture and construction,953
-Whole country,2024,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2024,University,081,Agriculture,274
-Whole country,2024,University,082,Forestry,206
-Whole country,2024,University,083,Fisheries,0
-Whole country,2024,University,084,Veterinary,143
-Whole country,2024,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2024,University,091,Health,2276
-Whole country,2024,University,092,Welfare,0
-Whole country,2024,University,101,Personal services,310
-Whole country,2024,University,103,Security services,300
-Whole country,2024,University,104,Transport services,0
-Whole country,2024,University,X,Unknown,0
-Whole country,2025,UAS (AMK),001,Basic programmes and qualifications,0
-Whole country,2025,UAS (AMK),011,Education,283
-Whole country,2025,UAS (AMK),021,Arts,1646
-Whole country,2025,UAS (AMK),022,Humanities (except languages),0
-Whole country,2025,UAS (AMK),023,Languages,86
-Whole country,2025,UAS (AMK),031,Social and behavioural sciences,0
-Whole country,2025,UAS (AMK),032,Journalism and information,43
-Whole country,2025,UAS (AMK),041,Business and administration,8269
-Whole country,2025,UAS (AMK),042,Law,0
-Whole country,2025,UAS (AMK),050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",0
-Whole country,2025,UAS (AMK),051,Biological and related sciences,0
-Whole country,2025,UAS (AMK),052,Environment,99
-Whole country,2025,UAS (AMK),053,Physical sciences,0
-Whole country,2025,UAS (AMK),054,Mathematics and statistics,0
-Whole country,2025,UAS (AMK),061,Information and Communication Technologies (ICT),3350
-Whole country,2025,UAS (AMK),071,Engineering and engineering trades,4393
-Whole country,2025,UAS (AMK),072,Manufacturing and processing,244
-Whole country,2025,UAS (AMK),073,Architecture and construction,1797
-Whole country,2025,UAS (AMK),080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2025,UAS (AMK),081,Agriculture,396
-Whole country,2025,UAS (AMK),082,Forestry,272
-Whole country,2025,UAS (AMK),083,Fisheries,0
-Whole country,2025,UAS (AMK),084,Veterinary,0
-Whole country,2025,UAS (AMK),090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2025,UAS (AMK),091,Health,8960
-Whole country,2025,UAS (AMK),092,Welfare,4254
-Whole country,2025,UAS (AMK),101,Personal services,1532
-Whole country,2025,UAS (AMK),103,Security services,521
-Whole country,2025,UAS (AMK),104,Transport services,129
-Whole country,2025,UAS (AMK),X,Unknown,0
-Whole country,2025,University,001,Basic programmes and qualifications,0
-Whole country,2025,University,011,Education,4368
-Whole country,2025,University,021,Arts,1522
-Whole country,2025,University,022,Humanities (except languages),1328
-Whole country,2025,University,023,Languages,1940
-Whole country,2025,University,031,Social and behavioural sciences,4278
-Whole country,2025,University,032,Journalism and information,481
-Whole country,2025,University,041,Business and administration,5009
-Whole country,2025,University,042,Law,1415
-Whole country,2025,University,050,"Broad programmes and qualifications involving natural sciences, mathematics and statistics",91
-Whole country,2025,University,051,Biological and related sciences,1001
-Whole country,2025,University,052,Environment,317
-Whole country,2025,University,053,Physical sciences,1088
-Whole country,2025,University,054,Mathematics and statistics,443
-Whole country,2025,University,061,Information and Communication Technologies (ICT),3927
-Whole country,2025,University,071,Engineering and engineering trades,4919
-Whole country,2025,University,072,Manufacturing and processing,211
-Whole country,2025,University,073,Architecture and construction,1091
-Whole country,2025,University,080,"Broad programmes and qualifications involving agriculture, forestry,fisheries and vetrinary",0
-Whole country,2025,University,081,Agriculture,283
-Whole country,2025,University,082,Forestry,199
-Whole country,2025,University,083,Fisheries,0
-Whole country,2025,University,084,Veterinary,137
-Whole country,2025,University,090,Broad programmes and qualifications involving health and welfare,0
-Whole country,2025,University,091,Health,2255
-Whole country,2025,University,092,Welfare,0
-Whole country,2025,University,101,Personal services,306
-Whole country,2025,University,103,Security services,369
-Whole country,2025,University,104,Transport services,0
-Whole country,2025,University,X,Unknown,0
+RegionName,year,sector,field,degrees
+Central Finland,2010,UAS (AMK),All fields,1089
+Central Finland,2010,UAS (AMK),ICT,114
+Central Finland,2010,University,All fields,2370
+Central Finland,2010,University,ICT,148
+Central Finland,2011,UAS (AMK),All fields,1258
+Central Finland,2011,UAS (AMK),ICT,101
+Central Finland,2011,University,All fields,2418
+Central Finland,2011,University,ICT,140
+Central Finland,2012,UAS (AMK),All fields,1250
+Central Finland,2012,UAS (AMK),ICT,86
+Central Finland,2012,University,All fields,2469
+Central Finland,2012,University,ICT,189
+Central Finland,2013,UAS (AMK),All fields,1202
+Central Finland,2013,UAS (AMK),ICT,96
+Central Finland,2013,University,All fields,2582
+Central Finland,2013,University,ICT,196
+Central Finland,2014,UAS (AMK),All fields,1328
+Central Finland,2014,UAS (AMK),ICT,103
+Central Finland,2014,University,All fields,2560
+Central Finland,2014,University,ICT,196
+Central Finland,2015,UAS (AMK),All fields,1354
+Central Finland,2015,UAS (AMK),ICT,89
+Central Finland,2015,University,All fields,2653
+Central Finland,2015,University,ICT,233
+Central Finland,2016,UAS (AMK),All fields,1374
+Central Finland,2016,UAS (AMK),ICT,114
+Central Finland,2016,University,All fields,2621
+Central Finland,2016,University,ICT,228
+Central Finland,2017,UAS (AMK),All fields,1419
+Central Finland,2017,UAS (AMK),ICT,113
+Central Finland,2017,University,All fields,2708
+Central Finland,2017,University,ICT,277
+Central Finland,2018,UAS (AMK),All fields,1365
+Central Finland,2018,UAS (AMK),ICT,108
+Central Finland,2018,University,All fields,2639
+Central Finland,2018,University,ICT,309
+Central Finland,2019,UAS (AMK),All fields,1402
+Central Finland,2019,UAS (AMK),ICT,128
+Central Finland,2019,University,All fields,2719
+Central Finland,2019,University,ICT,338
+Central Finland,2020,UAS (AMK),All fields,1533
+Central Finland,2020,UAS (AMK),ICT,168
+Central Finland,2020,University,All fields,3177
+Central Finland,2020,University,ICT,479
+Central Finland,2021,UAS (AMK),All fields,1361
+Central Finland,2021,UAS (AMK),ICT,167
+Central Finland,2021,University,All fields,2723
+Central Finland,2021,University,ICT,364
+Central Finland,2022,UAS (AMK),All fields,1321
+Central Finland,2022,UAS (AMK),ICT,150
+Central Finland,2022,University,All fields,2564
+Central Finland,2022,University,ICT,370
+Central Finland,2023,UAS (AMK),All fields,1553
+Central Finland,2023,UAS (AMK),ICT,149
+Central Finland,2023,University,All fields,2797
+Central Finland,2023,University,ICT,388
+Central Finland,2024,UAS (AMK),All fields,1792
+Central Finland,2024,UAS (AMK),ICT,196
+Central Finland,2024,University,All fields,3026
+Central Finland,2024,University,ICT,438
+Central Finland,2025,UAS (AMK),All fields,1886
+Central Finland,2025,UAS (AMK),ICT,264
+Central Finland,2025,University,All fields,3182
+Central Finland,2025,University,ICT,422
+Central Ostrobothnia,2010,UAS (AMK),All fields,295
+Central Ostrobothnia,2010,UAS (AMK),ICT,13
+Central Ostrobothnia,2010,University,All fields,82
+Central Ostrobothnia,2010,University,ICT,2
+Central Ostrobothnia,2011,UAS (AMK),All fields,288
+Central Ostrobothnia,2011,UAS (AMK),ICT,19
+Central Ostrobothnia,2011,University,All fields,81
+Central Ostrobothnia,2011,University,ICT,9
+Central Ostrobothnia,2012,UAS (AMK),All fields,289
+Central Ostrobothnia,2012,UAS (AMK),ICT,22
+Central Ostrobothnia,2012,University,All fields,92
+Central Ostrobothnia,2012,University,ICT,10
+Central Ostrobothnia,2013,UAS (AMK),All fields,298
+Central Ostrobothnia,2013,UAS (AMK),ICT,30
+Central Ostrobothnia,2013,University,All fields,88
+Central Ostrobothnia,2013,University,ICT,10
+Central Ostrobothnia,2014,UAS (AMK),All fields,331
+Central Ostrobothnia,2014,UAS (AMK),ICT,35
+Central Ostrobothnia,2014,University,All fields,98
+Central Ostrobothnia,2014,University,ICT,10
+Central Ostrobothnia,2015,UAS (AMK),All fields,336
+Central Ostrobothnia,2015,UAS (AMK),ICT,28
+Central Ostrobothnia,2015,University,All fields,91
+Central Ostrobothnia,2015,University,ICT,12
+Central Ostrobothnia,2016,UAS (AMK),All fields,314
+Central Ostrobothnia,2016,UAS (AMK),ICT,25
+Central Ostrobothnia,2016,University,All fields,102
+Central Ostrobothnia,2016,University,ICT,9
+Central Ostrobothnia,2017,UAS (AMK),All fields,334
+Central Ostrobothnia,2017,UAS (AMK),ICT,21
+Central Ostrobothnia,2017,University,All fields,106
+Central Ostrobothnia,2017,University,ICT,11
+Central Ostrobothnia,2018,UAS (AMK),All fields,352
+Central Ostrobothnia,2018,UAS (AMK),ICT,39
+Central Ostrobothnia,2018,University,All fields,91
+Central Ostrobothnia,2018,University,ICT,9
+Central Ostrobothnia,2019,UAS (AMK),All fields,340
+Central Ostrobothnia,2019,UAS (AMK),ICT,35
+Central Ostrobothnia,2019,University,All fields,86
+Central Ostrobothnia,2019,University,ICT,8
+Central Ostrobothnia,2020,UAS (AMK),All fields,362
+Central Ostrobothnia,2020,UAS (AMK),ICT,38
+Central Ostrobothnia,2020,University,All fields,98
+Central Ostrobothnia,2020,University,ICT,10
+Central Ostrobothnia,2021,UAS (AMK),All fields,420
+Central Ostrobothnia,2021,UAS (AMK),ICT,27
+Central Ostrobothnia,2021,University,All fields,91
+Central Ostrobothnia,2021,University,ICT,5
+Central Ostrobothnia,2022,UAS (AMK),All fields,371
+Central Ostrobothnia,2022,UAS (AMK),ICT,40
+Central Ostrobothnia,2022,University,All fields,92
+Central Ostrobothnia,2022,University,ICT,9
+Central Ostrobothnia,2023,UAS (AMK),All fields,473
+Central Ostrobothnia,2023,UAS (AMK),ICT,46
+Central Ostrobothnia,2023,University,All fields,114
+Central Ostrobothnia,2023,University,ICT,12
+Central Ostrobothnia,2024,UAS (AMK),All fields,501
+Central Ostrobothnia,2024,UAS (AMK),ICT,57
+Central Ostrobothnia,2024,University,All fields,168
+Central Ostrobothnia,2024,University,ICT,21
+Central Ostrobothnia,2025,UAS (AMK),All fields,499
+Central Ostrobothnia,2025,UAS (AMK),ICT,72
+Central Ostrobothnia,2025,University,All fields,173
+Central Ostrobothnia,2025,University,ICT,14
+Kainuu,2010,UAS (AMK),All fields,367
+Kainuu,2010,UAS (AMK),ICT,35
+Kainuu,2010,University,All fields,151
+Kainuu,2010,University,ICT,2
+Kainuu,2011,UAS (AMK),All fields,321
+Kainuu,2011,UAS (AMK),ICT,31
+Kainuu,2011,University,All fields,163
+Kainuu,2011,University,ICT,8
+Kainuu,2012,UAS (AMK),All fields,364
+Kainuu,2012,UAS (AMK),ICT,34
+Kainuu,2012,University,All fields,170
+Kainuu,2012,University,ICT,0
+Kainuu,2013,UAS (AMK),All fields,350
+Kainuu,2013,UAS (AMK),ICT,37
+Kainuu,2013,University,All fields,135
+Kainuu,2013,University,ICT,0
+Kainuu,2014,UAS (AMK),All fields,429
+Kainuu,2014,UAS (AMK),ICT,59
+Kainuu,2014,University,All fields,9
+Kainuu,2014,University,ICT,0
+Kainuu,2015,UAS (AMK),All fields,344
+Kainuu,2015,UAS (AMK),ICT,36
+Kainuu,2015,University,All fields,4
+Kainuu,2015,University,ICT,0
+Kainuu,2016,UAS (AMK),All fields,338
+Kainuu,2016,UAS (AMK),ICT,53
+Kainuu,2016,University,All fields,4
+Kainuu,2016,University,ICT,0
+Kainuu,2017,UAS (AMK),All fields,361
+Kainuu,2017,UAS (AMK),ICT,47
+Kainuu,2017,University,All fields,6
+Kainuu,2017,University,ICT,0
+Kainuu,2018,UAS (AMK),All fields,399
+Kainuu,2018,UAS (AMK),ICT,70
+Kainuu,2018,University,All fields,3
+Kainuu,2018,University,ICT,0
+Kainuu,2019,UAS (AMK),All fields,376
+Kainuu,2019,UAS (AMK),ICT,50
+Kainuu,2019,University,All fields,6
+Kainuu,2019,University,ICT,0
+Kainuu,2020,UAS (AMK),All fields,428
+Kainuu,2020,UAS (AMK),ICT,73
+Kainuu,2020,University,All fields,4
+Kainuu,2020,University,ICT,0
+Kainuu,2021,UAS (AMK),All fields,379
+Kainuu,2021,UAS (AMK),ICT,81
+Kainuu,2021,University,All fields,4
+Kainuu,2021,University,ICT,0
+Kainuu,2022,UAS (AMK),All fields,360
+Kainuu,2022,UAS (AMK),ICT,61
+Kainuu,2022,University,All fields,1
+Kainuu,2022,University,ICT,0
+Kainuu,2023,UAS (AMK),All fields,444
+Kainuu,2023,UAS (AMK),ICT,74
+Kainuu,2023,University,All fields,6
+Kainuu,2023,University,ICT,0
+Kainuu,2024,UAS (AMK),All fields,448
+Kainuu,2024,UAS (AMK),ICT,79
+Kainuu,2024,University,All fields,2
+Kainuu,2024,University,ICT,0
+Kainuu,2025,UAS (AMK),All fields,490
+Kainuu,2025,UAS (AMK),ICT,74
+Kainuu,2025,University,All fields,0
+Kainuu,2025,University,ICT,0
+Kanta-Häme,2010,UAS (AMK),All fields,887
+Kanta-Häme,2010,UAS (AMK),ICT,85
+Kanta-Häme,2010,University,All fields,105
+Kanta-Häme,2010,University,ICT,0
+Kanta-Häme,2011,UAS (AMK),All fields,907
+Kanta-Häme,2011,UAS (AMK),ICT,54
+Kanta-Häme,2011,University,All fields,97
+Kanta-Häme,2011,University,ICT,0
+Kanta-Häme,2012,UAS (AMK),All fields,907
+Kanta-Häme,2012,UAS (AMK),ICT,59
+Kanta-Häme,2012,University,All fields,90
+Kanta-Häme,2012,University,ICT,0
+Kanta-Häme,2013,UAS (AMK),All fields,964
+Kanta-Häme,2013,UAS (AMK),ICT,60
+Kanta-Häme,2013,University,All fields,0
+Kanta-Häme,2013,University,ICT,0
+Kanta-Häme,2014,UAS (AMK),All fields,948
+Kanta-Häme,2014,UAS (AMK),ICT,57
+Kanta-Häme,2014,University,All fields,0
+Kanta-Häme,2014,University,ICT,0
+Kanta-Häme,2015,UAS (AMK),All fields,1023
+Kanta-Häme,2015,UAS (AMK),ICT,82
+Kanta-Häme,2015,University,All fields,0
+Kanta-Häme,2015,University,ICT,0
+Kanta-Häme,2016,UAS (AMK),All fields,1074
+Kanta-Häme,2016,UAS (AMK),ICT,73
+Kanta-Häme,2016,University,All fields,0
+Kanta-Häme,2016,University,ICT,0
+Kanta-Häme,2017,UAS (AMK),All fields,1080
+Kanta-Häme,2017,UAS (AMK),ICT,106
+Kanta-Häme,2017,University,All fields,0
+Kanta-Häme,2017,University,ICT,0
+Kanta-Häme,2018,UAS (AMK),All fields,1111
+Kanta-Häme,2018,UAS (AMK),ICT,109
+Kanta-Häme,2018,University,All fields,0
+Kanta-Häme,2018,University,ICT,0
+Kanta-Häme,2019,UAS (AMK),All fields,1185
+Kanta-Häme,2019,UAS (AMK),ICT,129
+Kanta-Häme,2019,University,All fields,0
+Kanta-Häme,2019,University,ICT,0
+Kanta-Häme,2020,UAS (AMK),All fields,1207
+Kanta-Häme,2020,UAS (AMK),ICT,103
+Kanta-Häme,2020,University,All fields,0
+Kanta-Häme,2020,University,ICT,0
+Kanta-Häme,2021,UAS (AMK),All fields,1273
+Kanta-Häme,2021,UAS (AMK),ICT,146
+Kanta-Häme,2021,University,All fields,0
+Kanta-Häme,2021,University,ICT,0
+Kanta-Häme,2022,UAS (AMK),All fields,1295
+Kanta-Häme,2022,UAS (AMK),ICT,174
+Kanta-Häme,2022,University,All fields,0
+Kanta-Häme,2022,University,ICT,0
+Kanta-Häme,2023,UAS (AMK),All fields,1313
+Kanta-Häme,2023,UAS (AMK),ICT,198
+Kanta-Häme,2023,University,All fields,0
+Kanta-Häme,2023,University,ICT,0
+Kanta-Häme,2024,UAS (AMK),All fields,1599
+Kanta-Häme,2024,UAS (AMK),ICT,224
+Kanta-Häme,2024,University,All fields,0
+Kanta-Häme,2024,University,ICT,0
+Kanta-Häme,2025,UAS (AMK),All fields,1645
+Kanta-Häme,2025,UAS (AMK),ICT,266
+Kanta-Häme,2025,University,All fields,0
+Kanta-Häme,2025,University,ICT,0
+Kymenlaakso,2010,UAS (AMK),All fields,704
+Kymenlaakso,2010,UAS (AMK),ICT,17
+Kymenlaakso,2010,University,All fields,0
+Kymenlaakso,2010,University,ICT,0
+Kymenlaakso,2011,UAS (AMK),All fields,655
+Kymenlaakso,2011,UAS (AMK),ICT,17
+Kymenlaakso,2011,University,All fields,0
+Kymenlaakso,2011,University,ICT,0
+Kymenlaakso,2012,UAS (AMK),All fields,723
+Kymenlaakso,2012,UAS (AMK),ICT,15
+Kymenlaakso,2012,University,All fields,0
+Kymenlaakso,2012,University,ICT,0
+Kymenlaakso,2013,UAS (AMK),All fields,741
+Kymenlaakso,2013,UAS (AMK),ICT,17
+Kymenlaakso,2013,University,All fields,1
+Kymenlaakso,2013,University,ICT,0
+Kymenlaakso,2014,UAS (AMK),All fields,759
+Kymenlaakso,2014,UAS (AMK),ICT,24
+Kymenlaakso,2014,University,All fields,0
+Kymenlaakso,2014,University,ICT,0
+Kymenlaakso,2015,UAS (AMK),All fields,761
+Kymenlaakso,2015,UAS (AMK),ICT,20
+Kymenlaakso,2015,University,All fields,0
+Kymenlaakso,2015,University,ICT,0
+Kymenlaakso,2016,UAS (AMK),All fields,759
+Kymenlaakso,2016,UAS (AMK),ICT,25
+Kymenlaakso,2016,University,All fields,0
+Kymenlaakso,2016,University,ICT,0
+Kymenlaakso,2017,UAS (AMK),All fields,740
+Kymenlaakso,2017,UAS (AMK),ICT,26
+Kymenlaakso,2017,University,All fields,0
+Kymenlaakso,2017,University,ICT,0
+Kymenlaakso,2018,UAS (AMK),All fields,866
+Kymenlaakso,2018,UAS (AMK),ICT,21
+Kymenlaakso,2018,University,All fields,0
+Kymenlaakso,2018,University,ICT,0
+Kymenlaakso,2019,UAS (AMK),All fields,896
+Kymenlaakso,2019,UAS (AMK),ICT,35
+Kymenlaakso,2019,University,All fields,0
+Kymenlaakso,2019,University,ICT,0
+Kymenlaakso,2020,UAS (AMK),All fields,893
+Kymenlaakso,2020,UAS (AMK),ICT,32
+Kymenlaakso,2020,University,All fields,0
+Kymenlaakso,2020,University,ICT,0
+Kymenlaakso,2021,UAS (AMK),All fields,899
+Kymenlaakso,2021,UAS (AMK),ICT,26
+Kymenlaakso,2021,University,All fields,0
+Kymenlaakso,2021,University,ICT,0
+Kymenlaakso,2022,UAS (AMK),All fields,914
+Kymenlaakso,2022,UAS (AMK),ICT,24
+Kymenlaakso,2022,University,All fields,0
+Kymenlaakso,2022,University,ICT,0
+Kymenlaakso,2023,UAS (AMK),All fields,956
+Kymenlaakso,2023,UAS (AMK),ICT,33
+Kymenlaakso,2023,University,All fields,0
+Kymenlaakso,2023,University,ICT,0
+Kymenlaakso,2024,UAS (AMK),All fields,1150
+Kymenlaakso,2024,UAS (AMK),ICT,45
+Kymenlaakso,2024,University,All fields,10
+Kymenlaakso,2024,University,ICT,0
+Kymenlaakso,2025,UAS (AMK),All fields,1153
+Kymenlaakso,2025,UAS (AMK),ICT,59
+Kymenlaakso,2025,University,All fields,31
+Kymenlaakso,2025,University,ICT,0
+Lapland,2010,UAS (AMK),All fields,987
+Lapland,2010,UAS (AMK),ICT,116
+Lapland,2010,University,All fields,819
+Lapland,2010,University,ICT,0
+Lapland,2011,UAS (AMK),All fields,1092
+Lapland,2011,UAS (AMK),ICT,83
+Lapland,2011,University,All fields,959
+Lapland,2011,University,ICT,0
+Lapland,2012,UAS (AMK),All fields,1093
+Lapland,2012,UAS (AMK),ICT,105
+Lapland,2012,University,All fields,1093
+Lapland,2012,University,ICT,0
+Lapland,2013,UAS (AMK),All fields,1107
+Lapland,2013,UAS (AMK),ICT,74
+Lapland,2013,University,All fields,902
+Lapland,2013,University,ICT,0
+Lapland,2014,UAS (AMK),All fields,1165
+Lapland,2014,UAS (AMK),ICT,54
+Lapland,2014,University,All fields,992
+Lapland,2014,University,ICT,0
+Lapland,2015,UAS (AMK),All fields,1168
+Lapland,2015,UAS (AMK),ICT,63
+Lapland,2015,University,All fields,906
+Lapland,2015,University,ICT,0
+Lapland,2016,UAS (AMK),All fields,1023
+Lapland,2016,UAS (AMK),ICT,46
+Lapland,2016,University,All fields,892
+Lapland,2016,University,ICT,0
+Lapland,2017,UAS (AMK),All fields,1126
+Lapland,2017,UAS (AMK),ICT,64
+Lapland,2017,University,All fields,987
+Lapland,2017,University,ICT,0
+Lapland,2018,UAS (AMK),All fields,1172
+Lapland,2018,UAS (AMK),ICT,66
+Lapland,2018,University,All fields,972
+Lapland,2018,University,ICT,0
+Lapland,2019,UAS (AMK),All fields,1138
+Lapland,2019,UAS (AMK),ICT,70
+Lapland,2019,University,All fields,904
+Lapland,2019,University,ICT,0
+Lapland,2020,UAS (AMK),All fields,1254
+Lapland,2020,UAS (AMK),ICT,92
+Lapland,2020,University,All fields,963
+Lapland,2020,University,ICT,0
+Lapland,2021,UAS (AMK),All fields,1246
+Lapland,2021,UAS (AMK),ICT,82
+Lapland,2021,University,All fields,945
+Lapland,2021,University,ICT,0
+Lapland,2022,UAS (AMK),All fields,1180
+Lapland,2022,UAS (AMK),ICT,58
+Lapland,2022,University,All fields,872
+Lapland,2022,University,ICT,0
+Lapland,2023,UAS (AMK),All fields,1192
+Lapland,2023,UAS (AMK),ICT,80
+Lapland,2023,University,All fields,975
+Lapland,2023,University,ICT,0
+Lapland,2024,UAS (AMK),All fields,1201
+Lapland,2024,UAS (AMK),ICT,75
+Lapland,2024,University,All fields,1051
+Lapland,2024,University,ICT,0
+Lapland,2025,UAS (AMK),All fields,1372
+Lapland,2025,UAS (AMK),ICT,114
+Lapland,2025,University,All fields,1092
+Lapland,2025,University,ICT,0
+North Karelia,2010,UAS (AMK),All fields,666
+North Karelia,2010,UAS (AMK),ICT,58
+North Karelia,2010,University,All fields,1265
+North Karelia,2010,University,ICT,38
+North Karelia,2011,UAS (AMK),All fields,726
+North Karelia,2011,UAS (AMK),ICT,34
+North Karelia,2011,University,All fields,1273
+North Karelia,2011,University,ICT,65
+North Karelia,2012,UAS (AMK),All fields,660
+North Karelia,2012,UAS (AMK),ICT,35
+North Karelia,2012,University,All fields,1265
+North Karelia,2012,University,ICT,33
+North Karelia,2013,UAS (AMK),All fields,722
+North Karelia,2013,UAS (AMK),ICT,46
+North Karelia,2013,University,All fields,1336
+North Karelia,2013,University,ICT,30
+North Karelia,2014,UAS (AMK),All fields,688
+North Karelia,2014,UAS (AMK),ICT,46
+North Karelia,2014,University,All fields,1307
+North Karelia,2014,University,ICT,27
+North Karelia,2015,UAS (AMK),All fields,768
+North Karelia,2015,UAS (AMK),ICT,35
+North Karelia,2015,University,All fields,1469
+North Karelia,2015,University,ICT,47
+North Karelia,2016,UAS (AMK),All fields,691
+North Karelia,2016,UAS (AMK),ICT,36
+North Karelia,2016,University,All fields,1518
+North Karelia,2016,University,ICT,47
+North Karelia,2017,UAS (AMK),All fields,680
+North Karelia,2017,UAS (AMK),ICT,24
+North Karelia,2017,University,All fields,1454
+North Karelia,2017,University,ICT,26
+North Karelia,2018,UAS (AMK),All fields,710
+North Karelia,2018,UAS (AMK),ICT,34
+North Karelia,2018,University,All fields,1817
+North Karelia,2018,University,ICT,45
+North Karelia,2019,UAS (AMK),All fields,742
+North Karelia,2019,UAS (AMK),ICT,36
+North Karelia,2019,University,All fields,1764
+North Karelia,2019,University,ICT,49
+North Karelia,2020,UAS (AMK),All fields,759
+North Karelia,2020,UAS (AMK),ICT,28
+North Karelia,2020,University,All fields,1763
+North Karelia,2020,University,ICT,43
+North Karelia,2021,UAS (AMK),All fields,875
+North Karelia,2021,UAS (AMK),ICT,33
+North Karelia,2021,University,All fields,1889
+North Karelia,2021,University,ICT,72
+North Karelia,2022,UAS (AMK),All fields,712
+North Karelia,2022,UAS (AMK),ICT,15
+North Karelia,2022,University,All fields,1729
+North Karelia,2022,University,ICT,75
+North Karelia,2023,UAS (AMK),All fields,818
+North Karelia,2023,UAS (AMK),ICT,45
+North Karelia,2023,University,All fields,1892
+North Karelia,2023,University,ICT,87
+North Karelia,2024,UAS (AMK),All fields,890
+North Karelia,2024,UAS (AMK),ICT,57
+North Karelia,2024,University,All fields,2011
+North Karelia,2024,University,ICT,102
+North Karelia,2025,UAS (AMK),All fields,890
+North Karelia,2025,UAS (AMK),ICT,43
+North Karelia,2025,University,All fields,2054
+North Karelia,2025,University,ICT,93
+North Ostrobothnia,2010,UAS (AMK),All fields,1316
+North Ostrobothnia,2010,UAS (AMK),ICT,174
+North Ostrobothnia,2010,University,All fields,2340
+North Ostrobothnia,2010,University,ICT,263
+North Ostrobothnia,2011,UAS (AMK),All fields,1473
+North Ostrobothnia,2011,UAS (AMK),ICT,214
+North Ostrobothnia,2011,University,All fields,2289
+North Ostrobothnia,2011,University,ICT,238
+North Ostrobothnia,2012,UAS (AMK),All fields,1526
+North Ostrobothnia,2012,UAS (AMK),ICT,169
+North Ostrobothnia,2012,University,All fields,2209
+North Ostrobothnia,2012,University,ICT,181
+North Ostrobothnia,2013,UAS (AMK),All fields,1708
+North Ostrobothnia,2013,UAS (AMK),ICT,192
+North Ostrobothnia,2013,University,All fields,2265
+North Ostrobothnia,2013,University,ICT,225
+North Ostrobothnia,2014,UAS (AMK),All fields,1676
+North Ostrobothnia,2014,UAS (AMK),ICT,151
+North Ostrobothnia,2014,University,All fields,2647
+North Ostrobothnia,2014,University,ICT,224
+North Ostrobothnia,2015,UAS (AMK),All fields,1674
+North Ostrobothnia,2015,UAS (AMK),ICT,153
+North Ostrobothnia,2015,University,All fields,2696
+North Ostrobothnia,2015,University,ICT,234
+North Ostrobothnia,2016,UAS (AMK),All fields,1671
+North Ostrobothnia,2016,UAS (AMK),ICT,144
+North Ostrobothnia,2016,University,All fields,2723
+North Ostrobothnia,2016,University,ICT,242
+North Ostrobothnia,2017,UAS (AMK),All fields,1550
+North Ostrobothnia,2017,UAS (AMK),ICT,147
+North Ostrobothnia,2017,University,All fields,2595
+North Ostrobothnia,2017,University,ICT,174
+North Ostrobothnia,2018,UAS (AMK),All fields,1664
+North Ostrobothnia,2018,UAS (AMK),ICT,172
+North Ostrobothnia,2018,University,All fields,2502
+North Ostrobothnia,2018,University,ICT,143
+North Ostrobothnia,2019,UAS (AMK),All fields,1677
+North Ostrobothnia,2019,UAS (AMK),ICT,181
+North Ostrobothnia,2019,University,All fields,2656
+North Ostrobothnia,2019,University,ICT,203
+North Ostrobothnia,2020,UAS (AMK),All fields,1675
+North Ostrobothnia,2020,UAS (AMK),ICT,172
+North Ostrobothnia,2020,University,All fields,2683
+North Ostrobothnia,2020,University,ICT,205
+North Ostrobothnia,2021,UAS (AMK),All fields,1717
+North Ostrobothnia,2021,UAS (AMK),ICT,164
+North Ostrobothnia,2021,University,All fields,2496
+North Ostrobothnia,2021,University,ICT,159
+North Ostrobothnia,2022,UAS (AMK),All fields,1882
+North Ostrobothnia,2022,UAS (AMK),ICT,164
+North Ostrobothnia,2022,University,All fields,2612
+North Ostrobothnia,2022,University,ICT,291
+North Ostrobothnia,2023,UAS (AMK),All fields,1992
+North Ostrobothnia,2023,UAS (AMK),ICT,237
+North Ostrobothnia,2023,University,All fields,2716
+North Ostrobothnia,2023,University,ICT,346
+North Ostrobothnia,2024,UAS (AMK),All fields,2178
+North Ostrobothnia,2024,UAS (AMK),ICT,288
+North Ostrobothnia,2024,University,All fields,3070
+North Ostrobothnia,2024,University,ICT,427
+North Ostrobothnia,2025,UAS (AMK),All fields,2475
+North Ostrobothnia,2025,UAS (AMK),ICT,370
+North Ostrobothnia,2025,University,All fields,3374
+North Ostrobothnia,2025,University,ICT,539
+North Savo,2010,UAS (AMK),All fields,1098
+North Savo,2010,UAS (AMK),ICT,64
+North Savo,2010,University,All fields,896
+North Savo,2010,University,ICT,31
+North Savo,2011,UAS (AMK),All fields,1007
+North Savo,2011,UAS (AMK),ICT,52
+North Savo,2011,University,All fields,1051
+North Savo,2011,University,ICT,38
+North Savo,2012,UAS (AMK),All fields,1070
+North Savo,2012,UAS (AMK),ICT,49
+North Savo,2012,University,All fields,1005
+North Savo,2012,University,ICT,27
+North Savo,2013,UAS (AMK),All fields,1289
+North Savo,2013,UAS (AMK),ICT,48
+North Savo,2013,University,All fields,1038
+North Savo,2013,University,ICT,32
+North Savo,2014,UAS (AMK),All fields,1156
+North Savo,2014,UAS (AMK),ICT,46
+North Savo,2014,University,All fields,1086
+North Savo,2014,University,ICT,43
+North Savo,2015,UAS (AMK),All fields,1275
+North Savo,2015,UAS (AMK),ICT,57
+North Savo,2015,University,All fields,1065
+North Savo,2015,University,ICT,51
+North Savo,2016,UAS (AMK),All fields,1133
+North Savo,2016,UAS (AMK),ICT,31
+North Savo,2016,University,All fields,1066
+North Savo,2016,University,ICT,33
+North Savo,2017,UAS (AMK),All fields,1249
+North Savo,2017,UAS (AMK),ICT,29
+North Savo,2017,University,All fields,1171
+North Savo,2017,University,ICT,28
+North Savo,2018,UAS (AMK),All fields,1396
+North Savo,2018,UAS (AMK),ICT,49
+North Savo,2018,University,All fields,1230
+North Savo,2018,University,ICT,36
+North Savo,2019,UAS (AMK),All fields,1403
+North Savo,2019,UAS (AMK),ICT,42
+North Savo,2019,University,All fields,1283
+North Savo,2019,University,ICT,39
+North Savo,2020,UAS (AMK),All fields,1355
+North Savo,2020,UAS (AMK),ICT,45
+North Savo,2020,University,All fields,1313
+North Savo,2020,University,ICT,37
+North Savo,2021,UAS (AMK),All fields,1292
+North Savo,2021,UAS (AMK),ICT,40
+North Savo,2021,University,All fields,1328
+North Savo,2021,University,ICT,52
+North Savo,2022,UAS (AMK),All fields,1374
+North Savo,2022,UAS (AMK),ICT,35
+North Savo,2022,University,All fields,1226
+North Savo,2022,University,ICT,43
+North Savo,2023,UAS (AMK),All fields,1506
+North Savo,2023,UAS (AMK),ICT,49
+North Savo,2023,University,All fields,1266
+North Savo,2023,University,ICT,53
+North Savo,2024,UAS (AMK),All fields,1696
+North Savo,2024,UAS (AMK),ICT,103
+North Savo,2024,University,All fields,1433
+North Savo,2024,University,ICT,57
+North Savo,2025,UAS (AMK),All fields,1673
+North Savo,2025,UAS (AMK),ICT,92
+North Savo,2025,University,All fields,1499
+North Savo,2025,University,ICT,60
+Ostrobothnia,2010,UAS (AMK),All fields,849
+Ostrobothnia,2010,UAS (AMK),ICT,106
+Ostrobothnia,2010,University,All fields,1062
+Ostrobothnia,2010,University,ICT,36
+Ostrobothnia,2011,UAS (AMK),All fields,841
+Ostrobothnia,2011,UAS (AMK),ICT,78
+Ostrobothnia,2011,University,All fields,1150
+Ostrobothnia,2011,University,ICT,31
+Ostrobothnia,2012,UAS (AMK),All fields,766
+Ostrobothnia,2012,UAS (AMK),ICT,67
+Ostrobothnia,2012,University,All fields,1157
+Ostrobothnia,2012,University,ICT,35
+Ostrobothnia,2013,UAS (AMK),All fields,911
+Ostrobothnia,2013,UAS (AMK),ICT,82
+Ostrobothnia,2013,University,All fields,1320
+Ostrobothnia,2013,University,ICT,45
+Ostrobothnia,2014,UAS (AMK),All fields,955
+Ostrobothnia,2014,UAS (AMK),ICT,95
+Ostrobothnia,2014,University,All fields,1343
+Ostrobothnia,2014,University,ICT,44
+Ostrobothnia,2015,UAS (AMK),All fields,1005
+Ostrobothnia,2015,UAS (AMK),ICT,70
+Ostrobothnia,2015,University,All fields,1454
+Ostrobothnia,2015,University,ICT,53
+Ostrobothnia,2016,UAS (AMK),All fields,939
+Ostrobothnia,2016,UAS (AMK),ICT,69
+Ostrobothnia,2016,University,All fields,1473
+Ostrobothnia,2016,University,ICT,58
+Ostrobothnia,2017,UAS (AMK),All fields,930
+Ostrobothnia,2017,UAS (AMK),ICT,58
+Ostrobothnia,2017,University,All fields,1465
+Ostrobothnia,2017,University,ICT,39
+Ostrobothnia,2018,UAS (AMK),All fields,1013
+Ostrobothnia,2018,UAS (AMK),ICT,87
+Ostrobothnia,2018,University,All fields,1601
+Ostrobothnia,2018,University,ICT,47
+Ostrobothnia,2019,UAS (AMK),All fields,1041
+Ostrobothnia,2019,UAS (AMK),ICT,73
+Ostrobothnia,2019,University,All fields,1525
+Ostrobothnia,2019,University,ICT,40
+Ostrobothnia,2020,UAS (AMK),All fields,1028
+Ostrobothnia,2020,UAS (AMK),ICT,70
+Ostrobothnia,2020,University,All fields,1581
+Ostrobothnia,2020,University,ICT,70
+Ostrobothnia,2021,UAS (AMK),All fields,1009
+Ostrobothnia,2021,UAS (AMK),ICT,70
+Ostrobothnia,2021,University,All fields,1499
+Ostrobothnia,2021,University,ICT,57
+Ostrobothnia,2022,UAS (AMK),All fields,1025
+Ostrobothnia,2022,UAS (AMK),ICT,92
+Ostrobothnia,2022,University,All fields,1385
+Ostrobothnia,2022,University,ICT,48
+Ostrobothnia,2023,UAS (AMK),All fields,1264
+Ostrobothnia,2023,UAS (AMK),ICT,120
+Ostrobothnia,2023,University,All fields,1571
+Ostrobothnia,2023,University,ICT,36
+Ostrobothnia,2024,UAS (AMK),All fields,1381
+Ostrobothnia,2024,UAS (AMK),ICT,129
+Ostrobothnia,2024,University,All fields,1687
+Ostrobothnia,2024,University,ICT,53
+Ostrobothnia,2025,UAS (AMK),All fields,1593
+Ostrobothnia,2025,UAS (AMK),ICT,123
+Ostrobothnia,2025,University,All fields,1983
+Ostrobothnia,2025,University,ICT,71
+Pirkanmaa,2010,UAS (AMK),All fields,1771
+Pirkanmaa,2010,UAS (AMK),ICT,140
+Pirkanmaa,2010,University,All fields,3644
+Pirkanmaa,2010,University,ICT,503
+Pirkanmaa,2011,UAS (AMK),All fields,1847
+Pirkanmaa,2011,UAS (AMK),ICT,118
+Pirkanmaa,2011,University,All fields,3092
+Pirkanmaa,2011,University,ICT,251
+Pirkanmaa,2012,UAS (AMK),All fields,2044
+Pirkanmaa,2012,UAS (AMK),ICT,147
+Pirkanmaa,2012,University,All fields,3640
+Pirkanmaa,2012,University,ICT,304
+Pirkanmaa,2013,UAS (AMK),All fields,2060
+Pirkanmaa,2013,UAS (AMK),ICT,146
+Pirkanmaa,2013,University,All fields,3590
+Pirkanmaa,2013,University,ICT,335
+Pirkanmaa,2014,UAS (AMK),All fields,2022
+Pirkanmaa,2014,UAS (AMK),ICT,150
+Pirkanmaa,2014,University,All fields,3705
+Pirkanmaa,2014,University,ICT,351
+Pirkanmaa,2015,UAS (AMK),All fields,1979
+Pirkanmaa,2015,UAS (AMK),ICT,141
+Pirkanmaa,2015,University,All fields,4557
+Pirkanmaa,2015,University,ICT,393
+Pirkanmaa,2016,UAS (AMK),All fields,2009
+Pirkanmaa,2016,UAS (AMK),ICT,121
+Pirkanmaa,2016,University,All fields,3553
+Pirkanmaa,2016,University,ICT,343
+Pirkanmaa,2017,UAS (AMK),All fields,2224
+Pirkanmaa,2017,UAS (AMK),ICT,142
+Pirkanmaa,2017,University,All fields,3475
+Pirkanmaa,2017,University,ICT,298
+Pirkanmaa,2018,UAS (AMK),All fields,2454
+Pirkanmaa,2018,UAS (AMK),ICT,134
+Pirkanmaa,2018,University,All fields,3681
+Pirkanmaa,2018,University,ICT,312
+Pirkanmaa,2019,UAS (AMK),All fields,2513
+Pirkanmaa,2019,UAS (AMK),ICT,159
+Pirkanmaa,2019,University,All fields,3384
+Pirkanmaa,2019,University,ICT,292
+Pirkanmaa,2020,UAS (AMK),All fields,2569
+Pirkanmaa,2020,UAS (AMK),ICT,112
+Pirkanmaa,2020,University,All fields,4000
+Pirkanmaa,2020,University,ICT,323
+Pirkanmaa,2021,UAS (AMK),All fields,2460
+Pirkanmaa,2021,UAS (AMK),ICT,126
+Pirkanmaa,2021,University,All fields,3858
+Pirkanmaa,2021,University,ICT,306
+Pirkanmaa,2022,UAS (AMK),All fields,2511
+Pirkanmaa,2022,UAS (AMK),ICT,141
+Pirkanmaa,2022,University,All fields,3672
+Pirkanmaa,2022,University,ICT,326
+Pirkanmaa,2023,UAS (AMK),All fields,2681
+Pirkanmaa,2023,UAS (AMK),ICT,134
+Pirkanmaa,2023,University,All fields,4123
+Pirkanmaa,2023,University,ICT,430
+Pirkanmaa,2024,UAS (AMK),All fields,2680
+Pirkanmaa,2024,UAS (AMK),ICT,181
+Pirkanmaa,2024,University,All fields,4510
+Pirkanmaa,2024,University,ICT,484
+Pirkanmaa,2025,UAS (AMK),All fields,2906
+Pirkanmaa,2025,UAS (AMK),ICT,195
+Pirkanmaa,2025,University,All fields,4812
+Pirkanmaa,2025,University,ICT,601
+Päijät-Häme,2010,UAS (AMK),All fields,918
+Päijät-Häme,2010,UAS (AMK),ICT,40
+Päijät-Häme,2010,University,All fields,26
+Päijät-Häme,2010,University,ICT,0
+Päijät-Häme,2011,UAS (AMK),All fields,1014
+Päijät-Häme,2011,UAS (AMK),ICT,53
+Päijät-Häme,2011,University,All fields,26
+Päijät-Häme,2011,University,ICT,0
+Päijät-Häme,2012,UAS (AMK),All fields,1001
+Päijät-Häme,2012,UAS (AMK),ICT,57
+Päijät-Häme,2012,University,All fields,50
+Päijät-Häme,2012,University,ICT,0
+Päijät-Häme,2013,UAS (AMK),All fields,1065
+Päijät-Häme,2013,UAS (AMK),ICT,57
+Päijät-Häme,2013,University,All fields,48
+Päijät-Häme,2013,University,ICT,0
+Päijät-Häme,2014,UAS (AMK),All fields,1046
+Päijät-Häme,2014,UAS (AMK),ICT,54
+Päijät-Häme,2014,University,All fields,57
+Päijät-Häme,2014,University,ICT,0
+Päijät-Häme,2015,UAS (AMK),All fields,1156
+Päijät-Häme,2015,UAS (AMK),ICT,67
+Päijät-Häme,2015,University,All fields,62
+Päijät-Häme,2015,University,ICT,0
+Päijät-Häme,2016,UAS (AMK),All fields,1096
+Päijät-Häme,2016,UAS (AMK),ICT,76
+Päijät-Häme,2016,University,All fields,37
+Päijät-Häme,2016,University,ICT,0
+Päijät-Häme,2017,UAS (AMK),All fields,984
+Päijät-Häme,2017,UAS (AMK),ICT,61
+Päijät-Häme,2017,University,All fields,31
+Päijät-Häme,2017,University,ICT,0
+Päijät-Häme,2018,UAS (AMK),All fields,1275
+Päijät-Häme,2018,UAS (AMK),ICT,91
+Päijät-Häme,2018,University,All fields,34
+Päijät-Häme,2018,University,ICT,0
+Päijät-Häme,2019,UAS (AMK),All fields,1171
+Päijät-Häme,2019,UAS (AMK),ICT,88
+Päijät-Häme,2019,University,All fields,36
+Päijät-Häme,2019,University,ICT,0
+Päijät-Häme,2020,UAS (AMK),All fields,1341
+Päijät-Häme,2020,UAS (AMK),ICT,125
+Päijät-Häme,2020,University,All fields,91
+Päijät-Häme,2020,University,ICT,0
+Päijät-Häme,2021,UAS (AMK),All fields,1262
+Päijät-Häme,2021,UAS (AMK),ICT,103
+Päijät-Häme,2021,University,All fields,143
+Päijät-Häme,2021,University,ICT,0
+Päijät-Häme,2022,UAS (AMK),All fields,1273
+Päijät-Häme,2022,UAS (AMK),ICT,107
+Päijät-Häme,2022,University,All fields,145
+Päijät-Häme,2022,University,ICT,8
+Päijät-Häme,2023,UAS (AMK),All fields,1333
+Päijät-Häme,2023,UAS (AMK),ICT,125
+Päijät-Häme,2023,University,All fields,174
+Päijät-Häme,2023,University,ICT,11
+Päijät-Häme,2024,UAS (AMK),All fields,1381
+Päijät-Häme,2024,UAS (AMK),ICT,108
+Päijät-Häme,2024,University,All fields,319
+Päijät-Häme,2024,University,ICT,71
+Päijät-Häme,2025,UAS (AMK),All fields,1478
+Päijät-Häme,2025,UAS (AMK),ICT,139
+Päijät-Häme,2025,University,All fields,392
+Päijät-Häme,2025,University,ICT,126
+Satakunta,2010,UAS (AMK),All fields,960
+Satakunta,2010,UAS (AMK),ICT,54
+Satakunta,2010,University,All fields,445
+Satakunta,2010,University,ICT,52
+Satakunta,2011,UAS (AMK),All fields,1015
+Satakunta,2011,UAS (AMK),ICT,53
+Satakunta,2011,University,All fields,392
+Satakunta,2011,University,ICT,21
+Satakunta,2012,UAS (AMK),All fields,1077
+Satakunta,2012,UAS (AMK),ICT,38
+Satakunta,2012,University,All fields,447
+Satakunta,2012,University,ICT,16
+Satakunta,2013,UAS (AMK),All fields,1108
+Satakunta,2013,UAS (AMK),ICT,35
+Satakunta,2013,University,All fields,462
+Satakunta,2013,University,ICT,21
+Satakunta,2014,UAS (AMK),All fields,1072
+Satakunta,2014,UAS (AMK),ICT,40
+Satakunta,2014,University,All fields,496
+Satakunta,2014,University,ICT,9
+Satakunta,2015,UAS (AMK),All fields,1081
+Satakunta,2015,UAS (AMK),ICT,26
+Satakunta,2015,University,All fields,553
+Satakunta,2015,University,ICT,16
+Satakunta,2016,UAS (AMK),All fields,1118
+Satakunta,2016,UAS (AMK),ICT,38
+Satakunta,2016,University,All fields,488
+Satakunta,2016,University,ICT,15
+Satakunta,2017,UAS (AMK),All fields,1065
+Satakunta,2017,UAS (AMK),ICT,42
+Satakunta,2017,University,All fields,497
+Satakunta,2017,University,ICT,5
+Satakunta,2018,UAS (AMK),All fields,1142
+Satakunta,2018,UAS (AMK),ICT,45
+Satakunta,2018,University,All fields,503
+Satakunta,2018,University,ICT,3
+Satakunta,2019,UAS (AMK),All fields,1107
+Satakunta,2019,UAS (AMK),ICT,45
+Satakunta,2019,University,All fields,480
+Satakunta,2019,University,ICT,0
+Satakunta,2020,UAS (AMK),All fields,1245
+Satakunta,2020,UAS (AMK),ICT,35
+Satakunta,2020,University,All fields,548
+Satakunta,2020,University,ICT,1
+Satakunta,2021,UAS (AMK),All fields,1227
+Satakunta,2021,UAS (AMK),ICT,23
+Satakunta,2021,University,All fields,542
+Satakunta,2021,University,ICT,0
+Satakunta,2022,UAS (AMK),All fields,1160
+Satakunta,2022,UAS (AMK),ICT,35
+Satakunta,2022,University,All fields,523
+Satakunta,2022,University,ICT,0
+Satakunta,2023,UAS (AMK),All fields,1313
+Satakunta,2023,UAS (AMK),ICT,38
+Satakunta,2023,University,All fields,553
+Satakunta,2023,University,ICT,0
+Satakunta,2024,UAS (AMK),All fields,1428
+Satakunta,2024,UAS (AMK),ICT,43
+Satakunta,2024,University,All fields,523
+Satakunta,2024,University,ICT,0
+Satakunta,2025,UAS (AMK),All fields,1599
+Satakunta,2025,UAS (AMK),ICT,48
+Satakunta,2025,University,All fields,524
+Satakunta,2025,University,ICT,0
+South Karelia,2010,UAS (AMK),All fields,576
+South Karelia,2010,UAS (AMK),ICT,32
+South Karelia,2010,University,All fields,1199
+South Karelia,2010,University,ICT,134
+South Karelia,2011,UAS (AMK),All fields,615
+South Karelia,2011,UAS (AMK),ICT,31
+South Karelia,2011,University,All fields,928
+South Karelia,2011,University,ICT,47
+South Karelia,2012,UAS (AMK),All fields,548
+South Karelia,2012,UAS (AMK),ICT,26
+South Karelia,2012,University,All fields,907
+South Karelia,2012,University,ICT,60
+South Karelia,2013,UAS (AMK),All fields,624
+South Karelia,2013,UAS (AMK),ICT,27
+South Karelia,2013,University,All fields,967
+South Karelia,2013,University,ICT,49
+South Karelia,2014,UAS (AMK),All fields,500
+South Karelia,2014,UAS (AMK),ICT,41
+South Karelia,2014,University,All fields,923
+South Karelia,2014,University,ICT,32
+South Karelia,2015,UAS (AMK),All fields,694
+South Karelia,2015,UAS (AMK),ICT,38
+South Karelia,2015,University,All fields,942
+South Karelia,2015,University,ICT,66
+South Karelia,2016,UAS (AMK),All fields,599
+South Karelia,2016,UAS (AMK),ICT,10
+South Karelia,2016,University,All fields,944
+South Karelia,2016,University,ICT,71
+South Karelia,2017,UAS (AMK),All fields,673
+South Karelia,2017,UAS (AMK),ICT,3
+South Karelia,2017,University,All fields,1038
+South Karelia,2017,University,ICT,67
+South Karelia,2018,UAS (AMK),All fields,701
+South Karelia,2018,UAS (AMK),ICT,1
+South Karelia,2018,University,All fields,1018
+South Karelia,2018,University,ICT,71
+South Karelia,2019,UAS (AMK),All fields,777
+South Karelia,2019,UAS (AMK),ICT,0
+South Karelia,2019,University,All fields,1246
+South Karelia,2019,University,ICT,98
+South Karelia,2020,UAS (AMK),All fields,728
+South Karelia,2020,UAS (AMK),ICT,0
+South Karelia,2020,University,All fields,1123
+South Karelia,2020,University,ICT,62
+South Karelia,2021,UAS (AMK),All fields,752
+South Karelia,2021,UAS (AMK),ICT,0
+South Karelia,2021,University,All fields,1069
+South Karelia,2021,University,ICT,54
+South Karelia,2022,UAS (AMK),All fields,716
+South Karelia,2022,UAS (AMK),ICT,1
+South Karelia,2022,University,All fields,1014
+South Karelia,2022,University,ICT,61
+South Karelia,2023,UAS (AMK),All fields,670
+South Karelia,2023,UAS (AMK),ICT,6
+South Karelia,2023,University,All fields,1192
+South Karelia,2023,University,ICT,73
+South Karelia,2024,UAS (AMK),All fields,738
+South Karelia,2024,UAS (AMK),ICT,16
+South Karelia,2024,University,All fields,1311
+South Karelia,2024,University,ICT,106
+South Karelia,2025,UAS (AMK),All fields,833
+South Karelia,2025,UAS (AMK),ICT,44
+South Karelia,2025,University,All fields,1468
+South Karelia,2025,University,ICT,118
+South Ostrobothnia,2010,UAS (AMK),All fields,718
+South Ostrobothnia,2010,UAS (AMK),ICT,57
+South Ostrobothnia,2010,University,All fields,1
+South Ostrobothnia,2010,University,ICT,0
+South Ostrobothnia,2011,UAS (AMK),All fields,829
+South Ostrobothnia,2011,UAS (AMK),ICT,57
+South Ostrobothnia,2011,University,All fields,1
+South Ostrobothnia,2011,University,ICT,0
+South Ostrobothnia,2012,UAS (AMK),All fields,799
+South Ostrobothnia,2012,UAS (AMK),ICT,38
+South Ostrobothnia,2012,University,All fields,0
+South Ostrobothnia,2012,University,ICT,0
+South Ostrobothnia,2013,UAS (AMK),All fields,733
+South Ostrobothnia,2013,UAS (AMK),ICT,24
+South Ostrobothnia,2013,University,All fields,4
+South Ostrobothnia,2013,University,ICT,0
+South Ostrobothnia,2014,UAS (AMK),All fields,800
+South Ostrobothnia,2014,UAS (AMK),ICT,15
+South Ostrobothnia,2014,University,All fields,3
+South Ostrobothnia,2014,University,ICT,0
+South Ostrobothnia,2015,UAS (AMK),All fields,890
+South Ostrobothnia,2015,UAS (AMK),ICT,35
+South Ostrobothnia,2015,University,All fields,1
+South Ostrobothnia,2015,University,ICT,0
+South Ostrobothnia,2016,UAS (AMK),All fields,883
+South Ostrobothnia,2016,UAS (AMK),ICT,27
+South Ostrobothnia,2016,University,All fields,1
+South Ostrobothnia,2016,University,ICT,0
+South Ostrobothnia,2017,UAS (AMK),All fields,923
+South Ostrobothnia,2017,UAS (AMK),ICT,17
+South Ostrobothnia,2017,University,All fields,6
+South Ostrobothnia,2017,University,ICT,0
+South Ostrobothnia,2018,UAS (AMK),All fields,889
+South Ostrobothnia,2018,UAS (AMK),ICT,18
+South Ostrobothnia,2018,University,All fields,8
+South Ostrobothnia,2018,University,ICT,0
+South Ostrobothnia,2019,UAS (AMK),All fields,884
+South Ostrobothnia,2019,UAS (AMK),ICT,37
+South Ostrobothnia,2019,University,All fields,0
+South Ostrobothnia,2019,University,ICT,0
+South Ostrobothnia,2020,UAS (AMK),All fields,864
+South Ostrobothnia,2020,UAS (AMK),ICT,14
+South Ostrobothnia,2020,University,All fields,2
+South Ostrobothnia,2020,University,ICT,0
+South Ostrobothnia,2021,UAS (AMK),All fields,909
+South Ostrobothnia,2021,UAS (AMK),ICT,5
+South Ostrobothnia,2021,University,All fields,15
+South Ostrobothnia,2021,University,ICT,0
+South Ostrobothnia,2022,UAS (AMK),All fields,905
+South Ostrobothnia,2022,UAS (AMK),ICT,1
+South Ostrobothnia,2022,University,All fields,20
+South Ostrobothnia,2022,University,ICT,0
+South Ostrobothnia,2023,UAS (AMK),All fields,907
+South Ostrobothnia,2023,UAS (AMK),ICT,3
+South Ostrobothnia,2023,University,All fields,12
+South Ostrobothnia,2023,University,ICT,0
+South Ostrobothnia,2024,UAS (AMK),All fields,1114
+South Ostrobothnia,2024,UAS (AMK),ICT,2
+South Ostrobothnia,2024,University,All fields,24
+South Ostrobothnia,2024,University,ICT,2
+South Ostrobothnia,2025,UAS (AMK),All fields,1099
+South Ostrobothnia,2025,UAS (AMK),ICT,13
+South Ostrobothnia,2025,University,All fields,41
+South Ostrobothnia,2025,University,ICT,3
+South Savo,2010,UAS (AMK),All fields,999
+South Savo,2010,UAS (AMK),ICT,81
+South Savo,2010,University,All fields,247
+South Savo,2010,University,ICT,0
+South Savo,2011,UAS (AMK),All fields,1038
+South Savo,2011,UAS (AMK),ICT,62
+South Savo,2011,University,All fields,256
+South Savo,2011,University,ICT,0
+South Savo,2012,UAS (AMK),All fields,1040
+South Savo,2012,UAS (AMK),ICT,67
+South Savo,2012,University,All fields,291
+South Savo,2012,University,ICT,0
+South Savo,2013,UAS (AMK),All fields,982
+South Savo,2013,UAS (AMK),ICT,59
+South Savo,2013,University,All fields,264
+South Savo,2013,University,ICT,0
+South Savo,2014,UAS (AMK),All fields,1116
+South Savo,2014,UAS (AMK),ICT,49
+South Savo,2014,University,All fields,272
+South Savo,2014,University,ICT,0
+South Savo,2015,UAS (AMK),All fields,1023
+South Savo,2015,UAS (AMK),ICT,53
+South Savo,2015,University,All fields,279
+South Savo,2015,University,ICT,0
+South Savo,2016,UAS (AMK),All fields,1016
+South Savo,2016,UAS (AMK),ICT,57
+South Savo,2016,University,All fields,331
+South Savo,2016,University,ICT,0
+South Savo,2017,UAS (AMK),All fields,1011
+South Savo,2017,UAS (AMK),ICT,70
+South Savo,2017,University,All fields,304
+South Savo,2017,University,ICT,0
+South Savo,2018,UAS (AMK),All fields,1033
+South Savo,2018,UAS (AMK),ICT,71
+South Savo,2018,University,All fields,79
+South Savo,2018,University,ICT,0
+South Savo,2019,UAS (AMK),All fields,1016
+South Savo,2019,UAS (AMK),ICT,54
+South Savo,2019,University,All fields,81
+South Savo,2019,University,ICT,0
+South Savo,2020,UAS (AMK),All fields,1005
+South Savo,2020,UAS (AMK),ICT,61
+South Savo,2020,University,All fields,82
+South Savo,2020,University,ICT,0
+South Savo,2021,UAS (AMK),All fields,1089
+South Savo,2021,UAS (AMK),ICT,78
+South Savo,2021,University,All fields,82
+South Savo,2021,University,ICT,0
+South Savo,2022,UAS (AMK),All fields,1051
+South Savo,2022,UAS (AMK),ICT,66
+South Savo,2022,University,All fields,68
+South Savo,2022,University,ICT,0
+South Savo,2023,UAS (AMK),All fields,1118
+South Savo,2023,UAS (AMK),ICT,68
+South Savo,2023,University,All fields,75
+South Savo,2023,University,ICT,0
+South Savo,2024,UAS (AMK),All fields,1318
+South Savo,2024,UAS (AMK),ICT,61
+South Savo,2024,University,All fields,70
+South Savo,2024,University,ICT,0
+South Savo,2025,UAS (AMK),All fields,1374
+South Savo,2025,UAS (AMK),ICT,95
+South Savo,2025,University,All fields,69
+South Savo,2025,University,ICT,0
+Southwest Finland,2010,UAS (AMK),All fields,1804
+Southwest Finland,2010,UAS (AMK),ICT,172
+Southwest Finland,2010,University,All fields,2940
+Southwest Finland,2010,University,ICT,196
+Southwest Finland,2011,UAS (AMK),All fields,1785
+Southwest Finland,2011,UAS (AMK),ICT,141
+Southwest Finland,2011,University,All fields,3155
+Southwest Finland,2011,University,ICT,181
+Southwest Finland,2012,UAS (AMK),All fields,2025
+Southwest Finland,2012,UAS (AMK),ICT,116
+Southwest Finland,2012,University,All fields,3243
+Southwest Finland,2012,University,ICT,202
+Southwest Finland,2013,UAS (AMK),All fields,2067
+Southwest Finland,2013,UAS (AMK),ICT,147
+Southwest Finland,2013,University,All fields,3389
+Southwest Finland,2013,University,ICT,211
+Southwest Finland,2014,UAS (AMK),All fields,2056
+Southwest Finland,2014,UAS (AMK),ICT,138
+Southwest Finland,2014,University,All fields,3566
+Southwest Finland,2014,University,ICT,229
+Southwest Finland,2015,UAS (AMK),All fields,2110
+Southwest Finland,2015,UAS (AMK),ICT,136
+Southwest Finland,2015,University,All fields,3778
+Southwest Finland,2015,University,ICT,227
+Southwest Finland,2016,UAS (AMK),All fields,2010
+Southwest Finland,2016,UAS (AMK),ICT,94
+Southwest Finland,2016,University,All fields,3732
+Southwest Finland,2016,University,ICT,290
+Southwest Finland,2017,UAS (AMK),All fields,2123
+Southwest Finland,2017,UAS (AMK),ICT,87
+Southwest Finland,2017,University,All fields,3586
+Southwest Finland,2017,University,ICT,276
+Southwest Finland,2018,UAS (AMK),All fields,2321
+Southwest Finland,2018,UAS (AMK),ICT,117
+Southwest Finland,2018,University,All fields,3846
+Southwest Finland,2018,University,ICT,349
+Southwest Finland,2019,UAS (AMK),All fields,2357
+Southwest Finland,2019,UAS (AMK),ICT,167
+Southwest Finland,2019,University,All fields,3635
+Southwest Finland,2019,University,ICT,305
+Southwest Finland,2020,UAS (AMK),All fields,2341
+Southwest Finland,2020,UAS (AMK),ICT,149
+Southwest Finland,2020,University,All fields,3975
+Southwest Finland,2020,University,ICT,307
+Southwest Finland,2021,UAS (AMK),All fields,2258
+Southwest Finland,2021,UAS (AMK),ICT,130
+Southwest Finland,2021,University,All fields,3691
+Southwest Finland,2021,University,ICT,310
+Southwest Finland,2022,UAS (AMK),All fields,2310
+Southwest Finland,2022,UAS (AMK),ICT,154
+Southwest Finland,2022,University,All fields,3559
+Southwest Finland,2022,University,ICT,283
+Southwest Finland,2023,UAS (AMK),All fields,2520
+Southwest Finland,2023,UAS (AMK),ICT,148
+Southwest Finland,2023,University,All fields,3802
+Southwest Finland,2023,University,ICT,375
+Southwest Finland,2024,UAS (AMK),All fields,2733
+Southwest Finland,2024,UAS (AMK),ICT,235
+Southwest Finland,2024,University,All fields,4084
+Southwest Finland,2024,University,ICT,460
+Southwest Finland,2025,UAS (AMK),All fields,2917
+Southwest Finland,2025,UAS (AMK),ICT,245
+Southwest Finland,2025,University,All fields,4357
+Southwest Finland,2025,University,ICT,523
+Uusimaa,2010,UAS (AMK),All fields,5838
+Uusimaa,2010,UAS (AMK),ICT,514
+Uusimaa,2010,University,All fields,9217
+Uusimaa,2010,University,ICT,945
+Uusimaa,2011,UAS (AMK),All fields,6140
+Uusimaa,2011,UAS (AMK),ICT,467
+Uusimaa,2011,University,All fields,8721
+Uusimaa,2011,University,ICT,622
+Uusimaa,2012,UAS (AMK),All fields,6670
+Uusimaa,2012,UAS (AMK),ICT,507
+Uusimaa,2012,University,All fields,8841
+Uusimaa,2012,University,ICT,539
+Uusimaa,2013,UAS (AMK),All fields,6831
+Uusimaa,2013,UAS (AMK),ICT,549
+Uusimaa,2013,University,All fields,9369
+Uusimaa,2013,University,ICT,584
+Uusimaa,2014,UAS (AMK),All fields,6881
+Uusimaa,2014,UAS (AMK),ICT,578
+Uusimaa,2014,University,All fields,9493
+Uusimaa,2014,University,ICT,572
+Uusimaa,2015,UAS (AMK),All fields,7471
+Uusimaa,2015,UAS (AMK),ICT,640
+Uusimaa,2015,University,All fields,10182
+Uusimaa,2015,University,ICT,618
+Uusimaa,2016,UAS (AMK),All fields,7589
+Uusimaa,2016,UAS (AMK),ICT,715
+Uusimaa,2016,University,All fields,10366
+Uusimaa,2016,University,ICT,792
+Uusimaa,2017,UAS (AMK),All fields,7772
+Uusimaa,2017,UAS (AMK),ICT,639
+Uusimaa,2017,University,All fields,9669
+Uusimaa,2017,University,ICT,547
+Uusimaa,2018,UAS (AMK),All fields,8042
+Uusimaa,2018,UAS (AMK),ICT,715
+Uusimaa,2018,University,All fields,8811
+Uusimaa,2018,University,ICT,684
+Uusimaa,2019,UAS (AMK),All fields,7987
+Uusimaa,2019,UAS (AMK),ICT,757
+Uusimaa,2019,University,All fields,10077
+Uusimaa,2019,University,ICT,782
+Uusimaa,2020,UAS (AMK),All fields,8090
+Uusimaa,2020,UAS (AMK),ICT,745
+Uusimaa,2020,University,All fields,12482
+Uusimaa,2020,University,ICT,1065
+Uusimaa,2021,UAS (AMK),All fields,8551
+Uusimaa,2021,UAS (AMK),ICT,856
+Uusimaa,2021,University,All fields,9282
+Uusimaa,2021,University,ICT,892
+Uusimaa,2022,UAS (AMK),All fields,8093
+Uusimaa,2022,UAS (AMK),ICT,794
+Uusimaa,2022,University,All fields,9648
+Uusimaa,2022,University,ICT,992
+Uusimaa,2023,UAS (AMK),All fields,8765
+Uusimaa,2023,UAS (AMK),ICT,804
+Uusimaa,2023,University,All fields,10359
+Uusimaa,2023,University,ICT,1028
+Uusimaa,2024,UAS (AMK),All fields,9419
+Uusimaa,2024,UAS (AMK),ICT,937
+Uusimaa,2024,University,All fields,10996
+Uusimaa,2024,University,ICT,1192
+Uusimaa,2025,UAS (AMK),All fields,10240
+Uusimaa,2025,UAS (AMK),ICT,1076
+Uusimaa,2025,University,All fields,11927
+Uusimaa,2025,University,ICT,1357
+Whole country,2010,UAS (AMK),All fields,21899
+Whole country,2010,UAS (AMK),ICT,1873
+Whole country,2010,University,All fields,26809
+Whole country,2010,University,ICT,2350
+Whole country,2011,UAS (AMK),All fields,22898
+Whole country,2011,UAS (AMK),ICT,1671
+Whole country,2011,University,All fields,26054
+Whole country,2011,University,ICT,1651
+Whole country,2012,UAS (AMK),All fields,23914
+Whole country,2012,UAS (AMK),ICT,1637
+Whole country,2012,University,All fields,26969
+Whole country,2012,University,ICT,1596
+Whole country,2013,UAS (AMK),All fields,24833
+Whole country,2013,UAS (AMK),ICT,1734
+Whole country,2013,University,All fields,27760
+Whole country,2013,University,ICT,1738
+Whole country,2014,UAS (AMK),All fields,25002
+Whole country,2014,UAS (AMK),ICT,1743
+Whole country,2014,University,All fields,28560
+Whole country,2014,University,ICT,1737
+Whole country,2015,UAS (AMK),All fields,26175
+Whole country,2015,UAS (AMK),ICT,1773
+Whole country,2015,University,All fields,30692
+Whole country,2015,University,ICT,1950
+Whole country,2016,UAS (AMK),All fields,25713
+Whole country,2016,UAS (AMK),ICT,1760
+Whole country,2016,University,All fields,29851
+Whole country,2016,University,ICT,2128
+Whole country,2017,UAS (AMK),All fields,26304
+Whole country,2017,UAS (AMK),ICT,1698
+Whole country,2017,University,All fields,29131
+Whole country,2017,University,ICT,1748
+Whole country,2018,UAS (AMK),All fields,27965
+Whole country,2018,UAS (AMK),ICT,1953
+Whole country,2018,University,All fields,28888
+Whole country,2018,University,ICT,2012
+Whole country,2019,UAS (AMK),All fields,28099
+Whole country,2019,UAS (AMK),ICT,2092
+Whole country,2019,University,All fields,29891
+Whole country,2019,University,ICT,2154
+Whole country,2020,UAS (AMK),All fields,28735
+Whole country,2020,UAS (AMK),ICT,2069
+Whole country,2020,University,All fields,33897
+Whole country,2020,University,ICT,2602
+Whole country,2021,UAS (AMK),All fields,29081
+Whole country,2021,UAS (AMK),ICT,2167
+Whole country,2021,University,All fields,29662
+Whole country,2021,University,ICT,2275
+Whole country,2022,UAS (AMK),All fields,28534
+Whole country,2022,UAS (AMK),ICT,2121
+Whole country,2022,University,All fields,29130
+Whole country,2022,University,ICT,2506
+Whole country,2023,UAS (AMK),All fields,30957
+Whole country,2023,UAS (AMK),ICT,2368
+Whole country,2023,University,All fields,31627
+Whole country,2023,University,ICT,2839
+Whole country,2024,UAS (AMK),All fields,33772
+Whole country,2024,UAS (AMK),ICT,2847
+Whole country,2024,University,All fields,34295
+Whole country,2024,University,ICT,3413
+Whole country,2025,UAS (AMK),All fields,36274
+Whole country,2025,UAS (AMK),ICT,3350
+Whole country,2025,University,All fields,36978
+Whole country,2025,University,ICT,3927
+Åland,2010,UAS (AMK),All fields,57
+Åland,2010,UAS (AMK),ICT,1
+Åland,2010,University,All fields,0
+Åland,2010,University,ICT,0
+Åland,2011,UAS (AMK),All fields,47
+Åland,2011,UAS (AMK),ICT,6
+Åland,2011,University,All fields,2
+Åland,2011,University,ICT,0
+Åland,2012,UAS (AMK),All fields,62
+Åland,2012,UAS (AMK),ICT,0
+Åland,2012,University,All fields,0
+Åland,2012,University,ICT,0
+Åland,2013,UAS (AMK),All fields,71
+Åland,2013,UAS (AMK),ICT,8
+Åland,2013,University,All fields,0
+Åland,2013,University,ICT,0
+Åland,2014,UAS (AMK),All fields,74
+Åland,2014,UAS (AMK),ICT,8
+Åland,2014,University,All fields,3
+Åland,2014,University,ICT,0
+Åland,2015,UAS (AMK),All fields,63
+Åland,2015,UAS (AMK),ICT,4
+Åland,2015,University,All fields,0
+Åland,2015,University,ICT,0
+Åland,2016,UAS (AMK),All fields,77
+Åland,2016,UAS (AMK),ICT,6
+Åland,2016,University,All fields,0
+Åland,2016,University,ICT,0
+Åland,2017,UAS (AMK),All fields,60
+Åland,2017,UAS (AMK),ICT,2
+Åland,2017,University,All fields,0
+Åland,2017,University,ICT,0
+Åland,2018,UAS (AMK),All fields,56
+Åland,2018,UAS (AMK),ICT,6
+Åland,2018,University,All fields,0
+Åland,2018,University,ICT,0
+Åland,2019,UAS (AMK),All fields,66
+Åland,2019,UAS (AMK),ICT,6
+Åland,2019,University,All fields,0
+Åland,2019,University,ICT,0
+Åland,2020,UAS (AMK),All fields,55
+Åland,2020,UAS (AMK),ICT,7
+Åland,2020,University,All fields,0
+Åland,2020,University,ICT,0
+Åland,2021,UAS (AMK),All fields,71
+Åland,2021,UAS (AMK),ICT,10
+Åland,2021,University,All fields,0
+Åland,2021,University,ICT,0
+Åland,2022,UAS (AMK),All fields,69
+Åland,2022,UAS (AMK),ICT,9
+Åland,2022,University,All fields,0
+Åland,2022,University,ICT,0
+Åland,2023,UAS (AMK),All fields,67
+Åland,2023,UAS (AMK),ICT,11
+Åland,2023,University,All fields,0
+Åland,2023,University,ICT,0
+Åland,2024,UAS (AMK),All fields,61
+Åland,2024,UAS (AMK),ICT,11
+Åland,2024,University,All fields,0
+Åland,2024,University,ICT,0
+Åland,2025,UAS (AMK),All fields,88
+Åland,2025,UAS (AMK),ICT,18
+Åland,2025,University,All fields,0
+Åland,2025,University,ICT,0
