@@ -1,0 +1,3707 @@
+year,level_code,country_code,degrees,new_students,students,country,level
+2020,62,004,2,23,41,Afghanistan,UAS bachelor's
+2020,62,008,4,2,16,Albania,UAS bachelor's
+2020,62,012,2,5,11,Algeria,UAS bachelor's
+2020,62,024,0,1,2,Angola,UAS bachelor's
+2020,62,031,1,1,5,Azerbaijan,UAS bachelor's
+2020,62,032,3,1,9,Argentina,UAS bachelor's
+2020,62,036,3,7,26,Australia,UAS bachelor's
+2020,62,040,6,8,22,Austria,UAS bachelor's
+2020,62,048,0,1,1,Bahrain,UAS bachelor's
+2020,62,050,24,195,433,Bangladesh,UAS bachelor's
+2020,62,051,0,0,1,Armenia,UAS bachelor's
+2020,62,052,0,0,1,Barbados,UAS bachelor's
+2020,62,056,2,10,32,Belgium,UAS bachelor's
+2020,62,068,1,0,2,Bolivia,UAS bachelor's
+2020,62,070,0,3,10,Bosnia and Herzegovina,UAS bachelor's
+2020,62,072,0,0,1,Botswana,UAS bachelor's
+2020,62,076,10,9,48,Brazil,UAS bachelor's
+2020,62,100,4,14,38,Bulgaria,UAS bachelor's
+2020,62,104,0,2,5,Myanmar,UAS bachelor's
+2020,62,108,0,0,1,Burundi,UAS bachelor's
+2020,62,112,6,4,10,Belarus,UAS bachelor's
+2020,62,116,0,0,2,Cambodia,UAS bachelor's
+2020,62,120,21,48,139,Cameroon,UAS bachelor's
+2020,62,124,2,4,17,Canada,UAS bachelor's
+2020,62,144,7,24,39,Sri Lanka,UAS bachelor's
+2020,62,152,5,1,15,Chile,UAS bachelor's
+2020,62,156,121,135,493,China,UAS bachelor's
+2020,62,158,1,0,2,Taiwan,UAS bachelor's
+2020,62,170,4,3,7,Colombia,UAS bachelor's
+2020,62,180,1,5,9,"Congo, The Democratic Republic of",UAS bachelor's
+2020,62,188,1,0,2,Costa Rica,UAS bachelor's
+2020,62,191,2,7,15,Croatia,UAS bachelor's
+2020,62,192,1,0,2,Cuba,UAS bachelor's
+2020,62,196,0,1,5,Cyprus,UAS bachelor's
+2020,62,203,10,3,23,Czechia,UAS bachelor's
+2020,62,204,0,0,1,Benin,UAS bachelor's
+2020,62,208,1,6,23,Denmark,UAS bachelor's
+2020,62,212,0,0,2,Dominica,UAS bachelor's
+2020,62,214,0,2,5,Dominican Republic,UAS bachelor's
+2020,62,218,0,1,3,Ecuador,UAS bachelor's
+2020,62,222,0,1,2,El Salvador,UAS bachelor's
+2020,62,231,8,14,43,Ethiopia,UAS bachelor's
+2020,62,232,0,2,4,Eritrea,UAS bachelor's
+2020,62,233,71,156,438,Estonia,UAS bachelor's
+2020,62,250,51,47,172,France,UAS bachelor's
+2020,62,262,0,0,1,Djibouti,UAS bachelor's
+2020,62,268,2,1,1,Georgia,UAS bachelor's
+2020,62,270,1,2,5,Gambia,UAS bachelor's
+2020,62,275,0,0,1,Palestine,UAS bachelor's
+2020,62,276,103,88,279,Germany,UAS bachelor's
+2020,62,288,7,33,79,Ghana,UAS bachelor's
+2020,62,300,2,12,29,Greece,UAS bachelor's
+2020,62,320,0,1,1,Guatemala,UAS bachelor's
+2020,62,340,0,3,3,Honduras,UAS bachelor's
+2020,62,344,1,4,6,Hong Kong,UAS bachelor's
+2020,62,348,17,30,81,Hungary,UAS bachelor's
+2020,62,352,3,3,18,Iceland,UAS bachelor's
+2020,62,356,10,69,158,India,UAS bachelor's
+2020,62,360,0,7,16,Indonesia,UAS bachelor's
+2020,62,364,10,25,54,"Iran, Islamic Republic of",UAS bachelor's
+2020,62,368,2,38,69,Iraq,UAS bachelor's
+2020,62,372,5,7,23,Ireland,UAS bachelor's
+2020,62,376,2,2,7,Israel,UAS bachelor's
+2020,62,380,17,29,91,Italy,UAS bachelor's
+2020,62,384,1,0,3,Côte d'Ivoire,UAS bachelor's
+2020,62,388,0,2,2,Jamaica,UAS bachelor's
+2020,62,392,8,13,48,Japan,UAS bachelor's
+2020,62,398,10,9,27,Kazakhstan,UAS bachelor's
+2020,62,400,1,3,5,Jordan,UAS bachelor's
+2020,62,404,23,80,149,Kenya,UAS bachelor's
+2020,62,410,11,9,44,"Korea, Republic of (South Korea)",UAS bachelor's
+2020,62,417,1,1,2,Kyrgyzstan,UAS bachelor's
+2020,62,422,2,4,11,Lebanon,UAS bachelor's
+2020,62,426,0,1,1,Lesotho,UAS bachelor's
+2020,62,428,11,24,77,Latvia,UAS bachelor's
+2020,62,430,1,1,1,Liberia,UAS bachelor's
+2020,62,434,0,1,1,Libya,UAS bachelor's
+2020,62,440,6,27,62,Lithuania,UAS bachelor's
+2020,62,442,0,0,1,Luxembourg,UAS bachelor's
+2020,62,450,0,0,1,Madagascar,UAS bachelor's
+2020,62,454,0,1,3,Malawi,UAS bachelor's
+2020,62,458,4,2,10,Malaysia,UAS bachelor's
+2020,62,466,0,0,1,Mali,UAS bachelor's
+2020,62,484,8,19,74,Mexico,UAS bachelor's
+2020,62,496,1,1,2,Mongolia,UAS bachelor's
+2020,62,504,7,60,107,Morocco,UAS bachelor's
+2020,62,508,0,2,5,Mozambique,UAS bachelor's
+2020,62,516,2,1,6,Namibia,UAS bachelor's
+2020,62,524,164,125,481,Nepal,UAS bachelor's
+2020,62,528,14,12,47,Netherlands,UAS bachelor's
+2020,62,554,1,0,2,New Zealand,UAS bachelor's
+2020,62,558,0,1,1,Nicaragua,UAS bachelor's
+2020,62,566,34,147,293,Nigeria,UAS bachelor's
+2020,62,578,3,8,27,Norway,UAS bachelor's
+2020,62,586,15,57,136,Pakistan,UAS bachelor's
+2020,62,600,1,1,1,Paraguay,UAS bachelor's
+2020,62,604,2,1,6,Peru,UAS bachelor's
+2020,62,608,16,49,96,Philippines,UAS bachelor's
+2020,62,616,11,31,71,Poland,UAS bachelor's
+2020,62,620,5,7,32,Portugal,UAS bachelor's
+2020,62,634,0,1,1,Qatar,UAS bachelor's
+2020,62,642,9,18,54,Romania,UAS bachelor's
+2020,62,643,301,335,1087,Russian Federation,UAS bachelor's
+2020,62,646,0,1,4,Rwanda,UAS bachelor's
+2020,62,678,0,1,1,Sao Tome and Principe,UAS bachelor's
+2020,62,688,1,2,9,Serbia,UAS bachelor's
+2020,62,694,0,0,1,Sierra Leone,UAS bachelor's
+2020,62,702,1,1,5,Singapore,UAS bachelor's
+2020,62,703,6,18,37,Slovakia,UAS bachelor's
+2020,62,704,470,322,1435,Viet Nam,UAS bachelor's
+2020,62,705,4,2,10,Slovenia,UAS bachelor's
+2020,62,706,1,3,16,Somalia,UAS bachelor's
+2020,62,710,1,1,15,South Africa,UAS bachelor's
+2020,62,716,2,6,15,Zimbabwe,UAS bachelor's
+2020,62,724,25,49,123,Spain,UAS bachelor's
+2020,62,728,0,0,1,South Sudan,UAS bachelor's
+2020,62,729,0,2,5,Sudan,UAS bachelor's
+2020,62,752,37,70,271,Sweden,UAS bachelor's
+2020,62,756,8,7,12,Switzerland,UAS bachelor's
+2020,62,760,1,17,32,Syrian Arab Republic,UAS bachelor's
+2020,62,764,1,9,19,Thailand,UAS bachelor's
+2020,62,780,0,0,2,Trinidad and Tobago,UAS bachelor's
+2020,62,784,0,1,1,United Arab Emirates,UAS bachelor's
+2020,62,788,1,2,4,Tunisia,UAS bachelor's
+2020,62,792,4,16,41,Türkiye,UAS bachelor's
+2020,62,795,3,0,4,Turkmenistan,UAS bachelor's
+2020,62,800,5,6,19,Uganda,UAS bachelor's
+2020,62,804,12,13,48,Ukraine,UAS bachelor's
+2020,62,807,1,0,1,North Macedonia,UAS bachelor's
+2020,62,818,2,10,20,Egypt,UAS bachelor's
+2020,62,826,17,26,116,United Kingdom,UAS bachelor's
+2020,62,834,7,9,17,"Tanzania, United Republic of",UAS bachelor's
+2020,62,840,36,31,122,United States,UAS bachelor's
+2020,62,858,0,1,3,Uruguay,UAS bachelor's
+2020,62,860,1,5,10,Uzbekistan,UAS bachelor's
+2020,62,862,0,3,4,"Venezuela, Bolivarian Republic of",UAS bachelor's
+2020,62,887,1,5,11,Yemen,UAS bachelor's
+2020,62,894,0,2,11,Zambia,UAS bachelor's
+2020,62,X,9,10,31,Unknown,UAS bachelor's
+2020,63,004,1,5,8,Afghanistan,University bachelor's
+2020,63,008,0,2,2,Albania,University bachelor's
+2020,63,031,0,3,3,Azerbaijan,University bachelor's
+2020,63,032,0,0,1,Argentina,University bachelor's
+2020,63,036,1,1,3,Australia,University bachelor's
+2020,63,040,1,2,8,Austria,University bachelor's
+2020,63,050,2,3,5,Bangladesh,University bachelor's
+2020,63,056,0,0,1,Belgium,University bachelor's
+2020,63,070,0,0,3,Bosnia and Herzegovina,University bachelor's
+2020,63,076,0,2,5,Brazil,University bachelor's
+2020,63,100,0,1,1,Bulgaria,University bachelor's
+2020,63,112,0,0,5,Belarus,University bachelor's
+2020,63,120,0,2,2,Cameroon,University bachelor's
+2020,63,124,1,1,2,Canada,University bachelor's
+2020,63,144,0,1,1,Sri Lanka,University bachelor's
+2020,63,152,1,1,3,Chile,University bachelor's
+2020,63,156,8,66,302,China,University bachelor's
+2020,63,158,0,1,1,Taiwan,University bachelor's
+2020,63,170,1,1,3,Colombia,University bachelor's
+2020,63,180,0,1,1,"Congo, The Democratic Republic of",University bachelor's
+2020,63,188,0,0,1,Costa Rica,University bachelor's
+2020,63,191,0,1,1,Croatia,University bachelor's
+2020,63,192,0,1,1,Cuba,University bachelor's
+2020,63,196,0,0,1,Cyprus,University bachelor's
+2020,63,203,0,1,3,Czechia,University bachelor's
+2020,63,208,2,1,7,Denmark,University bachelor's
+2020,63,231,0,0,1,Ethiopia,University bachelor's
+2020,63,233,10,22,78,Estonia,University bachelor's
+2020,63,250,2,4,17,France,University bachelor's
+2020,63,276,5,11,28,Germany,University bachelor's
+2020,63,288,0,0,2,Ghana,University bachelor's
+2020,63,300,1,1,5,Greece,University bachelor's
+2020,63,348,2,3,15,Hungary,University bachelor's
+2020,63,352,0,0,1,Iceland,University bachelor's
+2020,63,356,1,9,17,India,University bachelor's
+2020,63,360,0,0,2,Indonesia,University bachelor's
+2020,63,364,0,2,3,"Iran, Islamic Republic of",University bachelor's
+2020,63,368,1,1,3,Iraq,University bachelor's
+2020,63,372,0,1,3,Ireland,University bachelor's
+2020,63,376,0,1,1,Israel,University bachelor's
+2020,63,380,1,7,17,Italy,University bachelor's
+2020,63,392,2,6,13,Japan,University bachelor's
+2020,63,398,0,12,26,Kazakhstan,University bachelor's
+2020,63,404,0,1,1,Kenya,University bachelor's
+2020,63,410,0,4,18,"Korea, Republic of (South Korea)",University bachelor's
+2020,63,418,0,1,1,Lao People's Democratic Republic,University bachelor's
+2020,63,428,0,5,6,Latvia,University bachelor's
+2020,63,440,2,4,7,Lithuania,University bachelor's
+2020,63,458,0,2,2,Malaysia,University bachelor's
+2020,63,484,0,0,1,Mexico,University bachelor's
+2020,63,504,0,0,1,Morocco,University bachelor's
+2020,63,516,0,0,4,Namibia,University bachelor's
+2020,63,524,0,1,4,Nepal,University bachelor's
+2020,63,528,0,0,8,Netherlands,University bachelor's
+2020,63,554,1,0,0,New Zealand,University bachelor's
+2020,63,566,0,2,2,Nigeria,University bachelor's
+2020,63,578,1,4,8,Norway,University bachelor's
+2020,63,586,0,4,4,Pakistan,University bachelor's
+2020,63,608,0,0,1,Philippines,University bachelor's
+2020,63,616,1,6,16,Poland,University bachelor's
+2020,63,620,0,3,8,Portugal,University bachelor's
+2020,63,642,3,6,13,Romania,University bachelor's
+2020,63,643,14,26,103,Russian Federation,University bachelor's
+2020,63,688,0,0,1,Serbia,University bachelor's
+2020,63,702,1,2,3,Singapore,University bachelor's
+2020,63,703,0,1,2,Slovakia,University bachelor's
+2020,63,704,17,53,141,Viet Nam,University bachelor's
+2020,63,705,0,2,4,Slovenia,University bachelor's
+2020,63,710,1,0,0,South Africa,University bachelor's
+2020,63,724,4,7,17,Spain,University bachelor's
+2020,63,752,9,11,64,Sweden,University bachelor's
+2020,63,756,2,0,3,Switzerland,University bachelor's
+2020,63,760,0,2,2,Syrian Arab Republic,University bachelor's
+2020,63,764,0,3,3,Thailand,University bachelor's
+2020,63,792,1,2,5,Türkiye,University bachelor's
+2020,63,804,1,2,5,Ukraine,University bachelor's
+2020,63,818,0,0,3,Egypt,University bachelor's
+2020,63,826,1,2,6,United Kingdom,University bachelor's
+2020,63,834,0,0,1,"Tanzania, United Republic of",University bachelor's
+2020,63,840,5,7,18,United States,University bachelor's
+2020,63,860,0,0,2,Uzbekistan,University bachelor's
+2020,63,862,0,0,1,"Venezuela, Bolivarian Republic of",University bachelor's
+2020,63,X,0,1,2,Unknown,University bachelor's
+2020,71,004,1,0,2,Afghanistan,UAS master's
+2020,71,008,1,1,5,Albania,UAS master's
+2020,71,012,1,0,0,Algeria,UAS master's
+2020,71,031,0,1,1,Azerbaijan,UAS master's
+2020,71,032,0,1,1,Argentina,UAS master's
+2020,71,036,0,1,1,Australia,UAS master's
+2020,71,040,4,4,9,Austria,UAS master's
+2020,71,050,8,17,34,Bangladesh,UAS master's
+2020,71,051,1,0,1,Armenia,UAS master's
+2020,71,056,2,2,6,Belgium,UAS master's
+2020,71,064,0,1,1,Bhutan,UAS master's
+2020,71,068,0,1,1,Bolivia,UAS master's
+2020,71,070,0,1,1,Bosnia and Herzegovina,UAS master's
+2020,71,076,4,6,17,Brazil,UAS master's
+2020,71,100,0,1,5,Bulgaria,UAS master's
+2020,71,104,0,1,1,Myanmar,UAS master's
+2020,71,120,3,1,2,Cameroon,UAS master's
+2020,71,124,1,4,5,Canada,UAS master's
+2020,71,144,0,2,2,Sri Lanka,UAS master's
+2020,71,152,0,1,1,Chile,UAS master's
+2020,71,156,7,17,39,China,UAS master's
+2020,71,170,1,1,2,Colombia,UAS master's
+2020,71,191,1,1,4,Croatia,UAS master's
+2020,71,196,0,0,1,Cyprus,UAS master's
+2020,71,203,0,1,2,Czechia,UAS master's
+2020,71,208,0,1,3,Denmark,UAS master's
+2020,71,218,1,2,2,Ecuador,UAS master's
+2020,71,231,1,2,5,Ethiopia,UAS master's
+2020,71,232,1,1,2,Eritrea,UAS master's
+2020,71,233,8,16,34,Estonia,UAS master's
+2020,71,250,6,6,11,France,UAS master's
+2020,71,268,0,0,1,Georgia,UAS master's
+2020,71,270,0,1,1,Gambia,UAS master's
+2020,71,276,10,14,25,Germany,UAS master's
+2020,71,288,2,10,18,Ghana,UAS master's
+2020,71,300,4,11,15,Greece,UAS master's
+2020,71,320,0,0,1,Guatemala,UAS master's
+2020,71,344,0,0,1,Hong Kong,UAS master's
+2020,71,348,1,4,11,Hungary,UAS master's
+2020,71,352,0,1,1,Iceland,UAS master's
+2020,71,356,23,57,111,India,UAS master's
+2020,71,360,1,3,4,Indonesia,UAS master's
+2020,71,364,2,12,27,"Iran, Islamic Republic of",UAS master's
+2020,71,368,4,8,15,Iraq,UAS master's
+2020,71,372,2,7,17,Ireland,UAS master's
+2020,71,380,8,6,11,Italy,UAS master's
+2020,71,392,1,2,3,Japan,UAS master's
+2020,71,398,17,1,9,Kazakhstan,UAS master's
+2020,71,400,3,3,6,Jordan,UAS master's
+2020,71,404,1,3,7,Kenya,UAS master's
+2020,71,410,1,2,4,"Korea, Republic of (South Korea)",UAS master's
+2020,71,422,0,2,2,Lebanon,UAS master's
+2020,71,428,3,1,7,Latvia,UAS master's
+2020,71,430,0,0,1,Liberia,UAS master's
+2020,71,440,1,5,11,Lithuania,UAS master's
+2020,71,454,1,0,1,Malawi,UAS master's
+2020,71,458,1,1,4,Malaysia,UAS master's
+2020,71,470,17,17,17,Malta,UAS master's
+2020,71,480,0,0,1,Mauritius,UAS master's
+2020,71,484,0,3,5,Mexico,UAS master's
+2020,71,498,0,1,1,"Moldova, Republic of",UAS master's
+2020,71,504,1,2,4,Morocco,UAS master's
+2020,71,508,0,0,1,Mozambique,UAS master's
+2020,71,524,2,10,28,Nepal,UAS master's
+2020,71,528,3,4,14,Netherlands,UAS master's
+2020,71,554,0,1,1,New Zealand,UAS master's
+2020,71,562,0,3,4,Niger,UAS master's
+2020,71,566,3,28,43,Nigeria,UAS master's
+2020,71,578,4,5,12,Norway,UAS master's
+2020,71,586,10,12,34,Pakistan,UAS master's
+2020,71,604,2,2,7,Peru,UAS master's
+2020,71,608,0,11,20,Philippines,UAS master's
+2020,71,616,3,7,18,Poland,UAS master's
+2020,71,620,1,0,3,Portugal,UAS master's
+2020,71,642,1,3,5,Romania,UAS master's
+2020,71,643,16,21,46,Russian Federation,UAS master's
+2020,71,688,0,0,1,Serbia,UAS master's
+2020,71,694,0,0,1,Sierra Leone,UAS master's
+2020,71,703,0,4,7,Slovakia,UAS master's
+2020,71,704,5,11,16,Viet Nam,UAS master's
+2020,71,705,0,2,2,Slovenia,UAS master's
+2020,71,710,3,2,2,South Africa,UAS master's
+2020,71,724,4,6,12,Spain,UAS master's
+2020,71,729,0,1,3,Sudan,UAS master's
+2020,71,752,5,4,15,Sweden,UAS master's
+2020,71,756,1,2,2,Switzerland,UAS master's
+2020,71,760,1,0,1,Syrian Arab Republic,UAS master's
+2020,71,764,1,2,3,Thailand,UAS master's
+2020,71,792,0,5,8,Türkiye,UAS master's
+2020,71,800,0,0,1,Uganda,UAS master's
+2020,71,804,2,3,3,Ukraine,UAS master's
+2020,71,807,0,0,1,North Macedonia,UAS master's
+2020,71,818,4,8,19,Egypt,UAS master's
+2020,71,826,10,9,25,United Kingdom,UAS master's
+2020,71,833,0,1,1,Isle of Man,UAS master's
+2020,71,834,2,0,3,"Tanzania, United Republic of",UAS master's
+2020,71,840,8,5,17,United States,UAS master's
+2020,71,858,0,0,1,Uruguay,UAS master's
+2020,71,862,2,0,1,"Venezuela, Bolivarian Republic of",UAS master's
+2020,71,887,1,1,1,Yemen,UAS master's
+2020,71,894,0,1,2,Zambia,UAS master's
+2020,71,X,0,2,3,Unknown,UAS master's
+2020,72,004,0,2,7,Afghanistan,University master's
+2020,72,008,7,3,10,Albania,University master's
+2020,72,012,4,4,11,Algeria,University master's
+2020,72,031,6,13,16,Azerbaijan,University master's
+2020,72,032,2,1,3,Argentina,University master's
+2020,72,036,8,10,26,Australia,University master's
+2020,72,040,8,9,25,Austria,University master's
+2020,72,048,1,1,2,Bahrain,University master's
+2020,72,050,125,121,330,Bangladesh,University master's
+2020,72,051,2,1,2,Armenia,University master's
+2020,72,052,0,0,1,Barbados,University master's
+2020,72,056,5,6,26,Belgium,University master's
+2020,72,064,0,1,1,Bhutan,University master's
+2020,72,068,0,0,2,Bolivia,University master's
+2020,72,070,1,1,5,Bosnia and Herzegovina,University master's
+2020,72,076,25,18,53,Brazil,University master's
+2020,72,100,8,1,17,Bulgaria,University master's
+2020,72,104,1,2,3,Myanmar,University master's
+2020,72,108,0,0,1,Burundi,University master's
+2020,72,112,3,1,8,Belarus,University master's
+2020,72,120,5,8,18,Cameroon,University master's
+2020,72,124,19,12,51,Canada,University master's
+2020,72,144,18,42,67,Sri Lanka,University master's
+2020,72,152,5,4,11,Chile,University master's
+2020,72,156,207,235,681,China,University master's
+2020,72,158,3,11,12,Taiwan,University master's
+2020,72,170,16,20,40,Colombia,University master's
+2020,72,178,0,0,1,Congo (Congo-Brazzaville),University master's
+2020,72,188,0,3,6,Costa Rica,University master's
+2020,72,191,1,1,8,Croatia,University master's
+2020,72,192,0,3,3,Cuba,University master's
+2020,72,196,4,1,6,Cyprus,University master's
+2020,72,203,17,17,41,Czechia,University master's
+2020,72,208,7,3,20,Denmark,University master's
+2020,72,214,0,1,1,Dominican Republic,University master's
+2020,72,218,2,1,5,Ecuador,University master's
+2020,72,222,0,0,3,El Salvador,University master's
+2020,72,231,8,10,29,Ethiopia,University master's
+2020,72,232,2,12,16,Eritrea,University master's
+2020,72,233,24,26,105,Estonia,University master's
+2020,72,234,0,0,1,Faroe Islands,University master's
+2020,72,250,35,32,113,France,University master's
+2020,72,268,1,5,6,Georgia,University master's
+2020,72,270,1,1,2,Gambia,University master's
+2020,72,275,1,1,2,Palestine,University master's
+2020,72,276,89,79,257,Germany,University master's
+2020,72,288,22,41,91,Ghana,University master's
+2020,72,300,22,18,53,Greece,University master's
+2020,72,320,0,3,5,Guatemala,University master's
+2020,72,340,0,4,5,Honduras,University master's
+2020,72,344,1,2,3,Hong Kong,University master's
+2020,72,348,11,12,52,Hungary,University master's
+2020,72,352,1,5,9,Iceland,University master's
+2020,72,356,88,144,346,India,University master's
+2020,72,360,13,11,30,Indonesia,University master's
+2020,72,364,59,72,165,"Iran, Islamic Republic of",University master's
+2020,72,368,2,4,9,Iraq,University master's
+2020,72,372,14,6,28,Ireland,University master's
+2020,72,376,0,0,2,Israel,University master's
+2020,72,380,61,55,169,Italy,University master's
+2020,72,388,0,1,1,Jamaica,University master's
+2020,72,392,16,22,60,Japan,University master's
+2020,72,398,10,5,19,Kazakhstan,University master's
+2020,72,400,5,2,5,Jordan,University master's
+2020,72,404,4,12,30,Kenya,University master's
+2020,72,410,33,20,71,"Korea, Republic of (South Korea)",University master's
+2020,72,414,1,1,1,Kuwait,University master's
+2020,72,417,1,1,1,Kyrgyzstan,University master's
+2020,72,418,0,1,1,Lao People's Democratic Republic,University master's
+2020,72,422,3,5,7,Lebanon,University master's
+2020,72,428,4,9,32,Latvia,University master's
+2020,72,434,0,0,1,Libya,University master's
+2020,72,440,12,11,31,Lithuania,University master's
+2020,72,442,1,0,3,Luxembourg,University master's
+2020,72,450,0,1,1,Madagascar,University master's
+2020,72,454,0,3,3,Malawi,University master's
+2020,72,458,3,2,16,Malaysia,University master's
+2020,72,470,0,1,4,Malta,University master's
+2020,72,478,1,0,0,Mauritania,University master's
+2020,72,484,23,22,60,Mexico,University master's
+2020,72,496,1,1,2,Mongolia,University master's
+2020,72,498,0,0,4,"Moldova, Republic of",University master's
+2020,72,504,6,5,13,Morocco,University master's
+2020,72,508,0,1,2,Mozambique,University master's
+2020,72,512,1,0,1,Oman,University master's
+2020,72,516,3,2,3,Namibia,University master's
+2020,72,524,39,71,219,Nepal,University master's
+2020,72,528,24,29,91,Netherlands,University master's
+2020,72,554,1,0,6,New Zealand,University master's
+2020,72,558,0,1,1,Nicaragua,University master's
+2020,72,562,1,0,1,Niger,University master's
+2020,72,566,27,76,155,Nigeria,University master's
+2020,72,578,7,6,20,Norway,University master's
+2020,72,586,97,192,352,Pakistan,University master's
+2020,72,591,1,0,2,Panama,University master's
+2020,72,600,1,0,3,Paraguay,University master's
+2020,72,604,4,3,9,Peru,University master's
+2020,72,608,1,16,27,Philippines,University master's
+2020,72,616,20,20,63,Poland,University master's
+2020,72,620,8,8,20,Portugal,University master's
+2020,72,642,10,14,38,Romania,University master's
+2020,72,643,139,132,305,Russian Federation,University master's
+2020,72,646,0,4,6,Rwanda,University master's
+2020,72,682,0,1,2,Saudi Arabia,University master's
+2020,72,688,7,8,16,Serbia,University master's
+2020,72,694,0,0,1,Sierra Leone,University master's
+2020,72,702,2,2,11,Singapore,University master's
+2020,72,703,4,8,14,Slovakia,University master's
+2020,72,704,134,126,363,Viet Nam,University master's
+2020,72,705,5,3,18,Slovenia,University master's
+2020,72,706,0,1,3,Somalia,University master's
+2020,72,710,2,5,7,South Africa,University master's
+2020,72,716,0,3,4,Zimbabwe,University master's
+2020,72,724,49,64,175,Spain,University master's
+2020,72,729,4,3,8,Sudan,University master's
+2020,72,752,14,9,48,Sweden,University master's
+2020,72,756,9,7,23,Switzerland,University master's
+2020,72,760,3,4,10,Syrian Arab Republic,University master's
+2020,72,762,0,0,1,Tajikistan,University master's
+2020,72,764,7,9,20,Thailand,University master's
+2020,72,780,0,0,2,Trinidad and Tobago,University master's
+2020,72,784,0,1,1,United Arab Emirates,University master's
+2020,72,788,1,1,2,Tunisia,University master's
+2020,72,792,29,35,85,Türkiye,University master's
+2020,72,795,1,1,2,Turkmenistan,University master's
+2020,72,800,1,2,3,Uganda,University master's
+2020,72,804,14,5,28,Ukraine,University master's
+2020,72,807,2,0,1,North Macedonia,University master's
+2020,72,818,29,30,70,Egypt,University master's
+2020,72,826,32,30,111,United Kingdom,University master's
+2020,72,834,6,1,9,"Tanzania, United Republic of",University master's
+2020,72,840,69,67,190,United States,University master's
+2020,72,858,1,1,1,Uruguay,University master's
+2020,72,860,5,2,4,Uzbekistan,University master's
+2020,72,862,0,2,3,"Venezuela, Bolivarian Republic of",University master's
+2020,72,887,0,3,5,Yemen,University master's
+2020,72,894,5,2,7,Zambia,University master's
+2020,72,X,6,9,20,Unknown,University master's
+2020,82,004,2,1,4,Afghanistan,Doctoral
+2020,82,008,0,1,12,Albania,Doctoral
+2020,82,012,2,3,21,Algeria,Doctoral
+2020,82,031,0,1,3,Azerbaijan,Doctoral
+2020,82,032,1,2,8,Argentina,Doctoral
+2020,82,036,2,2,13,Australia,Doctoral
+2020,82,040,3,3,25,Austria,Doctoral
+2020,82,048,0,0,1,Bahrain,Doctoral
+2020,82,050,5,14,90,Bangladesh,Doctoral
+2020,82,051,1,0,6,Armenia,Doctoral
+2020,82,056,3,2,13,Belgium,Doctoral
+2020,82,068,0,2,4,Bolivia,Doctoral
+2020,82,070,0,0,4,Bosnia and Herzegovina,Doctoral
+2020,82,072,0,1,1,Botswana,Doctoral
+2020,82,076,3,10,54,Brazil,Doctoral
+2020,82,100,3,0,7,Bulgaria,Doctoral
+2020,82,104,1,0,3,Myanmar,Doctoral
+2020,82,112,0,2,13,Belarus,Doctoral
+2020,82,120,2,1,16,Cameroon,Doctoral
+2020,82,124,4,5,34,Canada,Doctoral
+2020,82,132,0,0,1,Cabo Verde,Doctoral
+2020,82,144,1,8,28,Sri Lanka,Doctoral
+2020,82,152,1,5,25,Chile,Doctoral
+2020,82,156,65,92,484,China,Doctoral
+2020,82,170,1,5,22,Colombia,Doctoral
+2020,82,188,0,0,3,Costa Rica,Doctoral
+2020,82,191,4,1,7,Croatia,Doctoral
+2020,82,192,1,0,1,Cuba,Doctoral
+2020,82,196,0,2,6,Cyprus,Doctoral
+2020,82,203,1,6,22,Czechia,Doctoral
+2020,82,208,1,5,12,Denmark,Doctoral
+2020,82,214,0,2,4,Dominican Republic,Doctoral
+2020,82,218,2,0,7,Ecuador,Doctoral
+2020,82,231,4,7,36,Ethiopia,Doctoral
+2020,82,232,0,2,7,Eritrea,Doctoral
+2020,82,233,13,6,78,Estonia,Doctoral
+2020,82,250,8,15,64,France,Doctoral
+2020,82,268,0,1,5,Georgia,Doctoral
+2020,82,270,0,0,1,Gambia,Doctoral
+2020,82,275,2,1,2,Palestine,Doctoral
+2020,82,276,25,35,171,Germany,Doctoral
+2020,82,288,5,7,61,Ghana,Doctoral
+2020,82,300,5,9,56,Greece,Doctoral
+2020,82,324,1,0,0,Guinea,Doctoral
+2020,82,348,5,3,30,Hungary,Doctoral
+2020,82,352,2,2,10,Iceland,Doctoral
+2020,82,356,44,44,347,India,Doctoral
+2020,82,360,3,6,39,Indonesia,Doctoral
+2020,82,364,19,68,363,"Iran, Islamic Republic of",Doctoral
+2020,82,368,1,2,9,Iraq,Doctoral
+2020,82,372,0,2,8,Ireland,Doctoral
+2020,82,376,0,2,9,Israel,Doctoral
+2020,82,380,23,30,158,Italy,Doctoral
+2020,82,388,0,0,2,Jamaica,Doctoral
+2020,82,392,5,4,37,Japan,Doctoral
+2020,82,398,1,1,15,Kazakhstan,Doctoral
+2020,82,400,0,4,10,Jordan,Doctoral
+2020,82,404,2,0,19,Kenya,Doctoral
+2020,82,410,2,5,34,"Korea, Republic of (South Korea)",Doctoral
+2020,82,417,0,1,3,Kyrgyzstan,Doctoral
+2020,82,422,1,4,12,Lebanon,Doctoral
+2020,82,428,3,0,8,Latvia,Doctoral
+2020,82,434,1,1,8,Libya,Doctoral
+2020,82,438,0,1,1,Liechtenstein,Doctoral
+2020,82,440,4,4,30,Lithuania,Doctoral
+2020,82,442,0,1,1,Luxembourg,Doctoral
+2020,82,454,1,1,2,Malawi,Doctoral
+2020,82,458,2,2,7,Malaysia,Doctoral
+2020,82,466,0,0,1,Mali,Doctoral
+2020,82,470,0,0,1,Malta,Doctoral
+2020,82,484,4,6,38,Mexico,Doctoral
+2020,82,496,0,0,1,Mongolia,Doctoral
+2020,82,498,0,0,3,"Moldova, Republic of",Doctoral
+2020,82,499,0,0,1,Montenegro,Doctoral
+2020,82,504,3,2,15,Morocco,Doctoral
+2020,82,508,0,0,1,Mozambique,Doctoral
+2020,82,512,0,1,2,Oman,Doctoral
+2020,82,516,0,4,8,Namibia,Doctoral
+2020,82,524,15,9,73,Nepal,Doctoral
+2020,82,528,5,5,30,Netherlands,Doctoral
+2020,82,554,0,1,6,New Zealand,Doctoral
+2020,82,566,8,10,61,Nigeria,Doctoral
+2020,82,578,2,6,23,Norway,Doctoral
+2020,82,586,13,29,211,Pakistan,Doctoral
+2020,82,600,0,0,1,Paraguay,Doctoral
+2020,82,604,3,2,14,Peru,Doctoral
+2020,82,608,1,1,10,Philippines,Doctoral
+2020,82,616,5,9,46,Poland,Doctoral
+2020,82,620,2,4,35,Portugal,Doctoral
+2020,82,634,0,0,1,Qatar,Doctoral
+2020,82,642,2,3,18,Romania,Doctoral
+2020,82,643,24,44,285,Russian Federation,Doctoral
+2020,82,646,0,0,4,Rwanda,Doctoral
+2020,82,682,0,0,3,Saudi Arabia,Doctoral
+2020,82,688,1,5,17,Serbia,Doctoral
+2020,82,694,0,0,1,Sierra Leone,Doctoral
+2020,82,702,0,0,9,Singapore,Doctoral
+2020,82,703,1,1,13,Slovakia,Doctoral
+2020,82,704,5,6,61,Viet Nam,Doctoral
+2020,82,705,0,0,6,Slovenia,Doctoral
+2020,82,710,0,3,8,South Africa,Doctoral
+2020,82,716,0,1,6,Zimbabwe,Doctoral
+2020,82,724,9,10,112,Spain,Doctoral
+2020,82,729,0,0,3,Sudan,Doctoral
+2020,82,752,10,14,108,Sweden,Doctoral
+2020,82,756,4,1,11,Switzerland,Doctoral
+2020,82,760,0,1,8,Syrian Arab Republic,Doctoral
+2020,82,762,0,0,2,Tajikistan,Doctoral
+2020,82,764,2,2,15,Thailand,Doctoral
+2020,82,780,0,1,3,Trinidad and Tobago,Doctoral
+2020,82,784,0,0,2,United Arab Emirates,Doctoral
+2020,82,788,0,1,9,Tunisia,Doctoral
+2020,82,792,5,12,85,Türkiye,Doctoral
+2020,82,800,2,2,10,Uganda,Doctoral
+2020,82,804,4,6,35,Ukraine,Doctoral
+2020,82,807,1,1,2,North Macedonia,Doctoral
+2020,82,818,5,7,50,Egypt,Doctoral
+2020,82,826,9,10,83,United Kingdom,Doctoral
+2020,82,834,3,2,21,"Tanzania, United Republic of",Doctoral
+2020,82,840,2,14,99,United States,Doctoral
+2020,82,854,1,0,1,Burkina Faso,Doctoral
+2020,82,858,0,0,2,Uruguay,Doctoral
+2020,82,860,0,0,3,Uzbekistan,Doctoral
+2020,82,862,4,0,7,"Venezuela, Bolivarian Republic of",Doctoral
+2020,82,887,0,0,3,Yemen,Doctoral
+2020,82,894,0,0,7,Zambia,Doctoral
+2020,82,X,1,3,9,Unknown,Doctoral
+2021,62,004,8,40,68,Afghanistan,UAS bachelor's
+2021,62,008,2,1,12,Albania,UAS bachelor's
+2021,62,012,0,7,18,Algeria,UAS bachelor's
+2021,62,024,0,1,3,Angola,UAS bachelor's
+2021,62,031,0,1,6,Azerbaijan,UAS bachelor's
+2021,62,032,3,3,6,Argentina,UAS bachelor's
+2021,62,036,2,6,28,Australia,UAS bachelor's
+2021,62,040,7,10,26,Austria,UAS bachelor's
+2021,62,048,0,2,2,Bahrain,UAS bachelor's
+2021,62,050,38,272,611,Bangladesh,UAS bachelor's
+2021,62,051,0,1,2,Armenia,UAS bachelor's
+2021,62,052,1,0,0,Barbados,UAS bachelor's
+2021,62,056,7,11,33,Belgium,UAS bachelor's
+2021,62,068,0,0,1,Bolivia,UAS bachelor's
+2021,62,070,0,5,14,Bosnia and Herzegovina,UAS bachelor's
+2021,62,072,1,0,1,Botswana,UAS bachelor's
+2021,62,076,10,18,52,Brazil,UAS bachelor's
+2021,62,090,0,1,1,Solomon Islands,UAS bachelor's
+2021,62,100,8,15,42,Bulgaria,UAS bachelor's
+2021,62,104,0,0,5,Myanmar,UAS bachelor's
+2021,62,108,1,0,1,Burundi,UAS bachelor's
+2021,62,112,1,3,9,Belarus,UAS bachelor's
+2021,62,116,0,0,2,Cambodia,UAS bachelor's
+2021,62,120,24,49,147,Cameroon,UAS bachelor's
+2021,62,124,2,5,18,Canada,UAS bachelor's
+2021,62,144,2,66,99,Sri Lanka,UAS bachelor's
+2021,62,152,5,4,16,Chile,UAS bachelor's
+2021,62,156,159,147,479,China,UAS bachelor's
+2021,62,158,1,0,1,Taiwan,UAS bachelor's
+2021,62,170,0,7,13,Colombia,UAS bachelor's
+2021,62,178,0,1,1,Congo (Congo-Brazzaville),UAS bachelor's
+2021,62,180,0,2,7,"Congo, The Democratic Republic of",UAS bachelor's
+2021,62,188,1,2,4,Costa Rica,UAS bachelor's
+2021,62,191,1,4,14,Croatia,UAS bachelor's
+2021,62,192,0,3,4,Cuba,UAS bachelor's
+2021,62,196,1,1,6,Cyprus,UAS bachelor's
+2021,62,203,3,7,20,Czechia,UAS bachelor's
+2021,62,204,0,0,1,Benin,UAS bachelor's
+2021,62,208,3,2,19,Denmark,UAS bachelor's
+2021,62,212,0,0,1,Dominica,UAS bachelor's
+2021,62,214,0,0,5,Dominican Republic,UAS bachelor's
+2021,62,218,2,2,3,Ecuador,UAS bachelor's
+2021,62,222,0,0,2,El Salvador,UAS bachelor's
+2021,62,231,6,11,43,Ethiopia,UAS bachelor's
+2021,62,232,0,6,9,Eritrea,UAS bachelor's
+2021,62,233,58,188,523,Estonia,UAS bachelor's
+2021,62,250,41,93,226,France,UAS bachelor's
+2021,62,262,0,0,1,Djibouti,UAS bachelor's
+2021,62,268,0,2,3,Georgia,UAS bachelor's
+2021,62,270,0,5,8,Gambia,UAS bachelor's
+2021,62,275,0,1,2,Palestine,UAS bachelor's
+2021,62,276,92,122,304,Germany,UAS bachelor's
+2021,62,288,12,29,87,Ghana,UAS bachelor's
+2021,62,300,3,17,43,Greece,UAS bachelor's
+2021,62,320,1,0,1,Guatemala,UAS bachelor's
+2021,62,324,0,1,1,Guinea,UAS bachelor's
+2021,62,340,0,3,6,Honduras,UAS bachelor's
+2021,62,344,0,0,2,Hong Kong,UAS bachelor's
+2021,62,348,9,27,87,Hungary,UAS bachelor's
+2021,62,352,2,3,13,Iceland,UAS bachelor's
+2021,62,356,12,88,203,India,UAS bachelor's
+2021,62,360,4,4,16,Indonesia,UAS bachelor's
+2021,62,364,7,50,85,"Iran, Islamic Republic of",UAS bachelor's
+2021,62,368,3,24,61,Iraq,UAS bachelor's
+2021,62,372,8,12,26,Ireland,UAS bachelor's
+2021,62,376,2,3,9,Israel,UAS bachelor's
+2021,62,380,20,43,113,Italy,UAS bachelor's
+2021,62,384,1,0,1,Côte d'Ivoire,UAS bachelor's
+2021,62,388,0,0,2,Jamaica,UAS bachelor's
+2021,62,392,9,14,48,Japan,UAS bachelor's
+2021,62,398,7,11,27,Kazakhstan,UAS bachelor's
+2021,62,400,1,0,4,Jordan,UAS bachelor's
+2021,62,404,16,70,172,Kenya,UAS bachelor's
+2021,62,410,6,6,35,"Korea, Republic of (South Korea)",UAS bachelor's
+2021,62,417,0,2,4,Kyrgyzstan,UAS bachelor's
+2021,62,422,0,7,14,Lebanon,UAS bachelor's
+2021,62,426,0,0,1,Lesotho,UAS bachelor's
+2021,62,428,15,33,84,Latvia,UAS bachelor's
+2021,62,430,0,0,1,Liberia,UAS bachelor's
+2021,62,440,17,19,61,Lithuania,UAS bachelor's
+2021,62,442,0,0,1,Luxembourg,UAS bachelor's
+2021,62,450,0,0,1,Madagascar,UAS bachelor's
+2021,62,454,1,1,3,Malawi,UAS bachelor's
+2021,62,458,3,2,8,Malaysia,UAS bachelor's
+2021,62,470,0,2,2,Malta,UAS bachelor's
+2021,62,484,15,19,71,Mexico,UAS bachelor's
+2021,62,496,0,2,3,Mongolia,UAS bachelor's
+2021,62,498,0,2,3,"Moldova, Republic of",UAS bachelor's
+2021,62,504,10,67,150,Morocco,UAS bachelor's
+2021,62,508,0,1,4,Mozambique,UAS bachelor's
+2021,62,516,1,1,6,Namibia,UAS bachelor's
+2021,62,524,125,250,515,Nepal,UAS bachelor's
+2021,62,528,14,15,54,Netherlands,UAS bachelor's
+2021,62,534,0,1,1,Sint Maarten (Dutch Part),UAS bachelor's
+2021,62,554,1,1,2,New Zealand,UAS bachelor's
+2021,62,558,0,0,1,Nicaragua,UAS bachelor's
+2021,62,562,0,1,1,Niger,UAS bachelor's
+2021,62,566,27,185,386,Nigeria,UAS bachelor's
+2021,62,578,2,9,30,Norway,UAS bachelor's
+2021,62,586,10,110,202,Pakistan,UAS bachelor's
+2021,62,600,1,0,1,Paraguay,UAS bachelor's
+2021,62,604,0,6,10,Peru,UAS bachelor's
+2021,62,608,26,69,128,Philippines,UAS bachelor's
+2021,62,616,6,40,91,Poland,UAS bachelor's
+2021,62,620,8,23,44,Portugal,UAS bachelor's
+2021,62,642,8,25,68,Romania,UAS bachelor's
+2021,62,643,239,342,1033,Russian Federation,UAS bachelor's
+2021,62,646,1,8,12,Rwanda,UAS bachelor's
+2021,62,678,0,0,1,Sao Tome and Principe,UAS bachelor's
+2021,62,686,0,1,1,Senegal,UAS bachelor's
+2021,62,688,2,2,7,Serbia,UAS bachelor's
+2021,62,694,0,1,2,Sierra Leone,UAS bachelor's
+2021,62,702,1,1,4,Singapore,UAS bachelor's
+2021,62,703,6,27,53,Slovakia,UAS bachelor's
+2021,62,704,352,194,1105,Viet Nam,UAS bachelor's
+2021,62,705,2,2,7,Slovenia,UAS bachelor's
+2021,62,706,0,9,19,Somalia,UAS bachelor's
+2021,62,710,3,3,10,South Africa,UAS bachelor's
+2021,62,716,5,10,21,Zimbabwe,UAS bachelor's
+2021,62,724,40,49,147,Spain,UAS bachelor's
+2021,62,728,0,0,1,South Sudan,UAS bachelor's
+2021,62,729,0,7,11,Sudan,UAS bachelor's
+2021,62,752,45,67,241,Sweden,UAS bachelor's
+2021,62,756,9,15,20,Switzerland,UAS bachelor's
+2021,62,760,1,14,29,Syrian Arab Republic,UAS bachelor's
+2021,62,764,1,7,21,Thailand,UAS bachelor's
+2021,62,780,1,1,3,Trinidad and Tobago,UAS bachelor's
+2021,62,788,0,2,4,Tunisia,UAS bachelor's
+2021,62,792,6,19,52,Türkiye,UAS bachelor's
+2021,62,795,1,1,2,Turkmenistan,UAS bachelor's
+2021,62,800,3,6,22,Uganda,UAS bachelor's
+2021,62,804,13,14,46,Ukraine,UAS bachelor's
+2021,62,818,1,10,22,Egypt,UAS bachelor's
+2021,62,826,17,34,117,United Kingdom,UAS bachelor's
+2021,62,834,6,7,18,"Tanzania, United Republic of",UAS bachelor's
+2021,62,840,23,35,109,United States,UAS bachelor's
+2021,62,858,1,0,2,Uruguay,UAS bachelor's
+2021,62,860,2,4,12,Uzbekistan,UAS bachelor's
+2021,62,862,0,6,9,"Venezuela, Bolivarian Republic of",UAS bachelor's
+2021,62,887,0,5,14,Yemen,UAS bachelor's
+2021,62,894,5,6,10,Zambia,UAS bachelor's
+2021,62,X,6,11,31,Unknown,UAS bachelor's
+2021,63,004,0,6,12,Afghanistan,University bachelor's
+2021,63,008,0,1,3,Albania,University bachelor's
+2021,63,012,0,1,1,Algeria,University bachelor's
+2021,63,031,0,2,4,Azerbaijan,University bachelor's
+2021,63,032,0,0,1,Argentina,University bachelor's
+2021,63,036,0,1,2,Australia,University bachelor's
+2021,63,040,1,1,7,Austria,University bachelor's
+2021,63,050,0,7,11,Bangladesh,University bachelor's
+2021,63,056,0,0,1,Belgium,University bachelor's
+2021,63,070,0,1,3,Bosnia and Herzegovina,University bachelor's
+2021,63,076,1,1,4,Brazil,University bachelor's
+2021,63,100,0,0,1,Bulgaria,University bachelor's
+2021,63,112,3,0,1,Belarus,University bachelor's
+2021,63,120,0,1,3,Cameroon,University bachelor's
+2021,63,124,0,1,3,Canada,University bachelor's
+2021,63,144,0,1,3,Sri Lanka,University bachelor's
+2021,63,152,1,1,2,Chile,University bachelor's
+2021,63,156,8,236,581,China,University bachelor's
+2021,63,158,0,0,1,Taiwan,University bachelor's
+2021,63,170,1,1,2,Colombia,University bachelor's
+2021,63,180,0,2,2,"Congo, The Democratic Republic of",University bachelor's
+2021,63,188,0,0,1,Costa Rica,University bachelor's
+2021,63,191,0,1,2,Croatia,University bachelor's
+2021,63,192,0,1,2,Cuba,University bachelor's
+2021,63,196,1,0,1,Cyprus,University bachelor's
+2021,63,203,1,2,5,Czechia,University bachelor's
+2021,63,208,2,1,8,Denmark,University bachelor's
+2021,63,231,0,0,1,Ethiopia,University bachelor's
+2021,63,233,8,35,95,Estonia,University bachelor's
+2021,63,250,6,5,17,France,University bachelor's
+2021,63,268,0,1,1,Georgia,University bachelor's
+2021,63,275,0,2,2,Palestine,University bachelor's
+2021,63,276,2,9,37,Germany,University bachelor's
+2021,63,288,1,0,0,Ghana,University bachelor's
+2021,63,300,0,2,6,Greece,University bachelor's
+2021,63,348,0,3,17,Hungary,University bachelor's
+2021,63,352,0,0,1,Iceland,University bachelor's
+2021,63,356,2,15,29,India,University bachelor's
+2021,63,360,1,0,1,Indonesia,University bachelor's
+2021,63,364,1,3,5,"Iran, Islamic Republic of",University bachelor's
+2021,63,368,0,1,3,Iraq,University bachelor's
+2021,63,372,2,1,2,Ireland,University bachelor's
+2021,63,376,0,1,2,Israel,University bachelor's
+2021,63,380,2,8,23,Italy,University bachelor's
+2021,63,392,0,7,19,Japan,University bachelor's
+2021,63,398,3,5,29,Kazakhstan,University bachelor's
+2021,63,404,0,0,1,Kenya,University bachelor's
+2021,63,410,2,9,24,"Korea, Republic of (South Korea)",University bachelor's
+2021,63,418,0,0,1,Lao People's Democratic Republic,University bachelor's
+2021,63,422,0,1,1,Lebanon,University bachelor's
+2021,63,428,0,5,11,Latvia,University bachelor's
+2021,63,440,1,1,7,Lithuania,University bachelor's
+2021,63,458,0,1,3,Malaysia,University bachelor's
+2021,63,480,0,1,1,Mauritius,University bachelor's
+2021,63,484,0,2,3,Mexico,University bachelor's
+2021,63,496,0,1,1,Mongolia,University bachelor's
+2021,63,498,0,1,1,"Moldova, Republic of",University bachelor's
+2021,63,504,1,0,0,Morocco,University bachelor's
+2021,63,516,2,0,0,Namibia,University bachelor's
+2021,63,524,0,7,10,Nepal,University bachelor's
+2021,63,528,0,5,13,Netherlands,University bachelor's
+2021,63,566,0,2,3,Nigeria,University bachelor's
+2021,63,578,3,2,7,Norway,University bachelor's
+2021,63,586,0,2,6,Pakistan,University bachelor's
+2021,63,608,0,1,2,Philippines,University bachelor's
+2021,63,616,4,12,24,Poland,University bachelor's
+2021,63,620,1,3,9,Portugal,University bachelor's
+2021,63,642,1,8,17,Romania,University bachelor's
+2021,63,643,20,32,92,Russian Federation,University bachelor's
+2021,63,688,1,0,0,Serbia,University bachelor's
+2021,63,702,1,2,4,Singapore,University bachelor's
+2021,63,703,0,1,3,Slovakia,University bachelor's
+2021,63,704,30,77,191,Viet Nam,University bachelor's
+2021,63,705,0,1,4,Slovenia,University bachelor's
+2021,63,710,0,1,1,South Africa,University bachelor's
+2021,63,724,2,6,20,Spain,University bachelor's
+2021,63,752,14,19,55,Sweden,University bachelor's
+2021,63,756,1,0,1,Switzerland,University bachelor's
+2021,63,760,0,1,3,Syrian Arab Republic,University bachelor's
+2021,63,764,0,2,5,Thailand,University bachelor's
+2021,63,780,0,1,1,Trinidad and Tobago,University bachelor's
+2021,63,792,1,8,11,Türkiye,University bachelor's
+2021,63,804,0,2,5,Ukraine,University bachelor's
+2021,63,818,2,1,2,Egypt,University bachelor's
+2021,63,826,1,4,6,United Kingdom,University bachelor's
+2021,63,834,0,0,1,"Tanzania, United Republic of",University bachelor's
+2021,63,840,3,6,16,United States,University bachelor's
+2021,63,860,0,0,2,Uzbekistan,University bachelor's
+2021,63,862,0,0,1,"Venezuela, Bolivarian Republic of",University bachelor's
+2021,63,X,0,1,3,Unknown,University bachelor's
+2021,71,004,1,0,0,Afghanistan,UAS master's
+2021,71,008,1,2,3,Albania,UAS master's
+2021,71,031,0,1,1,Azerbaijan,UAS master's
+2021,71,032,0,1,2,Argentina,UAS master's
+2021,71,036,1,3,5,Australia,UAS master's
+2021,71,040,5,7,14,Austria,UAS master's
+2021,71,050,4,34,52,Bangladesh,UAS master's
+2021,71,051,0,1,1,Armenia,UAS master's
+2021,71,056,3,9,13,Belgium,UAS master's
+2021,71,064,1,0,1,Bhutan,UAS master's
+2021,71,068,1,0,1,Bolivia,UAS master's
+2021,71,070,1,0,1,Bosnia and Herzegovina,UAS master's
+2021,71,076,2,7,20,Brazil,UAS master's
+2021,71,100,0,4,9,Bulgaria,UAS master's
+2021,71,104,0,0,1,Myanmar,UAS master's
+2021,71,120,1,15,15,Cameroon,UAS master's
+2021,71,124,3,2,4,Canada,UAS master's
+2021,71,144,1,2,4,Sri Lanka,UAS master's
+2021,71,152,1,1,2,Chile,UAS master's
+2021,71,156,10,24,48,China,UAS master's
+2021,71,158,0,0,1,Taiwan,UAS master's
+2021,71,170,0,3,5,Colombia,UAS master's
+2021,71,188,0,2,2,Costa Rica,UAS master's
+2021,71,191,1,4,7,Croatia,UAS master's
+2021,71,196,1,1,1,Cyprus,UAS master's
+2021,71,203,1,2,4,Czechia,UAS master's
+2021,71,208,1,1,3,Denmark,UAS master's
+2021,71,218,1,1,2,Ecuador,UAS master's
+2021,71,231,3,5,10,Ethiopia,UAS master's
+2021,71,232,0,1,2,Eritrea,UAS master's
+2021,71,233,11,12,33,Estonia,UAS master's
+2021,71,250,4,14,19,France,UAS master's
+2021,71,270,1,2,3,Gambia,UAS master's
+2021,71,275,0,0,1,Palestine,UAS master's
+2021,71,276,5,20,34,Germany,UAS master's
+2021,71,288,1,11,24,Ghana,UAS master's
+2021,71,300,1,15,25,Greece,UAS master's
+2021,71,320,1,0,0,Guatemala,UAS master's
+2021,71,348,2,5,12,Hungary,UAS master's
+2021,71,352,0,3,3,Iceland,UAS master's
+2021,71,356,27,93,163,India,UAS master's
+2021,71,360,0,2,5,Indonesia,UAS master's
+2021,71,364,8,14,31,"Iran, Islamic Republic of",UAS master's
+2021,71,368,1,2,9,Iraq,UAS master's
+2021,71,372,5,7,18,Ireland,UAS master's
+2021,71,380,1,8,15,Italy,UAS master's
+2021,71,392,2,0,1,Japan,UAS master's
+2021,71,398,4,3,4,Kazakhstan,UAS master's
+2021,71,400,2,1,3,Jordan,UAS master's
+2021,71,404,1,7,9,Kenya,UAS master's
+2021,71,410,0,2,6,"Korea, Republic of (South Korea)",UAS master's
+2021,71,417,0,1,1,Kyrgyzstan,UAS master's
+2021,71,422,0,1,2,Lebanon,UAS master's
+2021,71,428,1,5,8,Latvia,UAS master's
+2021,71,430,0,1,2,Liberia,UAS master's
+2021,71,440,1,8,18,Lithuania,UAS master's
+2021,71,454,0,1,1,Malawi,UAS master's
+2021,71,458,0,1,3,Malaysia,UAS master's
+2021,71,470,0,1,1,Malta,UAS master's
+2021,71,480,1,0,0,Mauritius,UAS master's
+2021,71,484,3,3,6,Mexico,UAS master's
+2021,71,498,0,0,1,"Moldova, Republic of",UAS master's
+2021,71,504,0,1,3,Morocco,UAS master's
+2021,71,508,1,0,0,Mozambique,UAS master's
+2021,71,524,4,20,34,Nepal,UAS master's
+2021,71,528,2,8,15,Netherlands,UAS master's
+2021,71,554,0,0,1,New Zealand,UAS master's
+2021,71,566,8,27,61,Nigeria,UAS master's
+2021,71,578,0,3,12,Norway,UAS master's
+2021,71,586,10,31,47,Pakistan,UAS master's
+2021,71,604,1,2,4,Peru,UAS master's
+2021,71,608,7,8,19,Philippines,UAS master's
+2021,71,616,5,9,21,Poland,UAS master's
+2021,71,620,0,6,7,Portugal,UAS master's
+2021,71,642,3,8,11,Romania,UAS master's
+2021,71,643,8,21,43,Russian Federation,UAS master's
+2021,71,646,0,1,1,Rwanda,UAS master's
+2021,71,688,0,0,1,Serbia,UAS master's
+2021,71,694,0,0,2,Sierra Leone,UAS master's
+2021,71,703,1,2,8,Slovakia,UAS master's
+2021,71,704,0,10,18,Viet Nam,UAS master's
+2021,71,705,0,2,4,Slovenia,UAS master's
+2021,71,710,21,2,9,South Africa,UAS master's
+2021,71,716,1,2,3,Zimbabwe,UAS master's
+2021,71,724,3,14,21,Spain,UAS master's
+2021,71,729,0,1,3,Sudan,UAS master's
+2021,71,752,1,14,22,Sweden,UAS master's
+2021,71,756,1,1,3,Switzerland,UAS master's
+2021,71,760,1,2,2,Syrian Arab Republic,UAS master's
+2021,71,764,2,1,3,Thailand,UAS master's
+2021,71,788,0,1,1,Tunisia,UAS master's
+2021,71,792,4,8,14,Türkiye,UAS master's
+2021,71,800,0,1,2,Uganda,UAS master's
+2021,71,804,1,3,6,Ukraine,UAS master's
+2021,71,818,6,13,30,Egypt,UAS master's
+2021,71,826,3,10,22,United Kingdom,UAS master's
+2021,71,833,0,0,1,Isle of Man,UAS master's
+2021,71,834,1,0,1,"Tanzania, United Republic of",UAS master's
+2021,71,840,6,6,17,United States,UAS master's
+2021,71,858,0,0,1,Uruguay,UAS master's
+2021,71,860,0,1,1,Uzbekistan,UAS master's
+2021,71,887,0,0,1,Yemen,UAS master's
+2021,71,894,1,1,2,Zambia,UAS master's
+2021,71,X,1,2,3,Unknown,UAS master's
+2021,72,004,3,4,7,Afghanistan,University master's
+2021,72,008,1,0,4,Albania,University master's
+2021,72,012,5,5,12,Algeria,University master's
+2021,72,031,0,11,24,Azerbaijan,University master's
+2021,72,032,0,3,5,Argentina,University master's
+2021,72,036,8,7,20,Australia,University master's
+2021,72,040,10,11,29,Austria,University master's
+2021,72,048,1,0,1,Bahrain,University master's
+2021,72,050,79,178,333,Bangladesh,University master's
+2021,72,051,0,1,2,Armenia,University master's
+2021,72,052,0,0,1,Barbados,University master's
+2021,72,056,9,7,28,Belgium,University master's
+2021,72,064,0,0,1,Bhutan,University master's
+2021,72,068,0,2,4,Bolivia,University master's
+2021,72,070,7,0,8,Bosnia and Herzegovina,University master's
+2021,72,076,18,34,69,Brazil,University master's
+2021,72,100,3,4,14,Bulgaria,University master's
+2021,72,104,0,3,6,Myanmar,University master's
+2021,72,112,6,2,7,Belarus,University master's
+2021,72,120,2,4,17,Cameroon,University master's
+2021,72,124,15,14,44,Canada,University master's
+2021,72,144,16,53,93,Sri Lanka,University master's
+2021,72,152,2,4,11,Chile,University master's
+2021,72,156,198,234,665,China,University master's
+2021,72,158,1,1,2,Taiwan,University master's
+2021,72,170,13,13,33,Colombia,University master's
+2021,72,188,2,1,5,Costa Rica,University master's
+2021,72,191,3,6,10,Croatia,University master's
+2021,72,192,3,0,0,Cuba,University master's
+2021,72,196,2,7,8,Cyprus,University master's
+2021,72,203,12,12,35,Czechia,University master's
+2021,72,208,7,4,13,Denmark,University master's
+2021,72,214,0,0,1,Dominican Republic,University master's
+2021,72,218,2,11,13,Ecuador,University master's
+2021,72,222,0,2,4,El Salvador,University master's
+2021,72,231,5,14,35,Ethiopia,University master's
+2021,72,232,5,4,10,Eritrea,University master's
+2021,72,233,27,24,103,Estonia,University master's
+2021,72,234,0,0,1,Faroe Islands,University master's
+2021,72,250,52,58,128,France,University master's
+2021,72,268,3,2,4,Georgia,University master's
+2021,72,270,0,2,4,Gambia,University master's
+2021,72,275,1,1,1,Palestine,University master's
+2021,72,276,92,110,269,Germany,University master's
+2021,72,288,10,31,79,Ghana,University master's
+2021,72,300,11,14,47,Greece,University master's
+2021,72,320,2,2,6,Guatemala,University master's
+2021,72,340,2,1,4,Honduras,University master's
+2021,72,344,0,1,3,Hong Kong,University master's
+2021,72,348,23,26,64,Hungary,University master's
+2021,72,352,3,9,17,Iceland,University master's
+2021,72,356,112,166,384,India,University master's
+2021,72,360,11,22,40,Indonesia,University master's
+2021,72,364,41,128,227,"Iran, Islamic Republic of",University master's
+2021,72,368,1,3,9,Iraq,University master's
+2021,72,372,3,7,30,Ireland,University master's
+2021,72,376,0,3,4,Israel,University master's
+2021,72,380,46,61,187,Italy,University master's
+2021,72,384,0,1,1,Côte d'Ivoire,University master's
+2021,72,388,0,0,1,Jamaica,University master's
+2021,72,392,16,22,64,Japan,University master's
+2021,72,398,8,10,23,Kazakhstan,University master's
+2021,72,400,1,1,3,Jordan,University master's
+2021,72,404,4,5,22,Kenya,University master's
+2021,72,410,17,16,60,"Korea, Republic of (South Korea)",University master's
+2021,72,414,0,1,1,Kuwait,University master's
+2021,72,417,0,1,2,Kyrgyzstan,University master's
+2021,72,418,0,0,1,Lao People's Democratic Republic,University master's
+2021,72,422,1,7,9,Lebanon,University master's
+2021,72,428,10,10,32,Latvia,University master's
+2021,72,434,0,0,1,Libya,University master's
+2021,72,440,8,11,29,Lithuania,University master's
+2021,72,442,1,2,4,Luxembourg,University master's
+2021,72,450,0,0,1,Madagascar,University master's
+2021,72,454,0,0,2,Malawi,University master's
+2021,72,458,7,2,9,Malaysia,University master's
+2021,72,470,2,5,7,Malta,University master's
+2021,72,480,1,0,0,Mauritius,University master's
+2021,72,484,22,26,54,Mexico,University master's
+2021,72,496,1,1,2,Mongolia,University master's
+2021,72,498,3,2,4,"Moldova, Republic of",University master's
+2021,72,499,0,1,1,Montenegro,University master's
+2021,72,504,4,7,17,Morocco,University master's
+2021,72,508,0,1,3,Mozambique,University master's
+2021,72,516,0,0,3,Namibia,University master's
+2021,72,524,51,90,222,Nepal,University master's
+2021,72,528,31,40,99,Netherlands,University master's
+2021,72,554,3,0,2,New Zealand,University master's
+2021,72,558,0,0,1,Nicaragua,University master's
+2021,72,562,1,0,0,Niger,University master's
+2021,72,566,30,57,151,Nigeria,University master's
+2021,72,578,4,7,22,Norway,University master's
+2021,72,586,72,182,395,Pakistan,University master's
+2021,72,591,0,1,2,Panama,University master's
+2021,72,600,1,0,1,Paraguay,University master's
+2021,72,604,2,3,7,Peru,University master's
+2021,72,608,5,15,36,Philippines,University master's
+2021,72,616,19,31,81,Poland,University master's
+2021,72,620,6,11,26,Portugal,University master's
+2021,72,642,15,14,45,Romania,University master's
+2021,72,643,112,152,331,Russian Federation,University master's
+2021,72,646,1,3,5,Rwanda,University master's
+2021,72,682,1,1,1,Saudi Arabia,University master's
+2021,72,688,5,5,17,Serbia,University master's
+2021,72,694,1,0,0,Sierra Leone,University master's
+2021,72,702,4,3,8,Singapore,University master's
+2021,72,703,3,14,27,Slovakia,University master's
+2021,72,704,76,116,374,Viet Nam,University master's
+2021,72,705,6,8,16,Slovenia,University master's
+2021,72,706,2,0,2,Somalia,University master's
+2021,72,710,2,1,6,South Africa,University master's
+2021,72,716,1,3,6,Zimbabwe,University master's
+2021,72,724,44,63,176,Spain,University master's
+2021,72,728,0,1,1,South Sudan,University master's
+2021,72,729,2,2,5,Sudan,University master's
+2021,72,752,11,14,61,Sweden,University master's
+2021,72,756,9,14,30,Switzerland,University master's
+2021,72,760,5,7,12,Syrian Arab Republic,University master's
+2021,72,762,1,2,2,Tajikistan,University master's
+2021,72,764,6,8,22,Thailand,University master's
+2021,72,780,0,0,2,Trinidad and Tobago,University master's
+2021,72,788,1,3,4,Tunisia,University master's
+2021,72,792,28,42,100,Türkiye,University master's
+2021,72,795,0,0,1,Turkmenistan,University master's
+2021,72,800,0,5,8,Uganda,University master's
+2021,72,804,7,7,22,Ukraine,University master's
+2021,72,807,1,0,1,North Macedonia,University master's
+2021,72,818,26,30,68,Egypt,University master's
+2021,72,826,24,25,101,United Kingdom,University master's
+2021,72,834,2,5,11,"Tanzania, United Republic of",University master's
+2021,72,840,60,80,187,United States,University master's
+2021,72,858,0,1,2,Uruguay,University master's
+2021,72,860,1,6,10,Uzbekistan,University master's
+2021,72,862,0,1,3,"Venezuela, Bolivarian Republic of",University master's
+2021,72,887,0,7,9,Yemen,University master's
+2021,72,894,5,2,4,Zambia,University master's
+2021,72,X,8,2,10,Unknown,University master's
+2021,82,004,0,1,4,Afghanistan,Doctoral
+2021,82,008,0,1,15,Albania,Doctoral
+2021,82,012,0,3,24,Algeria,Doctoral
+2021,82,031,0,3,6,Azerbaijan,Doctoral
+2021,82,032,0,2,6,Argentina,Doctoral
+2021,82,036,3,3,14,Australia,Doctoral
+2021,82,040,4,2,27,Austria,Doctoral
+2021,82,048,0,0,1,Bahrain,Doctoral
+2021,82,050,9,15,97,Bangladesh,Doctoral
+2021,82,051,1,1,5,Armenia,Doctoral
+2021,82,056,1,2,15,Belgium,Doctoral
+2021,82,068,0,1,4,Bolivia,Doctoral
+2021,82,070,1,0,3,Bosnia and Herzegovina,Doctoral
+2021,82,072,0,0,1,Botswana,Doctoral
+2021,82,076,10,11,61,Brazil,Doctoral
+2021,82,100,0,1,5,Bulgaria,Doctoral
+2021,82,104,0,0,3,Myanmar,Doctoral
+2021,82,112,1,1,12,Belarus,Doctoral
+2021,82,120,2,2,14,Cameroon,Doctoral
+2021,82,124,4,6,37,Canada,Doctoral
+2021,82,132,0,0,1,Cabo Verde,Doctoral
+2021,82,144,0,13,40,Sri Lanka,Doctoral
+2021,82,152,2,4,25,Chile,Doctoral
+2021,82,156,60,112,541,China,Doctoral
+2021,82,170,3,5,23,Colombia,Doctoral
+2021,82,188,0,0,2,Costa Rica,Doctoral
+2021,82,191,0,0,5,Croatia,Doctoral
+2021,82,192,0,1,2,Cuba,Doctoral
+2021,82,196,0,2,8,Cyprus,Doctoral
+2021,82,203,2,3,22,Czechia,Doctoral
+2021,82,208,2,3,11,Denmark,Doctoral
+2021,82,214,1,0,2,Dominican Republic,Doctoral
+2021,82,218,0,0,6,Ecuador,Doctoral
+2021,82,231,9,3,33,Ethiopia,Doctoral
+2021,82,232,0,0,8,Eritrea,Doctoral
+2021,82,233,3,8,75,Estonia,Doctoral
+2021,82,234,0,0,1,Faroe Islands,Doctoral
+2021,82,250,4,17,85,France,Doctoral
+2021,82,268,0,0,4,Georgia,Doctoral
+2021,82,270,0,0,1,Gambia,Doctoral
+2021,82,275,0,2,4,Palestine,Doctoral
+2021,82,276,23,33,178,Germany,Doctoral
+2021,82,288,7,8,65,Ghana,Doctoral
+2021,82,300,10,8,54,Greece,Doctoral
+2021,82,340,0,1,1,Honduras,Doctoral
+2021,82,344,0,1,1,Hong Kong,Doctoral
+2021,82,348,4,4,31,Hungary,Doctoral
+2021,82,352,0,1,8,Iceland,Doctoral
+2021,82,356,30,68,375,India,Doctoral
+2021,82,360,5,5,40,Indonesia,Doctoral
+2021,82,364,30,84,429,"Iran, Islamic Republic of",Doctoral
+2021,82,368,0,2,10,Iraq,Doctoral
+2021,82,372,0,3,13,Ireland,Doctoral
+2021,82,376,1,3,13,Israel,Doctoral
+2021,82,380,19,32,154,Italy,Doctoral
+2021,82,388,0,0,2,Jamaica,Doctoral
+2021,82,392,3,5,35,Japan,Doctoral
+2021,82,398,0,0,12,Kazakhstan,Doctoral
+2021,82,400,1,5,15,Jordan,Doctoral
+2021,82,404,1,5,19,Kenya,Doctoral
+2021,82,410,6,3,32,"Korea, Republic of (South Korea)",Doctoral
+2021,82,414,0,1,1,Kuwait,Doctoral
+2021,82,417,0,0,2,Kyrgyzstan,Doctoral
+2021,82,422,1,2,11,Lebanon,Doctoral
+2021,82,428,0,6,13,Latvia,Doctoral
+2021,82,434,2,1,8,Libya,Doctoral
+2021,82,438,0,0,1,Liechtenstein,Doctoral
+2021,82,440,3,4,24,Lithuania,Doctoral
+2021,82,442,0,0,1,Luxembourg,Doctoral
+2021,82,454,0,1,3,Malawi,Doctoral
+2021,82,458,0,2,8,Malaysia,Doctoral
+2021,82,466,0,0,1,Mali,Doctoral
+2021,82,470,0,1,2,Malta,Doctoral
+2021,82,484,1,9,46,Mexico,Doctoral
+2021,82,498,0,0,1,"Moldova, Republic of",Doctoral
+2021,82,499,0,1,2,Montenegro,Doctoral
+2021,82,504,0,4,20,Morocco,Doctoral
+2021,82,508,0,0,1,Mozambique,Doctoral
+2021,82,512,0,0,1,Oman,Doctoral
+2021,82,516,1,2,9,Namibia,Doctoral
+2021,82,524,10,17,81,Nepal,Doctoral
+2021,82,528,4,10,38,Netherlands,Doctoral
+2021,82,554,0,1,7,New Zealand,Doctoral
+2021,82,566,7,15,74,Nigeria,Doctoral
+2021,82,578,1,4,25,Norway,Doctoral
+2021,82,586,17,30,232,Pakistan,Doctoral
+2021,82,591,0,0,1,Panama,Doctoral
+2021,82,600,0,0,1,Paraguay,Doctoral
+2021,82,604,2,0,11,Peru,Doctoral
+2021,82,608,0,0,10,Philippines,Doctoral
+2021,82,616,2,10,52,Poland,Doctoral
+2021,82,620,3,7,42,Portugal,Doctoral
+2021,82,634,0,0,1,Qatar,Doctoral
+2021,82,642,3,1,19,Romania,Doctoral
+2021,82,643,30,58,315,Russian Federation,Doctoral
+2021,82,646,1,0,4,Rwanda,Doctoral
+2021,82,682,1,1,3,Saudi Arabia,Doctoral
+2021,82,688,3,2,18,Serbia,Doctoral
+2021,82,694,0,1,2,Sierra Leone,Doctoral
+2021,82,702,3,1,7,Singapore,Doctoral
+2021,82,703,0,1,12,Slovakia,Doctoral
+2021,82,704,8,10,57,Viet Nam,Doctoral
+2021,82,705,2,1,8,Slovenia,Doctoral
+2021,82,710,1,4,11,South Africa,Doctoral
+2021,82,716,2,1,8,Zimbabwe,Doctoral
+2021,82,724,16,22,111,Spain,Doctoral
+2021,82,729,1,2,4,Sudan,Doctoral
+2021,82,752,7,17,119,Sweden,Doctoral
+2021,82,756,0,2,10,Switzerland,Doctoral
+2021,82,760,0,1,9,Syrian Arab Republic,Doctoral
+2021,82,762,0,0,2,Tajikistan,Doctoral
+2021,82,764,3,1,13,Thailand,Doctoral
+2021,82,780,0,1,4,Trinidad and Tobago,Doctoral
+2021,82,784,0,0,2,United Arab Emirates,Doctoral
+2021,82,788,0,1,10,Tunisia,Doctoral
+2021,82,792,4,23,100,Türkiye,Doctoral
+2021,82,800,0,2,9,Uganda,Doctoral
+2021,82,804,3,8,38,Ukraine,Doctoral
+2021,82,807,0,0,2,North Macedonia,Doctoral
+2021,82,818,5,22,73,Egypt,Doctoral
+2021,82,826,8,17,87,United Kingdom,Doctoral
+2021,82,834,3,2,23,"Tanzania, United Republic of",Doctoral
+2021,82,840,3,17,97,United States,Doctoral
+2021,82,854,0,0,1,Burkina Faso,Doctoral
+2021,82,858,0,0,2,Uruguay,Doctoral
+2021,82,860,0,0,1,Uzbekistan,Doctoral
+2021,82,862,0,0,5,"Venezuela, Bolivarian Republic of",Doctoral
+2021,82,887,0,1,4,Yemen,Doctoral
+2021,82,894,1,2,8,Zambia,Doctoral
+2021,82,X,0,1,5,Unknown,Doctoral
+2022,62,004,4,35,85,Afghanistan,UAS bachelor's
+2022,62,008,4,4,15,Albania,UAS bachelor's
+2022,62,012,4,11,26,Algeria,UAS bachelor's
+2022,62,024,0,1,3,Angola,UAS bachelor's
+2022,62,031,2,0,4,Azerbaijan,UAS bachelor's
+2022,62,032,0,8,14,Argentina,UAS bachelor's
+2022,62,036,2,7,25,Australia,UAS bachelor's
+2022,62,040,9,7,26,Austria,UAS bachelor's
+2022,62,048,0,0,1,Bahrain,UAS bachelor's
+2022,62,050,47,455,918,Bangladesh,UAS bachelor's
+2022,62,051,0,1,3,Armenia,UAS bachelor's
+2022,62,056,13,8,30,Belgium,UAS bachelor's
+2022,62,068,1,0,1,Bolivia,UAS bachelor's
+2022,62,070,2,2,8,Bosnia and Herzegovina,UAS bachelor's
+2022,62,072,0,1,1,Botswana,UAS bachelor's
+2022,62,076,9,17,49,Brazil,UAS bachelor's
+2022,62,084,0,1,1,Belize,UAS bachelor's
+2022,62,090,1,0,0,Solomon Islands,UAS bachelor's
+2022,62,096,0,1,1,Brunei Darussalam,UAS bachelor's
+2022,62,100,9,7,39,Bulgaria,UAS bachelor's
+2022,62,104,0,7,10,Myanmar,UAS bachelor's
+2022,62,112,1,4,9,Belarus,UAS bachelor's
+2022,62,116,1,0,1,Cambodia,UAS bachelor's
+2022,62,120,15,117,224,Cameroon,UAS bachelor's
+2022,62,124,5,7,17,Canada,UAS bachelor's
+2022,62,144,6,296,382,Sri Lanka,UAS bachelor's
+2022,62,152,2,3,13,Chile,UAS bachelor's
+2022,62,156,129,151,451,China,UAS bachelor's
+2022,62,158,0,1,1,Taiwan,UAS bachelor's
+2022,62,170,1,4,15,Colombia,UAS bachelor's
+2022,62,178,0,0,1,Congo (Congo-Brazzaville),UAS bachelor's
+2022,62,180,4,9,13,"Congo, The Democratic Republic of",UAS bachelor's
+2022,62,188,0,2,2,Costa Rica,UAS bachelor's
+2022,62,191,1,10,22,Croatia,UAS bachelor's
+2022,62,192,0,0,3,Cuba,UAS bachelor's
+2022,62,196,2,2,9,Cyprus,UAS bachelor's
+2022,62,203,4,14,30,Czechia,UAS bachelor's
+2022,62,204,1,0,0,Benin,UAS bachelor's
+2022,62,208,7,3,18,Denmark,UAS bachelor's
+2022,62,212,0,0,1,Dominica,UAS bachelor's
+2022,62,214,4,0,3,Dominican Republic,UAS bachelor's
+2022,62,218,0,1,4,Ecuador,UAS bachelor's
+2022,62,222,0,0,2,El Salvador,UAS bachelor's
+2022,62,231,7,18,46,Ethiopia,UAS bachelor's
+2022,62,232,0,4,11,Eritrea,UAS bachelor's
+2022,62,233,66,201,576,Estonia,UAS bachelor's
+2022,62,250,66,101,257,France,UAS bachelor's
+2022,62,262,0,0,1,Djibouti,UAS bachelor's
+2022,62,266,0,1,1,Gabon,UAS bachelor's
+2022,62,268,0,0,3,Georgia,UAS bachelor's
+2022,62,270,0,5,11,Gambia,UAS bachelor's
+2022,62,275,1,2,4,Palestine,UAS bachelor's
+2022,62,276,95,117,324,Germany,UAS bachelor's
+2022,62,288,5,47,107,Ghana,UAS bachelor's
+2022,62,300,5,15,48,Greece,UAS bachelor's
+2022,62,320,0,1,1,Guatemala,UAS bachelor's
+2022,62,324,0,1,2,Guinea,UAS bachelor's
+2022,62,340,1,2,7,Honduras,UAS bachelor's
+2022,62,344,0,1,1,Hong Kong,UAS bachelor's
+2022,62,348,15,28,95,Hungary,UAS bachelor's
+2022,62,352,2,2,11,Iceland,UAS bachelor's
+2022,62,356,25,240,383,India,UAS bachelor's
+2022,62,360,1,5,19,Indonesia,UAS bachelor's
+2022,62,364,6,87,154,"Iran, Islamic Republic of",UAS bachelor's
+2022,62,368,7,28,67,Iraq,UAS bachelor's
+2022,62,372,5,11,32,Ireland,UAS bachelor's
+2022,62,376,1,2,7,Israel,UAS bachelor's
+2022,62,380,20,55,138,Italy,UAS bachelor's
+2022,62,384,1,1,1,Côte d'Ivoire,UAS bachelor's
+2022,62,388,0,0,2,Jamaica,UAS bachelor's
+2022,62,392,7,16,50,Japan,UAS bachelor's
+2022,62,398,8,4,21,Kazakhstan,UAS bachelor's
+2022,62,400,0,1,3,Jordan,UAS bachelor's
+2022,62,404,13,234,372,Kenya,UAS bachelor's
+2022,62,410,8,7,27,"Korea, Republic of (South Korea)",UAS bachelor's
+2022,62,417,0,3,5,Kyrgyzstan,UAS bachelor's
+2022,62,422,5,7,18,Lebanon,UAS bachelor's
+2022,62,426,0,0,1,Lesotho,UAS bachelor's
+2022,62,428,9,30,89,Latvia,UAS bachelor's
+2022,62,430,0,2,3,Liberia,UAS bachelor's
+2022,62,440,14,29,76,Lithuania,UAS bachelor's
+2022,62,442,1,1,2,Luxembourg,UAS bachelor's
+2022,62,450,0,0,1,Madagascar,UAS bachelor's
+2022,62,454,0,3,5,Malawi,UAS bachelor's
+2022,62,458,3,3,11,Malaysia,UAS bachelor's
+2022,62,478,0,2,2,Mauritania,UAS bachelor's
+2022,62,484,12,22,73,Mexico,UAS bachelor's
+2022,62,496,0,0,2,Mongolia,UAS bachelor's
+2022,62,498,0,0,2,"Moldova, Republic of",UAS bachelor's
+2022,62,504,11,65,168,Morocco,UAS bachelor's
+2022,62,508,0,1,3,Mozambique,UAS bachelor's
+2022,62,516,1,13,19,Namibia,UAS bachelor's
+2022,62,524,69,435,800,Nepal,UAS bachelor's
+2022,62,528,15,11,45,Netherlands,UAS bachelor's
+2022,62,534,0,0,1,Sint Maarten (Dutch Part),UAS bachelor's
+2022,62,554,1,0,1,New Zealand,UAS bachelor's
+2022,62,558,0,0,1,Nicaragua,UAS bachelor's
+2022,62,562,0,0,2,Niger,UAS bachelor's
+2022,62,566,35,278,570,Nigeria,UAS bachelor's
+2022,62,578,10,7,29,Norway,UAS bachelor's
+2022,62,586,19,115,254,Pakistan,UAS bachelor's
+2022,62,598,0,1,1,Papua New Guinea,UAS bachelor's
+2022,62,604,2,2,11,Peru,UAS bachelor's
+2022,62,608,30,155,223,Philippines,UAS bachelor's
+2022,62,616,14,29,99,Poland,UAS bachelor's
+2022,62,620,2,11,47,Portugal,UAS bachelor's
+2022,62,642,7,28,78,Romania,UAS bachelor's
+2022,62,643,172,328,1012,Russian Federation,UAS bachelor's
+2022,62,646,1,7,14,Rwanda,UAS bachelor's
+2022,62,678,0,0,1,Sao Tome and Principe,UAS bachelor's
+2022,62,682,0,1,1,Saudi Arabia,UAS bachelor's
+2022,62,686,0,2,2,Senegal,UAS bachelor's
+2022,62,688,3,2,5,Serbia,UAS bachelor's
+2022,62,694,0,0,2,Sierra Leone,UAS bachelor's
+2022,62,702,0,3,5,Singapore,UAS bachelor's
+2022,62,703,2,37,80,Slovakia,UAS bachelor's
+2022,62,704,272,270,957,Viet Nam,UAS bachelor's
+2022,62,705,1,1,6,Slovenia,UAS bachelor's
+2022,62,706,4,12,22,Somalia,UAS bachelor's
+2022,62,710,4,4,10,South Africa,UAS bachelor's
+2022,62,716,2,15,25,Zimbabwe,UAS bachelor's
+2022,62,724,45,38,135,Spain,UAS bachelor's
+2022,62,728,0,0,1,South Sudan,UAS bachelor's
+2022,62,729,1,1,7,Sudan,UAS bachelor's
+2022,62,752,33,51,223,Sweden,UAS bachelor's
+2022,62,756,4,15,31,Switzerland,UAS bachelor's
+2022,62,760,1,15,29,Syrian Arab Republic,UAS bachelor's
+2022,62,762,0,1,1,Tajikistan,UAS bachelor's
+2022,62,764,3,31,41,Thailand,UAS bachelor's
+2022,62,780,0,0,2,Trinidad and Tobago,UAS bachelor's
+2022,62,788,0,6,6,Tunisia,UAS bachelor's
+2022,62,792,10,30,66,Türkiye,UAS bachelor's
+2022,62,795,0,0,2,Turkmenistan,UAS bachelor's
+2022,62,800,4,13,30,Uganda,UAS bachelor's
+2022,62,804,7,33,57,Ukraine,UAS bachelor's
+2022,62,818,2,9,25,Egypt,UAS bachelor's
+2022,62,826,17,23,112,United Kingdom,UAS bachelor's
+2022,62,834,0,7,22,"Tanzania, United Republic of",UAS bachelor's
+2022,62,840,12,32,107,United States,UAS bachelor's
+2022,62,858,0,2,4,Uruguay,UAS bachelor's
+2022,62,860,2,3,13,Uzbekistan,UAS bachelor's
+2022,62,862,1,1,9,"Venezuela, Bolivarian Republic of",UAS bachelor's
+2022,62,887,2,0,9,Yemen,UAS bachelor's
+2022,62,894,1,7,15,Zambia,UAS bachelor's
+2022,62,X,4,12,31,Unknown,UAS bachelor's
+2022,63,004,0,3,11,Afghanistan,University bachelor's
+2022,63,008,0,1,3,Albania,University bachelor's
+2022,63,012,0,0,1,Algeria,University bachelor's
+2022,63,031,0,1,5,Azerbaijan,University bachelor's
+2022,63,032,0,2,3,Argentina,University bachelor's
+2022,63,036,0,3,5,Australia,University bachelor's
+2022,63,040,0,3,10,Austria,University bachelor's
+2022,63,050,1,21,30,Bangladesh,University bachelor's
+2022,63,056,0,0,1,Belgium,University bachelor's
+2022,63,070,0,0,3,Bosnia and Herzegovina,University bachelor's
+2022,63,076,0,2,5,Brazil,University bachelor's
+2022,63,100,0,6,7,Bulgaria,University bachelor's
+2022,63,104,0,1,1,Myanmar,University bachelor's
+2022,63,112,0,1,2,Belarus,University bachelor's
+2022,63,120,0,0,3,Cameroon,University bachelor's
+2022,63,124,0,0,3,Canada,University bachelor's
+2022,63,144,0,3,6,Sri Lanka,University bachelor's
+2022,63,152,0,2,5,Chile,University bachelor's
+2022,63,156,98,249,724,China,University bachelor's
+2022,63,170,0,2,3,Colombia,University bachelor's
+2022,63,180,0,0,2,"Congo, The Democratic Republic of",University bachelor's
+2022,63,188,0,1,1,Costa Rica,University bachelor's
+2022,63,191,0,0,2,Croatia,University bachelor's
+2022,63,192,0,1,3,Cuba,University bachelor's
+2022,63,196,0,1,1,Cyprus,University bachelor's
+2022,63,203,0,4,7,Czechia,University bachelor's
+2022,63,208,2,1,5,Denmark,University bachelor's
+2022,63,231,0,1,2,Ethiopia,University bachelor's
+2022,63,233,14,31,100,Estonia,University bachelor's
+2022,63,250,2,8,21,France,University bachelor's
+2022,63,268,0,2,2,Georgia,University bachelor's
+2022,63,275,0,0,2,Palestine,University bachelor's
+2022,63,276,5,8,37,Germany,University bachelor's
+2022,63,300,1,2,7,Greece,University bachelor's
+2022,63,320,0,1,1,Guatemala,University bachelor's
+2022,63,348,4,17,30,Hungary,University bachelor's
+2022,63,352,0,1,1,Iceland,University bachelor's
+2022,63,356,5,24,44,India,University bachelor's
+2022,63,360,1,5,5,Indonesia,University bachelor's
+2022,63,364,0,8,11,"Iran, Islamic Republic of",University bachelor's
+2022,63,368,0,2,5,Iraq,University bachelor's
+2022,63,372,0,0,2,Ireland,University bachelor's
+2022,63,380,3,12,28,Italy,University bachelor's
+2022,63,392,5,4,20,Japan,University bachelor's
+2022,63,398,9,12,30,Kazakhstan,University bachelor's
+2022,63,400,0,1,2,Jordan,University bachelor's
+2022,63,404,0,51,52,Kenya,University bachelor's
+2022,63,410,6,3,21,"Korea, Republic of (South Korea)",University bachelor's
+2022,63,422,0,0,1,Lebanon,University bachelor's
+2022,63,428,0,12,22,Latvia,University bachelor's
+2022,63,440,0,9,15,Lithuania,University bachelor's
+2022,63,458,0,0,3,Malaysia,University bachelor's
+2022,63,480,0,0,1,Mauritius,University bachelor's
+2022,63,484,1,1,3,Mexico,University bachelor's
+2022,63,496,0,1,2,Mongolia,University bachelor's
+2022,63,498,0,0,1,"Moldova, Republic of",University bachelor's
+2022,63,504,0,1,1,Morocco,University bachelor's
+2022,63,516,1,0,0,Namibia,University bachelor's
+2022,63,524,2,2,10,Nepal,University bachelor's
+2022,63,528,2,5,16,Netherlands,University bachelor's
+2022,63,554,0,1,1,New Zealand,University bachelor's
+2022,63,566,0,6,8,Nigeria,University bachelor's
+2022,63,578,1,1,6,Norway,University bachelor's
+2022,63,586,0,5,9,Pakistan,University bachelor's
+2022,63,608,0,3,5,Philippines,University bachelor's
+2022,63,616,4,15,34,Poland,University bachelor's
+2022,63,620,0,6,15,Portugal,University bachelor's
+2022,63,642,0,16,30,Romania,University bachelor's
+2022,63,643,14,55,111,Russian Federation,University bachelor's
+2022,63,646,0,1,1,Rwanda,University bachelor's
+2022,63,702,0,1,4,Singapore,University bachelor's
+2022,63,703,0,4,6,Slovakia,University bachelor's
+2022,63,704,37,96,237,Viet Nam,University bachelor's
+2022,63,705,0,1,4,Slovenia,University bachelor's
+2022,63,710,0,0,1,South Africa,University bachelor's
+2022,63,724,1,7,24,Spain,University bachelor's
+2022,63,729,0,1,1,Sudan,University bachelor's
+2022,63,752,10,31,71,Sweden,University bachelor's
+2022,63,756,1,1,1,Switzerland,University bachelor's
+2022,63,760,0,4,5,Syrian Arab Republic,University bachelor's
+2022,63,764,0,7,11,Thailand,University bachelor's
+2022,63,780,0,0,1,Trinidad and Tobago,University bachelor's
+2022,63,792,0,9,20,Türkiye,University bachelor's
+2022,63,804,0,3,8,Ukraine,University bachelor's
+2022,63,807,0,1,1,North Macedonia,University bachelor's
+2022,63,818,1,3,4,Egypt,University bachelor's
+2022,63,826,1,2,6,United Kingdom,University bachelor's
+2022,63,834,0,1,2,"Tanzania, United Republic of",University bachelor's
+2022,63,840,1,14,27,United States,University bachelor's
+2022,63,860,2,0,0,Uzbekistan,University bachelor's
+2022,63,862,1,0,0,"Venezuela, Bolivarian Republic of",University bachelor's
+2022,63,X,0,1,3,Unknown,University bachelor's
+2022,71,004,0,3,3,Afghanistan,UAS master's
+2022,71,008,2,3,6,Albania,UAS master's
+2022,71,031,0,0,1,Azerbaijan,UAS master's
+2022,71,032,0,3,5,Argentina,UAS master's
+2022,71,036,1,1,5,Australia,UAS master's
+2022,71,040,3,10,17,Austria,UAS master's
+2022,71,050,16,71,109,Bangladesh,UAS master's
+2022,71,051,1,0,0,Armenia,UAS master's
+2022,71,056,3,5,11,Belgium,UAS master's
+2022,71,064,0,1,1,Bhutan,UAS master's
+2022,71,072,0,1,1,Botswana,UAS master's
+2022,71,076,6,9,24,Brazil,UAS master's
+2022,71,100,3,1,6,Bulgaria,UAS master's
+2022,71,104,0,0,1,Myanmar,UAS master's
+2022,71,120,1,6,15,Cameroon,UAS master's
+2022,71,124,1,3,4,Canada,UAS master's
+2022,71,144,1,18,20,Sri Lanka,UAS master's
+2022,71,152,0,0,1,Chile,UAS master's
+2022,71,156,11,20,51,China,UAS master's
+2022,71,158,0,0,1,Taiwan,UAS master's
+2022,71,170,3,5,9,Colombia,UAS master's
+2022,71,188,1,1,3,Costa Rica,UAS master's
+2022,71,191,3,0,5,Croatia,UAS master's
+2022,71,196,0,2,3,Cyprus,UAS master's
+2022,71,203,0,2,4,Czechia,UAS master's
+2022,71,208,0,2,6,Denmark,UAS master's
+2022,71,218,0,1,2,Ecuador,UAS master's
+2022,71,226,0,0,1,Equatorial Guinea,UAS master's
+2022,71,231,1,7,11,Ethiopia,UAS master's
+2022,71,232,0,0,1,Eritrea,UAS master's
+2022,71,233,5,10,31,Estonia,UAS master's
+2022,71,250,4,6,18,France,UAS master's
+2022,71,270,0,0,2,Gambia,UAS master's
+2022,71,275,1,1,2,Palestine,UAS master's
+2022,71,276,13,19,45,Germany,UAS master's
+2022,71,288,6,6,18,Ghana,UAS master's
+2022,71,300,4,18,34,Greece,UAS master's
+2022,71,348,4,12,20,Hungary,UAS master's
+2022,71,352,1,0,4,Iceland,UAS master's
+2022,71,356,38,94,188,India,UAS master's
+2022,71,360,2,3,6,Indonesia,UAS master's
+2022,71,364,9,33,49,"Iran, Islamic Republic of",UAS master's
+2022,71,368,4,2,4,Iraq,UAS master's
+2022,71,372,6,4,21,Ireland,UAS master's
+2022,71,376,0,1,1,Israel,UAS master's
+2022,71,380,7,12,25,Italy,UAS master's
+2022,71,398,2,6,8,Kazakhstan,UAS master's
+2022,71,400,2,3,4,Jordan,UAS master's
+2022,71,404,1,32,36,Kenya,UAS master's
+2022,71,410,1,1,4,"Korea, Republic of (South Korea)",UAS master's
+2022,71,417,0,0,1,Kyrgyzstan,UAS master's
+2022,71,422,0,1,3,Lebanon,UAS master's
+2022,71,428,3,7,15,Latvia,UAS master's
+2022,71,430,0,0,1,Liberia,UAS master's
+2022,71,440,7,3,15,Lithuania,UAS master's
+2022,71,454,0,0,1,Malawi,UAS master's
+2022,71,458,0,0,3,Malaysia,UAS master's
+2022,71,462,0,1,1,Maldives,UAS master's
+2022,71,470,0,2,3,Malta,UAS master's
+2022,71,484,3,6,11,Mexico,UAS master's
+2022,71,496,0,1,1,Mongolia,UAS master's
+2022,71,498,0,0,1,"Moldova, Republic of",UAS master's
+2022,71,504,1,2,4,Morocco,UAS master's
+2022,71,516,0,1,1,Namibia,UAS master's
+2022,71,524,5,56,81,Nepal,UAS master's
+2022,71,528,6,3,12,Netherlands,UAS master's
+2022,71,554,0,0,1,New Zealand,UAS master's
+2022,71,566,13,35,67,Nigeria,UAS master's
+2022,71,578,6,6,13,Norway,UAS master's
+2022,71,586,8,39,61,Pakistan,UAS master's
+2022,71,604,4,1,4,Peru,UAS master's
+2022,71,608,1,12,24,Philippines,UAS master's
+2022,71,616,6,10,23,Poland,UAS master's
+2022,71,620,1,6,10,Portugal,UAS master's
+2022,71,642,1,8,17,Romania,UAS master's
+2022,71,643,9,26,50,Russian Federation,UAS master's
+2022,71,646,0,2,2,Rwanda,UAS master's
+2022,71,688,1,0,0,Serbia,UAS master's
+2022,71,694,1,1,3,Sierra Leone,UAS master's
+2022,71,703,2,1,8,Slovakia,UAS master's
+2022,71,704,3,27,38,Viet Nam,UAS master's
+2022,71,705,2,0,2,Slovenia,UAS master's
+2022,71,710,3,2,24,South Africa,UAS master's
+2022,71,716,0,1,3,Zimbabwe,UAS master's
+2022,71,724,2,10,25,Spain,UAS master's
+2022,71,729,0,3,4,Sudan,UAS master's
+2022,71,752,7,4,16,Sweden,UAS master's
+2022,71,756,0,1,3,Switzerland,UAS master's
+2022,71,760,0,3,3,Syrian Arab Republic,UAS master's
+2022,71,764,0,0,2,Thailand,UAS master's
+2022,71,788,0,1,2,Tunisia,UAS master's
+2022,71,792,1,2,9,Türkiye,UAS master's
+2022,71,800,1,1,2,Uganda,UAS master's
+2022,71,804,1,1,3,Ukraine,UAS master's
+2022,71,807,1,0,0,North Macedonia,UAS master's
+2022,71,818,10,18,41,Egypt,UAS master's
+2022,71,826,6,7,24,United Kingdom,UAS master's
+2022,71,833,0,0,1,Isle of Man,UAS master's
+2022,71,834,0,2,2,"Tanzania, United Republic of",UAS master's
+2022,71,840,3,7,13,United States,UAS master's
+2022,71,858,1,0,0,Uruguay,UAS master's
+2022,71,860,0,1,1,Uzbekistan,UAS master's
+2022,71,887,1,0,0,Yemen,UAS master's
+2022,71,894,0,2,3,Zambia,UAS master's
+2022,71,X,0,0,4,Unknown,UAS master's
+2022,72,004,0,3,8,Afghanistan,University master's
+2022,72,008,4,3,7,Albania,University master's
+2022,72,012,4,11,19,Algeria,University master's
+2022,72,031,8,6,23,Azerbaijan,University master's
+2022,72,032,1,3,7,Argentina,University master's
+2022,72,036,7,5,17,Australia,University master's
+2022,72,040,4,6,24,Austria,University master's
+2022,72,048,1,0,0,Bahrain,University master's
+2022,72,050,43,176,400,Bangladesh,University master's
+2022,72,051,0,1,3,Armenia,University master's
+2022,72,056,11,10,27,Belgium,University master's
+2022,72,064,1,2,3,Bhutan,University master's
+2022,72,068,1,1,3,Bolivia,University master's
+2022,72,070,10,1,9,Bosnia and Herzegovina,University master's
+2022,72,076,18,17,60,Brazil,University master's
+2022,72,100,5,11,20,Bulgaria,University master's
+2022,72,104,1,5,11,Myanmar,University master's
+2022,72,112,0,2,8,Belarus,University master's
+2022,72,120,4,7,17,Cameroon,University master's
+2022,72,124,10,11,32,Canada,University master's
+2022,72,144,26,147,208,Sri Lanka,University master's
+2022,72,152,1,4,12,Chile,University master's
+2022,72,156,228,234,715,China,University master's
+2022,72,158,0,4,6,Taiwan,University master's
+2022,72,170,10,17,41,Colombia,University master's
+2022,72,180,0,1,1,"Congo, The Democratic Republic of",University master's
+2022,72,188,1,2,5,Costa Rica,University master's
+2022,72,191,5,4,13,Croatia,University master's
+2022,72,196,1,3,10,Cyprus,University master's
+2022,72,203,9,9,34,Czechia,University master's
+2022,72,208,5,4,11,Denmark,University master's
+2022,72,212,0,1,1,Dominica,University master's
+2022,72,214,0,1,2,Dominican Republic,University master's
+2022,72,218,4,2,12,Ecuador,University master's
+2022,72,222,0,1,3,El Salvador,University master's
+2022,72,231,5,11,36,Ethiopia,University master's
+2022,72,232,2,3,4,Eritrea,University master's
+2022,72,233,23,20,100,Estonia,University master's
+2022,72,234,0,0,1,Faroe Islands,University master's
+2022,72,250,46,45,132,France,University master's
+2022,72,268,0,9,14,Georgia,University master's
+2022,72,270,2,1,1,Gambia,University master's
+2022,72,275,0,2,3,Palestine,University master's
+2022,72,276,90,108,293,Germany,University master's
+2022,72,288,15,33,85,Ghana,University master's
+2022,72,300,13,22,55,Greece,University master's
+2022,72,320,1,3,6,Guatemala,University master's
+2022,72,340,1,0,3,Honduras,University master's
+2022,72,344,0,0,1,Hong Kong,University master's
+2022,72,348,12,24,71,Hungary,University master's
+2022,72,352,6,3,12,Iceland,University master's
+2022,72,356,93,175,450,India,University master's
+2022,72,360,8,25,58,Indonesia,University master's
+2022,72,364,43,133,300,"Iran, Islamic Republic of",University master's
+2022,72,368,0,1,7,Iraq,University master's
+2022,72,372,5,7,27,Ireland,University master's
+2022,72,376,1,3,6,Israel,University master's
+2022,72,380,64,72,208,Italy,University master's
+2022,72,384,0,0,1,Côte d'Ivoire,University master's
+2022,72,388,0,0,1,Jamaica,University master's
+2022,72,392,17,29,73,Japan,University master's
+2022,72,398,4,11,33,Kazakhstan,University master's
+2022,72,400,2,8,8,Jordan,University master's
+2022,72,404,5,6,23,Kenya,University master's
+2022,72,410,17,15,59,"Korea, Republic of (South Korea)",University master's
+2022,72,414,0,0,1,Kuwait,University master's
+2022,72,417,0,1,3,Kyrgyzstan,University master's
+2022,72,418,1,1,1,Lao People's Democratic Republic,University master's
+2022,72,422,3,4,10,Lebanon,University master's
+2022,72,428,6,10,33,Latvia,University master's
+2022,72,430,0,1,1,Liberia,University master's
+2022,72,434,1,1,1,Libya,University master's
+2022,72,440,4,8,33,Lithuania,University master's
+2022,72,442,3,1,2,Luxembourg,University master's
+2022,72,450,0,0,1,Madagascar,University master's
+2022,72,454,1,1,2,Malawi,University master's
+2022,72,458,5,5,9,Malaysia,University master's
+2022,72,462,0,1,1,Maldives,University master's
+2022,72,470,0,3,10,Malta,University master's
+2022,72,484,18,21,60,Mexico,University master's
+2022,72,496,1,4,5,Mongolia,University master's
+2022,72,498,0,0,3,"Moldova, Republic of",University master's
+2022,72,499,0,0,1,Montenegro,University master's
+2022,72,504,2,9,21,Morocco,University master's
+2022,72,508,0,0,1,Mozambique,University master's
+2022,72,516,0,1,3,Namibia,University master's
+2022,72,524,27,67,222,Nepal,University master's
+2022,72,528,29,17,91,Netherlands,University master's
+2022,72,554,0,1,2,New Zealand,University master's
+2022,72,558,1,2,2,Nicaragua,University master's
+2022,72,566,28,77,185,Nigeria,University master's
+2022,72,578,9,3,19,Norway,University master's
+2022,72,586,63,200,461,Pakistan,University master's
+2022,72,591,0,1,2,Panama,University master's
+2022,72,600,1,1,1,Paraguay,University master's
+2022,72,604,2,7,11,Peru,University master's
+2022,72,608,11,17,44,Philippines,University master's
+2022,72,616,11,24,82,Poland,University master's
+2022,72,620,6,11,32,Portugal,University master's
+2022,72,642,10,11,46,Romania,University master's
+2022,72,643,84,103,301,Russian Federation,University master's
+2022,72,646,2,2,3,Rwanda,University master's
+2022,72,682,0,1,2,Saudi Arabia,University master's
+2022,72,686,0,0,1,Senegal,University master's
+2022,72,688,3,2,10,Serbia,University master's
+2022,72,702,2,7,13,Singapore,University master's
+2022,72,703,6,8,32,Slovakia,University master's
+2022,72,704,64,134,418,Viet Nam,University master's
+2022,72,705,3,7,21,Slovenia,University master's
+2022,72,706,1,1,1,Somalia,University master's
+2022,72,710,1,2,7,South Africa,University master's
+2022,72,716,1,2,4,Zimbabwe,University master's
+2022,72,724,54,64,191,Spain,University master's
+2022,72,729,1,0,2,Sudan,University master's
+2022,72,752,13,19,56,Sweden,University master's
+2022,72,756,9,6,26,Switzerland,University master's
+2022,72,760,5,3,11,Syrian Arab Republic,University master's
+2022,72,762,2,2,3,Tajikistan,University master's
+2022,72,764,7,16,34,Thailand,University master's
+2022,72,780,1,0,1,Trinidad and Tobago,University master's
+2022,72,788,0,1,3,Tunisia,University master's
+2022,72,792,19,47,123,Türkiye,University master's
+2022,72,795,0,1,2,Turkmenistan,University master's
+2022,72,800,0,6,13,Uganda,University master's
+2022,72,804,7,16,29,Ukraine,University master's
+2022,72,807,0,0,2,North Macedonia,University master's
+2022,72,818,28,26,55,Egypt,University master's
+2022,72,826,25,14,78,United Kingdom,University master's
+2022,72,834,2,0,6,"Tanzania, United Republic of",University master's
+2022,72,840,38,75,201,United States,University master's
+2022,72,858,0,3,5,Uruguay,University master's
+2022,72,860,0,4,13,Uzbekistan,University master's
+2022,72,862,1,1,4,"Venezuela, Bolivarian Republic of",University master's
+2022,72,887,1,6,13,Yemen,University master's
+2022,72,894,1,2,5,Zambia,University master's
+2022,72,X,6,7,10,Unknown,University master's
+2022,82,004,0,2,6,Afghanistan,Doctoral
+2022,82,008,1,1,15,Albania,Doctoral
+2022,82,012,1,3,21,Algeria,Doctoral
+2022,82,031,0,1,6,Azerbaijan,Doctoral
+2022,82,032,0,0,6,Argentina,Doctoral
+2022,82,036,1,0,9,Australia,Doctoral
+2022,82,040,3,4,25,Austria,Doctoral
+2022,82,044,0,0,1,Bahamas,Doctoral
+2022,82,048,1,0,1,Bahrain,Doctoral
+2022,82,050,8,21,104,Bangladesh,Doctoral
+2022,82,051,0,0,3,Armenia,Doctoral
+2022,82,056,0,4,21,Belgium,Doctoral
+2022,82,068,1,2,6,Bolivia,Doctoral
+2022,82,070,0,1,4,Bosnia and Herzegovina,Doctoral
+2022,82,072,0,0,1,Botswana,Doctoral
+2022,82,076,3,7,58,Brazil,Doctoral
+2022,82,100,0,0,4,Bulgaria,Doctoral
+2022,82,104,2,0,3,Myanmar,Doctoral
+2022,82,112,1,2,12,Belarus,Doctoral
+2022,82,120,4,1,12,Cameroon,Doctoral
+2022,82,124,3,3,33,Canada,Doctoral
+2022,82,132,0,0,1,Cabo Verde,Doctoral
+2022,82,144,2,5,43,Sri Lanka,Doctoral
+2022,82,152,4,3,24,Chile,Doctoral
+2022,82,156,85,94,577,China,Doctoral
+2022,82,158,0,1,1,Taiwan,Doctoral
+2022,82,170,0,7,31,Colombia,Doctoral
+2022,82,188,1,1,3,Costa Rica,Doctoral
+2022,82,191,0,1,5,Croatia,Doctoral
+2022,82,192,0,1,5,Cuba,Doctoral
+2022,82,196,0,2,10,Cyprus,Doctoral
+2022,82,203,1,1,24,Czechia,Doctoral
+2022,82,208,0,1,13,Denmark,Doctoral
+2022,82,214,0,0,1,Dominican Republic,Doctoral
+2022,82,218,0,1,7,Ecuador,Doctoral
+2022,82,222,0,0,1,El Salvador,Doctoral
+2022,82,231,2,2,32,Ethiopia,Doctoral
+2022,82,232,0,0,7,Eritrea,Doctoral
+2022,82,233,7,6,74,Estonia,Doctoral
+2022,82,234,1,0,0,Faroe Islands,Doctoral
+2022,82,250,8,11,83,France,Doctoral
+2022,82,268,0,1,3,Georgia,Doctoral
+2022,82,270,1,0,1,Gambia,Doctoral
+2022,82,275,0,0,3,Palestine,Doctoral
+2022,82,276,11,34,187,Germany,Doctoral
+2022,82,288,8,6,57,Ghana,Doctoral
+2022,82,300,6,6,48,Greece,Doctoral
+2022,82,340,0,0,2,Honduras,Doctoral
+2022,82,344,0,0,1,Hong Kong,Doctoral
+2022,82,348,3,2,27,Hungary,Doctoral
+2022,82,352,1,1,7,Iceland,Doctoral
+2022,82,356,48,51,384,India,Doctoral
+2022,82,360,3,7,42,Indonesia,Doctoral
+2022,82,364,36,79,443,"Iran, Islamic Republic of",Doctoral
+2022,82,368,0,0,7,Iraq,Doctoral
+2022,82,372,2,3,12,Ireland,Doctoral
+2022,82,376,0,1,13,Israel,Doctoral
+2022,82,380,25,32,169,Italy,Doctoral
+2022,82,388,0,0,3,Jamaica,Doctoral
+2022,82,392,2,1,29,Japan,Doctoral
+2022,82,398,2,3,15,Kazakhstan,Doctoral
+2022,82,400,1,1,15,Jordan,Doctoral
+2022,82,404,2,4,21,Kenya,Doctoral
+2022,82,410,2,8,38,"Korea, Republic of (South Korea)",Doctoral
+2022,82,414,0,0,1,Kuwait,Doctoral
+2022,82,417,0,0,2,Kyrgyzstan,Doctoral
+2022,82,422,0,3,13,Lebanon,Doctoral
+2022,82,428,0,3,15,Latvia,Doctoral
+2022,82,434,3,0,4,Libya,Doctoral
+2022,82,438,0,0,1,Liechtenstein,Doctoral
+2022,82,440,3,7,32,Lithuania,Doctoral
+2022,82,442,0,0,1,Luxembourg,Doctoral
+2022,82,454,0,0,2,Malawi,Doctoral
+2022,82,458,1,1,9,Malaysia,Doctoral
+2022,82,462,0,1,1,Maldives,Doctoral
+2022,82,466,0,0,1,Mali,Doctoral
+2022,82,470,0,0,2,Malta,Doctoral
+2022,82,484,2,5,49,Mexico,Doctoral
+2022,82,498,0,1,4,"Moldova, Republic of",Doctoral
+2022,82,499,0,0,2,Montenegro,Doctoral
+2022,82,504,0,2,19,Morocco,Doctoral
+2022,82,508,0,0,1,Mozambique,Doctoral
+2022,82,512,0,0,3,Oman,Doctoral
+2022,82,516,0,1,9,Namibia,Doctoral
+2022,82,524,8,11,75,Nepal,Doctoral
+2022,82,528,4,4,39,Netherlands,Doctoral
+2022,82,554,1,0,6,New Zealand,Doctoral
+2022,82,566,7,5,66,Nigeria,Doctoral
+2022,82,578,2,1,21,Norway,Doctoral
+2022,82,586,24,29,223,Pakistan,Doctoral
+2022,82,591,1,0,0,Panama,Doctoral
+2022,82,600,0,0,1,Paraguay,Doctoral
+2022,82,604,2,3,14,Peru,Doctoral
+2022,82,608,0,1,10,Philippines,Doctoral
+2022,82,616,5,4,54,Poland,Doctoral
+2022,82,620,5,4,33,Portugal,Doctoral
+2022,82,634,1,0,1,Qatar,Doctoral
+2022,82,642,3,5,21,Romania,Doctoral
+2022,82,643,25,44,292,Russian Federation,Doctoral
+2022,82,646,0,0,1,Rwanda,Doctoral
+2022,82,682,1,0,3,Saudi Arabia,Doctoral
+2022,82,688,1,2,17,Serbia,Doctoral
+2022,82,694,0,0,2,Sierra Leone,Doctoral
+2022,82,702,1,4,10,Singapore,Doctoral
+2022,82,703,0,1,13,Slovakia,Doctoral
+2022,82,704,6,11,57,Viet Nam,Doctoral
+2022,82,705,1,0,9,Slovenia,Doctoral
+2022,82,710,3,1,11,South Africa,Doctoral
+2022,82,716,0,0,5,Zimbabwe,Doctoral
+2022,82,724,11,18,111,Spain,Doctoral
+2022,82,729,0,1,5,Sudan,Doctoral
+2022,82,752,7,11,116,Sweden,Doctoral
+2022,82,756,2,6,17,Switzerland,Doctoral
+2022,82,760,0,1,8,Syrian Arab Republic,Doctoral
+2022,82,762,0,0,1,Tajikistan,Doctoral
+2022,82,764,1,1,12,Thailand,Doctoral
+2022,82,780,0,0,4,Trinidad and Tobago,Doctoral
+2022,82,784,0,0,2,United Arab Emirates,Doctoral
+2022,82,788,0,1,9,Tunisia,Doctoral
+2022,82,792,7,17,97,Türkiye,Doctoral
+2022,82,795,0,0,1,Turkmenistan,Doctoral
+2022,82,800,1,4,14,Uganda,Doctoral
+2022,82,804,2,3,31,Ukraine,Doctoral
+2022,82,807,0,0,2,North Macedonia,Doctoral
+2022,82,818,1,10,68,Egypt,Doctoral
+2022,82,826,10,15,92,United Kingdom,Doctoral
+2022,82,834,1,3,25,"Tanzania, United Republic of",Doctoral
+2022,82,840,8,12,109,United States,Doctoral
+2022,82,854,0,0,1,Burkina Faso,Doctoral
+2022,82,858,1,1,2,Uruguay,Doctoral
+2022,82,860,0,0,2,Uzbekistan,Doctoral
+2022,82,862,1,0,6,"Venezuela, Bolivarian Republic of",Doctoral
+2022,82,887,2,0,5,Yemen,Doctoral
+2022,82,894,0,1,9,Zambia,Doctoral
+2022,82,X,1,3,7,Unknown,Doctoral
+2023,62,004,5,29,77,Afghanistan,UAS bachelor's
+2023,62,008,4,1,9,Albania,UAS bachelor's
+2023,62,012,4,5,23,Algeria,UAS bachelor's
+2023,62,024,1,0,3,Angola,UAS bachelor's
+2023,62,031,1,3,4,Azerbaijan,UAS bachelor's
+2023,62,032,1,15,27,Argentina,UAS bachelor's
+2023,62,036,8,3,20,Australia,UAS bachelor's
+2023,62,040,15,6,26,Austria,UAS bachelor's
+2023,62,048,1,1,1,Bahrain,UAS bachelor's
+2023,62,050,120,731,1408,Bangladesh,UAS bachelor's
+2023,62,051,1,1,2,Armenia,UAS bachelor's
+2023,62,056,11,11,32,Belgium,UAS bachelor's
+2023,62,068,0,1,1,Bolivia,UAS bachelor's
+2023,62,070,3,4,12,Bosnia and Herzegovina,UAS bachelor's
+2023,62,072,0,1,2,Botswana,UAS bachelor's
+2023,62,076,7,14,42,Brazil,UAS bachelor's
+2023,62,096,1,0,0,Brunei Darussalam,UAS bachelor's
+2023,62,100,7,5,33,Bulgaria,UAS bachelor's
+2023,62,104,2,38,47,Myanmar,UAS bachelor's
+2023,62,112,2,6,13,Belarus,UAS bachelor's
+2023,62,116,1,0,0,Cambodia,UAS bachelor's
+2023,62,120,33,87,249,Cameroon,UAS bachelor's
+2023,62,124,5,5,18,Canada,UAS bachelor's
+2023,62,144,39,834,1148,Sri Lanka,UAS bachelor's
+2023,62,148,0,1,1,Chad,UAS bachelor's
+2023,62,152,3,3,10,Chile,UAS bachelor's
+2023,62,156,139,357,658,China,UAS bachelor's
+2023,62,158,0,2,2,Taiwan,UAS bachelor's
+2023,62,170,3,5,16,Colombia,UAS bachelor's
+2023,62,178,0,0,1,Congo (Congo-Brazzaville),UAS bachelor's
+2023,62,180,1,7,14,"Congo, The Democratic Republic of",UAS bachelor's
+2023,62,188,0,3,4,Costa Rica,UAS bachelor's
+2023,62,191,2,4,19,Croatia,UAS bachelor's
+2023,62,192,0,2,5,Cuba,UAS bachelor's
+2023,62,196,1,2,6,Cyprus,UAS bachelor's
+2023,62,203,3,20,44,Czechia,UAS bachelor's
+2023,62,208,5,4,14,Denmark,UAS bachelor's
+2023,62,214,1,1,2,Dominican Republic,UAS bachelor's
+2023,62,218,1,0,4,Ecuador,UAS bachelor's
+2023,62,222,0,1,1,El Salvador,UAS bachelor's
+2023,62,231,2,13,38,Ethiopia,UAS bachelor's
+2023,62,232,2,6,13,Eritrea,UAS bachelor's
+2023,62,233,81,212,658,Estonia,UAS bachelor's
+2023,62,250,65,52,204,France,UAS bachelor's
+2023,62,268,1,1,3,Georgia,UAS bachelor's
+2023,62,270,1,0,10,Gambia,UAS bachelor's
+2023,62,275,0,1,5,Palestine,UAS bachelor's
+2023,62,276,95,111,315,Germany,UAS bachelor's
+2023,62,288,17,33,115,Ghana,UAS bachelor's
+2023,62,300,7,11,42,Greece,UAS bachelor's
+2023,62,324,0,1,2,Guinea,UAS bachelor's
+2023,62,340,1,0,5,Honduras,UAS bachelor's
+2023,62,348,18,47,121,Hungary,UAS bachelor's
+2023,62,352,3,0,9,Iceland,UAS bachelor's
+2023,62,356,33,403,665,India,UAS bachelor's
+2023,62,360,4,12,25,Indonesia,UAS bachelor's
+2023,62,364,14,102,224,"Iran, Islamic Republic of",UAS bachelor's
+2023,62,368,7,23,62,Iraq,UAS bachelor's
+2023,62,372,11,5,25,Ireland,UAS bachelor's
+2023,62,376,2,2,7,Israel,UAS bachelor's
+2023,62,380,17,28,129,Italy,UAS bachelor's
+2023,62,388,1,0,1,Jamaica,UAS bachelor's
+2023,62,392,13,12,48,Japan,UAS bachelor's
+2023,62,398,4,9,23,Kazakhstan,UAS bachelor's
+2023,62,400,0,1,3,Jordan,UAS bachelor's
+2023,62,404,21,48,344,Kenya,UAS bachelor's
+2023,62,410,7,9,31,"Korea, Republic of (South Korea)",UAS bachelor's
+2023,62,417,1,0,3,Kyrgyzstan,UAS bachelor's
+2023,62,422,3,8,17,Lebanon,UAS bachelor's
+2023,62,426,0,0,1,Lesotho,UAS bachelor's
+2023,62,428,11,25,101,Latvia,UAS bachelor's
+2023,62,430,0,0,3,Liberia,UAS bachelor's
+2023,62,440,13,23,71,Lithuania,UAS bachelor's
+2023,62,442,0,0,1,Luxembourg,UAS bachelor's
+2023,62,450,1,0,1,Madagascar,UAS bachelor's
+2023,62,454,0,0,4,Malawi,UAS bachelor's
+2023,62,458,2,3,7,Malaysia,UAS bachelor's
+2023,62,470,0,4,4,Malta,UAS bachelor's
+2023,62,484,16,16,67,Mexico,UAS bachelor's
+2023,62,496,0,3,4,Mongolia,UAS bachelor's
+2023,62,498,0,1,3,"Moldova, Republic of",UAS bachelor's
+2023,62,504,24,41,166,Morocco,UAS bachelor's
+2023,62,508,0,0,1,Mozambique,UAS bachelor's
+2023,62,516,1,0,13,Namibia,UAS bachelor's
+2023,62,524,86,704,1295,Nepal,UAS bachelor's
+2023,62,528,9,19,53,Netherlands,UAS bachelor's
+2023,62,534,0,0,1,Sint Maarten (Dutch Part),UAS bachelor's
+2023,62,554,1,2,3,New Zealand,UAS bachelor's
+2023,62,558,1,1,2,Nicaragua,UAS bachelor's
+2023,62,562,0,0,1,Niger,UAS bachelor's
+2023,62,566,69,277,693,Nigeria,UAS bachelor's
+2023,62,578,4,6,29,Norway,UAS bachelor's
+2023,62,586,29,196,387,Pakistan,UAS bachelor's
+2023,62,598,0,0,1,Papua New Guinea,UAS bachelor's
+2023,62,604,2,5,11,Peru,UAS bachelor's
+2023,62,608,76,118,238,Philippines,UAS bachelor's
+2023,62,616,15,37,104,Poland,UAS bachelor's
+2023,62,620,8,19,58,Portugal,UAS bachelor's
+2023,62,642,10,27,82,Romania,UAS bachelor's
+2023,62,643,186,347,1051,Russian Federation,UAS bachelor's
+2023,62,646,0,5,15,Rwanda,UAS bachelor's
+2023,62,652,0,1,1,Saint Barthelemy,UAS bachelor's
+2023,62,678,0,0,1,Sao Tome and Principe,UAS bachelor's
+2023,62,682,0,0,1,Saudi Arabia,UAS bachelor's
+2023,62,686,0,0,1,Senegal,UAS bachelor's
+2023,62,688,2,1,6,Serbia,UAS bachelor's
+2023,62,694,0,0,2,Sierra Leone,UAS bachelor's
+2023,62,702,1,2,7,Singapore,UAS bachelor's
+2023,62,703,10,41,105,Slovakia,UAS bachelor's
+2023,62,704,243,336,913,Viet Nam,UAS bachelor's
+2023,62,705,1,2,5,Slovenia,UAS bachelor's
+2023,62,706,0,8,21,Somalia,UAS bachelor's
+2023,62,710,1,2,8,South Africa,UAS bachelor's
+2023,62,716,3,8,31,Zimbabwe,UAS bachelor's
+2023,62,724,30,54,142,Spain,UAS bachelor's
+2023,62,728,0,1,2,South Sudan,UAS bachelor's
+2023,62,729,2,0,4,Sudan,UAS bachelor's
+2023,62,752,35,31,172,Sweden,UAS bachelor's
+2023,62,756,13,10,30,Switzerland,UAS bachelor's
+2023,62,760,4,7,25,Syrian Arab Republic,UAS bachelor's
+2023,62,762,0,0,1,Tajikistan,UAS bachelor's
+2023,62,764,1,46,75,Thailand,UAS bachelor's
+2023,62,780,2,0,1,Trinidad and Tobago,UAS bachelor's
+2023,62,784,0,0,1,United Arab Emirates,UAS bachelor's
+2023,62,788,0,0,5,Tunisia,UAS bachelor's
+2023,62,792,4,38,82,Türkiye,UAS bachelor's
+2023,62,795,2,0,0,Turkmenistan,UAS bachelor's
+2023,62,800,6,5,25,Uganda,UAS bachelor's
+2023,62,804,4,38,79,Ukraine,UAS bachelor's
+2023,62,807,0,1,1,North Macedonia,UAS bachelor's
+2023,62,818,15,25,43,Egypt,UAS bachelor's
+2023,62,826,16,25,91,United Kingdom,UAS bachelor's
+2023,62,834,3,1,20,"Tanzania, United Republic of",UAS bachelor's
+2023,62,840,17,31,108,United States,UAS bachelor's
+2023,62,858,0,1,5,Uruguay,UAS bachelor's
+2023,62,860,1,7,16,Uzbekistan,UAS bachelor's
+2023,62,862,1,2,9,"Venezuela, Bolivarian Republic of",UAS bachelor's
+2023,62,887,1,4,6,Yemen,UAS bachelor's
+2023,62,894,2,1,12,Zambia,UAS bachelor's
+2023,62,X,5,8,27,Unknown,UAS bachelor's
+2023,63,004,1,4,12,Afghanistan,University bachelor's
+2023,63,008,2,0,1,Albania,University bachelor's
+2023,63,012,0,1,1,Algeria,University bachelor's
+2023,63,031,0,3,6,Azerbaijan,University bachelor's
+2023,63,032,0,1,3,Argentina,University bachelor's
+2023,63,036,1,1,6,Australia,University bachelor's
+2023,63,040,1,2,8,Austria,University bachelor's
+2023,63,050,1,52,76,Bangladesh,University bachelor's
+2023,63,056,0,3,5,Belgium,University bachelor's
+2023,63,070,0,1,4,Bosnia and Herzegovina,University bachelor's
+2023,63,076,1,2,5,Brazil,University bachelor's
+2023,63,100,0,5,12,Bulgaria,University bachelor's
+2023,63,104,0,5,6,Myanmar,University bachelor's
+2023,63,112,1,2,4,Belarus,University bachelor's
+2023,63,116,0,1,1,Cambodia,University bachelor's
+2023,63,120,1,1,4,Cameroon,University bachelor's
+2023,63,124,0,3,5,Canada,University bachelor's
+2023,63,144,0,8,13,Sri Lanka,University bachelor's
+2023,63,152,0,2,5,Chile,University bachelor's
+2023,63,156,114,165,755,China,University bachelor's
+2023,63,158,0,1,1,Taiwan,University bachelor's
+2023,63,170,0,1,3,Colombia,University bachelor's
+2023,63,180,0,0,2,"Congo, The Democratic Republic of",University bachelor's
+2023,63,191,1,2,3,Croatia,University bachelor's
+2023,63,192,1,0,2,Cuba,University bachelor's
+2023,63,196,0,1,1,Cyprus,University bachelor's
+2023,63,203,1,4,9,Czechia,University bachelor's
+2023,63,208,0,1,5,Denmark,University bachelor's
+2023,63,218,0,1,1,Ecuador,University bachelor's
+2023,63,231,0,2,4,Ethiopia,University bachelor's
+2023,63,233,19,43,112,Estonia,University bachelor's
+2023,63,250,4,9,27,France,University bachelor's
+2023,63,268,0,5,7,Georgia,University bachelor's
+2023,63,275,0,1,2,Palestine,University bachelor's
+2023,63,276,10,9,32,Germany,University bachelor's
+2023,63,288,0,1,1,Ghana,University bachelor's
+2023,63,300,0,1,8,Greece,University bachelor's
+2023,63,320,0,0,1,Guatemala,University bachelor's
+2023,63,344,0,0,1,Hong Kong,University bachelor's
+2023,63,348,4,21,47,Hungary,University bachelor's
+2023,63,352,0,0,1,Iceland,University bachelor's
+2023,63,356,5,21,54,India,University bachelor's
+2023,63,360,0,4,9,Indonesia,University bachelor's
+2023,63,364,0,7,18,"Iran, Islamic Republic of",University bachelor's
+2023,63,368,1,0,4,Iraq,University bachelor's
+2023,63,372,0,2,4,Ireland,University bachelor's
+2023,63,376,0,1,1,Israel,University bachelor's
+2023,63,380,4,13,34,Italy,University bachelor's
+2023,63,392,4,10,24,Japan,University bachelor's
+2023,63,398,7,3,25,Kazakhstan,University bachelor's
+2023,63,400,0,2,4,Jordan,University bachelor's
+2023,63,404,1,20,22,Kenya,University bachelor's
+2023,63,410,3,3,21,"Korea, Republic of (South Korea)",University bachelor's
+2023,63,422,0,0,1,Lebanon,University bachelor's
+2023,63,428,4,8,25,Latvia,University bachelor's
+2023,63,440,4,12,23,Lithuania,University bachelor's
+2023,63,458,1,1,4,Malaysia,University bachelor's
+2023,63,480,0,0,1,Mauritius,University bachelor's
+2023,63,484,0,0,2,Mexico,University bachelor's
+2023,63,496,0,5,7,Mongolia,University bachelor's
+2023,63,504,0,2,3,Morocco,University bachelor's
+2023,63,516,0,1,2,Namibia,University bachelor's
+2023,63,524,1,46,53,Nepal,University bachelor's
+2023,63,528,1,0,14,Netherlands,University bachelor's
+2023,63,554,0,1,2,New Zealand,University bachelor's
+2023,63,558,0,1,1,Nicaragua,University bachelor's
+2023,63,566,1,9,15,Nigeria,University bachelor's
+2023,63,578,2,3,7,Norway,University bachelor's
+2023,63,586,3,19,23,Pakistan,University bachelor's
+2023,63,591,0,0,1,Panama,University bachelor's
+2023,63,604,0,1,1,Peru,University bachelor's
+2023,63,608,0,5,9,Philippines,University bachelor's
+2023,63,616,3,14,44,Poland,University bachelor's
+2023,63,620,2,5,17,Portugal,University bachelor's
+2023,63,642,1,18,42,Romania,University bachelor's
+2023,63,643,16,65,150,Russian Federation,University bachelor's
+2023,63,646,0,2,3,Rwanda,University bachelor's
+2023,63,682,0,1,1,Saudi Arabia,University bachelor's
+2023,63,686,0,1,1,Senegal,University bachelor's
+2023,63,702,1,1,4,Singapore,University bachelor's
+2023,63,703,1,13,18,Slovakia,University bachelor's
+2023,63,704,46,121,295,Viet Nam,University bachelor's
+2023,63,705,1,2,4,Slovenia,University bachelor's
+2023,63,710,0,1,2,South Africa,University bachelor's
+2023,63,716,0,1,1,Zimbabwe,University bachelor's
+2023,63,724,5,6,28,Spain,University bachelor's
+2023,63,728,0,1,1,South Sudan,University bachelor's
+2023,63,729,0,0,1,Sudan,University bachelor's
+2023,63,752,11,30,86,Sweden,University bachelor's
+2023,63,756,0,1,2,Switzerland,University bachelor's
+2023,63,760,0,3,3,Syrian Arab Republic,University bachelor's
+2023,63,764,1,4,14,Thailand,University bachelor's
+2023,63,780,0,0,1,Trinidad and Tobago,University bachelor's
+2023,63,792,2,20,37,Türkiye,University bachelor's
+2023,63,800,0,1,1,Uganda,University bachelor's
+2023,63,804,1,9,16,Ukraine,University bachelor's
+2023,63,807,0,0,1,North Macedonia,University bachelor's
+2023,63,818,0,1,5,Egypt,University bachelor's
+2023,63,826,1,0,6,United Kingdom,University bachelor's
+2023,63,834,0,1,3,"Tanzania, United Republic of",University bachelor's
+2023,63,840,6,9,29,United States,University bachelor's
+2023,63,860,0,3,3,Uzbekistan,University bachelor's
+2023,63,X,0,0,2,Unknown,University bachelor's
+2023,71,004,1,2,5,Afghanistan,UAS master's
+2023,71,008,0,1,4,Albania,UAS master's
+2023,71,031,0,2,3,Azerbaijan,UAS master's
+2023,71,032,0,0,5,Argentina,UAS master's
+2023,71,036,3,1,3,Australia,UAS master's
+2023,71,040,6,12,22,Austria,UAS master's
+2023,71,050,29,151,220,Bangladesh,UAS master's
+2023,71,056,2,8,14,Belgium,UAS master's
+2023,71,064,1,0,1,Bhutan,UAS master's
+2023,71,070,0,1,1,Bosnia and Herzegovina,UAS master's
+2023,71,072,0,0,1,Botswana,UAS master's
+2023,71,076,5,7,17,Brazil,UAS master's
+2023,71,100,2,6,12,Bulgaria,UAS master's
+2023,71,104,1,4,4,Myanmar,UAS master's
+2023,71,112,0,1,1,Belarus,UAS master's
+2023,71,120,6,4,15,Cameroon,UAS master's
+2023,71,124,1,4,6,Canada,UAS master's
+2023,71,132,0,3,3,Cabo Verde,UAS master's
+2023,71,144,10,55,68,Sri Lanka,UAS master's
+2023,71,152,1,1,2,Chile,UAS master's
+2023,71,156,13,35,66,China,UAS master's
+2023,71,158,2,2,3,Taiwan,UAS master's
+2023,71,170,3,1,6,Colombia,UAS master's
+2023,71,188,0,1,3,Costa Rica,UAS master's
+2023,71,191,2,0,3,Croatia,UAS master's
+2023,71,192,0,1,1,Cuba,UAS master's
+2023,71,196,0,1,2,Cyprus,UAS master's
+2023,71,203,1,2,3,Czechia,UAS master's
+2023,71,208,3,3,7,Denmark,UAS master's
+2023,71,214,0,1,1,Dominican Republic,UAS master's
+2023,71,218,2,0,1,Ecuador,UAS master's
+2023,71,231,3,7,11,Ethiopia,UAS master's
+2023,71,233,8,17,35,Estonia,UAS master's
+2023,71,250,7,6,16,France,UAS master's
+2023,71,268,0,1,1,Georgia,UAS master's
+2023,71,270,0,3,4,Gambia,UAS master's
+2023,71,275,1,0,0,Palestine,UAS master's
+2023,71,276,16,17,48,Germany,UAS master's
+2023,71,288,5,4,15,Ghana,UAS master's
+2023,71,300,7,12,38,Greece,UAS master's
+2023,71,340,0,1,1,Honduras,UAS master's
+2023,71,348,4,5,20,Hungary,UAS master's
+2023,71,352,0,0,3,Iceland,UAS master's
+2023,71,356,56,169,285,India,UAS master's
+2023,71,360,3,0,4,Indonesia,UAS master's
+2023,71,364,8,43,78,"Iran, Islamic Republic of",UAS master's
+2023,71,368,1,2,3,Iraq,UAS master's
+2023,71,372,10,3,13,Ireland,UAS master's
+2023,71,376,0,1,2,Israel,UAS master's
+2023,71,380,6,14,33,Italy,UAS master's
+2023,71,392,0,2,2,Japan,UAS master's
+2023,71,398,5,4,6,Kazakhstan,UAS master's
+2023,71,400,2,3,7,Jordan,UAS master's
+2023,71,404,6,2,31,Kenya,UAS master's
+2023,71,410,1,1,4,"Korea, Republic of (South Korea)",UAS master's
+2023,71,417,0,0,1,Kyrgyzstan,UAS master's
+2023,71,422,1,2,5,Lebanon,UAS master's
+2023,71,428,2,6,15,Latvia,UAS master's
+2023,71,430,0,1,2,Liberia,UAS master's
+2023,71,440,5,7,12,Lithuania,UAS master's
+2023,71,454,0,1,2,Malawi,UAS master's
+2023,71,458,2,1,2,Malaysia,UAS master's
+2023,71,462,1,0,1,Maldives,UAS master's
+2023,71,470,3,0,1,Malta,UAS master's
+2023,71,484,1,8,17,Mexico,UAS master's
+2023,71,496,0,1,2,Mongolia,UAS master's
+2023,71,498,0,1,2,"Moldova, Republic of",UAS master's
+2023,71,504,0,0,3,Morocco,UAS master's
+2023,71,516,1,0,1,Namibia,UAS master's
+2023,71,524,16,66,123,Nepal,UAS master's
+2023,71,528,4,10,18,Netherlands,UAS master's
+2023,71,554,1,0,1,New Zealand,UAS master's
+2023,71,566,22,47,82,Nigeria,UAS master's
+2023,71,578,3,4,13,Norway,UAS master's
+2023,71,586,14,82,125,Pakistan,UAS master's
+2023,71,604,0,0,1,Peru,UAS master's
+2023,71,608,12,17,31,Philippines,UAS master's
+2023,71,616,2,9,21,Poland,UAS master's
+2023,71,620,1,8,14,Portugal,UAS master's
+2023,71,642,3,7,18,Romania,UAS master's
+2023,71,643,19,37,66,Russian Federation,UAS master's
+2023,71,646,0,0,2,Rwanda,UAS master's
+2023,71,694,1,0,1,Sierra Leone,UAS master's
+2023,71,703,1,6,9,Slovakia,UAS master's
+2023,71,704,4,24,52,Viet Nam,UAS master's
+2023,71,705,0,0,1,Slovenia,UAS master's
+2023,71,710,6,2,6,South Africa,UAS master's
+2023,71,716,0,2,5,Zimbabwe,UAS master's
+2023,71,724,9,21,35,Spain,UAS master's
+2023,71,729,0,0,2,Sudan,UAS master's
+2023,71,752,1,4,14,Sweden,UAS master's
+2023,71,756,2,1,2,Switzerland,UAS master's
+2023,71,760,0,3,5,Syrian Arab Republic,UAS master's
+2023,71,762,0,1,1,Tajikistan,UAS master's
+2023,71,764,0,2,4,Thailand,UAS master's
+2023,71,768,0,1,1,Togo,UAS master's
+2023,71,784,0,1,1,United Arab Emirates,UAS master's
+2023,71,788,1,3,4,Tunisia,UAS master's
+2023,71,792,3,5,8,Türkiye,UAS master's
+2023,71,795,0,1,1,Turkmenistan,UAS master's
+2023,71,800,0,0,2,Uganda,UAS master's
+2023,71,804,1,9,11,Ukraine,UAS master's
+2023,71,807,0,1,1,North Macedonia,UAS master's
+2023,71,818,11,10,38,Egypt,UAS master's
+2023,71,826,6,13,27,United Kingdom,UAS master's
+2023,71,833,0,0,1,Isle of Man,UAS master's
+2023,71,834,0,2,4,"Tanzania, United Republic of",UAS master's
+2023,71,840,5,9,16,United States,UAS master's
+2023,71,858,0,1,1,Uruguay,UAS master's
+2023,71,860,1,0,0,Uzbekistan,UAS master's
+2023,71,862,0,2,2,"Venezuela, Bolivarian Republic of",UAS master's
+2023,71,887,0,1,2,Yemen,UAS master's
+2023,71,894,0,0,2,Zambia,UAS master's
+2023,71,X,0,0,1,Unknown,UAS master's
+2023,72,004,1,8,13,Afghanistan,University master's
+2023,72,008,2,3,9,Albania,University master's
+2023,72,012,3,9,24,Algeria,University master's
+2023,72,031,10,14,25,Azerbaijan,University master's
+2023,72,032,6,3,5,Argentina,University master's
+2023,72,036,5,2,14,Australia,University master's
+2023,72,040,11,9,26,Austria,University master's
+2023,72,048,0,1,1,Bahrain,University master's
+2023,72,050,115,458,756,Bangladesh,University master's
+2023,72,051,2,0,1,Armenia,University master's
+2023,72,056,11,10,28,Belgium,University master's
+2023,72,064,0,0,2,Bhutan,University master's
+2023,72,068,1,3,5,Bolivia,University master's
+2023,72,070,1,6,7,Bosnia and Herzegovina,University master's
+2023,72,076,21,20,57,Brazil,University master's
+2023,72,084,0,1,1,Belize,University master's
+2023,72,100,4,6,20,Bulgaria,University master's
+2023,72,104,3,9,17,Myanmar,University master's
+2023,72,112,2,2,9,Belarus,University master's
+2023,72,120,4,8,20,Cameroon,University master's
+2023,72,124,12,8,30,Canada,University master's
+2023,72,144,45,297,461,Sri Lanka,University master's
+2023,72,152,5,3,17,Chile,University master's
+2023,72,156,231,350,824,China,University master's
+2023,72,158,1,3,4,Taiwan,University master's
+2023,72,170,18,23,49,Colombia,University master's
+2023,72,180,1,1,1,"Congo, The Democratic Republic of",University master's
+2023,72,188,1,0,4,Costa Rica,University master's
+2023,72,191,4,4,12,Croatia,University master's
+2023,72,192,0,1,2,Cuba,University master's
+2023,72,196,4,4,12,Cyprus,University master's
+2023,72,203,11,15,38,Czechia,University master's
+2023,72,204,0,1,1,Benin,University master's
+2023,72,208,1,6,17,Denmark,University master's
+2023,72,212,0,0,1,Dominica,University master's
+2023,72,214,1,1,2,Dominican Republic,University master's
+2023,72,218,8,4,9,Ecuador,University master's
+2023,72,222,2,1,6,El Salvador,University master's
+2023,72,231,10,15,37,Ethiopia,University master's
+2023,72,232,0,7,11,Eritrea,University master's
+2023,72,233,21,23,116,Estonia,University master's
+2023,72,234,1,0,0,Faroe Islands,University master's
+2023,72,250,60,43,122,France,University master's
+2023,72,268,5,7,16,Georgia,University master's
+2023,72,270,0,5,6,Gambia,University master's
+2023,72,275,0,1,4,Palestine,University master's
+2023,72,276,89,96,297,Germany,University master's
+2023,72,288,22,24,80,Ghana,University master's
+2023,72,300,13,17,60,Greece,University master's
+2023,72,320,3,0,5,Guatemala,University master's
+2023,72,340,2,2,3,Honduras,University master's
+2023,72,344,1,4,5,Hong Kong,University master's
+2023,72,348,17,22,78,Hungary,University master's
+2023,72,352,6,5,12,Iceland,University master's
+2023,72,356,133,179,480,India,University master's
+2023,72,360,23,27,65,Indonesia,University master's
+2023,72,364,102,157,354,"Iran, Islamic Republic of",University master's
+2023,72,368,0,4,10,Iraq,University master's
+2023,72,372,7,14,38,Ireland,University master's
+2023,72,376,0,1,5,Israel,University master's
+2023,72,380,79,65,210,Italy,University master's
+2023,72,384,1,0,1,Côte d'Ivoire,University master's
+2023,72,388,1,0,0,Jamaica,University master's
+2023,72,392,27,23,85,Japan,University master's
+2023,72,398,12,15,39,Kazakhstan,University master's
+2023,72,400,3,1,8,Jordan,University master's
+2023,72,404,4,4,20,Kenya,University master's
+2023,72,410,17,7,50,"Korea, Republic of (South Korea)",University master's
+2023,72,414,1,0,1,Kuwait,University master's
+2023,72,417,2,1,3,Kyrgyzstan,University master's
+2023,72,418,0,1,2,Lao People's Democratic Republic,University master's
+2023,72,422,5,5,13,Lebanon,University master's
+2023,72,428,13,18,38,Latvia,University master's
+2023,72,430,0,1,1,Liberia,University master's
+2023,72,434,1,1,1,Libya,University master's
+2023,72,440,7,9,36,Lithuania,University master's
+2023,72,442,1,2,3,Luxembourg,University master's
+2023,72,450,0,1,2,Madagascar,University master's
+2023,72,454,1,0,1,Malawi,University master's
+2023,72,458,2,4,10,Malaysia,University master's
+2023,72,462,0,0,1,Maldives,University master's
+2023,72,470,3,1,7,Malta,University master's
+2023,72,480,0,1,1,Mauritius,University master's
+2023,72,484,28,16,50,Mexico,University master's
+2023,72,496,0,7,11,Mongolia,University master's
+2023,72,498,1,0,1,"Moldova, Republic of",University master's
+2023,72,499,1,0,0,Montenegro,University master's
+2023,72,504,9,6,18,Morocco,University master's
+2023,72,508,0,0,1,Mozambique,University master's
+2023,72,516,1,1,2,Namibia,University master's
+2023,72,524,45,77,244,Nepal,University master's
+2023,72,528,48,27,85,Netherlands,University master's
+2023,72,554,0,0,1,New Zealand,University master's
+2023,72,558,1,0,1,Nicaragua,University master's
+2023,72,566,63,88,204,Nigeria,University master's
+2023,72,578,9,8,18,Norway,University master's
+2023,72,586,116,571,908,Pakistan,University master's
+2023,72,591,1,0,1,Panama,University master's
+2023,72,600,0,1,2,Paraguay,University master's
+2023,72,604,2,8,17,Peru,University master's
+2023,72,608,14,14,39,Philippines,University master's
+2023,72,616,21,28,87,Poland,University master's
+2023,72,620,11,18,39,Portugal,University master's
+2023,72,630,0,1,1,Puerto Rico,University master's
+2023,72,642,17,17,48,Romania,University master's
+2023,72,643,84,107,298,Russian Federation,University master's
+2023,72,646,2,4,5,Rwanda,University master's
+2023,72,682,1,1,2,Saudi Arabia,University master's
+2023,72,686,1,1,2,Senegal,University master's
+2023,72,688,8,4,9,Serbia,University master's
+2023,72,694,0,1,1,Sierra Leone,University master's
+2023,72,702,4,4,14,Singapore,University master's
+2023,72,703,8,13,36,Slovakia,University master's
+2023,72,704,94,110,432,Viet Nam,University master's
+2023,72,705,4,9,29,Slovenia,University master's
+2023,72,706,0,0,1,Somalia,University master's
+2023,72,710,2,3,8,South Africa,University master's
+2023,72,716,2,4,6,Zimbabwe,University master's
+2023,72,724,64,67,193,Spain,University master's
+2023,72,729,2,5,6,Sudan,University master's
+2023,72,752,14,12,55,Sweden,University master's
+2023,72,756,9,9,29,Switzerland,University master's
+2023,72,760,3,2,6,Syrian Arab Republic,University master's
+2023,72,762,0,0,2,Tajikistan,University master's
+2023,72,764,6,13,35,Thailand,University master's
+2023,72,780,0,0,1,Trinidad and Tobago,University master's
+2023,72,788,1,1,3,Tunisia,University master's
+2023,72,792,44,61,141,Türkiye,University master's
+2023,72,795,1,0,1,Turkmenistan,University master's
+2023,72,800,5,4,12,Uganda,University master's
+2023,72,804,7,13,34,Ukraine,University master's
+2023,72,807,1,2,3,North Macedonia,University master's
+2023,72,818,16,31,63,Egypt,University master's
+2023,72,826,31,15,65,United Kingdom,University master's
+2023,72,834,0,2,6,"Tanzania, United Republic of",University master's
+2023,72,840,80,74,202,United States,University master's
+2023,72,858,2,1,3,Uruguay,University master's
+2023,72,860,5,2,9,Uzbekistan,University master's
+2023,72,862,1,1,3,"Venezuela, Bolivarian Republic of",University master's
+2023,72,887,4,2,7,Yemen,University master's
+2023,72,894,3,1,4,Zambia,University master's
+2023,72,X,3,3,8,Unknown,University master's
+2023,82,004,1,2,7,Afghanistan,Doctoral
+2023,82,008,1,1,14,Albania,Doctoral
+2023,82,012,2,0,24,Algeria,Doctoral
+2023,82,024,0,1,1,Angola,Doctoral
+2023,82,031,0,0,6,Azerbaijan,Doctoral
+2023,82,032,0,1,6,Argentina,Doctoral
+2023,82,036,1,2,9,Australia,Doctoral
+2023,82,040,1,2,24,Austria,Doctoral
+2023,82,044,0,0,1,Bahamas,Doctoral
+2023,82,050,5,18,106,Bangladesh,Doctoral
+2023,82,051,0,1,4,Armenia,Doctoral
+2023,82,056,1,3,22,Belgium,Doctoral
+2023,82,068,0,0,4,Bolivia,Doctoral
+2023,82,070,1,0,4,Bosnia and Herzegovina,Doctoral
+2023,82,072,0,1,2,Botswana,Doctoral
+2023,82,076,7,14,66,Brazil,Doctoral
+2023,82,100,0,0,4,Bulgaria,Doctoral
+2023,82,104,0,1,2,Myanmar,Doctoral
+2023,82,112,1,0,10,Belarus,Doctoral
+2023,82,120,0,0,9,Cameroon,Doctoral
+2023,82,124,8,3,28,Canada,Doctoral
+2023,82,132,0,0,1,Cabo Verde,Doctoral
+2023,82,144,4,8,48,Sri Lanka,Doctoral
+2023,82,148,0,1,1,Chad,Doctoral
+2023,82,152,4,7,27,Chile,Doctoral
+2023,82,156,72,135,678,China,Doctoral
+2023,82,158,0,1,2,Taiwan,Doctoral
+2023,82,170,2,6,32,Colombia,Doctoral
+2023,82,180,0,0,1,"Congo, The Democratic Republic of",Doctoral
+2023,82,188,0,0,2,Costa Rica,Doctoral
+2023,82,191,0,2,8,Croatia,Doctoral
+2023,82,192,0,0,5,Cuba,Doctoral
+2023,82,196,0,0,11,Cyprus,Doctoral
+2023,82,203,3,6,33,Czechia,Doctoral
+2023,82,208,2,5,17,Denmark,Doctoral
+2023,82,214,1,0,2,Dominican Republic,Doctoral
+2023,82,218,3,1,7,Ecuador,Doctoral
+2023,82,222,0,0,1,El Salvador,Doctoral
+2023,82,231,5,3,29,Ethiopia,Doctoral
+2023,82,232,1,0,6,Eritrea,Doctoral
+2023,82,233,14,6,68,Estonia,Doctoral
+2023,82,250,10,13,81,France,Doctoral
+2023,82,268,0,2,7,Georgia,Doctoral
+2023,82,275,0,1,6,Palestine,Doctoral
+2023,82,276,18,43,220,Germany,Doctoral
+2023,82,288,6,8,58,Ghana,Doctoral
+2023,82,300,7,6,49,Greece,Doctoral
+2023,82,340,0,0,1,Honduras,Doctoral
+2023,82,344,0,0,1,Hong Kong,Doctoral
+2023,82,348,2,3,25,Hungary,Doctoral
+2023,82,352,0,1,5,Iceland,Doctoral
+2023,82,356,49,70,416,India,Doctoral
+2023,82,360,8,11,51,Indonesia,Doctoral
+2023,82,364,47,92,503,"Iran, Islamic Republic of",Doctoral
+2023,82,368,0,2,10,Iraq,Doctoral
+2023,82,372,0,3,12,Ireland,Doctoral
+2023,82,376,1,1,15,Israel,Doctoral
+2023,82,380,23,32,188,Italy,Doctoral
+2023,82,388,0,0,2,Jamaica,Doctoral
+2023,82,392,2,2,31,Japan,Doctoral
+2023,82,398,2,2,16,Kazakhstan,Doctoral
+2023,82,400,1,1,12,Jordan,Doctoral
+2023,82,404,0,3,22,Kenya,Doctoral
+2023,82,410,3,5,41,"Korea, Republic of (South Korea)",Doctoral
+2023,82,414,0,0,1,Kuwait,Doctoral
+2023,82,417,0,0,2,Kyrgyzstan,Doctoral
+2023,82,422,2,4,14,Lebanon,Doctoral
+2023,82,428,1,2,14,Latvia,Doctoral
+2023,82,434,0,1,5,Libya,Doctoral
+2023,82,438,0,0,1,Liechtenstein,Doctoral
+2023,82,440,2,3,33,Lithuania,Doctoral
+2023,82,442,0,1,3,Luxembourg,Doctoral
+2023,82,454,0,0,1,Malawi,Doctoral
+2023,82,458,0,3,11,Malaysia,Doctoral
+2023,82,462,0,0,1,Maldives,Doctoral
+2023,82,466,0,0,1,Mali,Doctoral
+2023,82,470,0,1,4,Malta,Doctoral
+2023,82,484,8,5,49,Mexico,Doctoral
+2023,82,496,0,1,2,Mongolia,Doctoral
+2023,82,498,0,0,3,"Moldova, Republic of",Doctoral
+2023,82,499,0,1,2,Montenegro,Doctoral
+2023,82,504,0,4,23,Morocco,Doctoral
+2023,82,508,0,0,1,Mozambique,Doctoral
+2023,82,512,1,0,3,Oman,Doctoral
+2023,82,516,2,1,8,Namibia,Doctoral
+2023,82,524,15,8,73,Nepal,Doctoral
+2023,82,528,1,3,40,Netherlands,Doctoral
+2023,82,554,0,1,6,New Zealand,Doctoral
+2023,82,566,7,10,62,Nigeria,Doctoral
+2023,82,578,3,2,20,Norway,Doctoral
+2023,82,586,27,53,247,Pakistan,Doctoral
+2023,82,600,0,0,1,Paraguay,Doctoral
+2023,82,604,4,2,13,Peru,Doctoral
+2023,82,608,2,6,16,Philippines,Doctoral
+2023,82,616,7,12,56,Poland,Doctoral
+2023,82,620,8,11,43,Portugal,Doctoral
+2023,82,642,1,2,24,Romania,Doctoral
+2023,82,643,28,42,298,Russian Federation,Doctoral
+2023,82,646,1,3,4,Rwanda,Doctoral
+2023,82,682,0,1,3,Saudi Arabia,Doctoral
+2023,82,688,2,1,18,Serbia,Doctoral
+2023,82,694,0,1,3,Sierra Leone,Doctoral
+2023,82,702,2,1,10,Singapore,Doctoral
+2023,82,703,2,2,13,Slovakia,Doctoral
+2023,82,704,4,20,68,Viet Nam,Doctoral
+2023,82,705,3,2,10,Slovenia,Doctoral
+2023,82,710,0,3,13,South Africa,Doctoral
+2023,82,716,0,1,6,Zimbabwe,Doctoral
+2023,82,724,15,26,128,Spain,Doctoral
+2023,82,729,0,0,2,Sudan,Doctoral
+2023,82,752,8,10,113,Sweden,Doctoral
+2023,82,756,1,2,17,Switzerland,Doctoral
+2023,82,760,2,3,12,Syrian Arab Republic,Doctoral
+2023,82,762,2,0,1,Tajikistan,Doctoral
+2023,82,764,3,4,12,Thailand,Doctoral
+2023,82,780,0,0,4,Trinidad and Tobago,Doctoral
+2023,82,784,0,0,2,United Arab Emirates,Doctoral
+2023,82,788,2,1,8,Tunisia,Doctoral
+2023,82,792,8,18,113,Türkiye,Doctoral
+2023,82,795,0,0,1,Turkmenistan,Doctoral
+2023,82,800,2,2,15,Uganda,Doctoral
+2023,82,804,2,8,44,Ukraine,Doctoral
+2023,82,807,0,0,1,North Macedonia,Doctoral
+2023,82,818,7,8,77,Egypt,Doctoral
+2023,82,826,12,13,91,United Kingdom,Doctoral
+2023,82,834,2,2,25,"Tanzania, United Republic of",Doctoral
+2023,82,840,16,17,102,United States,Doctoral
+2023,82,854,0,0,1,Burkina Faso,Doctoral
+2023,82,858,0,0,1,Uruguay,Doctoral
+2023,82,860,0,1,3,Uzbekistan,Doctoral
+2023,82,862,0,1,6,"Venezuela, Bolivarian Republic of",Doctoral
+2023,82,887,0,1,3,Yemen,Doctoral
+2023,82,894,2,0,9,Zambia,Doctoral
+2023,82,X,0,1,8,Unknown,Doctoral
+2024,62,004,9,30,78,Afghanistan,UAS bachelor's
+2024,62,008,3,3,6,Albania,UAS bachelor's
+2024,62,012,1,3,17,Algeria,UAS bachelor's
+2024,62,024,1,1,4,Angola,UAS bachelor's
+2024,62,031,0,1,5,Azerbaijan,UAS bachelor's
+2024,62,032,6,4,26,Argentina,UAS bachelor's
+2024,62,036,2,4,13,Australia,UAS bachelor's
+2024,62,040,10,3,20,Austria,UAS bachelor's
+2024,62,048,0,0,1,Bahrain,UAS bachelor's
+2024,62,050,106,843,1813,Bangladesh,UAS bachelor's
+2024,62,051,0,1,3,Armenia,UAS bachelor's
+2024,62,056,8,5,23,Belgium,UAS bachelor's
+2024,62,068,0,0,1,Bolivia,UAS bachelor's
+2024,62,070,2,1,8,Bosnia and Herzegovina,UAS bachelor's
+2024,62,072,0,0,2,Botswana,UAS bachelor's
+2024,62,076,8,10,38,Brazil,UAS bachelor's
+2024,62,100,6,16,40,Bulgaria,UAS bachelor's
+2024,62,104,1,29,69,Myanmar,UAS bachelor's
+2024,62,112,2,10,18,Belarus,UAS bachelor's
+2024,62,120,43,62,216,Cameroon,UAS bachelor's
+2024,62,124,3,5,18,Canada,UAS bachelor's
+2024,62,144,68,823,1817,Sri Lanka,UAS bachelor's
+2024,62,148,0,0,1,Chad,UAS bachelor's
+2024,62,152,1,3,11,Chile,UAS bachelor's
+2024,62,156,130,285,768,China,UAS bachelor's
+2024,62,158,0,0,1,Taiwan,UAS bachelor's
+2024,62,170,4,3,13,Colombia,UAS bachelor's
+2024,62,178,0,1,2,Congo (Congo-Brazzaville),UAS bachelor's
+2024,62,180,0,12,22,"Congo, The Democratic Republic of",UAS bachelor's
+2024,62,188,1,0,3,Costa Rica,UAS bachelor's
+2024,62,191,2,2,17,Croatia,UAS bachelor's
+2024,62,192,0,1,4,Cuba,UAS bachelor's
+2024,62,196,3,2,5,Cyprus,UAS bachelor's
+2024,62,203,7,19,51,Czechia,UAS bachelor's
+2024,62,208,4,1,6,Denmark,UAS bachelor's
+2024,62,212,1,0,0,Dominica,UAS bachelor's
+2024,62,214,0,0,1,Dominican Republic,UAS bachelor's
+2024,62,218,3,0,1,Ecuador,UAS bachelor's
+2024,62,222,0,0,1,El Salvador,UAS bachelor's
+2024,62,231,8,11,36,Ethiopia,UAS bachelor's
+2024,62,232,1,2,8,Eritrea,UAS bachelor's
+2024,62,233,104,248,706,Estonia,UAS bachelor's
+2024,62,250,65,80,204,France,UAS bachelor's
+2024,62,268,1,0,1,Georgia,UAS bachelor's
+2024,62,270,2,2,9,Gambia,UAS bachelor's
+2024,62,275,2,2,6,Palestine,UAS bachelor's
+2024,62,276,85,85,292,Germany,UAS bachelor's
+2024,62,288,22,25,97,Ghana,UAS bachelor's
+2024,62,300,7,27,57,Greece,UAS bachelor's
+2024,62,320,0,1,1,Guatemala,UAS bachelor's
+2024,62,324,1,0,2,Guinea,UAS bachelor's
+2024,62,340,1,1,5,Honduras,UAS bachelor's
+2024,62,348,18,40,134,Hungary,UAS bachelor's
+2024,62,352,2,1,4,Iceland,UAS bachelor's
+2024,62,356,51,447,923,India,UAS bachelor's
+2024,62,360,4,2,15,Indonesia,UAS bachelor's
+2024,62,364,21,114,278,"Iran, Islamic Republic of",UAS bachelor's
+2024,62,368,8,32,69,Iraq,UAS bachelor's
+2024,62,372,2,4,20,Ireland,UAS bachelor's
+2024,62,376,1,3,8,Israel,UAS bachelor's
+2024,62,380,25,35,133,Italy,UAS bachelor's
+2024,62,384,0,1,1,Côte d'Ivoire,UAS bachelor's
+2024,62,388,0,0,1,Jamaica,UAS bachelor's
+2024,62,392,11,17,49,Japan,UAS bachelor's
+2024,62,398,4,6,18,Kazakhstan,UAS bachelor's
+2024,62,400,1,0,2,Jordan,UAS bachelor's
+2024,62,404,39,92,301,Kenya,UAS bachelor's
+2024,62,410,8,8,28,"Korea, Republic of (South Korea)",UAS bachelor's
+2024,62,417,1,0,1,Kyrgyzstan,UAS bachelor's
+2024,62,422,6,1,14,Lebanon,UAS bachelor's
+2024,62,426,1,0,0,Lesotho,UAS bachelor's
+2024,62,428,15,39,114,Latvia,UAS bachelor's
+2024,62,430,1,0,1,Liberia,UAS bachelor's
+2024,62,440,14,30,76,Lithuania,UAS bachelor's
+2024,62,442,0,0,1,Luxembourg,UAS bachelor's
+2024,62,450,0,1,1,Madagascar,UAS bachelor's
+2024,62,454,0,0,3,Malawi,UAS bachelor's
+2024,62,458,1,3,7,Malaysia,UAS bachelor's
+2024,62,470,1,6,9,Malta,UAS bachelor's
+2024,62,484,15,19,65,Mexico,UAS bachelor's
+2024,62,496,1,3,6,Mongolia,UAS bachelor's
+2024,62,498,1,2,3,"Moldova, Republic of",UAS bachelor's
+2024,62,504,33,17,122,Morocco,UAS bachelor's
+2024,62,508,0,0,1,Mozambique,UAS bachelor's
+2024,62,516,10,2,3,Namibia,UAS bachelor's
+2024,62,524,143,1103,2184,Nepal,UAS bachelor's
+2024,62,528,12,10,49,Netherlands,UAS bachelor's
+2024,62,554,1,1,1,New Zealand,UAS bachelor's
+2024,62,558,0,3,4,Nicaragua,UAS bachelor's
+2024,62,562,0,0,1,Niger,UAS bachelor's
+2024,62,566,118,219,725,Nigeria,UAS bachelor's
+2024,62,578,3,6,26,Norway,UAS bachelor's
+2024,62,586,58,314,573,Pakistan,UAS bachelor's
+2024,62,598,0,0,1,Papua New Guinea,UAS bachelor's
+2024,62,604,2,8,13,Peru,UAS bachelor's
+2024,62,608,133,121,252,Philippines,UAS bachelor's
+2024,62,616,18,49,128,Poland,UAS bachelor's
+2024,62,620,7,12,50,Portugal,UAS bachelor's
+2024,62,642,18,31,90,Romania,UAS bachelor's
+2024,62,643,167,378,1101,Russian Federation,UAS bachelor's
+2024,62,646,1,10,22,Rwanda,UAS bachelor's
+2024,62,652,1,0,0,Saint Barthelemy,UAS bachelor's
+2024,62,678,0,0,1,Sao Tome and Principe,UAS bachelor's
+2024,62,682,0,0,1,Saudi Arabia,UAS bachelor's
+2024,62,686,1,0,0,Senegal,UAS bachelor's
+2024,62,688,0,1,4,Serbia,UAS bachelor's
+2024,62,694,1,0,2,Sierra Leone,UAS bachelor's
+2024,62,702,2,3,8,Singapore,UAS bachelor's
+2024,62,703,13,36,116,Slovakia,UAS bachelor's
+2024,62,704,176,318,934,Viet Nam,UAS bachelor's
+2024,62,705,2,3,4,Slovenia,UAS bachelor's
+2024,62,706,2,4,15,Somalia,UAS bachelor's
+2024,62,710,2,1,8,South Africa,UAS bachelor's
+2024,62,716,4,5,29,Zimbabwe,UAS bachelor's
+2024,62,724,40,39,139,Spain,UAS bachelor's
+2024,62,728,0,2,3,South Sudan,UAS bachelor's
+2024,62,729,1,2,4,Sudan,UAS bachelor's
+2024,62,752,32,38,142,Sweden,UAS bachelor's
+2024,62,756,6,6,22,Switzerland,UAS bachelor's
+2024,62,760,4,9,19,Syrian Arab Republic,UAS bachelor's
+2024,62,762,1,0,1,Tajikistan,UAS bachelor's
+2024,62,764,4,41,98,Thailand,UAS bachelor's
+2024,62,780,0,1,1,Trinidad and Tobago,UAS bachelor's
+2024,62,784,0,0,1,United Arab Emirates,UAS bachelor's
+2024,62,788,1,2,7,Tunisia,UAS bachelor's
+2024,62,792,15,68,132,Türkiye,UAS bachelor's
+2024,62,800,6,10,28,Uganda,UAS bachelor's
+2024,62,804,6,97,161,Ukraine,UAS bachelor's
+2024,62,807,0,0,1,North Macedonia,UAS bachelor's
+2024,62,818,10,33,56,Egypt,UAS bachelor's
+2024,62,826,22,25,94,United Kingdom,UAS bachelor's
+2024,62,834,6,4,16,"Tanzania, United Republic of",UAS bachelor's
+2024,62,840,14,28,106,United States,UAS bachelor's
+2024,62,858,0,1,4,Uruguay,UAS bachelor's
+2024,62,860,3,6,16,Uzbekistan,UAS bachelor's
+2024,62,862,1,2,8,"Venezuela, Bolivarian Republic of",UAS bachelor's
+2024,62,887,0,1,7,Yemen,UAS bachelor's
+2024,62,894,2,4,11,Zambia,UAS bachelor's
+2024,62,X,7,9,26,Unknown,UAS bachelor's
+2024,63,004,0,0,3,Afghanistan,University bachelor's
+2024,63,008,0,0,1,Albania,University bachelor's
+2024,63,012,0,1,2,Algeria,University bachelor's
+2024,63,031,1,2,5,Azerbaijan,University bachelor's
+2024,63,032,0,2,5,Argentina,University bachelor's
+2024,63,036,1,1,5,Australia,University bachelor's
+2024,63,040,1,2,8,Austria,University bachelor's
+2024,63,050,6,184,242,Bangladesh,University bachelor's
+2024,63,051,0,1,1,Armenia,University bachelor's
+2024,63,056,0,0,3,Belgium,University bachelor's
+2024,63,070,1,0,4,Bosnia and Herzegovina,University bachelor's
+2024,63,076,1,3,5,Brazil,University bachelor's
+2024,63,100,0,9,19,Bulgaria,University bachelor's
+2024,63,104,0,4,8,Myanmar,University bachelor's
+2024,63,112,0,3,6,Belarus,University bachelor's
+2024,63,120,0,2,4,Cameroon,University bachelor's
+2024,63,124,1,1,4,Canada,University bachelor's
+2024,63,144,1,10,21,Sri Lanka,University bachelor's
+2024,63,152,1,0,4,Chile,University bachelor's
+2024,63,156,207,401,1173,China,University bachelor's
+2024,63,170,0,0,5,Colombia,University bachelor's
+2024,63,180,1,1,3,"Congo, The Democratic Republic of",University bachelor's
+2024,63,191,1,0,2,Croatia,University bachelor's
+2024,63,192,0,0,1,Cuba,University bachelor's
+2024,63,196,0,5,6,Cyprus,University bachelor's
+2024,63,203,1,2,9,Czechia,University bachelor's
+2024,63,208,0,2,8,Denmark,University bachelor's
+2024,63,218,0,1,2,Ecuador,University bachelor's
+2024,63,231,0,1,5,Ethiopia,University bachelor's
+2024,63,233,16,33,117,Estonia,University bachelor's
+2024,63,250,3,3,26,France,University bachelor's
+2024,63,268,0,2,8,Georgia,University bachelor's
+2024,63,270,0,1,1,Gambia,University bachelor's
+2024,63,275,0,0,1,Palestine,University bachelor's
+2024,63,276,10,15,35,Germany,University bachelor's
+2024,63,288,0,1,2,Ghana,University bachelor's
+2024,63,300,3,4,8,Greece,University bachelor's
+2024,63,320,0,0,1,Guatemala,University bachelor's
+2024,63,344,0,0,1,Hong Kong,University bachelor's
+2024,63,348,6,29,63,Hungary,University bachelor's
+2024,63,352,0,2,3,Iceland,University bachelor's
+2024,63,356,9,32,75,India,University bachelor's
+2024,63,360,1,4,13,Indonesia,University bachelor's
+2024,63,364,3,27,38,"Iran, Islamic Republic of",University bachelor's
+2024,63,368,1,6,8,Iraq,University bachelor's
+2024,63,372,1,1,3,Ireland,University bachelor's
+2024,63,376,0,2,2,Israel,University bachelor's
+2024,63,380,4,16,44,Italy,University bachelor's
+2024,63,392,4,6,24,Japan,University bachelor's
+2024,63,398,7,8,24,Kazakhstan,University bachelor's
+2024,63,400,0,0,4,Jordan,University bachelor's
+2024,63,404,0,0,11,Kenya,University bachelor's
+2024,63,410,9,8,22,"Korea, Republic of (South Korea)",University bachelor's
+2024,63,417,0,1,1,Kyrgyzstan,University bachelor's
+2024,63,422,1,1,1,Lebanon,University bachelor's
+2024,63,426,0,1,1,Lesotho,University bachelor's
+2024,63,428,4,12,33,Latvia,University bachelor's
+2024,63,440,1,7,28,Lithuania,University bachelor's
+2024,63,442,0,2,2,Luxembourg,University bachelor's
+2024,63,458,1,1,3,Malaysia,University bachelor's
+2024,63,470,0,1,1,Malta,University bachelor's
+2024,63,480,0,0,1,Mauritius,University bachelor's
+2024,63,484,0,3,4,Mexico,University bachelor's
+2024,63,496,0,9,14,Mongolia,University bachelor's
+2024,63,504,0,2,5,Morocco,University bachelor's
+2024,63,516,1,0,1,Namibia,University bachelor's
+2024,63,524,4,70,115,Nepal,University bachelor's
+2024,63,528,2,6,14,Netherlands,University bachelor's
+2024,63,554,0,0,2,New Zealand,University bachelor's
+2024,63,558,0,0,1,Nicaragua,University bachelor's
+2024,63,566,2,13,24,Nigeria,University bachelor's
+2024,63,578,0,3,9,Norway,University bachelor's
+2024,63,586,0,37,58,Pakistan,University bachelor's
+2024,63,591,0,0,1,Panama,University bachelor's
+2024,63,604,0,1,2,Peru,University bachelor's
+2024,63,608,1,1,7,Philippines,University bachelor's
+2024,63,616,11,26,62,Poland,University bachelor's
+2024,63,620,1,2,17,Portugal,University bachelor's
+2024,63,642,6,28,64,Romania,University bachelor's
+2024,63,643,18,48,161,Russian Federation,University bachelor's
+2024,63,646,0,1,4,Rwanda,University bachelor's
+2024,63,682,0,0,1,Saudi Arabia,University bachelor's
+2024,63,688,0,1,1,Serbia,University bachelor's
+2024,63,702,1,0,4,Singapore,University bachelor's
+2024,63,703,0,5,19,Slovakia,University bachelor's
+2024,63,704,73,158,377,Viet Nam,University bachelor's
+2024,63,705,0,0,3,Slovenia,University bachelor's
+2024,63,706,0,1,1,Somalia,University bachelor's
+2024,63,710,0,0,2,South Africa,University bachelor's
+2024,63,724,5,7,27,Spain,University bachelor's
+2024,63,728,0,0,1,South Sudan,University bachelor's
+2024,63,729,0,1,2,Sudan,University bachelor's
+2024,63,752,11,30,97,Sweden,University bachelor's
+2024,63,756,1,0,2,Switzerland,University bachelor's
+2024,63,760,0,2,4,Syrian Arab Republic,University bachelor's
+2024,63,764,1,3,17,Thailand,University bachelor's
+2024,63,780,1,0,0,Trinidad and Tobago,University bachelor's
+2024,63,788,0,2,2,Tunisia,University bachelor's
+2024,63,792,6,25,55,Türkiye,University bachelor's
+2024,63,800,0,0,1,Uganda,University bachelor's
+2024,63,804,3,6,17,Ukraine,University bachelor's
+2024,63,807,0,0,1,North Macedonia,University bachelor's
+2024,63,818,0,5,10,Egypt,University bachelor's
+2024,63,826,2,3,7,United Kingdom,University bachelor's
+2024,63,834,0,2,6,"Tanzania, United Republic of",University bachelor's
+2024,63,840,3,7,26,United States,University bachelor's
+2024,63,860,0,3,6,Uzbekistan,University bachelor's
+2024,63,X,0,4,4,Unknown,University bachelor's
+2024,71,004,0,3,5,Afghanistan,UAS master's
+2024,71,008,1,2,5,Albania,UAS master's
+2024,71,012,0,2,2,Algeria,UAS master's
+2024,71,031,2,1,2,Azerbaijan,UAS master's
+2024,71,032,3,1,3,Argentina,UAS master's
+2024,71,036,1,0,1,Australia,UAS master's
+2024,71,040,8,6,18,Austria,UAS master's
+2024,71,050,91,223,349,Bangladesh,UAS master's
+2024,71,056,6,4,14,Belgium,UAS master's
+2024,71,070,0,0,1,Bosnia and Herzegovina,UAS master's
+2024,71,072,1,0,0,Botswana,UAS master's
+2024,71,076,5,6,18,Brazil,UAS master's
+2024,71,100,2,5,11,Bulgaria,UAS master's
+2024,71,104,2,1,5,Myanmar,UAS master's
+2024,71,108,0,1,1,Burundi,UAS master's
+2024,71,112,0,0,1,Belarus,UAS master's
+2024,71,120,2,3,10,Cameroon,UAS master's
+2024,71,124,2,2,6,Canada,UAS master's
+2024,71,132,0,0,1,Cabo Verde,UAS master's
+2024,71,144,36,40,79,Sri Lanka,UAS master's
+2024,71,152,0,1,2,Chile,UAS master's
+2024,71,156,15,21,59,China,UAS master's
+2024,71,158,0,0,1,Taiwan,UAS master's
+2024,71,170,2,1,3,Colombia,UAS master's
+2024,71,188,2,0,1,Costa Rica,UAS master's
+2024,71,191,0,3,3,Croatia,UAS master's
+2024,71,192,0,1,2,Cuba,UAS master's
+2024,71,196,0,2,3,Cyprus,UAS master's
+2024,71,203,1,4,6,Czechia,UAS master's
+2024,71,208,2,4,8,Denmark,UAS master's
+2024,71,218,1,3,3,Ecuador,UAS master's
+2024,71,226,0,0,1,Equatorial Guinea,UAS master's
+2024,71,231,3,4,13,Ethiopia,UAS master's
+2024,71,232,0,1,1,Eritrea,UAS master's
+2024,71,233,8,15,34,Estonia,UAS master's
+2024,71,234,0,1,1,Faroe Islands,UAS master's
+2024,71,250,4,15,21,France,UAS master's
+2024,71,268,0,2,2,Georgia,UAS master's
+2024,71,270,1,0,2,Gambia,UAS master's
+2024,71,275,0,1,1,Palestine,UAS master's
+2024,71,276,17,27,48,Germany,UAS master's
+2024,71,288,3,11,21,Ghana,UAS master's
+2024,71,300,9,46,70,Greece,UAS master's
+2024,71,348,4,9,20,Hungary,UAS master's
+2024,71,352,0,0,2,Iceland,UAS master's
+2024,71,356,88,177,360,India,UAS master's
+2024,71,360,1,2,3,Indonesia,UAS master's
+2024,71,364,30,39,92,"Iran, Islamic Republic of",UAS master's
+2024,71,368,0,0,2,Iraq,UAS master's
+2024,71,372,5,6,10,Ireland,UAS master's
+2024,71,376,1,1,3,Israel,UAS master's
+2024,71,380,9,22,43,Italy,UAS master's
+2024,71,392,0,1,3,Japan,UAS master's
+2024,71,398,0,4,8,Kazakhstan,UAS master's
+2024,71,400,2,1,4,Jordan,UAS master's
+2024,71,404,6,2,4,Kenya,UAS master's
+2024,71,410,1,0,4,"Korea, Republic of (South Korea)",UAS master's
+2024,71,417,1,0,0,Kyrgyzstan,UAS master's
+2024,71,422,2,0,2,Lebanon,UAS master's
+2024,71,428,3,3,13,Latvia,UAS master's
+2024,71,430,0,1,2,Liberia,UAS master's
+2024,71,434,0,1,1,Libya,UAS master's
+2024,71,440,1,5,14,Lithuania,UAS master's
+2024,71,442,1,2,2,Luxembourg,UAS master's
+2024,71,454,1,0,1,Malawi,UAS master's
+2024,71,484,3,5,18,Mexico,UAS master's
+2024,71,496,0,0,2,Mongolia,UAS master's
+2024,71,498,0,1,2,"Moldova, Republic of",UAS master's
+2024,71,504,2,8,9,Morocco,UAS master's
+2024,71,524,44,131,213,Nepal,UAS master's
+2024,71,528,6,13,24,Netherlands,UAS master's
+2024,71,566,17,46,100,Nigeria,UAS master's
+2024,71,578,1,4,15,Norway,UAS master's
+2024,71,586,52,79,145,Pakistan,UAS master's
+2024,71,604,0,1,2,Peru,UAS master's
+2024,71,608,15,14,30,Philippines,UAS master's
+2024,71,616,7,11,23,Poland,UAS master's
+2024,71,620,3,105,118,Portugal,UAS master's
+2024,71,642,8,4,14,Romania,UAS master's
+2024,71,643,18,30,66,Russian Federation,UAS master's
+2024,71,646,0,1,1,Rwanda,UAS master's
+2024,71,678,0,1,1,Sao Tome and Principe,UAS master's
+2024,71,694,0,0,1,Sierra Leone,UAS master's
+2024,71,702,0,1,1,Singapore,UAS master's
+2024,71,703,2,2,7,Slovakia,UAS master's
+2024,71,704,15,33,63,Viet Nam,UAS master's
+2024,71,705,1,0,1,Slovenia,UAS master's
+2024,71,710,12,3,7,South Africa,UAS master's
+2024,71,716,0,1,3,Zimbabwe,UAS master's
+2024,71,724,5,21,43,Spain,UAS master's
+2024,71,752,10,8,19,Sweden,UAS master's
+2024,71,756,1,2,3,Switzerland,UAS master's
+2024,71,760,0,2,3,Syrian Arab Republic,UAS master's
+2024,71,762,1,0,1,Tajikistan,UAS master's
+2024,71,764,0,4,7,Thailand,UAS master's
+2024,71,780,0,1,1,Trinidad and Tobago,UAS master's
+2024,71,788,1,0,3,Tunisia,UAS master's
+2024,71,792,0,2,8,Türkiye,UAS master's
+2024,71,795,0,1,2,Turkmenistan,UAS master's
+2024,71,800,1,1,2,Uganda,UAS master's
+2024,71,804,3,4,13,Ukraine,UAS master's
+2024,71,807,0,0,1,North Macedonia,UAS master's
+2024,71,818,11,13,34,Egypt,UAS master's
+2024,71,826,7,6,24,United Kingdom,UAS master's
+2024,71,834,1,1,4,"Tanzania, United Republic of",UAS master's
+2024,71,840,1,6,15,United States,UAS master's
+2024,71,858,0,0,1,Uruguay,UAS master's
+2024,71,860,0,1,1,Uzbekistan,UAS master's
+2024,71,862,0,0,2,"Venezuela, Bolivarian Republic of",UAS master's
+2024,71,887,0,2,2,Yemen,UAS master's
+2024,71,894,0,2,3,Zambia,UAS master's
+2024,71,X,0,11,11,Unknown,UAS master's
+2024,72,004,2,6,14,Afghanistan,University master's
+2024,72,008,2,1,7,Albania,University master's
+2024,72,012,10,9,25,Algeria,University master's
+2024,72,031,4,7,23,Azerbaijan,University master's
+2024,72,032,2,5,9,Argentina,University master's
+2024,72,036,9,9,19,Australia,University master's
+2024,72,040,10,8,23,Austria,University master's
+2024,72,048,0,0,1,Bahrain,University master's
+2024,72,050,188,462,1035,Bangladesh,University master's
+2024,72,051,0,3,4,Armenia,University master's
+2024,72,056,13,9,25,Belgium,University master's
+2024,72,064,1,1,2,Bhutan,University master's
+2024,72,068,2,2,4,Bolivia,University master's
+2024,72,070,5,2,8,Bosnia and Herzegovina,University master's
+2024,72,076,21,25,66,Brazil,University master's
+2024,72,084,0,0,1,Belize,University master's
+2024,72,100,7,4,20,Bulgaria,University master's
+2024,72,104,4,2,17,Myanmar,University master's
+2024,72,112,5,3,7,Belarus,University master's
+2024,72,120,7,15,28,Cameroon,University master's
+2024,72,124,12,11,27,Canada,University master's
+2024,72,144,150,232,559,Sri Lanka,University master's
+2024,72,148,0,1,1,Chad,University master's
+2024,72,152,3,7,16,Chile,University master's
+2024,72,156,285,265,894,China,University master's
+2024,72,158,5,3,5,Taiwan,University master's
+2024,72,170,21,19,43,Colombia,University master's
+2024,72,180,0,1,3,"Congo, The Democratic Republic of",University master's
+2024,72,188,2,3,4,Costa Rica,University master's
+2024,72,191,2,1,11,Croatia,University master's
+2024,72,192,0,0,1,Cuba,University master's
+2024,72,196,3,3,9,Cyprus,University master's
+2024,72,203,16,12,35,Czechia,University master's
+2024,72,204,0,0,1,Benin,University master's
+2024,72,208,6,6,27,Denmark,University master's
+2024,72,214,1,0,1,Dominican Republic,University master's
+2024,72,218,3,3,8,Ecuador,University master's
+2024,72,222,3,0,3,El Salvador,University master's
+2024,72,231,11,31,59,Ethiopia,University master's
+2024,72,232,3,1,5,Eritrea,University master's
+2024,72,233,28,34,122,Estonia,University master's
+2024,72,250,40,52,132,France,University master's
+2024,72,268,10,2,9,Georgia,University master's
+2024,72,270,4,3,6,Gambia,University master's
+2024,72,275,3,0,2,Palestine,University master's
+2024,72,276,113,123,317,Germany,University master's
+2024,72,288,32,58,111,Ghana,University master's
+2024,72,300,19,18,60,Greece,University master's
+2024,72,320,2,3,4,Guatemala,University master's
+2024,72,340,1,4,6,Honduras,University master's
+2024,72,344,2,0,1,Hong Kong,University master's
+2024,72,348,23,31,89,Hungary,University master's
+2024,72,352,3,5,12,Iceland,University master's
+2024,72,356,184,188,499,India,University master's
+2024,72,360,21,24,63,Indonesia,University master's
+2024,72,364,127,146,380,"Iran, Islamic Republic of",University master's
+2024,72,368,4,3,10,Iraq,University master's
+2024,72,372,7,12,41,Ireland,University master's
+2024,72,376,2,1,4,Israel,University master's
+2024,72,380,92,62,196,Italy,University master's
+2024,72,392,33,25,81,Japan,University master's
+2024,72,398,12,6,35,Kazakhstan,University master's
+2024,72,400,4,5,10,Jordan,University master's
+2024,72,404,10,11,23,Kenya,University master's
+2024,72,410,12,6,40,"Korea, Republic of (South Korea)",University master's
+2024,72,417,0,1,2,Kyrgyzstan,University master's
+2024,72,418,1,0,1,Lao People's Democratic Republic,University master's
+2024,72,422,4,2,5,Lebanon,University master's
+2024,72,426,0,1,1,Lesotho,University master's
+2024,72,428,13,12,42,Latvia,University master's
+2024,72,430,0,1,2,Liberia,University master's
+2024,72,434,0,0,1,Libya,University master's
+2024,72,440,12,6,31,Lithuania,University master's
+2024,72,442,1,1,3,Luxembourg,University master's
+2024,72,450,1,0,1,Madagascar,University master's
+2024,72,454,1,1,1,Malawi,University master's
+2024,72,458,4,1,11,Malaysia,University master's
+2024,72,462,1,0,0,Maldives,University master's
+2024,72,470,4,0,1,Malta,University master's
+2024,72,480,0,0,1,Mauritius,University master's
+2024,72,484,21,31,58,Mexico,University master's
+2024,72,496,5,2,8,Mongolia,University master's
+2024,72,498,0,1,1,"Moldova, Republic of",University master's
+2024,72,504,5,11,20,Morocco,University master's
+2024,72,508,1,0,1,Mozambique,University master's
+2024,72,516,0,1,2,Namibia,University master's
+2024,72,524,56,179,349,Nepal,University master's
+2024,72,528,33,24,71,Netherlands,University master's
+2024,72,554,1,1,1,New Zealand,University master's
+2024,72,558,0,1,2,Nicaragua,University master's
+2024,72,566,82,138,269,Nigeria,University master's
+2024,72,578,5,9,22,Norway,University master's
+2024,72,586,220,632,1335,Pakistan,University master's
+2024,72,591,0,0,2,Panama,University master's
+2024,72,600,1,1,3,Paraguay,University master's
+2024,72,604,8,11,22,Peru,University master's
+2024,72,608,16,18,43,Philippines,University master's
+2024,72,616,22,24,87,Poland,University master's
+2024,72,620,9,14,44,Portugal,University master's
+2024,72,630,0,0,1,Puerto Rico,University master's
+2024,72,642,14,14,54,Romania,University master's
+2024,72,643,75,60,250,Russian Federation,University master's
+2024,72,646,4,7,8,Rwanda,University master's
+2024,72,682,0,0,3,Saudi Arabia,University master's
+2024,72,686,1,0,1,Senegal,University master's
+2024,72,688,2,3,9,Serbia,University master's
+2024,72,702,9,6,14,Singapore,University master's
+2024,72,703,12,8,33,Slovakia,University master's
+2024,72,704,109,134,476,Viet Nam,University master's
+2024,72,705,8,6,27,Slovenia,University master's
+2024,72,710,3,1,7,South Africa,University master's
+2024,72,716,3,1,4,Zimbabwe,University master's
+2024,72,724,61,45,173,Spain,University master's
+2024,72,728,1,0,0,South Sudan,University master's
+2024,72,729,2,3,7,Sudan,University master's
+2024,72,752,15,10,57,Sweden,University master's
+2024,72,756,9,6,26,Switzerland,University master's
+2024,72,760,3,3,5,Syrian Arab Republic,University master's
+2024,72,762,2,2,3,Tajikistan,University master's
+2024,72,764,17,12,36,Thailand,University master's
+2024,72,768,0,1,1,Togo,University master's
+2024,72,780,0,2,4,Trinidad and Tobago,University master's
+2024,72,788,1,1,3,Tunisia,University master's
+2024,72,792,51,66,157,Türkiye,University master's
+2024,72,800,6,11,15,Uganda,University master's
+2024,72,804,16,18,45,Ukraine,University master's
+2024,72,807,0,0,2,North Macedonia,University master's
+2024,72,818,25,27,67,Egypt,University master's
+2024,72,826,20,21,65,United Kingdom,University master's
+2024,72,834,1,5,9,"Tanzania, United Republic of",University master's
+2024,72,840,88,57,171,United States,University master's
+2024,72,858,2,1,2,Uruguay,University master's
+2024,72,860,5,5,9,Uzbekistan,University master's
+2024,72,862,1,2,3,"Venezuela, Bolivarian Republic of",University master's
+2024,72,887,3,4,9,Yemen,University master's
+2024,72,894,2,1,2,Zambia,University master's
+2024,72,X,2,5,12,Unknown,University master's
+2024,82,004,0,0,4,Afghanistan,Doctoral
+2024,82,008,1,1,14,Albania,Doctoral
+2024,82,012,6,4,21,Algeria,Doctoral
+2024,82,024,0,0,1,Angola,Doctoral
+2024,82,031,0,7,14,Azerbaijan,Doctoral
+2024,82,032,0,2,8,Argentina,Doctoral
+2024,82,036,1,3,13,Australia,Doctoral
+2024,82,040,3,6,27,Austria,Doctoral
+2024,82,048,0,1,1,Bahrain,Doctoral
+2024,82,050,11,35,127,Bangladesh,Doctoral
+2024,82,051,0,0,5,Armenia,Doctoral
+2024,82,056,0,1,24,Belgium,Doctoral
+2024,82,068,0,2,6,Bolivia,Doctoral
+2024,82,070,0,1,3,Bosnia and Herzegovina,Doctoral
+2024,82,072,1,1,2,Botswana,Doctoral
+2024,82,076,8,12,72,Brazil,Doctoral
+2024,82,100,2,1,6,Bulgaria,Doctoral
+2024,82,104,1,1,2,Myanmar,Doctoral
+2024,82,112,3,0,5,Belarus,Doctoral
+2024,82,120,2,3,11,Cameroon,Doctoral
+2024,82,124,2,3,30,Canada,Doctoral
+2024,82,132,1,0,0,Cabo Verde,Doctoral
+2024,82,144,1,27,75,Sri Lanka,Doctoral
+2024,82,148,0,0,1,Chad,Doctoral
+2024,82,152,5,4,29,Chile,Doctoral
+2024,82,156,89,153,763,China,Doctoral
+2024,82,158,1,0,2,Taiwan,Doctoral
+2024,82,170,5,6,38,Colombia,Doctoral
+2024,82,180,0,0,1,"Congo, The Democratic Republic of",Doctoral
+2024,82,188,0,0,1,Costa Rica,Doctoral
+2024,82,191,1,3,9,Croatia,Doctoral
+2024,82,192,0,1,5,Cuba,Doctoral
+2024,82,196,1,1,11,Cyprus,Doctoral
+2024,82,203,3,5,35,Czechia,Doctoral
+2024,82,208,0,2,18,Denmark,Doctoral
+2024,82,214,0,0,3,Dominican Republic,Doctoral
+2024,82,218,0,2,8,Ecuador,Doctoral
+2024,82,222,0,0,1,El Salvador,Doctoral
+2024,82,231,3,7,36,Ethiopia,Doctoral
+2024,82,232,1,0,6,Eritrea,Doctoral
+2024,82,233,12,11,65,Estonia,Doctoral
+2024,82,250,15,20,91,France,Doctoral
+2024,82,268,2,0,6,Georgia,Doctoral
+2024,82,275,2,2,3,Palestine,Doctoral
+2024,82,276,29,37,231,Germany,Doctoral
+2024,82,288,7,11,66,Ghana,Doctoral
+2024,82,300,6,8,53,Greece,Doctoral
+2024,82,340,0,0,1,Honduras,Doctoral
+2024,82,344,0,0,1,Hong Kong,Doctoral
+2024,82,348,4,7,26,Hungary,Doctoral
+2024,82,352,2,0,5,Iceland,Doctoral
+2024,82,356,47,88,465,India,Doctoral
+2024,82,360,8,14,61,Indonesia,Doctoral
+2024,82,364,61,93,549,"Iran, Islamic Republic of",Doctoral
+2024,82,368,2,1,10,Iraq,Doctoral
+2024,82,372,1,2,16,Ireland,Doctoral
+2024,82,376,1,2,13,Israel,Doctoral
+2024,82,380,28,40,182,Italy,Doctoral
+2024,82,388,0,0,3,Jamaica,Doctoral
+2024,82,392,6,3,29,Japan,Doctoral
+2024,82,398,3,5,17,Kazakhstan,Doctoral
+2024,82,400,2,3,13,Jordan,Doctoral
+2024,82,404,2,4,25,Kenya,Doctoral
+2024,82,410,6,8,41,"Korea, Republic of (South Korea)",Doctoral
+2024,82,414,0,0,1,Kuwait,Doctoral
+2024,82,417,0,0,2,Kyrgyzstan,Doctoral
+2024,82,422,1,6,19,Lebanon,Doctoral
+2024,82,428,2,1,15,Latvia,Doctoral
+2024,82,434,1,2,6,Libya,Doctoral
+2024,82,438,0,0,1,Liechtenstein,Doctoral
+2024,82,440,4,6,33,Lithuania,Doctoral
+2024,82,442,0,0,3,Luxembourg,Doctoral
+2024,82,454,0,1,2,Malawi,Doctoral
+2024,82,458,1,1,11,Malaysia,Doctoral
+2024,82,462,0,1,2,Maldives,Doctoral
+2024,82,466,0,1,1,Mali,Doctoral
+2024,82,470,0,1,5,Malta,Doctoral
+2024,82,484,8,7,47,Mexico,Doctoral
+2024,82,496,0,1,3,Mongolia,Doctoral
+2024,82,498,1,0,2,"Moldova, Republic of",Doctoral
+2024,82,499,0,0,2,Montenegro,Doctoral
+2024,82,504,1,2,21,Morocco,Doctoral
+2024,82,508,0,0,1,Mozambique,Doctoral
+2024,82,512,0,0,2,Oman,Doctoral
+2024,82,516,2,0,6,Namibia,Doctoral
+2024,82,524,5,13,82,Nepal,Doctoral
+2024,82,528,5,6,37,Netherlands,Doctoral
+2024,82,554,1,0,5,New Zealand,Doctoral
+2024,82,566,6,16,77,Nigeria,Doctoral
+2024,82,578,2,4,21,Norway,Doctoral
+2024,82,586,25,56,279,Pakistan,Doctoral
+2024,82,600,0,0,1,Paraguay,Doctoral
+2024,82,604,0,2,10,Peru,Doctoral
+2024,82,608,4,6,22,Philippines,Doctoral
+2024,82,616,7,3,46,Poland,Doctoral
+2024,82,620,5,12,46,Portugal,Doctoral
+2024,82,634,0,1,1,Qatar,Doctoral
+2024,82,642,1,5,27,Romania,Doctoral
+2024,82,643,35,35,268,Russian Federation,Doctoral
+2024,82,646,1,1,5,Rwanda,Doctoral
+2024,82,682,0,0,3,Saudi Arabia,Doctoral
+2024,82,686,0,1,1,Senegal,Doctoral
+2024,82,688,2,4,19,Serbia,Doctoral
+2024,82,694,0,0,3,Sierra Leone,Doctoral
+2024,82,702,1,3,11,Singapore,Doctoral
+2024,82,703,1,3,12,Slovakia,Doctoral
+2024,82,704,9,17,78,Viet Nam,Doctoral
+2024,82,705,3,1,8,Slovenia,Doctoral
+2024,82,710,3,3,15,South Africa,Doctoral
+2024,82,716,2,0,4,Zimbabwe,Doctoral
+2024,82,724,18,16,121,Spain,Doctoral
+2024,82,729,0,2,6,Sudan,Doctoral
+2024,82,752,8,10,121,Sweden,Doctoral
+2024,82,756,2,3,16,Switzerland,Doctoral
+2024,82,760,0,6,14,Syrian Arab Republic,Doctoral
+2024,82,764,1,2,12,Thailand,Doctoral
+2024,82,780,0,0,4,Trinidad and Tobago,Doctoral
+2024,82,784,0,0,1,United Arab Emirates,Doctoral
+2024,82,788,4,0,4,Tunisia,Doctoral
+2024,82,792,10,23,115,Türkiye,Doctoral
+2024,82,800,2,4,18,Uganda,Doctoral
+2024,82,804,2,11,52,Ukraine,Doctoral
+2024,82,807,0,1,2,North Macedonia,Doctoral
+2024,82,818,6,17,88,Egypt,Doctoral
+2024,82,826,7,9,82,United Kingdom,Doctoral
+2024,82,834,2,7,31,"Tanzania, United Republic of",Doctoral
+2024,82,840,9,17,112,United States,Doctoral
+2024,82,854,0,0,1,Burkina Faso,Doctoral
+2024,82,858,0,1,2,Uruguay,Doctoral
+2024,82,860,0,0,4,Uzbekistan,Doctoral
+2024,82,862,1,1,5,"Venezuela, Bolivarian Republic of",Doctoral
+2024,82,887,0,0,4,Yemen,Doctoral
+2024,82,894,3,2,8,Zambia,Doctoral
+2024,82,X,0,2,10,Unknown,Doctoral
+2025,62,004,6,49,101,Afghanistan,UAS bachelor's
+2025,62,008,0,5,11,Albania,UAS bachelor's
+2025,62,012,4,5,18,Algeria,UAS bachelor's
+2025,62,020,0,1,1,Andorra,UAS bachelor's
+2025,62,024,0,1,3,Angola,UAS bachelor's
+2025,62,031,0,1,6,Azerbaijan,UAS bachelor's
+2025,62,032,3,2,22,Argentina,UAS bachelor's
+2025,62,036,2,1,12,Australia,UAS bachelor's
+2025,62,040,11,8,23,Austria,UAS bachelor's
+2025,62,048,0,0,1,Bahrain,UAS bachelor's
+2025,62,050,141,833,2038,Bangladesh,UAS bachelor's
+2025,62,051,1,0,2,Armenia,UAS bachelor's
+2025,62,056,10,5,16,Belgium,UAS bachelor's
+2025,62,064,0,1,1,Bhutan,UAS bachelor's
+2025,62,068,0,0,1,Bolivia,UAS bachelor's
+2025,62,070,3,2,8,Bosnia and Herzegovina,UAS bachelor's
+2025,62,072,0,0,2,Botswana,UAS bachelor's
+2025,62,076,8,15,40,Brazil,UAS bachelor's
+2025,62,100,10,23,49,Bulgaria,UAS bachelor's
+2025,62,104,8,66,126,Myanmar,UAS bachelor's
+2025,62,108,0,2,2,Burundi,UAS bachelor's
+2025,62,112,1,9,24,Belarus,UAS bachelor's
+2025,62,116,0,2,2,Cambodia,UAS bachelor's
+2025,62,120,44,74,199,Cameroon,UAS bachelor's
+2025,62,124,2,3,17,Canada,UAS bachelor's
+2025,62,144,289,915,2377,Sri Lanka,UAS bachelor's
+2025,62,148,0,0,1,Chad,UAS bachelor's
+2025,62,152,2,2,11,Chile,UAS bachelor's
+2025,62,156,171,207,807,China,UAS bachelor's
+2025,62,158,1,0,0,Taiwan,UAS bachelor's
+2025,62,170,2,0,11,Colombia,UAS bachelor's
+2025,62,178,0,0,2,Congo (Congo-Brazzaville),UAS bachelor's
+2025,62,180,1,9,24,"Congo, The Democratic Republic of",UAS bachelor's
+2025,62,188,0,2,3,Costa Rica,UAS bachelor's
+2025,62,191,4,4,15,Croatia,UAS bachelor's
+2025,62,192,0,0,4,Cuba,UAS bachelor's
+2025,62,196,0,2,5,Cyprus,UAS bachelor's
+2025,62,203,9,12,47,Czechia,UAS bachelor's
+2025,62,208,2,3,7,Denmark,UAS bachelor's
+2025,62,214,0,0,1,Dominican Republic,UAS bachelor's
+2025,62,218,0,1,1,Ecuador,UAS bachelor's
+2025,62,226,0,1,1,Equatorial Guinea,UAS bachelor's
+2025,62,231,8,40,62,Ethiopia,UAS bachelor's
+2025,62,232,3,2,6,Eritrea,UAS bachelor's
+2025,62,233,107,273,799,Estonia,UAS bachelor's
+2025,62,250,69,78,206,France,UAS bachelor's
+2025,62,270,1,1,7,Gambia,UAS bachelor's
+2025,62,275,1,0,3,Palestine,UAS bachelor's
+2025,62,276,93,73,258,Germany,UAS bachelor's
+2025,62,288,21,34,98,Ghana,UAS bachelor's
+2025,62,300,15,24,59,Greece,UAS bachelor's
+2025,62,320,0,1,2,Guatemala,UAS bachelor's
+2025,62,324,1,0,1,Guinea,UAS bachelor's
+2025,62,340,1,0,1,Honduras,UAS bachelor's
+2025,62,348,21,32,133,Hungary,UAS bachelor's
+2025,62,352,3,2,3,Iceland,UAS bachelor's
+2025,62,356,89,384,970,India,UAS bachelor's
+2025,62,360,4,6,16,Indonesia,UAS bachelor's
+2025,62,364,32,175,379,"Iran, Islamic Republic of",UAS bachelor's
+2025,62,368,8,27,60,Iraq,UAS bachelor's
+2025,62,372,4,6,23,Ireland,UAS bachelor's
+2025,62,376,0,1,7,Israel,UAS bachelor's
+2025,62,380,39,33,121,Italy,UAS bachelor's
+2025,62,384,0,0,1,Côte d'Ivoire,UAS bachelor's
+2025,62,388,0,0,1,Jamaica,UAS bachelor's
+2025,62,392,11,13,49,Japan,UAS bachelor's
+2025,62,398,2,6,18,Kazakhstan,UAS bachelor's
+2025,62,400,0,1,3,Jordan,UAS bachelor's
+2025,62,404,128,83,256,Kenya,UAS bachelor's
+2025,62,410,3,12,35,"Korea, Republic of (South Korea)",UAS bachelor's
+2025,62,417,0,0,1,Kyrgyzstan,UAS bachelor's
+2025,62,422,7,2,8,Lebanon,UAS bachelor's
+2025,62,428,21,34,112,Latvia,UAS bachelor's
+2025,62,430,0,1,1,Liberia,UAS bachelor's
+2025,62,440,14,27,85,Lithuania,UAS bachelor's
+2025,62,442,0,0,1,Luxembourg,UAS bachelor's
+2025,62,450,0,0,1,Madagascar,UAS bachelor's
+2025,62,454,2,0,1,Malawi,UAS bachelor's
+2025,62,458,1,5,11,Malaysia,UAS bachelor's
+2025,62,470,7,3,5,Malta,UAS bachelor's
+2025,62,480,0,1,1,Mauritius,UAS bachelor's
+2025,62,484,13,9,49,Mexico,UAS bachelor's
+2025,62,496,0,12,16,Mongolia,UAS bachelor's
+2025,62,498,0,3,4,"Moldova, Republic of",UAS bachelor's
+2025,62,504,45,20,93,Morocco,UAS bachelor's
+2025,62,508,0,0,1,Mozambique,UAS bachelor's
+2025,62,516,1,1,3,Namibia,UAS bachelor's
+2025,62,524,228,1193,2872,Nepal,UAS bachelor's
+2025,62,528,11,9,37,Netherlands,UAS bachelor's
+2025,62,554,0,1,2,New Zealand,UAS bachelor's
+2025,62,558,0,2,4,Nicaragua,UAS bachelor's
+2025,62,562,0,0,1,Niger,UAS bachelor's
+2025,62,566,136,179,671,Nigeria,UAS bachelor's
+2025,62,578,9,2,16,Norway,UAS bachelor's
+2025,62,586,80,413,819,Pakistan,UAS bachelor's
+2025,62,591,0,1,1,Panama,UAS bachelor's
+2025,62,604,0,4,12,Peru,UAS bachelor's
+2025,62,608,103,200,338,Philippines,UAS bachelor's
+2025,62,616,23,40,130,Poland,UAS bachelor's
+2025,62,620,7,11,56,Portugal,UAS bachelor's
+2025,62,642,17,30,87,Romania,UAS bachelor's
+2025,62,643,171,383,1136,Russian Federation,UAS bachelor's
+2025,62,646,6,6,20,Rwanda,UAS bachelor's
+2025,62,678,1,0,1,Sao Tome and Principe,UAS bachelor's
+2025,62,682,1,0,0,Saudi Arabia,UAS bachelor's
+2025,62,686,0,1,1,Senegal,UAS bachelor's
+2025,62,688,0,2,5,Serbia,UAS bachelor's
+2025,62,694,0,1,1,Sierra Leone,UAS bachelor's
+2025,62,702,2,3,9,Singapore,UAS bachelor's
+2025,62,703,32,25,100,Slovakia,UAS bachelor's
+2025,62,704,195,335,982,Viet Nam,UAS bachelor's
+2025,62,705,0,2,5,Slovenia,UAS bachelor's
+2025,62,706,2,9,13,Somalia,UAS bachelor's
+2025,62,710,3,1,4,South Africa,UAS bachelor's
+2025,62,716,10,2,23,Zimbabwe,UAS bachelor's
+2025,62,724,49,46,119,Spain,UAS bachelor's
+2025,62,728,0,1,2,South Sudan,UAS bachelor's
+2025,62,729,1,4,8,Sudan,UAS bachelor's
+2025,62,736,1,0,0,Former Sudan,UAS bachelor's
+2025,62,752,28,58,157,Sweden,UAS bachelor's
+2025,62,756,14,9,19,Switzerland,UAS bachelor's
+2025,62,760,5,13,21,Syrian Arab Republic,UAS bachelor's
+2025,62,764,10,35,106,Thailand,UAS bachelor's
+2025,62,780,0,0,1,Trinidad and Tobago,UAS bachelor's
+2025,62,784,1,0,0,United Arab Emirates,UAS bachelor's
+2025,62,788,1,1,5,Tunisia,UAS bachelor's
+2025,62,792,15,73,153,Türkiye,UAS bachelor's
+2025,62,795,0,2,2,Turkmenistan,UAS bachelor's
+2025,62,800,7,7,24,Uganda,UAS bachelor's
+2025,62,804,16,129,267,Ukraine,UAS bachelor's
+2025,62,807,0,0,1,North Macedonia,UAS bachelor's
+2025,62,818,5,21,54,Egypt,UAS bachelor's
+2025,62,826,19,25,82,United Kingdom,UAS bachelor's
+2025,62,834,5,0,10,"Tanzania, United Republic of",UAS bachelor's
+2025,62,840,20,34,104,United States,UAS bachelor's
+2025,62,858,0,0,2,Uruguay,UAS bachelor's
+2025,62,860,3,7,18,Uzbekistan,UAS bachelor's
+2025,62,862,2,0,5,"Venezuela, Bolivarian Republic of",UAS bachelor's
+2025,62,887,2,2,4,Yemen,UAS bachelor's
+2025,62,891,1,0,0,Former Serbia and Montenegro,UAS bachelor's
+2025,62,894,2,2,10,Zambia,UAS bachelor's
+2025,62,X,3,19,36,Unknown,UAS bachelor's
+2025,63,004,0,0,2,Afghanistan,University bachelor's
+2025,63,008,0,0,1,Albania,University bachelor's
+2025,63,012,0,0,2,Algeria,University bachelor's
+2025,63,031,0,3,9,Azerbaijan,University bachelor's
+2025,63,032,0,1,5,Argentina,University bachelor's
+2025,63,036,1,2,5,Australia,University bachelor's
+2025,63,040,3,1,6,Austria,University bachelor's
+2025,63,050,12,77,291,Bangladesh,University bachelor's
+2025,63,051,0,0,1,Armenia,University bachelor's
+2025,63,056,0,3,7,Belgium,University bachelor's
+2025,63,068,0,1,1,Bolivia,University bachelor's
+2025,63,070,1,0,2,Bosnia and Herzegovina,University bachelor's
+2025,63,076,0,1,6,Brazil,University bachelor's
+2025,63,100,4,21,35,Bulgaria,University bachelor's
+2025,63,104,1,2,9,Myanmar,University bachelor's
+2025,63,112,2,1,4,Belarus,University bachelor's
+2025,63,120,0,0,1,Cameroon,University bachelor's
+2025,63,124,0,5,10,Canada,University bachelor's
+2025,63,144,4,10,26,Sri Lanka,University bachelor's
+2025,63,152,1,1,5,Chile,University bachelor's
+2025,63,156,240,159,697,China,University bachelor's
+2025,63,170,2,1,4,Colombia,University bachelor's
+2025,63,180,1,0,0,"Congo, The Democratic Republic of",University bachelor's
+2025,63,191,0,2,4,Croatia,University bachelor's
+2025,63,192,0,0,1,Cuba,University bachelor's
+2025,63,196,0,4,9,Cyprus,University bachelor's
+2025,63,203,1,4,13,Czechia,University bachelor's
+2025,63,208,2,0,4,Denmark,University bachelor's
+2025,63,218,1,0,1,Ecuador,University bachelor's
+2025,63,231,1,1,5,Ethiopia,University bachelor's
+2025,63,233,19,45,133,Estonia,University bachelor's
+2025,63,250,9,12,28,France,University bachelor's
+2025,63,268,3,4,10,Georgia,University bachelor's
+2025,63,270,0,0,1,Gambia,University bachelor's
+2025,63,276,8,18,47,Germany,University bachelor's
+2025,63,288,0,1,2,Ghana,University bachelor's
+2025,63,300,1,5,12,Greece,University bachelor's
+2025,63,320,0,0,1,Guatemala,University bachelor's
+2025,63,348,10,36,90,Hungary,University bachelor's
+2025,63,352,0,1,4,Iceland,University bachelor's
+2025,63,356,17,39,91,India,University bachelor's
+2025,63,360,4,5,13,Indonesia,University bachelor's
+2025,63,364,3,24,58,"Iran, Islamic Republic of",University bachelor's
+2025,63,368,0,2,5,Iraq,University bachelor's
+2025,63,372,0,1,4,Ireland,University bachelor's
+2025,63,376,0,0,2,Israel,University bachelor's
+2025,63,380,10,15,48,Italy,University bachelor's
+2025,63,392,5,11,30,Japan,University bachelor's
+2025,63,398,10,4,19,Kazakhstan,University bachelor's
+2025,63,400,1,0,3,Jordan,University bachelor's
+2025,63,404,4,0,7,Kenya,University bachelor's
+2025,63,410,4,7,20,"Korea, Republic of (South Korea)",University bachelor's
+2025,63,417,0,2,3,Kyrgyzstan,University bachelor's
+2025,63,422,0,1,2,Lebanon,University bachelor's
+2025,63,426,0,0,1,Lesotho,University bachelor's
+2025,63,428,8,24,49,Latvia,University bachelor's
+2025,63,440,7,15,36,Lithuania,University bachelor's
+2025,63,442,0,0,2,Luxembourg,University bachelor's
+2025,63,458,1,1,3,Malaysia,University bachelor's
+2025,63,470,0,1,1,Malta,University bachelor's
+2025,63,480,1,0,1,Mauritius,University bachelor's
+2025,63,484,1,0,2,Mexico,University bachelor's
+2025,63,496,3,18,29,Mongolia,University bachelor's
+2025,63,498,0,1,1,"Moldova, Republic of",University bachelor's
+2025,63,504,1,5,9,Morocco,University bachelor's
+2025,63,508,0,3,3,Mozambique,University bachelor's
+2025,63,524,2,16,120,Nepal,University bachelor's
+2025,63,528,4,5,16,Netherlands,University bachelor's
+2025,63,554,1,0,2,New Zealand,University bachelor's
+2025,63,558,0,0,1,Nicaragua,University bachelor's
+2025,63,566,3,26,48,Nigeria,University bachelor's
+2025,63,578,1,1,8,Norway,University bachelor's
+2025,63,586,3,49,98,Pakistan,University bachelor's
+2025,63,591,0,0,1,Panama,University bachelor's
+2025,63,604,0,1,3,Peru,University bachelor's
+2025,63,608,2,3,8,Philippines,University bachelor's
+2025,63,616,14,28,69,Poland,University bachelor's
+2025,63,620,4,5,15,Portugal,University bachelor's
+2025,63,642,8,18,71,Romania,University bachelor's
+2025,63,643,30,73,190,Russian Federation,University bachelor's
+2025,63,646,1,1,3,Rwanda,University bachelor's
+2025,63,682,0,0,1,Saudi Arabia,University bachelor's
+2025,63,688,0,2,3,Serbia,University bachelor's
+2025,63,702,1,3,7,Singapore,University bachelor's
+2025,63,703,4,13,29,Slovakia,University bachelor's
+2025,63,704,76,161,444,Viet Nam,University bachelor's
+2025,63,705,1,0,2,Slovenia,University bachelor's
+2025,63,710,0,0,1,South Africa,University bachelor's
+2025,63,724,7,6,24,Spain,University bachelor's
+2025,63,728,0,0,1,South Sudan,University bachelor's
+2025,63,729,0,1,1,Sudan,University bachelor's
+2025,63,752,24,26,95,Sweden,University bachelor's
+2025,63,756,0,1,3,Switzerland,University bachelor's
+2025,63,760,0,0,3,Syrian Arab Republic,University bachelor's
+2025,63,764,5,8,19,Thailand,University bachelor's
+2025,63,788,0,0,2,Tunisia,University bachelor's
+2025,63,792,5,61,106,Türkiye,University bachelor's
+2025,63,800,0,1,2,Uganda,University bachelor's
+2025,63,804,1,18,32,Ukraine,University bachelor's
+2025,63,807,0,0,1,North Macedonia,University bachelor's
+2025,63,818,1,5,12,Egypt,University bachelor's
+2025,63,826,3,0,4,United Kingdom,University bachelor's
+2025,63,834,1,1,5,"Tanzania, United Republic of",University bachelor's
+2025,63,840,5,17,32,United States,University bachelor's
+2025,63,860,0,6,12,Uzbekistan,University bachelor's
+2025,63,862,0,1,1,"Venezuela, Bolivarian Republic of",University bachelor's
+2025,63,887,0,1,1,Yemen,University bachelor's
+2025,63,X,1,1,6,Unknown,University bachelor's
+2025,71,004,1,7,8,Afghanistan,UAS master's
+2025,71,008,1,3,4,Albania,UAS master's
+2025,71,012,0,3,4,Algeria,UAS master's
+2025,71,031,0,0,2,Azerbaijan,UAS master's
+2025,71,032,1,0,1,Argentina,UAS master's
+2025,71,036,1,3,3,Australia,UAS master's
+2025,71,040,3,11,20,Austria,UAS master's
+2025,71,050,203,146,285,Bangladesh,UAS master's
+2025,71,056,2,10,16,Belgium,UAS master's
+2025,71,070,1,1,2,Bosnia and Herzegovina,UAS master's
+2025,71,076,4,6,13,Brazil,UAS master's
+2025,71,100,7,3,11,Bulgaria,UAS master's
+2025,71,104,2,4,5,Myanmar,UAS master's
+2025,71,108,0,0,1,Burundi,UAS master's
+2025,71,112,1,0,0,Belarus,UAS master's
+2025,71,116,0,1,1,Cambodia,UAS master's
+2025,71,120,1,4,10,Cameroon,UAS master's
+2025,71,124,1,3,8,Canada,UAS master's
+2025,71,132,0,0,2,Cabo Verde,UAS master's
+2025,71,144,40,51,82,Sri Lanka,UAS master's
+2025,71,152,1,3,3,Chile,UAS master's
+2025,71,156,29,27,61,China,UAS master's
+2025,71,158,2,1,2,Taiwan,UAS master's
+2025,71,170,1,1,1,Colombia,UAS master's
+2025,71,180,0,1,1,"Congo, The Democratic Republic of",UAS master's
+2025,71,191,0,0,2,Croatia,UAS master's
+2025,71,192,0,0,1,Cuba,UAS master's
+2025,71,196,1,0,3,Cyprus,UAS master's
+2025,71,203,1,6,11,Czechia,UAS master's
+2025,71,208,1,1,7,Denmark,UAS master's
+2025,71,214,1,1,1,Dominican Republic,UAS master's
+2025,71,218,0,0,2,Ecuador,UAS master's
+2025,71,226,0,0,1,Equatorial Guinea,UAS master's
+2025,71,231,1,3,12,Ethiopia,UAS master's
+2025,71,232,0,0,1,Eritrea,UAS master's
+2025,71,233,8,30,53,Estonia,UAS master's
+2025,71,234,0,0,1,Faroe Islands,UAS master's
+2025,71,250,4,10,26,France,UAS master's
+2025,71,268,2,0,2,Georgia,UAS master's
+2025,71,270,1,0,1,Gambia,UAS master's
+2025,71,275,1,0,1,Palestine,UAS master's
+2025,71,276,23,36,67,Germany,UAS master's
+2025,71,288,5,6,20,Ghana,UAS master's
+2025,71,300,13,71,116,Greece,UAS master's
+2025,71,340,0,1,1,Honduras,UAS master's
+2025,71,348,7,10,27,Hungary,UAS master's
+2025,71,352,1,1,2,Iceland,UAS master's
+2025,71,356,186,150,315,India,UAS master's
+2025,71,360,0,3,5,Indonesia,UAS master's
+2025,71,364,42,63,99,"Iran, Islamic Republic of",UAS master's
+2025,71,368,4,1,2,Iraq,UAS master's
+2025,71,372,3,11,20,Ireland,UAS master's
+2025,71,376,1,1,2,Israel,UAS master's
+2025,71,380,12,29,55,Italy,UAS master's
+2025,71,392,1,2,3,Japan,UAS master's
+2025,71,398,5,1,4,Kazakhstan,UAS master's
+2025,71,400,2,0,2,Jordan,UAS master's
+2025,71,404,3,2,4,Kenya,UAS master's
+2025,71,410,0,4,4,"Korea, Republic of (South Korea)",UAS master's
+2025,71,417,0,1,1,Kyrgyzstan,UAS master's
+2025,71,422,1,0,0,Lebanon,UAS master's
+2025,71,428,8,8,15,Latvia,UAS master's
+2025,71,430,0,0,1,Liberia,UAS master's
+2025,71,434,1,1,1,Libya,UAS master's
+2025,71,440,7,7,13,Lithuania,UAS master's
+2025,71,442,1,1,1,Luxembourg,UAS master's
+2025,71,454,0,0,1,Malawi,UAS master's
+2025,71,458,0,1,1,Malaysia,UAS master's
+2025,71,470,0,1,1,Malta,UAS master's
+2025,71,484,8,3,12,Mexico,UAS master's
+2025,71,496,1,3,5,Mongolia,UAS master's
+2025,71,498,1,0,2,"Moldova, Republic of",UAS master's
+2025,71,504,3,2,9,Morocco,UAS master's
+2025,71,524,119,61,146,Nepal,UAS master's
+2025,71,528,7,6,20,Netherlands,UAS master's
+2025,71,558,0,1,1,Nicaragua,UAS master's
+2025,71,566,36,22,87,Nigeria,UAS master's
+2025,71,578,4,7,15,Norway,UAS master's
+2025,71,586,61,83,163,Pakistan,UAS master's
+2025,71,604,2,2,3,Peru,UAS master's
+2025,71,608,14,15,28,Philippines,UAS master's
+2025,71,616,4,8,29,Poland,UAS master's
+2025,71,620,6,73,164,Portugal,UAS master's
+2025,71,642,5,10,17,Romania,UAS master's
+2025,71,643,19,34,66,Russian Federation,UAS master's
+2025,71,646,0,1,2,Rwanda,UAS master's
+2025,71,678,0,0,1,Sao Tome and Principe,UAS master's
+2025,71,694,0,0,1,Sierra Leone,UAS master's
+2025,71,702,0,0,1,Singapore,UAS master's
+2025,71,703,1,3,9,Slovakia,UAS master's
+2025,71,704,15,29,63,Viet Nam,UAS master's
+2025,71,705,0,5,5,Slovenia,UAS master's
+2025,71,710,3,2,5,South Africa,UAS master's
+2025,71,716,3,0,0,Zimbabwe,UAS master's
+2025,71,724,16,12,41,Spain,UAS master's
+2025,71,729,0,1,1,Sudan,UAS master's
+2025,71,752,3,8,15,Sweden,UAS master's
+2025,71,756,1,4,7,Switzerland,UAS master's
+2025,71,760,1,1,3,Syrian Arab Republic,UAS master's
+2025,71,764,5,2,5,Thailand,UAS master's
+2025,71,780,1,0,0,Trinidad and Tobago,UAS master's
+2025,71,788,0,0,3,Tunisia,UAS master's
+2025,71,792,3,7,12,Türkiye,UAS master's
+2025,71,795,0,0,2,Turkmenistan,UAS master's
+2025,71,800,1,1,2,Uganda,UAS master's
+2025,71,804,4,4,9,Ukraine,UAS master's
+2025,71,818,9,7,28,Egypt,UAS master's
+2025,71,826,6,9,25,United Kingdom,UAS master's
+2025,71,834,0,0,1,"Tanzania, United Republic of",UAS master's
+2025,71,840,5,7,14,United States,UAS master's
+2025,71,860,0,0,1,Uzbekistan,UAS master's
+2025,71,862,2,2,2,"Venezuela, Bolivarian Republic of",UAS master's
+2025,71,894,1,3,5,Zambia,UAS master's
+2025,71,X,0,2,4,Unknown,UAS master's
+2025,72,004,4,7,17,Afghanistan,University master's
+2025,72,008,3,5,6,Albania,University master's
+2025,72,012,10,2,17,Algeria,University master's
+2025,72,024,0,1,1,Angola,University master's
+2025,72,031,12,5,17,Azerbaijan,University master's
+2025,72,032,6,4,8,Argentina,University master's
+2025,72,036,4,9,23,Australia,University master's
+2025,72,040,10,10,30,Austria,University master's
+2025,72,048,1,0,0,Bahrain,University master's
+2025,72,050,420,339,1018,Bangladesh,University master's
+2025,72,051,2,0,3,Armenia,University master's
+2025,72,052,0,0,1,Barbados,University master's
+2025,72,056,13,9,18,Belgium,University master's
+2025,72,064,0,0,2,Bhutan,University master's
+2025,72,068,3,0,4,Bolivia,University master's
+2025,72,070,6,2,8,Bosnia and Herzegovina,University master's
+2025,72,076,24,18,53,Brazil,University master's
+2025,72,084,0,0,1,Belize,University master's
+2025,72,100,6,7,22,Bulgaria,University master's
+2025,72,104,11,3,11,Myanmar,University master's
+2025,72,112,2,0,5,Belarus,University master's
+2025,72,116,0,1,1,Cambodia,University master's
+2025,72,120,7,19,37,Cameroon,University master's
+2025,72,124,10,11,25,Canada,University master's
+2025,72,144,288,151,460,Sri Lanka,University master's
+2025,72,152,3,5,16,Chile,University master's
+2025,72,156,402,231,811,China,University master's
+2025,72,158,1,6,8,Taiwan,University master's
+2025,72,170,18,18,43,Colombia,University master's
+2025,72,178,0,0,1,Congo (Congo-Brazzaville),University master's
+2025,72,180,1,0,5,"Congo, The Democratic Republic of",University master's
+2025,72,188,1,2,4,Costa Rica,University master's
+2025,72,191,3,7,17,Croatia,University master's
+2025,72,192,1,1,1,Cuba,University master's
+2025,72,196,4,2,8,Cyprus,University master's
+2025,72,203,10,7,28,Czechia,University master's
+2025,72,204,1,0,1,Benin,University master's
+2025,72,208,13,6,25,Denmark,University master's
+2025,72,214,1,0,0,Dominican Republic,University master's
+2025,72,218,6,6,11,Ecuador,University master's
+2025,72,231,17,24,66,Ethiopia,University master's
+2025,72,232,2,4,5,Eritrea,University master's
+2025,72,233,31,32,123,Estonia,University master's
+2025,72,250,66,44,108,France,University master's
+2025,72,268,6,6,12,Georgia,University master's
+2025,72,270,3,3,6,Gambia,University master's
+2025,72,275,1,1,3,Palestine,University master's
+2025,72,276,121,130,335,Germany,University master's
+2025,72,288,37,50,106,Ghana,University master's
+2025,72,300,19,25,71,Greece,University master's
+2025,72,320,1,2,4,Guatemala,University master's
+2025,72,340,0,1,5,Honduras,University master's
+2025,72,344,1,2,2,Hong Kong,University master's
+2025,72,348,31,27,94,Hungary,University master's
+2025,72,352,5,4,10,Iceland,University master's
+2025,72,356,199,251,566,India,University master's
+2025,72,360,29,20,58,Indonesia,University master's
+2025,72,364,161,197,419,"Iran, Islamic Republic of",University master's
+2025,72,368,2,2,8,Iraq,University master's
+2025,72,372,14,11,43,Ireland,University master's
+2025,72,376,1,1,3,Israel,University master's
+2025,72,380,81,90,207,Italy,University master's
+2025,72,388,0,2,2,Jamaica,University master's
+2025,72,392,24,24,72,Japan,University master's
+2025,72,398,16,16,40,Kazakhstan,University master's
+2025,72,400,1,2,9,Jordan,University master's
+2025,72,404,7,12,30,Kenya,University master's
+2025,72,410,17,19,49,"Korea, Republic of (South Korea)",University master's
+2025,72,417,1,3,4,Kyrgyzstan,University master's
+2025,72,418,1,0,1,Lao People's Democratic Republic,University master's
+2025,72,422,4,4,9,Lebanon,University master's
+2025,72,426,0,0,1,Lesotho,University master's
+2025,72,428,11,22,53,Latvia,University master's
+2025,72,430,1,0,1,Liberia,University master's
+2025,72,434,1,1,1,Libya,University master's
+2025,72,440,10,7,26,Lithuania,University master's
+2025,72,442,2,3,4,Luxembourg,University master's
+2025,72,450,0,0,1,Madagascar,University master's
+2025,72,454,0,1,2,Malawi,University master's
+2025,72,458,3,5,9,Malaysia,University master's
+2025,72,470,1,0,0,Malta,University master's
+2025,72,480,1,1,1,Mauritius,University master's
+2025,72,484,19,23,64,Mexico,University master's
+2025,72,496,5,2,8,Mongolia,University master's
+2025,72,498,0,0,1,"Moldova, Republic of",University master's
+2025,72,499,0,0,1,Montenegro,University master's
+2025,72,504,6,19,34,Morocco,University master's
+2025,72,516,1,2,3,Namibia,University master's
+2025,72,524,81,104,363,Nepal,University master's
+2025,72,528,45,41,88,Netherlands,University master's
+2025,72,554,0,0,2,New Zealand,University master's
+2025,72,558,1,2,4,Nicaragua,University master's
+2025,72,566,86,164,332,Nigeria,University master's
+2025,72,578,11,4,22,Norway,University master's
+2025,72,586,543,387,1255,Pakistan,University master's
+2025,72,591,2,1,2,Panama,University master's
+2025,72,600,2,1,3,Paraguay,University master's
+2025,72,604,6,7,24,Peru,University master's
+2025,72,608,13,17,43,Philippines,University master's
+2025,72,616,29,33,105,Poland,University master's
+2025,72,620,20,21,63,Portugal,University master's
+2025,72,630,1,0,0,Puerto Rico,University master's
+2025,72,642,14,19,58,Romania,University master's
+2025,72,643,94,65,209,Russian Federation,University master's
+2025,72,646,1,5,12,Rwanda,University master's
+2025,72,682,2,0,2,Saudi Arabia,University master's
+2025,72,686,0,1,1,Senegal,University master's
+2025,72,688,3,3,9,Serbia,University master's
+2025,72,694,1,1,1,Sierra Leone,University master's
+2025,72,702,4,3,13,Singapore,University master's
+2025,72,703,13,9,33,Slovakia,University master's
+2025,72,704,127,109,495,Viet Nam,University master's
+2025,72,705,10,3,18,Slovenia,University master's
+2025,72,706,0,2,2,Somalia,University master's
+2025,72,710,3,0,1,South Africa,University master's
+2025,72,716,3,8,10,Zimbabwe,University master's
+2025,72,724,64,46,165,Spain,University master's
+2025,72,729,4,4,8,Sudan,University master's
+2025,72,752,19,23,69,Sweden,University master's
+2025,72,756,14,8,21,Switzerland,University master's
+2025,72,760,1,1,4,Syrian Arab Republic,University master's
+2025,72,762,0,0,2,Tajikistan,University master's
+2025,72,764,15,7,29,Thailand,University master's
+2025,72,780,2,0,4,Trinidad and Tobago,University master's
+2025,72,788,1,0,3,Tunisia,University master's
+2025,72,792,66,39,139,Türkiye,University master's
+2025,72,800,6,3,14,Uganda,University master's
+2025,72,804,7,27,55,Ukraine,University master's
+2025,72,807,2,0,1,North Macedonia,University master's
+2025,72,818,22,18,58,Egypt,University master's
+2025,72,826,23,18,64,United Kingdom,University master's
+2025,72,834,3,1,7,"Tanzania, United Republic of",University master's
+2025,72,840,60,76,180,United States,University master's
+2025,72,858,1,0,2,Uruguay,University master's
+2025,72,860,2,3,8,Uzbekistan,University master's
+2025,72,862,1,1,3,"Venezuela, Bolivarian Republic of",University master's
+2025,72,887,4,1,4,Yemen,University master's
+2025,72,894,3,4,6,Zambia,University master's
+2025,72,X,4,3,9,Unknown,University master's
+2025,82,004,0,1,5,Afghanistan,Doctoral
+2025,82,008,0,0,13,Albania,Doctoral
+2025,82,012,4,2,22,Algeria,Doctoral
+2025,82,024,0,0,1,Angola,Doctoral
+2025,82,031,2,2,13,Azerbaijan,Doctoral
+2025,82,032,2,0,6,Argentina,Doctoral
+2025,82,036,2,1,12,Australia,Doctoral
+2025,82,040,5,2,26,Austria,Doctoral
+2025,82,048,0,1,2,Bahrain,Doctoral
+2025,82,050,9,53,176,Bangladesh,Doctoral
+2025,82,051,0,0,3,Armenia,Doctoral
+2025,82,056,4,2,24,Belgium,Doctoral
+2025,82,068,1,1,6,Bolivia,Doctoral
+2025,82,070,0,0,4,Bosnia and Herzegovina,Doctoral
+2025,82,072,0,0,2,Botswana,Doctoral
+2025,82,076,9,18,84,Brazil,Doctoral
+2025,82,100,0,3,7,Bulgaria,Doctoral
+2025,82,104,0,1,3,Myanmar,Doctoral
+2025,82,112,2,2,6,Belarus,Doctoral
+2025,82,120,0,4,14,Cameroon,Doctoral
+2025,82,124,5,7,34,Canada,Doctoral
+2025,82,144,10,46,132,Sri Lanka,Doctoral
+2025,82,148,0,0,1,Chad,Doctoral
+2025,82,152,5,4,29,Chile,Doctoral
+2025,82,156,113,191,936,China,Doctoral
+2025,82,158,0,0,2,Taiwan,Doctoral
+2025,82,170,2,7,43,Colombia,Doctoral
+2025,82,180,0,1,2,"Congo, The Democratic Republic of",Doctoral
+2025,82,188,0,4,5,Costa Rica,Doctoral
+2025,82,191,1,0,7,Croatia,Doctoral
+2025,82,192,4,0,6,Cuba,Doctoral
+2025,82,196,2,1,10,Cyprus,Doctoral
+2025,82,203,4,4,35,Czechia,Doctoral
+2025,82,208,4,1,19,Denmark,Doctoral
+2025,82,214,1,0,2,Dominican Republic,Doctoral
+2025,82,218,1,2,11,Ecuador,Doctoral
+2025,82,222,1,1,2,El Salvador,Doctoral
+2025,82,231,7,8,36,Ethiopia,Doctoral
+2025,82,232,2,1,4,Eritrea,Doctoral
+2025,82,233,9,10,67,Estonia,Doctoral
+2025,82,250,19,15,89,France,Doctoral
+2025,82,268,0,5,8,Georgia,Doctoral
+2025,82,270,0,0,1,Gambia,Doctoral
+2025,82,275,0,0,2,Palestine,Doctoral
+2025,82,276,27,57,269,Germany,Doctoral
+2025,82,288,9,11,67,Ghana,Doctoral
+2025,82,300,9,15,68,Greece,Doctoral
+2025,82,340,1,1,2,Honduras,Doctoral
+2025,82,344,1,1,3,Hong Kong,Doctoral
+2025,82,348,3,5,29,Hungary,Doctoral
+2025,82,352,0,0,3,Iceland,Doctoral
+2025,82,356,56,107,544,India,Doctoral
+2025,82,360,5,15,66,Indonesia,Doctoral
+2025,82,364,53,135,647,"Iran, Islamic Republic of",Doctoral
+2025,82,368,1,0,9,Iraq,Doctoral
+2025,82,372,2,4,17,Ireland,Doctoral
+2025,82,376,3,1,13,Israel,Doctoral
+2025,82,380,23,46,211,Italy,Doctoral
+2025,82,388,1,0,2,Jamaica,Doctoral
+2025,82,392,2,5,28,Japan,Doctoral
+2025,82,398,2,5,18,Kazakhstan,Doctoral
+2025,82,400,1,3,12,Jordan,Doctoral
+2025,82,404,3,4,27,Kenya,Doctoral
+2025,82,410,4,3,42,"Korea, Republic of (South Korea)",Doctoral
+2025,82,414,0,0,1,Kuwait,Doctoral
+2025,82,417,0,0,2,Kyrgyzstan,Doctoral
+2025,82,422,2,5,21,Lebanon,Doctoral
+2025,82,428,0,2,16,Latvia,Doctoral
+2025,82,434,1,0,4,Libya,Doctoral
+2025,82,438,0,0,1,Liechtenstein,Doctoral
+2025,82,440,3,9,37,Lithuania,Doctoral
+2025,82,442,0,0,3,Luxembourg,Doctoral
+2025,82,454,0,1,4,Malawi,Doctoral
+2025,82,458,0,0,12,Malaysia,Doctoral
+2025,82,462,0,0,2,Maldives,Doctoral
+2025,82,466,0,0,1,Mali,Doctoral
+2025,82,470,0,1,6,Malta,Doctoral
+2025,82,484,3,7,43,Mexico,Doctoral
+2025,82,496,0,0,3,Mongolia,Doctoral
+2025,82,498,1,0,0,"Moldova, Republic of",Doctoral
+2025,82,499,1,2,2,Montenegro,Doctoral
+2025,82,504,1,4,23,Morocco,Doctoral
+2025,82,508,0,0,1,Mozambique,Doctoral
+2025,82,512,0,0,3,Oman,Doctoral
+2025,82,516,2,1,5,Namibia,Doctoral
+2025,82,524,11,8,84,Nepal,Doctoral
+2025,82,528,8,7,44,Netherlands,Doctoral
+2025,82,554,1,1,5,New Zealand,Doctoral
+2025,82,566,12,22,95,Nigeria,Doctoral
+2025,82,578,2,5,23,Norway,Doctoral
+2025,82,586,20,82,371,Pakistan,Doctoral
+2025,82,600,0,0,1,Paraguay,Doctoral
+2025,82,604,0,1,12,Peru,Doctoral
+2025,82,608,0,3,24,Philippines,Doctoral
+2025,82,616,6,12,52,Poland,Doctoral
+2025,82,620,4,6,48,Portugal,Doctoral
+2025,82,642,5,2,25,Romania,Doctoral
+2025,82,643,29,34,255,Russian Federation,Doctoral
+2025,82,646,0,0,3,Rwanda,Doctoral
+2025,82,682,0,0,2,Saudi Arabia,Doctoral
+2025,82,686,0,0,1,Senegal,Doctoral
+2025,82,688,0,3,23,Serbia,Doctoral
+2025,82,694,1,0,1,Sierra Leone,Doctoral
+2025,82,702,0,3,15,Singapore,Doctoral
+2025,82,703,2,4,15,Slovakia,Doctoral
+2025,82,704,5,22,102,Viet Nam,Doctoral
+2025,82,705,0,2,9,Slovenia,Doctoral
+2025,82,710,1,3,14,South Africa,Doctoral
+2025,82,716,0,3,6,Zimbabwe,Doctoral
+2025,82,724,21,22,135,Spain,Doctoral
+2025,82,729,1,2,8,Sudan,Doctoral
+2025,82,752,13,11,124,Sweden,Doctoral
+2025,82,756,2,4,17,Switzerland,Doctoral
+2025,82,760,0,1,14,Syrian Arab Republic,Doctoral
+2025,82,764,1,3,12,Thailand,Doctoral
+2025,82,768,0,0,1,Togo,Doctoral
+2025,82,780,1,0,4,Trinidad and Tobago,Doctoral
+2025,82,784,0,0,2,United Arab Emirates,Doctoral
+2025,82,788,1,1,4,Tunisia,Doctoral
+2025,82,792,9,30,141,Türkiye,Doctoral
+2025,82,795,0,0,1,Turkmenistan,Doctoral
+2025,82,800,1,7,23,Uganda,Doctoral
+2025,82,804,5,13,56,Ukraine,Doctoral
+2025,82,807,1,0,1,North Macedonia,Doctoral
+2025,82,818,7,14,95,Egypt,Doctoral
+2025,82,826,10,6,82,United Kingdom,Doctoral
+2025,82,834,1,1,28,"Tanzania, United Republic of",Doctoral
+2025,82,840,21,30,121,United States,Doctoral
+2025,82,854,1,0,1,Burkina Faso,Doctoral
+2025,82,858,0,0,2,Uruguay,Doctoral
+2025,82,860,0,1,6,Uzbekistan,Doctoral
+2025,82,862,1,0,2,"Venezuela, Bolivarian Republic of",Doctoral
+2025,82,887,1,2,5,Yemen,Doctoral
+2025,82,894,0,1,9,Zambia,Doctoral
+2025,82,X,2,1,13,Unknown,Doctoral
