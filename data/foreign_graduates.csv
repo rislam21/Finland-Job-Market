@@ -1,0 +1,1171 @@
+year,level_code,field_code,field,citizenship,degrees,new_students,students,level
+2020,62,00,00 Generic programmes and qualifications,All,0,0,0,UAS bachelor's
+2020,62,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS bachelor's
+2020,62,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS bachelor's
+2020,62,01,01 Education,All,279,297,1245,UAS bachelor's
+2020,62,01,01 Education,Finnish,273,293,1208,UAS bachelor's
+2020,62,01,01 Education,Foreign,6,4,37,UAS bachelor's
+2020,62,02,02 Arts and humanities,All,1270,1788,7063,UAS bachelor's
+2020,62,02,02 Arts and humanities,Finnish,1233,1720,6843,UAS bachelor's
+2020,62,02,02 Arts and humanities,Foreign,37,68,220,UAS bachelor's
+2020,62,03,"03 Social sciences, journalism and information",All,59,38,177,UAS bachelor's
+2020,62,03,"03 Social sciences, journalism and information",Finnish,59,38,177,UAS bachelor's
+2020,62,03,"03 Social sciences, journalism and information",Foreign,0,0,0,UAS bachelor's
+2020,62,04,"04 Business, administration and law",All,5443,7998,27171,UAS bachelor's
+2020,62,04,"04 Business, administration and law",Finnish,4688,7099,24202,UAS bachelor's
+2020,62,04,"04 Business, administration and law",Foreign,751,893,2954,UAS bachelor's
+2020,62,05,"05 Natural sciences, mathematics and statistics",All,43,99,295,UAS bachelor's
+2020,62,05,"05 Natural sciences, mathematics and statistics",Finnish,38,86,274,UAS bachelor's
+2020,62,05,"05 Natural sciences, mathematics and statistics",Foreign,5,13,21,UAS bachelor's
+2020,62,06,06 Information and Communication Technologies (ICT),All,1839,4458,14456,UAS bachelor's
+2020,62,06,06 Information and Communication Technologies (ICT),Finnish,1528,3815,12665,UAS bachelor's
+2020,62,06,06 Information and Communication Technologies (ICT),Foreign,311,641,1785,UAS bachelor's
+2020,62,07,"07 Engineering, manufacturing and construction",All,4710,9221,31611,UAS bachelor's
+2020,62,07,"07 Engineering, manufacturing and construction",Finnish,4360,8795,30216,UAS bachelor's
+2020,62,07,"07 Engineering, manufacturing and construction",Foreign,346,424,1386,UAS bachelor's
+2020,62,08,"08 Agriculture, forestry, fisheries and veterinary",All,489,996,3238,UAS bachelor's
+2020,62,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,488,993,3231,UAS bachelor's
+2020,62,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,1,3,7,UAS bachelor's
+2020,62,09,09 Health and welfare,All,8690,12141,38371,UAS bachelor's
+2020,62,09,09 Health and welfare,Finnish,8454,11640,36999,UAS bachelor's
+2020,62,09,09 Health and welfare,Foreign,235,501,1371,UAS bachelor's
+2020,62,10,10 Services,All,2020,2667,9140,UAS bachelor's
+2020,62,10,10 Services,Finnish,1834,2419,8398,UAS bachelor's
+2020,62,10,10 Services,Foreign,186,248,742,UAS bachelor's
+2020,62,SSS,Total,All,24842,39703,132767,UAS bachelor's
+2020,62,SSS,Total,Finnish,22955,36898,124213,UAS bachelor's
+2020,62,SSS,Total,Foreign,1878,2795,8523,UAS bachelor's
+2020,62,X,X Unknown,All,0,0,0,UAS bachelor's
+2020,62,X,X Unknown,Finnish,0,0,0,UAS bachelor's
+2020,62,X,X Unknown,Foreign,0,0,0,UAS bachelor's
+2020,63,00,00 Generic programmes and qualifications,All,0,0,0,University bachelor's
+2020,63,00,00 Generic programmes and qualifications,Finnish,0,0,0,University bachelor's
+2020,63,00,00 Generic programmes and qualifications,Foreign,0,0,0,University bachelor's
+2020,63,01,01 Education,All,2153,2594,9133,University bachelor's
+2020,63,01,01 Education,Finnish,2146,2565,9056,University bachelor's
+2020,63,01,01 Education,Foreign,7,29,77,University bachelor's
+2020,63,02,02 Arts and humanities,All,2377,2909,12852,University bachelor's
+2020,63,02,02 Arts and humanities,Finnish,2343,2832,12607,University bachelor's
+2020,63,02,02 Arts and humanities,Foreign,34,76,244,University bachelor's
+2020,63,03,"03 Social sciences, journalism and information",All,2096,2412,9465,University bachelor's
+2020,63,03,"03 Social sciences, journalism and information",Finnish,2091,2405,9437,University bachelor's
+2020,63,03,"03 Social sciences, journalism and information",Foreign,5,7,27,University bachelor's
+2020,63,04,"04 Business, administration and law",All,2912,3404,12386,University bachelor's
+2020,63,04,"04 Business, administration and law",Finnish,2884,3370,12286,University bachelor's
+2020,63,04,"04 Business, administration and law",Foreign,28,34,100,University bachelor's
+2020,63,05,"05 Natural sciences, mathematics and statistics",All,1531,1978,8828,University bachelor's
+2020,63,05,"05 Natural sciences, mathematics and statistics",Finnish,1525,1948,8752,University bachelor's
+2020,63,05,"05 Natural sciences, mathematics and statistics",Foreign,6,30,76,University bachelor's
+2020,63,06,06 Information and Communication Technologies (ICT),All,1094,2018,8739,University bachelor's
+2020,63,06,06 Information and Communication Technologies (ICT),Finnish,1088,1932,8374,University bachelor's
+2020,63,06,06 Information and Communication Technologies (ICT),Foreign,6,86,365,University bachelor's
+2020,63,07,"07 Engineering, manufacturing and construction",All,1735,3055,11818,University bachelor's
+2020,63,07,"07 Engineering, manufacturing and construction",Finnish,1716,2981,11624,University bachelor's
+2020,63,07,"07 Engineering, manufacturing and construction",Foreign,19,74,194,University bachelor's
+2020,63,08,"08 Agriculture, forestry, fisheries and veterinary",All,422,329,1449,University bachelor's
+2020,63,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,422,329,1446,University bachelor's
+2020,63,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,0,3,University bachelor's
+2020,63,09,09 Health and welfare,All,642,718,2194,University bachelor's
+2020,63,09,09 Health and welfare,Finnish,640,714,2185,University bachelor's
+2020,63,09,09 Health and welfare,Foreign,2,4,9,University bachelor's
+2020,63,10,10 Services,All,284,307,1011,University bachelor's
+2020,63,10,10 Services,Finnish,284,307,1011,University bachelor's
+2020,63,10,10 Services,Foreign,0,0,0,University bachelor's
+2020,63,SSS,Total,All,15246,19724,77875,University bachelor's
+2020,63,SSS,Total,Finnish,15139,19383,76778,University bachelor's
+2020,63,SSS,Total,Foreign,107,340,1095,University bachelor's
+2020,63,X,X Unknown,All,0,0,0,University bachelor's
+2020,63,X,X Unknown,Finnish,0,0,0,University bachelor's
+2020,63,X,X Unknown,Foreign,0,0,0,University bachelor's
+2020,71,00,00 Generic programmes and qualifications,All,0,0,0,UAS master's
+2020,71,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS master's
+2020,71,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS master's
+2020,71,01,01 Education,All,41,64,118,UAS master's
+2020,71,01,01 Education,Finnish,39,64,118,UAS master's
+2020,71,01,01 Education,Foreign,2,0,0,UAS master's
+2020,71,02,02 Arts and humanities,All,249,397,878,UAS master's
+2020,71,02,02 Arts and humanities,Finnish,232,369,812,UAS master's
+2020,71,02,02 Arts and humanities,Foreign,17,28,66,UAS master's
+2020,71,03,"03 Social sciences, journalism and information",All,0,0,1,UAS master's
+2020,71,03,"03 Social sciences, journalism and information",Finnish,0,0,1,UAS master's
+2020,71,03,"03 Social sciences, journalism and information",Foreign,0,0,0,UAS master's
+2020,71,04,"04 Business, administration and law",All,1000,1723,4349,UAS master's
+2020,71,04,"04 Business, administration and law",Finnish,900,1546,3957,UAS master's
+2020,71,04,"04 Business, administration and law",Foreign,100,176,390,UAS master's
+2020,71,05,"05 Natural sciences, mathematics and statistics",All,2,2,9,UAS master's
+2020,71,05,"05 Natural sciences, mathematics and statistics",Finnish,2,2,9,UAS master's
+2020,71,05,"05 Natural sciences, mathematics and statistics",Foreign,0,0,0,UAS master's
+2020,71,06,06 Information and Communication Technologies (ICT),All,230,404,987,UAS master's
+2020,71,06,06 Information and Communication Technologies (ICT),Finnish,200,354,872,UAS master's
+2020,71,06,06 Information and Communication Technologies (ICT),Foreign,30,50,115,UAS master's
+2020,71,07,"07 Engineering, manufacturing and construction",All,620,1252,2799,UAS master's
+2020,71,07,"07 Engineering, manufacturing and construction",Finnish,582,1138,2581,UAS master's
+2020,71,07,"07 Engineering, manufacturing and construction",Foreign,38,113,217,UAS master's
+2020,71,08,"08 Agriculture, forestry, fisheries and veterinary",All,44,108,246,UAS master's
+2020,71,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,44,106,244,UAS master's
+2020,71,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,2,2,UAS master's
+2020,71,09,09 Health and welfare,All,1350,2333,5397,UAS master's
+2020,71,09,09 Health and welfare,Finnish,1320,2298,5319,UAS master's
+2020,71,09,09 Health and welfare,Foreign,30,35,78,UAS master's
+2020,71,10,10 Services,All,357,475,1244,UAS master's
+2020,71,10,10 Services,Finnish,324,434,1185,UAS master's
+2020,71,10,10 Services,Foreign,33,41,59,UAS master's
+2020,71,SSS,Total,All,3893,6758,16028,UAS master's
+2020,71,SSS,Total,Finnish,3643,6311,15098,UAS master's
+2020,71,SSS,Total,Foreign,250,445,927,UAS master's
+2020,71,X,X Unknown,All,0,0,0,UAS master's
+2020,71,X,X Unknown,Finnish,0,0,0,UAS master's
+2020,71,X,X Unknown,Foreign,0,0,0,UAS master's
+2020,72,00,00 Generic programmes and qualifications,All,0,0,0,University master's
+2020,72,00,00 Generic programmes and qualifications,Finnish,0,0,0,University master's
+2020,72,00,00 Generic programmes and qualifications,Foreign,0,0,0,University master's
+2020,72,01,01 Education,All,2023,645,4970,University master's
+2020,72,01,01 Education,Finnish,1922,531,4682,University master's
+2020,72,01,01 Education,Foreign,101,114,287,University master's
+2020,72,02,02 Arts and humanities,All,3179,835,9368,University master's
+2020,72,02,02 Arts and humanities,Finnish,2848,593,8516,University master's
+2020,72,02,02 Arts and humanities,Foreign,331,242,850,University master's
+2020,72,03,"03 Social sciences, journalism and information",All,2421,1013,8026,University master's
+2020,72,03,"03 Social sciences, journalism and information",Finnish,2296,847,7610,University master's
+2020,72,03,"03 Social sciences, journalism and information",Foreign,124,165,414,University master's
+2020,72,04,"04 Business, administration and law",All,3436,1281,9341,University master's
+2020,72,04,"04 Business, administration and law",Finnish,3203,1012,8575,University master's
+2020,72,04,"04 Business, administration and law",Foreign,230,263,757,University master's
+2020,72,05,"05 Natural sciences, mathematics and statistics",All,1519,540,4195,University master's
+2020,72,05,"05 Natural sciences, mathematics and statistics",Finnish,1297,246,3551,University master's
+2020,72,05,"05 Natural sciences, mathematics and statistics",Foreign,221,294,643,University master's
+2020,72,06,06 Information and Communication Technologies (ICT),All,1508,1084,6024,University master's
+2020,72,06,06 Information and Communication Technologies (ICT),Finnish,1026,527,4491,University master's
+2020,72,06,06 Information and Communication Technologies (ICT),Foreign,482,557,1533,University master's
+2020,72,07,"07 Engineering, manufacturing and construction",All,2362,1477,8386,University master's
+2020,72,07,"07 Engineering, manufacturing and construction",Finnish,2009,968,7176,University master's
+2020,72,07,"07 Engineering, manufacturing and construction",Foreign,353,507,1206,University master's
+2020,72,08,"08 Agriculture, forestry, fisheries and veterinary",All,491,112,1106,University master's
+2020,72,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,452,69,968,University master's
+2020,72,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,38,43,137,University master's
+2020,72,09,09 Health and welfare,All,1396,1221,7688,University master's
+2020,72,09,09 Health and welfare,Finnish,1377,1180,7589,University master's
+2020,72,09,09 Health and welfare,Foreign,19,41,99,University master's
+2020,72,10,10 Services,All,316,196,749,University master's
+2020,72,10,10 Services,Finnish,307,186,716,University master's
+2020,72,10,10 Services,Foreign,9,10,33,University master's
+2020,72,SSS,Total,All,18651,8404,59857,University master's
+2020,72,SSS,Total,Finnish,16737,6159,53878,University master's
+2020,72,SSS,Total,Foreign,1908,2236,5959,University master's
+2020,72,X,X Unknown,All,0,0,4,University master's
+2020,72,X,X Unknown,Finnish,0,0,4,University master's
+2020,72,X,X Unknown,Foreign,0,0,0,University master's
+2020,82,00,00 Generic programmes and qualifications,All,0,0,0,Doctoral
+2020,82,00,00 Generic programmes and qualifications,Finnish,0,0,0,Doctoral
+2020,82,00,00 Generic programmes and qualifications,Foreign,0,0,0,Doctoral
+2020,82,01,01 Education,All,97,160,1173,Doctoral
+2020,82,01,01 Education,Finnish,81,127,1011,Doctoral
+2020,82,01,01 Education,Foreign,16,33,162,Doctoral
+2020,82,02,02 Arts and humanities,All,207,278,2923,Doctoral
+2020,82,02,02 Arts and humanities,Finnish,179,222,2462,Doctoral
+2020,82,02,02 Arts and humanities,Foreign,28,56,461,Doctoral
+2020,82,03,"03 Social sciences, journalism and information",All,170,350,2223,Doctoral
+2020,82,03,"03 Social sciences, journalism and information",Finnish,143,281,1853,Doctoral
+2020,82,03,"03 Social sciences, journalism and information",Foreign,27,68,368,Doctoral
+2020,82,04,"04 Business, administration and law",All,123,156,1350,Doctoral
+2020,82,04,"04 Business, administration and law",Finnish,90,110,1064,Doctoral
+2020,82,04,"04 Business, administration and law",Foreign,33,45,285,Doctoral
+2020,82,05,"05 Natural sciences, mathematics and statistics",All,325,308,2028,Doctoral
+2020,82,05,"05 Natural sciences, mathematics and statistics",Finnish,233,169,1346,Doctoral
+2020,82,05,"05 Natural sciences, mathematics and statistics",Foreign,92,139,682,Doctoral
+2020,82,06,06 Information and Communication Technologies (ICT),All,121,196,1406,Doctoral
+2020,82,06,06 Information and Communication Technologies (ICT),Finnish,63,84,773,Doctoral
+2020,82,06,06 Information and Communication Technologies (ICT),Foreign,57,112,632,Doctoral
+2020,82,07,"07 Engineering, manufacturing and construction",All,293,266,3056,Doctoral
+2020,82,07,"07 Engineering, manufacturing and construction",Finnish,193,128,2016,Doctoral
+2020,82,07,"07 Engineering, manufacturing and construction",Foreign,100,137,1036,Doctoral
+2020,82,08,"08 Agriculture, forestry, fisheries and veterinary",All,82,51,392,Doctoral
+2020,82,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,62,37,276,Doctoral
+2020,82,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,20,14,116,Doctoral
+2020,82,09,09 Health and welfare,All,416,548,3395,Doctoral
+2020,82,09,09 Health and welfare,Finnish,347,471,2870,Doctoral
+2020,82,09,09 Health and welfare,Foreign,69,77,524,Doctoral
+2020,82,10,10 Services,All,9,21,196,Doctoral
+2020,82,10,10 Services,Finnish,5,19,171,Doctoral
+2020,82,10,10 Services,Foreign,4,2,25,Doctoral
+2020,82,SSS,Total,All,1843,2334,18142,Doctoral
+2020,82,SSS,Total,Finnish,1396,1648,13842,Doctoral
+2020,82,SSS,Total,Foreign,446,683,4291,Doctoral
+2020,82,X,X Unknown,All,0,0,0,Doctoral
+2020,82,X,X Unknown,Finnish,0,0,0,Doctoral
+2020,82,X,X Unknown,Foreign,0,0,0,Doctoral
+2021,62,00,00 Generic programmes and qualifications,All,0,0,0,UAS bachelor's
+2021,62,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS bachelor's
+2021,62,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS bachelor's
+2021,62,01,01 Education,All,223,308,1199,UAS bachelor's
+2021,62,01,01 Education,Finnish,216,293,1155,UAS bachelor's
+2021,62,01,01 Education,Foreign,7,15,44,UAS bachelor's
+2021,62,02,02 Arts and humanities,All,1128,1914,7381,UAS bachelor's
+2021,62,02,02 Arts and humanities,Finnish,1094,1786,7081,UAS bachelor's
+2021,62,02,02 Arts and humanities,Foreign,34,127,299,UAS bachelor's
+2021,62,03,"03 Social sciences, journalism and information",All,31,71,182,UAS bachelor's
+2021,62,03,"03 Social sciences, journalism and information",Finnish,31,71,182,UAS bachelor's
+2021,62,03,"03 Social sciences, journalism and information",Foreign,0,0,0,UAS bachelor's
+2021,62,04,"04 Business, administration and law",All,5438,8271,27752,UAS bachelor's
+2021,62,04,"04 Business, administration and law",Finnish,4788,7144,24632,UAS bachelor's
+2021,62,04,"04 Business, administration and law",Foreign,647,1123,3106,UAS bachelor's
+2021,62,05,"05 Natural sciences, mathematics and statistics",All,43,103,306,UAS bachelor's
+2021,62,05,"05 Natural sciences, mathematics and statistics",Finnish,40,88,277,UAS bachelor's
+2021,62,05,"05 Natural sciences, mathematics and statistics",Foreign,3,15,29,UAS bachelor's
+2021,62,06,06 Information and Communication Technologies (ICT),All,1896,4539,15421,UAS bachelor's
+2021,62,06,06 Information and Communication Technologies (ICT),Finnish,1621,3894,13526,UAS bachelor's
+2021,62,06,06 Information and Communication Technologies (ICT),Foreign,274,644,1891,UAS bachelor's
+2021,62,07,"07 Engineering, manufacturing and construction",All,4606,9135,32781,UAS bachelor's
+2021,62,07,"07 Engineering, manufacturing and construction",Finnish,4276,8649,31421,UAS bachelor's
+2021,62,07,"07 Engineering, manufacturing and construction",Foreign,328,485,1352,UAS bachelor's
+2021,62,08,"08 Agriculture, forestry, fisheries and veterinary",All,451,939,3375,UAS bachelor's
+2021,62,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,451,922,3353,UAS bachelor's
+2021,62,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,17,22,UAS bachelor's
+2021,62,09,09 Health and welfare,All,8967,12996,39868,UAS bachelor's
+2021,62,09,09 Health and welfare,Finnish,8707,12408,38328,UAS bachelor's
+2021,62,09,09 Health and welfare,Foreign,260,586,1538,UAS bachelor's
+2021,62,10,10 Services,All,1936,2827,9279,UAS bachelor's
+2021,62,10,10 Services,Finnish,1800,2503,8456,UAS bachelor's
+2021,62,10,10 Services,Foreign,136,322,821,UAS bachelor's
+2021,62,SSS,Total,All,24719,41103,137544,UAS bachelor's
+2021,62,SSS,Total,Finnish,23024,37758,128411,UAS bachelor's
+2021,62,SSS,Total,Foreign,1689,3334,9102,UAS bachelor's
+2021,62,X,X Unknown,All,0,0,0,UAS bachelor's
+2021,62,X,X Unknown,Finnish,0,0,0,UAS bachelor's
+2021,62,X,X Unknown,Foreign,0,0,0,UAS bachelor's
+2021,63,00,00 Generic programmes and qualifications,All,0,0,0,University bachelor's
+2021,63,00,00 Generic programmes and qualifications,Finnish,0,0,0,University bachelor's
+2021,63,00,00 Generic programmes and qualifications,Foreign,0,0,0,University bachelor's
+2021,63,01,01 Education,All,2013,2880,9398,University bachelor's
+2021,63,01,01 Education,Finnish,2002,2865,9326,University bachelor's
+2021,63,01,01 Education,Foreign,11,15,72,University bachelor's
+2021,63,02,02 Arts and humanities,All,2022,2952,12510,University bachelor's
+2021,63,02,02 Arts and humanities,Finnish,1978,2878,12259,University bachelor's
+2021,63,02,02 Arts and humanities,Foreign,44,74,250,University bachelor's
+2021,63,03,"03 Social sciences, journalism and information",All,1786,2500,9349,University bachelor's
+2021,63,03,"03 Social sciences, journalism and information",Finnish,1781,2492,9325,University bachelor's
+2021,63,03,"03 Social sciences, journalism and information",Foreign,5,8,23,University bachelor's
+2021,63,04,"04 Business, administration and law",All,2571,3473,12495,University bachelor's
+2021,63,04,"04 Business, administration and law",Finnish,2539,3418,12371,University bachelor's
+2021,63,04,"04 Business, administration and law",Foreign,32,55,124,University bachelor's
+2021,63,05,"05 Natural sciences, mathematics and statistics",All,1206,2088,8504,University bachelor's
+2021,63,05,"05 Natural sciences, mathematics and statistics",Finnish,1203,2050,8407,University bachelor's
+2021,63,05,"05 Natural sciences, mathematics and statistics",Foreign,3,38,97,University bachelor's
+2021,63,06,06 Information and Communication Technologies (ICT),All,1086,2281,9414,University bachelor's
+2021,63,06,06 Information and Communication Technologies (ICT),Finnish,1068,2073,8826,University bachelor's
+2021,63,06,06 Information and Communication Technologies (ICT),Foreign,18,208,588,University bachelor's
+2021,63,07,"07 Engineering, manufacturing and construction",All,1867,3118,12293,University bachelor's
+2021,63,07,"07 Engineering, manufacturing and construction",Finnish,1843,2924,11932,University bachelor's
+2021,63,07,"07 Engineering, manufacturing and construction",Foreign,24,193,360,University bachelor's
+2021,63,08,"08 Agriculture, forestry, fisheries and veterinary",All,252,411,1442,University bachelor's
+2021,63,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,252,411,1440,University bachelor's
+2021,63,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,0,2,University bachelor's
+2021,63,09,09 Health and welfare,All,554,814,2280,University bachelor's
+2021,63,09,09 Health and welfare,Finnish,553,810,2270,University bachelor's
+2021,63,09,09 Health and welfare,Foreign,1,4,10,University bachelor's
+2021,63,10,10 Services,All,262,317,1041,University bachelor's
+2021,63,10,10 Services,Finnish,262,317,1041,University bachelor's
+2021,63,10,10 Services,Foreign,0,0,0,University bachelor's
+2021,63,SSS,Total,All,13619,20834,78726,University bachelor's
+2021,63,SSS,Total,Finnish,13481,20238,77197,University bachelor's
+2021,63,SSS,Total,Foreign,138,595,1526,University bachelor's
+2021,63,X,X Unknown,All,0,0,0,University bachelor's
+2021,63,X,X Unknown,Finnish,0,0,0,University bachelor's
+2021,63,X,X Unknown,Foreign,0,0,0,University bachelor's
+2021,71,00,00 Generic programmes and qualifications,All,0,0,0,UAS master's
+2021,71,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS master's
+2021,71,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS master's
+2021,71,01,01 Education,All,68,53,122,UAS master's
+2021,71,01,01 Education,Finnish,68,53,122,UAS master's
+2021,71,01,01 Education,Foreign,0,0,0,UAS master's
+2021,71,02,02 Arts and humanities,All,315,433,941,UAS master's
+2021,71,02,02 Arts and humanities,Finnish,300,389,867,UAS master's
+2021,71,02,02 Arts and humanities,Foreign,15,44,74,UAS master's
+2021,71,03,"03 Social sciences, journalism and information",All,1,0,1,UAS master's
+2021,71,03,"03 Social sciences, journalism and information",Finnish,1,0,1,UAS master's
+2021,71,03,"03 Social sciences, journalism and information",Foreign,0,0,0,UAS master's
+2021,71,04,"04 Business, administration and law",All,1120,2178,5154,UAS master's
+2021,71,04,"04 Business, administration and law",Finnish,1014,1903,4632,UAS master's
+2021,71,04,"04 Business, administration and law",Foreign,105,274,520,UAS master's
+2021,71,05,"05 Natural sciences, mathematics and statistics",All,3,14,22,UAS master's
+2021,71,05,"05 Natural sciences, mathematics and statistics",Finnish,3,10,18,UAS master's
+2021,71,05,"05 Natural sciences, mathematics and statistics",Foreign,0,4,4,UAS master's
+2021,71,06,06 Information and Communication Technologies (ICT),All,271,486,1100,UAS master's
+2021,71,06,06 Information and Communication Technologies (ICT),Finnish,247,410,958,UAS master's
+2021,71,06,06 Information and Communication Technologies (ICT),Foreign,24,76,142,UAS master's
+2021,71,07,"07 Engineering, manufacturing and construction",All,714,1616,3369,UAS master's
+2021,71,07,"07 Engineering, manufacturing and construction",Finnish,661,1477,3087,UAS master's
+2021,71,07,"07 Engineering, manufacturing and construction",Foreign,53,139,282,UAS master's
+2021,71,08,"08 Agriculture, forestry, fisheries and veterinary",All,50,113,285,UAS master's
+2021,71,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,50,112,282,UAS master's
+2021,71,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,1,3,UAS master's
+2021,71,09,09 Health and welfare,All,1487,2750,6242,UAS master's
+2021,71,09,09 Health and welfare,Finnish,1466,2682,6128,UAS master's
+2021,71,09,09 Health and welfare,Foreign,21,67,113,UAS master's
+2021,71,10,10 Services,All,333,488,1279,UAS master's
+2021,71,10,10 Services,Finnish,322,477,1245,UAS master's
+2021,71,10,10 Services,Foreign,11,11,34,UAS master's
+2021,71,SSS,Total,All,4362,8131,18515,UAS master's
+2021,71,SSS,Total,Finnish,4132,7513,17340,UAS master's
+2021,71,SSS,Total,Foreign,229,616,1172,UAS master's
+2021,71,X,X Unknown,All,0,0,0,UAS master's
+2021,71,X,X Unknown,Finnish,0,0,0,UAS master's
+2021,71,X,X Unknown,Foreign,0,0,0,UAS master's
+2021,72,00,00 Generic programmes and qualifications,All,0,0,0,University master's
+2021,72,00,00 Generic programmes and qualifications,Finnish,0,0,0,University master's
+2021,72,00,00 Generic programmes and qualifications,Foreign,0,0,0,University master's
+2021,72,01,01 Education,All,1773,586,5121,University master's
+2021,72,01,01 Education,Finnish,1696,451,4789,University master's
+2021,72,01,01 Education,Foreign,77,135,331,University master's
+2021,72,02,02 Arts and humanities,All,2339,919,9049,University master's
+2021,72,02,02 Arts and humanities,Finnish,2079,664,8219,University master's
+2021,72,02,02 Arts and humanities,Foreign,260,255,829,University master's
+2021,72,03,"03 Social sciences, journalism and information",All,2204,1060,7940,University master's
+2021,72,03,"03 Social sciences, journalism and information",Finnish,2066,882,7510,University master's
+2021,72,03,"03 Social sciences, journalism and information",Foreign,136,178,429,University master's
+2021,72,04,"04 Business, administration and law",All,3148,1365,10167,University master's
+2021,72,04,"04 Business, administration and law",Finnish,2902,1093,9361,University master's
+2021,72,04,"04 Business, administration and law",Foreign,243,271,800,University master's
+2021,72,05,"05 Natural sciences, mathematics and statistics",All,1127,550,4305,University master's
+2021,72,05,"05 Natural sciences, mathematics and statistics",Finnish,955,270,3658,University master's
+2021,72,05,"05 Natural sciences, mathematics and statistics",Foreign,171,280,647,University master's
+2021,72,06,06 Information and Communication Technologies (ICT),All,1189,1157,6066,University master's
+2021,72,06,06 Information and Communication Technologies (ICT),Finnish,836,505,4447,University master's
+2021,72,06,06 Information and Communication Technologies (ICT),Foreign,353,652,1619,University master's
+2021,72,07,"07 Engineering, manufacturing and construction",All,2350,1724,8970,University master's
+2021,72,07,"07 Engineering, manufacturing and construction",Finnish,2000,1075,7636,University master's
+2021,72,07,"07 Engineering, manufacturing and construction",Foreign,348,648,1333,University master's
+2021,72,08,"08 Agriculture, forestry, fisheries and veterinary",All,275,105,1088,University master's
+2021,72,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,224,58,966,University master's
+2021,72,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,51,47,122,University master's
+2021,72,09,09 Health and welfare,All,1410,1328,7747,University master's
+2021,72,09,09 Health and welfare,Finnish,1388,1272,7634,University master's
+2021,72,09,09 Health and welfare,Foreign,22,56,113,University master's
+2021,72,10,10 Services,All,228,312,1028,University master's
+2021,72,10,10 Services,Finnish,218,293,985,University master's
+2021,72,10,10 Services,Foreign,10,19,43,University master's
+2021,72,SSS,Total,All,16043,9106,61481,University master's
+2021,72,SSS,Total,Finnish,14364,6563,55205,University master's
+2021,72,SSS,Total,Foreign,1671,2541,6266,University master's
+2021,72,X,X Unknown,All,0,0,0,University master's
+2021,72,X,X Unknown,Finnish,0,0,0,University master's
+2021,72,X,X Unknown,Foreign,0,0,0,University master's
+2021,82,00,00 Generic programmes and qualifications,All,0,0,0,Doctoral
+2021,82,00,00 Generic programmes and qualifications,Finnish,0,0,0,Doctoral
+2021,82,00,00 Generic programmes and qualifications,Foreign,0,0,0,Doctoral
+2021,82,01,01 Education,All,86,132,1193,Doctoral
+2021,82,01,01 Education,Finnish,76,106,1031,Doctoral
+2021,82,01,01 Education,Foreign,10,26,162,Doctoral
+2021,82,02,02 Arts and humanities,All,211,342,2973,Doctoral
+2021,82,02,02 Arts and humanities,Finnish,181,265,2480,Doctoral
+2021,82,02,02 Arts and humanities,Foreign,30,77,492,Doctoral
+2021,82,03,"03 Social sciences, journalism and information",All,160,368,2285,Doctoral
+2021,82,03,"03 Social sciences, journalism and information",Finnish,126,293,1908,Doctoral
+2021,82,03,"03 Social sciences, journalism and information",Foreign,34,75,375,Doctoral
+2021,82,04,"04 Business, administration and law",All,95,177,1409,Doctoral
+2021,82,04,"04 Business, administration and law",Finnish,75,118,1091,Doctoral
+2021,82,04,"04 Business, administration and law",Foreign,20,59,318,Doctoral
+2021,82,05,"05 Natural sciences, mathematics and statistics",All,228,318,2095,Doctoral
+2021,82,05,"05 Natural sciences, mathematics and statistics",Finnish,137,191,1359,Doctoral
+2021,82,05,"05 Natural sciences, mathematics and statistics",Foreign,91,127,736,Doctoral
+2021,82,06,06 Information and Communication Technologies (ICT),All,114,245,1545,Doctoral
+2021,82,06,06 Information and Communication Technologies (ICT),Finnish,59,98,841,Doctoral
+2021,82,06,06 Information and Communication Technologies (ICT),Foreign,55,147,704,Doctoral
+2021,82,07,"07 Engineering, manufacturing and construction",All,281,350,3189,Doctoral
+2021,82,07,"07 Engineering, manufacturing and construction",Finnish,171,152,2019,Doctoral
+2021,82,07,"07 Engineering, manufacturing and construction",Foreign,110,197,1168,Doctoral
+2021,82,08,"08 Agriculture, forestry, fisheries and veterinary",All,31,59,328,Doctoral
+2021,82,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,20,32,217,Doctoral
+2021,82,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,11,27,111,Doctoral
+2021,82,09,09 Health and welfare,All,398,575,3513,Doctoral
+2021,82,09,09 Health and welfare,Finnish,335,463,2935,Doctoral
+2021,82,09,09 Health and welfare,Foreign,63,112,578,Doctoral
+2021,82,10,10 Services,All,9,27,219,Doctoral
+2021,82,10,10 Services,Finnish,9,25,195,Doctoral
+2021,82,10,10 Services,Foreign,0,2,24,Doctoral
+2021,82,SSS,Total,All,1613,2593,18749,Doctoral
+2021,82,SSS,Total,Finnish,1189,1743,14076,Doctoral
+2021,82,SSS,Total,Foreign,424,849,4668,Doctoral
+2021,82,X,X Unknown,All,0,0,0,Doctoral
+2021,82,X,X Unknown,Finnish,0,0,0,Doctoral
+2021,82,X,X Unknown,Foreign,0,0,0,Doctoral
+2022,62,00,00 Generic programmes and qualifications,All,0,0,0,UAS bachelor's
+2022,62,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS bachelor's
+2022,62,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS bachelor's
+2022,62,01,01 Education,All,177,293,1259,UAS bachelor's
+2022,62,01,01 Education,Finnish,171,284,1214,UAS bachelor's
+2022,62,01,01 Education,Foreign,6,9,45,UAS bachelor's
+2022,62,02,02 Arts and humanities,All,1179,1873,7559,UAS bachelor's
+2022,62,02,02 Arts and humanities,Finnish,1142,1738,7210,UAS bachelor's
+2022,62,02,02 Arts and humanities,Foreign,37,135,348,UAS bachelor's
+2022,62,03,"03 Social sciences, journalism and information",All,26,64,200,UAS bachelor's
+2022,62,03,"03 Social sciences, journalism and information",Finnish,26,62,198,UAS bachelor's
+2022,62,03,"03 Social sciences, journalism and information",Foreign,0,2,2,UAS bachelor's
+2022,62,04,"04 Business, administration and law",All,5260,8702,28846,UAS bachelor's
+2022,62,04,"04 Business, administration and law",Finnish,4666,7264,25245,UAS bachelor's
+2022,62,04,"04 Business, administration and law",Foreign,591,1435,3591,UAS bachelor's
+2022,62,05,"05 Natural sciences, mathematics and statistics",All,47,101,331,UAS bachelor's
+2022,62,05,"05 Natural sciences, mathematics and statistics",Finnish,39,79,288,UAS bachelor's
+2022,62,05,"05 Natural sciences, mathematics and statistics",Foreign,8,22,43,UAS bachelor's
+2022,62,06,06 Information and Communication Technologies (ICT),All,1869,5183,16893,UAS bachelor's
+2022,62,06,06 Information and Communication Technologies (ICT),Finnish,1621,4288,14622,UAS bachelor's
+2022,62,06,06 Information and Communication Technologies (ICT),Foreign,248,892,2265,UAS bachelor's
+2022,62,07,"07 Engineering, manufacturing and construction",All,4604,9457,33872,UAS bachelor's
+2022,62,07,"07 Engineering, manufacturing and construction",Finnish,4372,8717,32255,UAS bachelor's
+2022,62,07,"07 Engineering, manufacturing and construction",Foreign,231,737,1608,UAS bachelor's
+2022,62,08,"08 Agriculture, forestry, fisheries and veterinary",All,513,906,3441,UAS bachelor's
+2022,62,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,512,881,3400,UAS bachelor's
+2022,62,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,1,25,41,UAS bachelor's
+2022,62,09,09 Health and welfare,All,8433,14131,42249,UAS bachelor's
+2022,62,09,09 Health and welfare,Finnish,8168,13099,40171,UAS bachelor's
+2022,62,09,09 Health and welfare,Foreign,265,1029,2075,UAS bachelor's
+2022,62,10,10 Services,All,1745,2610,9161,UAS bachelor's
+2022,62,10,10 Services,Finnish,1611,2209,8183,UAS bachelor's
+2022,62,10,10 Services,Foreign,134,401,976,UAS bachelor's
+2022,62,SSS,Total,All,23853,43320,143811,UAS bachelor's
+2022,62,SSS,Total,Finnish,22328,38621,132786,UAS bachelor's
+2022,62,SSS,Total,Foreign,1521,4687,10994,UAS bachelor's
+2022,62,X,X Unknown,All,0,0,0,UAS bachelor's
+2022,62,X,X Unknown,Finnish,0,0,0,UAS bachelor's
+2022,62,X,X Unknown,Foreign,0,0,0,UAS bachelor's
+2022,63,00,00 Generic programmes and qualifications,All,0,0,0,University bachelor's
+2022,63,00,00 Generic programmes and qualifications,Finnish,0,0,0,University bachelor's
+2022,63,00,00 Generic programmes and qualifications,Foreign,0,0,0,University bachelor's
+2022,63,01,01 Education,All,2026,2968,9853,University bachelor's
+2022,63,01,01 Education,Finnish,2009,2919,9745,University bachelor's
+2022,63,01,01 Education,Foreign,17,49,108,University bachelor's
+2022,63,02,02 Arts and humanities,All,1849,3026,12490,University bachelor's
+2022,63,02,02 Arts and humanities,Finnish,1822,2935,12205,University bachelor's
+2022,63,02,02 Arts and humanities,Foreign,27,91,284,University bachelor's
+2022,63,03,"03 Social sciences, journalism and information",All,1714,2726,10055,University bachelor's
+2022,63,03,"03 Social sciences, journalism and information",Finnish,1711,2701,9995,University bachelor's
+2022,63,03,"03 Social sciences, journalism and information",Foreign,3,25,59,University bachelor's
+2022,63,04,"04 Business, administration and law",All,2300,3504,12605,University bachelor's
+2022,63,04,"04 Business, administration and law",Finnish,2281,3462,12493,University bachelor's
+2022,63,04,"04 Business, administration and law",Foreign,19,42,112,University bachelor's
+2022,63,05,"05 Natural sciences, mathematics and statistics",All,1189,2126,8506,University bachelor's
+2022,63,05,"05 Natural sciences, mathematics and statistics",Finnish,1178,2073,8380,University bachelor's
+2022,63,05,"05 Natural sciences, mathematics and statistics",Foreign,11,53,126,University bachelor's
+2022,63,06,06 Information and Communication Technologies (ICT),All,1174,2352,10181,University bachelor's
+2022,63,06,06 Information and Communication Technologies (ICT),Finnish,1061,2109,9483,University bachelor's
+2022,63,06,06 Information and Communication Technologies (ICT),Foreign,113,243,698,University bachelor's
+2022,63,07,"07 Engineering, manufacturing and construction",All,1940,3303,13031,University bachelor's
+2022,63,07,"07 Engineering, manufacturing and construction",Finnish,1895,2986,12431,University bachelor's
+2022,63,07,"07 Engineering, manufacturing and construction",Foreign,45,316,599,University bachelor's
+2022,63,08,"08 Agriculture, forestry, fisheries and veterinary",All,250,432,1530,University bachelor's
+2022,63,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,250,428,1524,University bachelor's
+2022,63,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,4,6,University bachelor's
+2022,63,09,09 Health and welfare,All,619,822,2374,University bachelor's
+2022,63,09,09 Health and welfare,Finnish,618,818,2362,University bachelor's
+2022,63,09,09 Health and welfare,Foreign,1,4,12,University bachelor's
+2022,63,10,10 Services,All,274,337,1050,University bachelor's
+2022,63,10,10 Services,Finnish,274,337,1050,University bachelor's
+2022,63,10,10 Services,Foreign,0,0,0,University bachelor's
+2022,63,SSS,Total,All,13335,21596,81675,University bachelor's
+2022,63,SSS,Total,Finnish,13099,20768,79668,University bachelor's
+2022,63,SSS,Total,Foreign,236,827,2004,University bachelor's
+2022,63,X,X Unknown,All,0,0,0,University bachelor's
+2022,63,X,X Unknown,Finnish,0,0,0,University bachelor's
+2022,63,X,X Unknown,Foreign,0,0,0,University bachelor's
+2022,71,00,00 Generic programmes and qualifications,All,0,0,0,UAS master's
+2022,71,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS master's
+2022,71,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS master's
+2022,71,01,01 Education,All,40,44,117,UAS master's
+2022,71,01,01 Education,Finnish,40,43,116,UAS master's
+2022,71,01,01 Education,Foreign,0,1,1,UAS master's
+2022,71,02,02 Arts and humanities,All,279,393,938,UAS master's
+2022,71,02,02 Arts and humanities,Finnish,253,367,866,UAS master's
+2022,71,02,02 Arts and humanities,Foreign,26,26,72,UAS master's
+2022,71,03,"03 Social sciences, journalism and information",All,0,0,0,UAS master's
+2022,71,03,"03 Social sciences, journalism and information",Finnish,0,0,0,UAS master's
+2022,71,03,"03 Social sciences, journalism and information",Foreign,0,0,0,UAS master's
+2022,71,04,"04 Business, administration and law",All,1241,2285,5823,UAS master's
+2022,71,04,"04 Business, administration and law",Finnish,1116,1913,5098,UAS master's
+2022,71,04,"04 Business, administration and law",Foreign,125,372,724,UAS master's
+2022,71,05,"05 Natural sciences, mathematics and statistics",All,3,12,25,UAS master's
+2022,71,05,"05 Natural sciences, mathematics and statistics",Finnish,3,9,20,UAS master's
+2022,71,05,"05 Natural sciences, mathematics and statistics",Foreign,0,3,5,UAS master's
+2022,71,06,06 Information and Communication Technologies (ICT),All,252,511,1328,UAS master's
+2022,71,06,06 Information and Communication Technologies (ICT),Finnish,217,378,1079,UAS master's
+2022,71,06,06 Information and Communication Technologies (ICT),Foreign,35,133,249,UAS master's
+2022,71,07,"07 Engineering, manufacturing and construction",All,772,1330,3505,UAS master's
+2022,71,07,"07 Engineering, manufacturing and construction",Finnish,696,1174,3209,UAS master's
+2022,71,07,"07 Engineering, manufacturing and construction",Foreign,76,156,295,UAS master's
+2022,71,08,"08 Agriculture, forestry, fisheries and veterinary",All,77,81,265,UAS master's
+2022,71,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,77,81,262,UAS master's
+2022,71,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,0,3,UAS master's
+2022,71,09,09 Health and welfare,All,1661,2856,6925,UAS master's
+2022,71,09,09 Health and welfare,Finnish,1649,2804,6803,UAS master's
+2022,71,09,09 Health and welfare,Foreign,12,52,120,UAS master's
+2022,71,10,10 Services,All,356,430,1256,UAS master's
+2022,71,10,10 Services,Finnish,343,412,1220,UAS master's
+2022,71,10,10 Services,Foreign,13,18,36,UAS master's
+2022,71,SSS,Total,All,4681,7942,20182,UAS master's
+2022,71,SSS,Total,Finnish,4394,7181,18673,UAS master's
+2022,71,SSS,Total,Foreign,287,761,1505,UAS master's
+2022,71,X,X Unknown,All,0,0,0,UAS master's
+2022,71,X,X Unknown,Finnish,0,0,0,UAS master's
+2022,71,X,X Unknown,Foreign,0,0,0,UAS master's
+2022,72,00,00 Generic programmes and qualifications,All,0,0,0,University master's
+2022,72,00,00 Generic programmes and qualifications,Finnish,0,0,0,University master's
+2022,72,00,00 Generic programmes and qualifications,Foreign,0,0,0,University master's
+2022,72,01,01 Education,All,1771,575,5162,University master's
+2022,72,01,01 Education,Finnish,1702,443,4795,University master's
+2022,72,01,01 Education,Foreign,68,132,367,University master's
+2022,72,02,02 Arts and humanities,All,2225,792,8749,University master's
+2022,72,02,02 Arts and humanities,Finnish,2031,508,7889,University master's
+2022,72,02,02 Arts and humanities,Foreign,193,283,859,University master's
+2022,72,03,"03 Social sciences, journalism and information",All,2038,1067,8321,University master's
+2022,72,03,"03 Social sciences, journalism and information",Finnish,1945,850,7816,University master's
+2022,72,03,"03 Social sciences, journalism and information",Foreign,92,216,504,University master's
+2022,72,04,"04 Business, administration and law",All,2900,1339,9780,University master's
+2022,72,04,"04 Business, administration and law",Finnish,2710,1090,9037,University master's
+2022,72,04,"04 Business, administration and law",Foreign,187,248,740,University master's
+2022,72,05,"05 Natural sciences, mathematics and statistics",All,1241,620,4331,University master's
+2022,72,05,"05 Natural sciences, mathematics and statistics",Finnish,1055,245,3558,University master's
+2022,72,05,"05 Natural sciences, mathematics and statistics",Foreign,186,374,771,University master's
+2022,72,06,06 Information and Communication Technologies (ICT),All,1332,1115,6741,University master's
+2022,72,06,06 Information and Communication Technologies (ICT),Finnish,938,485,4856,University master's
+2022,72,06,06 Information and Communication Technologies (ICT),Foreign,394,630,1885,University master's
+2022,72,07,"07 Engineering, manufacturing and construction",All,2301,1651,9759,University master's
+2022,72,07,"07 Engineering, manufacturing and construction",Finnish,1982,1058,8219,University master's
+2022,72,07,"07 Engineering, manufacturing and construction",Foreign,319,592,1539,University master's
+2022,72,08,"08 Agriculture, forestry, fisheries and veterinary",All,280,107,1119,University master's
+2022,72,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,229,53,999,University master's
+2022,72,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,51,52,118,University master's
+2022,72,09,09 Health and welfare,All,1415,1311,7851,University master's
+2022,72,09,09 Health and welfare,Finnish,1391,1278,7745,University master's
+2022,72,09,09 Health and welfare,Foreign,24,33,106,University master's
+2022,72,10,10 Services,All,292,212,926,University master's
+2022,72,10,10 Services,Finnish,284,196,881,University master's
+2022,72,10,10 Services,Foreign,8,16,45,University master's
+2022,72,SSS,Total,All,15795,8789,62739,University master's
+2022,72,SSS,Total,Finnish,14267,6206,55795,University master's
+2022,72,SSS,Total,Foreign,1522,2576,6934,University master's
+2022,72,X,X Unknown,All,0,0,0,University master's
+2022,72,X,X Unknown,Finnish,0,0,0,University master's
+2022,72,X,X Unknown,Foreign,0,0,0,University master's
+2022,82,00,00 Generic programmes and qualifications,All,0,0,0,Doctoral
+2022,82,00,00 Generic programmes and qualifications,Finnish,0,0,0,Doctoral
+2022,82,00,00 Generic programmes and qualifications,Foreign,0,0,0,Doctoral
+2022,82,01,01 Education,All,88,130,1174,Doctoral
+2022,82,01,01 Education,Finnish,73,107,1003,Doctoral
+2022,82,01,01 Education,Foreign,14,23,171,Doctoral
+2022,82,02,02 Arts and humanities,All,170,262,2981,Doctoral
+2022,82,02,02 Arts and humanities,Finnish,135,212,2495,Doctoral
+2022,82,02,02 Arts and humanities,Foreign,35,50,485,Doctoral
+2022,82,03,"03 Social sciences, journalism and information",All,146,291,2285,Doctoral
+2022,82,03,"03 Social sciences, journalism and information",Finnish,123,237,1907,Doctoral
+2022,82,03,"03 Social sciences, journalism and information",Foreign,23,53,376,Doctoral
+2022,82,04,"04 Business, administration and law",All,116,170,1440,Doctoral
+2022,82,04,"04 Business, administration and law",Finnish,88,101,1100,Doctoral
+2022,82,04,"04 Business, administration and law",Foreign,28,69,340,Doctoral
+2022,82,05,"05 Natural sciences, mathematics and statistics",All,246,314,2142,Doctoral
+2022,82,05,"05 Natural sciences, mathematics and statistics",Finnish,160,191,1415,Doctoral
+2022,82,05,"05 Natural sciences, mathematics and statistics",Foreign,86,123,727,Doctoral
+2022,82,06,06 Information and Communication Technologies (ICT),All,140,137,1443,Doctoral
+2022,82,06,06 Information and Communication Technologies (ICT),Finnish,63,53,764,Doctoral
+2022,82,06,06 Information and Communication Technologies (ICT),Foreign,77,84,679,Doctoral
+2022,82,07,"07 Engineering, manufacturing and construction",All,289,315,3265,Doctoral
+2022,82,07,"07 Engineering, manufacturing and construction",Finnish,166,138,2020,Doctoral
+2022,82,07,"07 Engineering, manufacturing and construction",Foreign,123,175,1241,Doctoral
+2022,82,08,"08 Agriculture, forestry, fisheries and veterinary",All,33,84,376,Doctoral
+2022,82,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,24,53,243,Doctoral
+2022,82,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,9,31,133,Doctoral
+2022,82,09,09 Health and welfare,All,386,451,3409,Doctoral
+2022,82,09,09 Health and welfare,Finnish,324,373,2855,Doctoral
+2022,82,09,09 Health and welfare,Foreign,62,78,554,Doctoral
+2022,82,10,10 Services,All,11,22,231,Doctoral
+2022,82,10,10 Services,Finnish,10,20,213,Doctoral
+2022,82,10,10 Services,Foreign,1,2,18,Doctoral
+2022,82,SSS,Total,All,1625,2176,18746,Doctoral
+2022,82,SSS,Total,Finnish,1166,1485,14015,Doctoral
+2022,82,SSS,Total,Foreign,458,688,4724,Doctoral
+2022,82,X,X Unknown,All,0,0,0,Doctoral
+2022,82,X,X Unknown,Finnish,0,0,0,Doctoral
+2022,82,X,X Unknown,Foreign,0,0,0,Doctoral
+2023,62,00,00 Generic programmes and qualifications,All,0,0,0,UAS bachelor's
+2023,62,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS bachelor's
+2023,62,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS bachelor's
+2023,62,01,01 Education,All,227,270,1206,UAS bachelor's
+2023,62,01,01 Education,Finnish,219,256,1162,UAS bachelor's
+2023,62,01,01 Education,Foreign,8,14,44,UAS bachelor's
+2023,62,02,02 Arts and humanities,All,1251,1937,7755,UAS bachelor's
+2023,62,02,02 Arts and humanities,Finnish,1217,1807,7368,UAS bachelor's
+2023,62,02,02 Arts and humanities,Foreign,34,130,386,UAS bachelor's
+2023,62,03,"03 Social sciences, journalism and information",All,26,57,217,UAS bachelor's
+2023,62,03,"03 Social sciences, journalism and information",Finnish,26,57,215,UAS bachelor's
+2023,62,03,"03 Social sciences, journalism and information",Foreign,0,0,2,UAS bachelor's
+2023,62,04,"04 Business, administration and law",All,5642,8567,29437,UAS bachelor's
+2023,62,04,"04 Business, administration and law",Finnish,4865,6869,25361,UAS bachelor's
+2023,62,04,"04 Business, administration and law",Foreign,775,1695,4067,UAS bachelor's
+2023,62,05,"05 Natural sciences, mathematics and statistics",All,59,104,365,UAS bachelor's
+2023,62,05,"05 Natural sciences, mathematics and statistics",Finnish,44,80,310,UAS bachelor's
+2023,62,05,"05 Natural sciences, mathematics and statistics",Foreign,15,24,55,UAS bachelor's
+2023,62,06,06 Information and Communication Technologies (ICT),All,2076,5536,18386,UAS bachelor's
+2023,62,06,06 Information and Communication Technologies (ICT),Finnish,1771,4175,15376,UAS bachelor's
+2023,62,06,06 Information and Communication Technologies (ICT),Foreign,304,1359,3005,UAS bachelor's
+2023,62,07,"07 Engineering, manufacturing and construction",All,4641,9730,35281,UAS bachelor's
+2023,62,07,"07 Engineering, manufacturing and construction",Finnish,4428,8695,33113,UAS bachelor's
+2023,62,07,"07 Engineering, manufacturing and construction",Foreign,211,1033,2161,UAS bachelor's
+2023,62,08,"08 Agriculture, forestry, fisheries and veterinary",All,505,978,3527,UAS bachelor's
+2023,62,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,505,832,3350,UAS bachelor's
+2023,62,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,146,177,UAS bachelor's
+2023,62,09,09 Health and welfare,All,9357,13348,43450,UAS bachelor's
+2023,62,09,09 Health and welfare,Finnish,9004,12304,40862,UAS bachelor's
+2023,62,09,09 Health and welfare,Foreign,353,1043,2585,UAS bachelor's
+2023,62,10,10 Services,All,1905,2744,9097,UAS bachelor's
+2023,62,10,10 Services,Finnish,1759,2217,7904,UAS bachelor's
+2023,62,10,10 Services,Foreign,146,527,1191,UAS bachelor's
+2023,62,SSS,Total,All,25689,43271,148721,UAS bachelor's
+2023,62,SSS,Total,Finnish,23838,37292,135021,UAS bachelor's
+2023,62,SSS,Total,Foreign,1846,5971,13673,UAS bachelor's
+2023,62,X,X Unknown,All,0,0,0,UAS bachelor's
+2023,62,X,X Unknown,Finnish,0,0,0,UAS bachelor's
+2023,62,X,X Unknown,Foreign,0,0,0,UAS bachelor's
+2023,63,00,00 Generic programmes and qualifications,All,0,0,0,University bachelor's
+2023,63,00,00 Generic programmes and qualifications,Finnish,0,0,0,University bachelor's
+2023,63,00,00 Generic programmes and qualifications,Foreign,0,0,0,University bachelor's
+2023,63,01,01 Education,All,2258,2666,9809,University bachelor's
+2023,63,01,01 Education,Finnish,2240,2631,9694,University bachelor's
+2023,63,01,01 Education,Foreign,18,35,115,University bachelor's
+2023,63,02,02 Arts and humanities,All,1900,2937,12555,University bachelor's
+2023,63,02,02 Arts and humanities,Finnish,1845,2844,12240,University bachelor's
+2023,63,02,02 Arts and humanities,Foreign,55,93,315,University bachelor's
+2023,63,03,"03 Social sciences, journalism and information",All,1783,2555,10297,University bachelor's
+2023,63,03,"03 Social sciences, journalism and information",Finnish,1776,2508,10196,University bachelor's
+2023,63,03,"03 Social sciences, journalism and information",Foreign,7,47,100,University bachelor's
+2023,63,04,"04 Business, administration and law",All,2582,3422,12890,University bachelor's
+2023,63,04,"04 Business, administration and law",Finnish,2553,3371,12765,University bachelor's
+2023,63,04,"04 Business, administration and law",Foreign,29,51,124,University bachelor's
+2023,63,05,"05 Natural sciences, mathematics and statistics",All,1211,2022,8386,University bachelor's
+2023,63,05,"05 Natural sciences, mathematics and statistics",Finnish,1200,1973,8242,University bachelor's
+2023,63,05,"05 Natural sciences, mathematics and statistics",Foreign,11,49,144,University bachelor's
+2023,63,06,06 Information and Communication Technologies (ICT),All,1307,2178,10541,University bachelor's
+2023,63,06,06 Information and Communication Technologies (ICT),Finnish,1178,1986,9800,University bachelor's
+2023,63,06,06 Information and Communication Technologies (ICT),Foreign,129,192,741,University bachelor's
+2023,63,07,"07 Engineering, manufacturing and construction",All,2056,3476,13734,University bachelor's
+2023,63,07,"07 Engineering, manufacturing and construction",Finnish,2003,3047,12854,University bachelor's
+2023,63,07,"07 Engineering, manufacturing and construction",Foreign,53,429,880,University bachelor's
+2023,63,08,"08 Agriculture, forestry, fisheries and veterinary",All,238,407,1641,University bachelor's
+2023,63,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,238,405,1633,University bachelor's
+2023,63,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,2,8,University bachelor's
+2023,63,09,09 Health and welfare,All,615,791,2414,University bachelor's
+2023,63,09,09 Health and welfare,Finnish,614,790,2406,University bachelor's
+2023,63,09,09 Health and welfare,Foreign,1,1,8,University bachelor's
+2023,63,10,10 Services,All,254,299,1063,University bachelor's
+2023,63,10,10 Services,Finnish,254,299,1063,University bachelor's
+2023,63,10,10 Services,Foreign,0,0,0,University bachelor's
+2023,63,SSS,Total,All,14204,20753,83330,University bachelor's
+2023,63,SSS,Total,Finnish,13901,19854,80893,University bachelor's
+2023,63,SSS,Total,Foreign,303,899,2435,University bachelor's
+2023,63,X,X Unknown,All,0,0,0,University bachelor's
+2023,63,X,X Unknown,Finnish,0,0,0,University bachelor's
+2023,63,X,X Unknown,Foreign,0,0,0,University bachelor's
+2023,71,00,00 Generic programmes and qualifications,All,0,0,0,UAS master's
+2023,71,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS master's
+2023,71,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS master's
+2023,71,01,01 Education,All,60,83,146,UAS master's
+2023,71,01,01 Education,Finnish,59,81,143,UAS master's
+2023,71,01,01 Education,Foreign,1,2,3,UAS master's
+2023,71,02,02 Arts and humanities,All,269,483,1043,UAS master's
+2023,71,02,02 Arts and humanities,Finnish,241,432,964,UAS master's
+2023,71,02,02 Arts and humanities,Foreign,28,51,79,UAS master's
+2023,71,03,"03 Social sciences, journalism and information",All,0,0,0,UAS master's
+2023,71,03,"03 Social sciences, journalism and information",Finnish,0,0,0,UAS master's
+2023,71,03,"03 Social sciences, journalism and information",Foreign,0,0,0,UAS master's
+2023,71,04,"04 Business, administration and law",All,1489,2700,6594,UAS master's
+2023,71,04,"04 Business, administration and law",Finnish,1270,2136,5576,UAS master's
+2023,71,04,"04 Business, administration and law",Foreign,219,564,1017,UAS master's
+2023,71,05,"05 Natural sciences, mathematics and statistics",All,3,17,32,UAS master's
+2023,71,05,"05 Natural sciences, mathematics and statistics",Finnish,3,15,27,UAS master's
+2023,71,05,"05 Natural sciences, mathematics and statistics",Foreign,0,2,5,UAS master's
+2023,71,06,06 Information and Communication Technologies (ICT),All,292,571,1447,UAS master's
+2023,71,06,06 Information and Communication Technologies (ICT),Finnish,250,424,1139,UAS master's
+2023,71,06,06 Information and Communication Technologies (ICT),Foreign,42,147,308,UAS master's
+2023,71,07,"07 Engineering, manufacturing and construction",All,833,1458,3588,UAS master's
+2023,71,07,"07 Engineering, manufacturing and construction",Finnish,758,1252,3195,UAS master's
+2023,71,07,"07 Engineering, manufacturing and construction",Foreign,75,206,393,UAS master's
+2023,71,08,"08 Agriculture, forestry, fisheries and veterinary",All,68,132,283,UAS master's
+2023,71,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,67,132,281,UAS master's
+2023,71,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,1,0,2,UAS master's
+2023,71,09,09 Health and welfare,All,1922,3199,7696,UAS master's
+2023,71,09,09 Health and welfare,Finnish,1896,3118,7534,UAS master's
+2023,71,09,09 Health and welfare,Foreign,26,81,162,UAS master's
+2023,71,10,10 Services,All,332,413,1225,UAS master's
+2023,71,10,10 Services,Finnish,316,399,1191,UAS master's
+2023,71,10,10 Services,Foreign,16,14,34,UAS master's
+2023,71,SSS,Total,All,5268,9056,22054,UAS master's
+2023,71,SSS,Total,Finnish,4860,7989,20050,UAS master's
+2023,71,SSS,Total,Foreign,408,1067,2003,UAS master's
+2023,71,X,X Unknown,All,0,0,0,UAS master's
+2023,71,X,X Unknown,Finnish,0,0,0,UAS master's
+2023,71,X,X Unknown,Foreign,0,0,0,UAS master's
+2023,72,00,00 Generic programmes and qualifications,All,0,0,0,University master's
+2023,72,00,00 Generic programmes and qualifications,Finnish,0,0,0,University master's
+2023,72,00,00 Generic programmes and qualifications,Foreign,0,0,0,University master's
+2023,72,01,01 Education,All,1926,595,5305,University master's
+2023,72,01,01 Education,Finnish,1801,453,4907,University master's
+2023,72,01,01 Education,Foreign,125,142,398,University master's
+2023,72,02,02 Arts and humanities,All,2364,922,8769,University master's
+2023,72,02,02 Arts and humanities,Finnish,2097,536,7770,University master's
+2023,72,02,02 Arts and humanities,Foreign,266,385,997,University master's
+2023,72,03,"03 Social sciences, journalism and information",All,2416,1056,8404,University master's
+2023,72,03,"03 Social sciences, journalism and information",Finnish,2265,839,7866,University master's
+2023,72,03,"03 Social sciences, journalism and information",Foreign,151,216,536,University master's
+2023,72,04,"04 Business, administration and law",All,3035,1405,10092,University master's
+2023,72,04,"04 Business, administration and law",Finnish,2799,1029,9227,University master's
+2023,72,04,"04 Business, administration and law",Foreign,234,376,865,University master's
+2023,72,05,"05 Natural sciences, mathematics and statistics",All,1309,649,4521,University master's
+2023,72,05,"05 Natural sciences, mathematics and statistics",Finnish,1081,249,3588,University master's
+2023,72,05,"05 Natural sciences, mathematics and statistics",Foreign,228,400,932,University master's
+2023,72,06,06 Information and Communication Technologies (ICT),All,1532,1456,7378,University master's
+2023,72,06,06 Information and Communication Technologies (ICT),Finnish,983,498,5051,University master's
+2023,72,06,06 Information and Communication Technologies (ICT),Foreign,549,958,2327,University master's
+2023,72,07,"07 Engineering, manufacturing and construction",All,2750,1925,10434,University master's
+2023,72,07,"07 Engineering, manufacturing and construction",Finnish,2233,974,8435,University master's
+2023,72,07,"07 Engineering, manufacturing and construction",Foreign,517,951,1998,University master's
+2023,72,08,"08 Agriculture, forestry, fisheries and veterinary",All,291,101,1057,University master's
+2023,72,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,266,40,915,University master's
+2023,72,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,25,60,140,University master's
+2023,72,09,09 Health and welfare,All,1430,1371,8075,University master's
+2023,72,09,09 Health and welfare,Finnish,1400,1310,7947,University master's
+2023,72,09,09 Health and welfare,Foreign,30,61,128,University master's
+2023,72,10,10 Services,All,370,298,1014,University master's
+2023,72,10,10 Services,Finnish,356,273,964,University master's
+2023,72,10,10 Services,Foreign,14,25,50,University master's
+2023,72,SSS,Total,All,17423,9778,65049,University master's
+2023,72,SSS,Total,Finnish,15281,6201,56670,University master's
+2023,72,SSS,Total,Foreign,2139,3574,8371,University master's
+2023,72,X,X Unknown,All,0,0,0,University master's
+2023,72,X,X Unknown,Finnish,0,0,0,University master's
+2023,72,X,X Unknown,Foreign,0,0,0,University master's
+2023,82,00,00 Generic programmes and qualifications,All,0,0,0,Doctoral
+2023,82,00,00 Generic programmes and qualifications,Finnish,0,0,0,Doctoral
+2023,82,00,00 Generic programmes and qualifications,Foreign,0,0,0,Doctoral
+2023,82,01,01 Education,All,88,156,1199,Doctoral
+2023,82,01,01 Education,Finnish,79,125,1018,Doctoral
+2023,82,01,01 Education,Foreign,9,31,181,Doctoral
+2023,82,02,02 Arts and humanities,All,200,273,2959,Doctoral
+2023,82,02,02 Arts and humanities,Finnish,162,193,2460,Doctoral
+2023,82,02,02 Arts and humanities,Foreign,38,80,497,Doctoral
+2023,82,03,"03 Social sciences, journalism and information",All,142,274,2310,Doctoral
+2023,82,03,"03 Social sciences, journalism and information",Finnish,113,220,1917,Doctoral
+2023,82,03,"03 Social sciences, journalism and information",Foreign,29,54,392,Doctoral
+2023,82,04,"04 Business, administration and law",All,110,198,1467,Doctoral
+2023,82,04,"04 Business, administration and law",Finnish,75,128,1104,Doctoral
+2023,82,04,"04 Business, administration and law",Foreign,35,69,362,Doctoral
+2023,82,05,"05 Natural sciences, mathematics and statistics",All,257,323,2206,Doctoral
+2023,82,05,"05 Natural sciences, mathematics and statistics",Finnish,160,173,1407,Doctoral
+2023,82,05,"05 Natural sciences, mathematics and statistics",Foreign,97,150,799,Doctoral
+2023,82,06,06 Information and Communication Technologies (ICT),All,152,221,1508,Doctoral
+2023,82,06,06 Information and Communication Technologies (ICT),Finnish,62,76,755,Doctoral
+2023,82,06,06 Information and Communication Technologies (ICT),Foreign,90,145,753,Doctoral
+2023,82,07,"07 Engineering, manufacturing and construction",All,320,368,3424,Doctoral
+2023,82,07,"07 Engineering, manufacturing and construction",Finnish,169,164,2022,Doctoral
+2023,82,07,"07 Engineering, manufacturing and construction",Foreign,151,204,1399,Doctoral
+2023,82,08,"08 Agriculture, forestry, fisheries and veterinary",All,32,63,416,Doctoral
+2023,82,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,20,49,282,Doctoral
+2023,82,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,12,14,134,Doctoral
+2023,82,09,09 Health and welfare,All,412,518,3465,Doctoral
+2023,82,09,09 Health and welfare,Finnish,342,403,2874,Doctoral
+2023,82,09,09 Health and welfare,Foreign,70,115,590,Doctoral
+2023,82,10,10 Services,All,15,23,244,Doctoral
+2023,82,10,10 Services,Finnish,10,22,227,Doctoral
+2023,82,10,10 Services,Foreign,5,1,17,Doctoral
+2023,82,SSS,Total,All,1728,2417,19198,Doctoral
+2023,82,SSS,Total,Finnish,1192,1553,14066,Doctoral
+2023,82,SSS,Total,Foreign,536,863,5124,Doctoral
+2023,82,X,X Unknown,All,0,0,0,Doctoral
+2023,82,X,X Unknown,Finnish,0,0,0,Doctoral
+2023,82,X,X Unknown,Foreign,0,0,0,Doctoral
+2024,62,00,00 Generic programmes and qualifications,All,0,0,0,UAS bachelor's
+2024,62,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS bachelor's
+2024,62,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS bachelor's
+2024,62,01,01 Education,All,245,258,1157,UAS bachelor's
+2024,62,01,01 Education,Finnish,237,237,1105,UAS bachelor's
+2024,62,01,01 Education,Foreign,8,21,52,UAS bachelor's
+2024,62,02,02 Arts and humanities,All,1334,1939,7917,UAS bachelor's
+2024,62,02,02 Arts and humanities,Finnish,1292,1788,7447,UAS bachelor's
+2024,62,02,02 Arts and humanities,Foreign,42,151,470,UAS bachelor's
+2024,62,03,"03 Social sciences, journalism and information",All,41,62,228,UAS bachelor's
+2024,62,03,"03 Social sciences, journalism and information",Finnish,41,62,226,UAS bachelor's
+2024,62,03,"03 Social sciences, journalism and information",Foreign,0,0,2,UAS bachelor's
+2024,62,04,"04 Business, administration and law",All,5889,8934,29911,UAS bachelor's
+2024,62,04,"04 Business, administration and law",Finnish,5130,7095,25334,UAS bachelor's
+2024,62,04,"04 Business, administration and law",Foreign,757,1837,4568,UAS bachelor's
+2024,62,05,"05 Natural sciences, mathematics and statistics",All,76,83,351,UAS bachelor's
+2024,62,05,"05 Natural sciences, mathematics and statistics",Finnish,60,76,316,UAS bachelor's
+2024,62,05,"05 Natural sciences, mathematics and statistics",Foreign,16,7,35,UAS bachelor's
+2024,62,06,06 Information and Communication Technologies (ICT),All,2434,5483,19450,UAS bachelor's
+2024,62,06,06 Information and Communication Technologies (ICT),Finnish,2052,4149,15880,UAS bachelor's
+2024,62,06,06 Information and Communication Technologies (ICT),Foreign,381,1332,3565,UAS bachelor's
+2024,62,07,"07 Engineering, manufacturing and construction",All,5197,9643,36261,UAS bachelor's
+2024,62,07,"07 Engineering, manufacturing and construction",Finnish,4976,8606,33673,UAS bachelor's
+2024,62,07,"07 Engineering, manufacturing and construction",Foreign,220,1033,2580,UAS bachelor's
+2024,62,08,"08 Agriculture, forestry, fisheries and veterinary",All,570,993,3589,UAS bachelor's
+2024,62,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,562,831,3288,UAS bachelor's
+2024,62,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,8,162,301,UAS bachelor's
+2024,62,09,09 Health and welfare,All,9980,14524,44921,UAS bachelor's
+2024,62,09,09 Health and welfare,Finnish,9491,13035,41563,UAS bachelor's
+2024,62,09,09 Health and welfare,Foreign,487,1488,3354,UAS bachelor's
+2024,62,10,10 Services,All,1924,2937,9281,UAS bachelor's
+2024,62,10,10 Services,Finnish,1754,2321,7811,UAS bachelor's
+2024,62,10,10 Services,Foreign,169,616,1470,UAS bachelor's
+2024,62,SSS,Total,All,27690,44856,153066,UAS bachelor's
+2024,62,SSS,Total,Finnish,25595,38200,136643,UAS bachelor's
+2024,62,SSS,Total,Foreign,2088,6647,16397,UAS bachelor's
+2024,62,X,X Unknown,All,0,0,0,UAS bachelor's
+2024,62,X,X Unknown,Finnish,0,0,0,UAS bachelor's
+2024,62,X,X Unknown,Foreign,0,0,0,UAS bachelor's
+2024,63,00,00 Generic programmes and qualifications,All,0,0,0,University bachelor's
+2024,63,00,00 Generic programmes and qualifications,Finnish,0,0,0,University bachelor's
+2024,63,00,00 Generic programmes and qualifications,Foreign,0,0,0,University bachelor's
+2024,63,01,01 Education,All,2312,2912,9873,University bachelor's
+2024,63,01,01 Education,Finnish,2298,2870,9748,University bachelor's
+2024,63,01,01 Education,Foreign,14,42,125,University bachelor's
+2024,63,02,02 Arts and humanities,All,2009,2922,12529,University bachelor's
+2024,63,02,02 Arts and humanities,Finnish,1949,2828,12213,University bachelor's
+2024,63,02,02 Arts and humanities,Foreign,60,94,316,University bachelor's
+2024,63,03,"03 Social sciences, journalism and information",All,2042,2720,10533,University bachelor's
+2024,63,03,"03 Social sciences, journalism and information",Finnish,2026,2670,10406,University bachelor's
+2024,63,03,"03 Social sciences, journalism and information",Foreign,16,50,127,University bachelor's
+2024,63,04,"04 Business, administration and law",All,2729,3642,13160,University bachelor's
+2024,63,04,"04 Business, administration and law",Finnish,2696,3537,12966,University bachelor's
+2024,63,04,"04 Business, administration and law",Foreign,33,105,194,University bachelor's
+2024,63,05,"05 Natural sciences, mathematics and statistics",All,1273,2030,8492,University bachelor's
+2024,63,05,"05 Natural sciences, mathematics and statistics",Finnish,1263,1983,8257,University bachelor's
+2024,63,05,"05 Natural sciences, mathematics and statistics",Foreign,10,47,235,University bachelor's
+2024,63,06,06 Information and Communication Technologies (ICT),All,1567,2420,10954,University bachelor's
+2024,63,06,06 Information and Communication Technologies (ICT),Finnish,1374,2101,10013,University bachelor's
+2024,63,06,06 Information and Communication Technologies (ICT),Foreign,193,317,939,University bachelor's
+2024,63,07,"07 Engineering, manufacturing and construction",All,2376,3757,14507,University bachelor's
+2024,63,07,"07 Engineering, manufacturing and construction",Finnish,2244,3067,13058,University bachelor's
+2024,63,07,"07 Engineering, manufacturing and construction",Foreign,132,688,1447,University bachelor's
+2024,63,08,"08 Agriculture, forestry, fisheries and veterinary",All,298,429,1703,University bachelor's
+2024,63,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,297,406,1675,University bachelor's
+2024,63,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,1,23,28,University bachelor's
+2024,63,09,09 Health and welfare,All,709,810,2384,University bachelor's
+2024,63,09,09 Health and welfare,Finnish,707,801,2372,University bachelor's
+2024,63,09,09 Health and welfare,Foreign,2,9,12,University bachelor's
+2024,63,10,10 Services,All,285,317,1051,University bachelor's
+2024,63,10,10 Services,Finnish,285,317,1051,University bachelor's
+2024,63,10,10 Services,Foreign,0,0,0,University bachelor's
+2024,63,SSS,Total,All,15600,21959,85186,University bachelor's
+2024,63,SSS,Total,Finnish,15139,20580,81759,University bachelor's
+2024,63,SSS,Total,Foreign,461,1375,3423,University bachelor's
+2024,63,X,X Unknown,All,0,0,0,University bachelor's
+2024,63,X,X Unknown,Finnish,0,0,0,University bachelor's
+2024,63,X,X Unknown,Foreign,0,0,0,University bachelor's
+2024,71,00,00 Generic programmes and qualifications,All,0,0,0,UAS master's
+2024,71,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS master's
+2024,71,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS master's
+2024,71,01,01 Education,All,41,61,158,UAS master's
+2024,71,01,01 Education,Finnish,41,61,156,UAS master's
+2024,71,01,01 Education,Foreign,0,0,2,UAS master's
+2024,71,02,02 Arts and humanities,All,349,441,1074,UAS master's
+2024,71,02,02 Arts and humanities,Finnish,315,407,997,UAS master's
+2024,71,02,02 Arts and humanities,Foreign,34,34,77,UAS master's
+2024,71,03,"03 Social sciences, journalism and information",All,0,0,0,UAS master's
+2024,71,03,"03 Social sciences, journalism and information",Finnish,0,0,0,UAS master's
+2024,71,03,"03 Social sciences, journalism and information",Foreign,0,0,0,UAS master's
+2024,71,04,"04 Business, administration and law",All,1743,2797,7107,UAS master's
+2024,71,04,"04 Business, administration and law",Finnish,1397,2217,5929,UAS master's
+2024,71,04,"04 Business, administration and law",Foreign,346,580,1178,UAS master's
+2024,71,05,"05 Natural sciences, mathematics and statistics",All,6,8,32,UAS master's
+2024,71,05,"05 Natural sciences, mathematics and statistics",Finnish,6,8,29,UAS master's
+2024,71,05,"05 Natural sciences, mathematics and statistics",Foreign,0,0,3,UAS master's
+2024,71,06,06 Information and Communication Technologies (ICT),All,413,884,1810,UAS master's
+2024,71,06,06 Information and Communication Technologies (ICT),Finnish,300,508,1256,UAS master's
+2024,71,06,06 Information and Communication Technologies (ICT),Foreign,113,365,543,UAS master's
+2024,71,07,"07 Engineering, manufacturing and construction",All,919,1696,3866,UAS master's
+2024,71,07,"07 Engineering, manufacturing and construction",Finnish,824,1470,3408,UAS master's
+2024,71,07,"07 Engineering, manufacturing and construction",Foreign,95,226,458,UAS master's
+2024,71,08,"08 Agriculture, forestry, fisheries and veterinary",All,67,131,329,UAS master's
+2024,71,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,66,126,324,UAS master's
+2024,71,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,1,5,5,UAS master's
+2024,71,09,09 Health and welfare,All,2217,3196,8126,UAS master's
+2024,71,09,09 Health and welfare,Finnish,2185,3121,7939,UAS master's
+2024,71,09,09 Health and welfare,Foreign,32,75,187,UAS master's
+2024,71,10,10 Services,All,327,386,1134,UAS master's
+2024,71,10,10 Services,Finnish,314,361,1098,UAS master's
+2024,71,10,10 Services,Foreign,13,25,36,UAS master's
+2024,71,SSS,Total,All,6082,9600,23636,UAS master's
+2024,71,SSS,Total,Finnish,5448,8279,21136,UAS master's
+2024,71,SSS,Total,Foreign,634,1310,2489,UAS master's
+2024,71,X,X Unknown,All,0,0,0,UAS master's
+2024,71,X,X Unknown,Finnish,0,0,0,UAS master's
+2024,71,X,X Unknown,Foreign,0,0,0,UAS master's
+2024,72,00,00 Generic programmes and qualifications,All,0,0,0,University master's
+2024,72,00,00 Generic programmes and qualifications,Finnish,0,0,0,University master's
+2024,72,00,00 Generic programmes and qualifications,Foreign,0,0,0,University master's
+2024,72,01,01 Education,All,1970,666,5461,University master's
+2024,72,01,01 Education,Finnish,1821,485,5020,University master's
+2024,72,01,01 Education,Foreign,149,180,440,University master's
+2024,72,02,02 Arts and humanities,All,2415,926,8760,University master's
+2024,72,02,02 Arts and humanities,Finnish,2107,548,7643,University master's
+2024,72,02,02 Arts and humanities,Foreign,308,377,1115,University master's
+2024,72,03,"03 Social sciences, journalism and information",All,2473,1166,8683,University master's
+2024,72,03,"03 Social sciences, journalism and information",Finnish,2301,923,8118,University master's
+2024,72,03,"03 Social sciences, journalism and information",Foreign,171,243,563,University master's
+2024,72,04,"04 Business, administration and law",All,3201,1904,10841,University master's
+2024,72,04,"04 Business, administration and law",Finnish,2925,1322,9650,University master's
+2024,72,04,"04 Business, administration and law",Foreign,276,582,1191,University master's
+2024,72,05,"05 Natural sciences, mathematics and statistics",All,1526,705,4696,University master's
+2024,72,05,"05 Natural sciences, mathematics and statistics",Finnish,1186,263,3632,University master's
+2024,72,05,"05 Natural sciences, mathematics and statistics",Foreign,340,442,1064,University master's
+2024,72,06,06 Information and Communication Technologies (ICT),All,1846,1359,7995,University master's
+2024,72,06,06 Information and Communication Technologies (ICT),Finnish,1115,556,5466,University master's
+2024,72,06,06 Information and Communication Technologies (ICT),Foreign,731,801,2526,University master's
+2024,72,07,"07 Engineering, manufacturing and construction",All,3047,2015,11202,University master's
+2024,72,07,"07 Engineering, manufacturing and construction",Finnish,2417,1092,8910,University master's
+2024,72,07,"07 Engineering, manufacturing and construction",Foreign,630,922,2290,University master's
+2024,72,08,"08 Agriculture, forestry, fisheries and veterinary",All,325,98,1065,University master's
+2024,72,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,278,53,935,University master's
+2024,72,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,46,45,128,University master's
+2024,72,09,09 Health and welfare,All,1567,1435,8217,University master's
+2024,72,09,09 Health and welfare,Finnish,1528,1390,8086,University master's
+2024,72,09,09 Health and welfare,Foreign,39,45,131,University master's
+2024,72,10,10 Services,All,325,226,951,University master's
+2024,72,10,10 Services,Finnish,311,202,895,University master's
+2024,72,10,10 Services,Foreign,14,24,56,University master's
+2024,72,SSS,Total,All,18695,10500,67871,University master's
+2024,72,SSS,Total,Finnish,15989,6834,58355,University master's
+2024,72,SSS,Total,Foreign,2704,3661,9504,University master's
+2024,72,X,X Unknown,All,0,0,0,University master's
+2024,72,X,X Unknown,Finnish,0,0,0,University master's
+2024,72,X,X Unknown,Foreign,0,0,0,University master's
+2024,82,00,00 Generic programmes and qualifications,All,0,0,0,Doctoral
+2024,82,00,00 Generic programmes and qualifications,Finnish,0,0,0,Doctoral
+2024,82,00,00 Generic programmes and qualifications,Foreign,0,0,0,Doctoral
+2024,82,01,01 Education,All,99,186,1279,Doctoral
+2024,82,01,01 Education,Finnish,84,143,1074,Doctoral
+2024,82,01,01 Education,Foreign,15,43,204,Doctoral
+2024,82,02,02 Arts and humanities,All,175,273,2951,Doctoral
+2024,82,02,02 Arts and humanities,Finnish,135,200,2447,Doctoral
+2024,82,02,02 Arts and humanities,Foreign,40,73,502,Doctoral
+2024,82,03,"03 Social sciences, journalism and information",All,186,316,2442,Doctoral
+2024,82,03,"03 Social sciences, journalism and information",Finnish,151,243,2028,Doctoral
+2024,82,03,"03 Social sciences, journalism and information",Foreign,35,71,411,Doctoral
+2024,82,04,"04 Business, administration and law",All,111,251,1592,Doctoral
+2024,82,04,"04 Business, administration and law",Finnish,76,153,1178,Doctoral
+2024,82,04,"04 Business, administration and law",Foreign,35,98,413,Doctoral
+2024,82,05,"05 Natural sciences, mathematics and statistics",All,284,375,2235,Doctoral
+2024,82,05,"05 Natural sciences, mathematics and statistics",Finnish,172,195,1418,Doctoral
+2024,82,05,"05 Natural sciences, mathematics and statistics",Foreign,112,180,817,Doctoral
+2024,82,06,06 Information and Communication Technologies (ICT),All,156,234,1605,Doctoral
+2024,82,06,06 Information and Communication Technologies (ICT),Finnish,62,88,792,Doctoral
+2024,82,06,06 Information and Communication Technologies (ICT),Foreign,94,146,813,Doctoral
+2024,82,07,"07 Engineering, manufacturing and construction",All,384,423,3575,Doctoral
+2024,82,07,"07 Engineering, manufacturing and construction",Finnish,181,201,2094,Doctoral
+2024,82,07,"07 Engineering, manufacturing and construction",Foreign,203,222,1478,Doctoral
+2024,82,08,"08 Agriculture, forestry, fisheries and veterinary",All,36,83,463,Doctoral
+2024,82,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,23,53,316,Doctoral
+2024,82,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,13,30,147,Doctoral
+2024,82,09,09 Health and welfare,All,437,541,3743,Doctoral
+2024,82,09,09 Health and welfare,Finnish,375,401,3045,Doctoral
+2024,82,09,09 Health and welfare,Foreign,62,140,698,Doctoral
+2024,82,10,10 Services,All,8,33,238,Doctoral
+2024,82,10,10 Services,Finnish,5,28,222,Doctoral
+2024,82,10,10 Services,Foreign,3,5,16,Doctoral
+2024,82,SSS,Total,All,1876,2715,20123,Doctoral
+2024,82,SSS,Total,Finnish,1264,1705,14614,Doctoral
+2024,82,SSS,Total,Foreign,612,1008,5499,Doctoral
+2024,82,X,X Unknown,All,0,0,0,Doctoral
+2024,82,X,X Unknown,Finnish,0,0,0,Doctoral
+2024,82,X,X Unknown,Foreign,0,0,0,Doctoral
+2025,62,00,00 Generic programmes and qualifications,All,0,0,0,UAS bachelor's
+2025,62,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS bachelor's
+2025,62,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS bachelor's
+2025,62,01,01 Education,All,236,279,1132,UAS bachelor's
+2025,62,01,01 Education,Finnish,227,266,1081,UAS bachelor's
+2025,62,01,01 Education,Foreign,9,13,51,UAS bachelor's
+2025,62,02,02 Arts and humanities,All,1357,2138,8169,UAS bachelor's
+2025,62,02,02 Arts and humanities,Finnish,1293,1989,7664,UAS bachelor's
+2025,62,02,02 Arts and humanities,Foreign,64,149,505,UAS bachelor's
+2025,62,03,"03 Social sciences, journalism and information",All,43,64,232,UAS bachelor's
+2025,62,03,"03 Social sciences, journalism and information",Finnish,42,62,229,UAS bachelor's
+2025,62,03,"03 Social sciences, journalism and information",Foreign,1,2,3,UAS bachelor's
+2025,62,04,"04 Business, administration and law",All,6139,9393,30710,UAS bachelor's
+2025,62,04,"04 Business, administration and law",Finnish,5233,7656,25863,UAS bachelor's
+2025,62,04,"04 Business, administration and law",Foreign,903,1730,4834,UAS bachelor's
+2025,62,05,"05 Natural sciences, mathematics and statistics",All,86,82,325,UAS bachelor's
+2025,62,05,"05 Natural sciences, mathematics and statistics",Finnish,65,69,293,UAS bachelor's
+2025,62,05,"05 Natural sciences, mathematics and statistics",Foreign,21,13,32,UAS bachelor's
+2025,62,06,06 Information and Communication Technologies (ICT),All,2874,5734,20122,UAS bachelor's
+2025,62,06,06 Information and Communication Technologies (ICT),Finnish,2334,4360,16204,UAS bachelor's
+2025,62,06,06 Information and Communication Technologies (ICT),Foreign,540,1372,3912,UAS bachelor's
+2025,62,07,"07 Engineering, manufacturing and construction",All,5445,9882,37131,UAS bachelor's
+2025,62,07,"07 Engineering, manufacturing and construction",Finnish,5186,8801,34218,UAS bachelor's
+2025,62,07,"07 Engineering, manufacturing and construction",Foreign,259,1077,2903,UAS bachelor's
+2025,62,08,"08 Agriculture, forestry, fisheries and veterinary",All,582,1063,3661,UAS bachelor's
+2025,62,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,565,958,3335,UAS bachelor's
+2025,62,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,17,105,326,UAS bachelor's
+2025,62,09,09 Health and welfare,All,10805,15743,47047,UAS bachelor's
+2025,62,09,09 Health and welfare,Finnish,10120,13846,42816,UAS bachelor's
+2025,62,09,09 Health and welfare,Foreign,685,1892,4225,UAS bachelor's
+2025,62,10,10 Services,All,1830,3070,9691,UAS bachelor's
+2025,62,10,10 Services,Finnish,1575,2407,7949,UAS bachelor's
+2025,62,10,10 Services,Foreign,255,662,1741,UAS bachelor's
+2025,62,SSS,Total,All,29397,47448,158220,UAS bachelor's
+2025,62,SSS,Total,Finnish,26640,40414,139652,UAS bachelor's
+2025,62,SSS,Total,Foreign,2754,7015,18532,UAS bachelor's
+2025,62,X,X Unknown,All,0,0,0,UAS bachelor's
+2025,62,X,X Unknown,Finnish,0,0,0,UAS bachelor's
+2025,62,X,X Unknown,Foreign,0,0,0,UAS bachelor's
+2025,63,00,00 Generic programmes and qualifications,All,0,0,0,University bachelor's
+2025,63,00,00 Generic programmes and qualifications,Finnish,0,0,0,University bachelor's
+2025,63,00,00 Generic programmes and qualifications,Foreign,0,0,0,University bachelor's
+2025,63,01,01 Education,All,2318,2957,9885,University bachelor's
+2025,63,01,01 Education,Finnish,2284,2923,9773,University bachelor's
+2025,63,01,01 Education,Foreign,34,34,112,University bachelor's
+2025,63,02,02 Arts and humanities,All,2145,3103,12631,University bachelor's
+2025,63,02,02 Arts and humanities,Finnish,2071,2991,12295,University bachelor's
+2025,63,02,02 Arts and humanities,Foreign,74,112,336,University bachelor's
+2025,63,03,"03 Social sciences, journalism and information",All,2129,2867,10748,University bachelor's
+2025,63,03,"03 Social sciences, journalism and information",Finnish,2109,2808,10580,University bachelor's
+2025,63,03,"03 Social sciences, journalism and information",Foreign,20,59,168,University bachelor's
+2025,63,04,"04 Business, administration and law",All,2836,3845,13444,University bachelor's
+2025,63,04,"04 Business, administration and law",Finnish,2804,3734,13195,University bachelor's
+2025,63,04,"04 Business, administration and law",Foreign,32,111,249,University bachelor's
+2025,63,05,"05 Natural sciences, mathematics and statistics",All,1332,2031,8585,University bachelor's
+2025,63,05,"05 Natural sciences, mathematics and statistics",Finnish,1303,1981,8257,University bachelor's
+2025,63,05,"05 Natural sciences, mathematics and statistics",Foreign,29,50,328,University bachelor's
+2025,63,06,06 Information and Communication Technologies (ICT),All,1686,2231,10567,University bachelor's
+2025,63,06,06 Information and Communication Technologies (ICT),Finnish,1463,1949,9862,University bachelor's
+2025,63,06,06 Information and Communication Technologies (ICT),Foreign,223,282,703,University bachelor's
+2025,63,07,"07 Engineering, manufacturing and construction",All,2645,3702,14613,University bachelor's
+2025,63,07,"07 Engineering, manufacturing and construction",Finnish,2447,3218,13130,University bachelor's
+2025,63,07,"07 Engineering, manufacturing and construction",Foreign,197,483,1479,University bachelor's
+2025,63,08,"08 Agriculture, forestry, fisheries and veterinary",All,310,439,1694,University bachelor's
+2025,63,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,308,425,1658,University bachelor's
+2025,63,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,2,14,36,University bachelor's
+2025,63,09,09 Health and welfare,All,641,1726,3344,University bachelor's
+2025,63,09,09 Health and welfare,Finnish,638,1714,3325,University bachelor's
+2025,63,09,09 Health and welfare,Foreign,3,12,19,University bachelor's
+2025,63,10,10 Services,All,307,332,1011,University bachelor's
+2025,63,10,10 Services,Finnish,307,330,1009,University bachelor's
+2025,63,10,10 Services,Foreign,0,2,2,University bachelor's
+2025,63,SSS,Total,All,16349,23233,86522,University bachelor's
+2025,63,SSS,Total,Finnish,15734,22073,83084,University bachelor's
+2025,63,SSS,Total,Foreign,614,1159,3432,University bachelor's
+2025,63,X,X Unknown,All,0,0,0,University bachelor's
+2025,63,X,X Unknown,Finnish,0,0,0,University bachelor's
+2025,63,X,X Unknown,Foreign,0,0,0,University bachelor's
+2025,71,00,00 Generic programmes and qualifications,All,0,0,0,UAS master's
+2025,71,00,00 Generic programmes and qualifications,Finnish,0,0,0,UAS master's
+2025,71,00,00 Generic programmes and qualifications,Foreign,0,0,0,UAS master's
+2025,71,01,01 Education,All,47,64,169,UAS master's
+2025,71,01,01 Education,Finnish,46,61,165,UAS master's
+2025,71,01,01 Education,Foreign,1,3,4,UAS master's
+2025,71,02,02 Arts and humanities,All,375,504,1107,UAS master's
+2025,71,02,02 Arts and humanities,Finnish,345,473,1040,UAS master's
+2025,71,02,02 Arts and humanities,Foreign,30,30,66,UAS master's
+2025,71,03,"03 Social sciences, journalism and information",All,0,0,0,UAS master's
+2025,71,03,"03 Social sciences, journalism and information",Finnish,0,0,0,UAS master's
+2025,71,03,"03 Social sciences, journalism and information",Foreign,0,0,0,UAS master's
+2025,71,04,"04 Business, administration and law",All,2130,3120,7658,UAS master's
+2025,71,04,"04 Business, administration and law",Finnish,1556,2581,6578,UAS master's
+2025,71,04,"04 Business, administration and law",Foreign,574,539,1080,UAS master's
+2025,71,05,"05 Natural sciences, mathematics and statistics",All,13,9,41,UAS master's
+2025,71,05,"05 Natural sciences, mathematics and statistics",Finnish,12,7,31,UAS master's
+2025,71,05,"05 Natural sciences, mathematics and statistics",Foreign,1,2,10,UAS master's
+2025,71,06,06 Information and Communication Technologies (ICT),All,476,743,1878,UAS master's
+2025,71,06,06 Information and Communication Technologies (ICT),Finnish,308,568,1402,UAS master's
+2025,71,06,06 Information and Communication Technologies (ICT),Foreign,168,175,475,UAS master's
+2025,71,07,"07 Engineering, manufacturing and construction",All,989,1591,4035,UAS master's
+2025,71,07,"07 Engineering, manufacturing and construction",Finnish,819,1431,3625,UAS master's
+2025,71,07,"07 Engineering, manufacturing and construction",Foreign,170,160,410,UAS master's
+2025,71,08,"08 Agriculture, forestry, fisheries and veterinary",All,86,130,326,UAS master's
+2025,71,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,86,130,326,UAS master's
+2025,71,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,0,0,0,UAS master's
+2025,71,09,09 Health and welfare,All,2409,3547,8769,UAS master's
+2025,71,09,09 Health and welfare,Finnish,2358,3289,8370,UAS master's
+2025,71,09,09 Health and welfare,Foreign,51,257,397,UAS master's
+2025,71,10,10 Services,All,352,402,1036,UAS master's
+2025,71,10,10 Services,Finnish,328,378,994,UAS master's
+2025,71,10,10 Services,Foreign,24,24,42,UAS master's
+2025,71,SSS,Total,All,6877,10110,25019,UAS master's
+2025,71,SSS,Total,Finnish,5858,8918,22531,UAS master's
+2025,71,SSS,Total,Foreign,1019,1190,2484,UAS master's
+2025,71,X,X Unknown,All,0,0,0,UAS master's
+2025,71,X,X Unknown,Finnish,0,0,0,UAS master's
+2025,71,X,X Unknown,Foreign,0,0,0,UAS master's
+2025,72,00,00 Generic programmes and qualifications,All,0,0,0,University master's
+2025,72,00,00 Generic programmes and qualifications,Finnish,0,0,0,University master's
+2025,72,00,00 Generic programmes and qualifications,Foreign,0,0,0,University master's
+2025,72,01,01 Education,All,2050,711,5485,University master's
+2025,72,01,01 Education,Finnish,1888,545,5062,University master's
+2025,72,01,01 Education,Foreign,162,166,423,University master's
+2025,72,02,02 Arts and humanities,All,2645,957,8705,University master's
+2025,72,02,02 Arts and humanities,Finnish,2222,567,7547,University master's
+2025,72,02,02 Arts and humanities,Foreign,422,389,1156,University master's
+2025,72,03,"03 Social sciences, journalism and information",All,2630,1218,9032,University master's
+2025,72,03,"03 Social sciences, journalism and information",Finnish,2418,1005,8444,University master's
+2025,72,03,"03 Social sciences, journalism and information",Foreign,211,213,588,University master's
+2025,72,04,"04 Business, administration and law",All,3588,1916,11428,University master's
+2025,72,04,"04 Business, administration and law",Finnish,3177,1452,10148,University master's
+2025,72,04,"04 Business, administration and law",Foreign,411,464,1280,University master's
+2025,72,05,"05 Natural sciences, mathematics and statistics",All,1608,679,4771,University master's
+2025,72,05,"05 Natural sciences, mathematics and statistics",Finnish,1178,275,3681,University master's
+2025,72,05,"05 Natural sciences, mathematics and statistics",Foreign,430,403,1089,University master's
+2025,72,06,06 Information and Communication Technologies (ICT),All,2241,1463,8263,University master's
+2025,72,06,06 Information and Communication Technologies (ICT),Finnish,1232,638,5810,University master's
+2025,72,06,06 Information and Communication Technologies (ICT),Foreign,1008,824,2450,University master's
+2025,72,07,"07 Engineering, manufacturing and construction",All,3576,1925,11617,University master's
+2025,72,07,"07 Engineering, manufacturing and construction",Finnish,2647,1216,9432,University master's
+2025,72,07,"07 Engineering, manufacturing and construction",Foreign,928,709,2183,University master's
+2025,72,08,"08 Agriculture, forestry, fisheries and veterinary",All,309,115,1044,University master's
+2025,72,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,260,64,910,University master's
+2025,72,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,49,51,133,University master's
+2025,72,09,09 Health and welfare,All,1614,658,7419,University master's
+2025,72,09,09 Health and welfare,Finnish,1554,615,7310,University master's
+2025,72,09,09 Health and welfare,Foreign,60,43,109,University master's
+2025,72,10,10 Services,All,368,226,974,University master's
+2025,72,10,10 Services,Finnish,347,209,922,University master's
+2025,72,10,10 Services,Foreign,21,17,52,University master's
+2025,72,SSS,Total,All,20629,9868,68738,University master's
+2025,72,SSS,Total,Finnish,16923,6586,59266,University master's
+2025,72,SSS,Total,Foreign,3702,3279,9463,University master's
+2025,72,X,X Unknown,All,0,0,0,University master's
+2025,72,X,X Unknown,Finnish,0,0,0,University master's
+2025,72,X,X Unknown,Foreign,0,0,0,University master's
+2025,82,00,00 Generic programmes and qualifications,All,0,0,0,Doctoral
+2025,82,00,00 Generic programmes and qualifications,Finnish,0,0,0,Doctoral
+2025,82,00,00 Generic programmes and qualifications,Foreign,0,0,0,Doctoral
+2025,82,01,01 Education,All,114,195,1376,Doctoral
+2025,82,01,01 Education,Finnish,95,153,1142,Doctoral
+2025,82,01,01 Education,Foreign,19,42,234,Doctoral
+2025,82,02,02 Arts and humanities,All,207,379,3100,Doctoral
+2025,82,02,02 Arts and humanities,Finnish,175,277,2539,Doctoral
+2025,82,02,02 Arts and humanities,Foreign,32,102,560,Doctoral
+2025,82,03,"03 Social sciences, journalism and information",All,187,410,2681,Doctoral
+2025,82,03,"03 Social sciences, journalism and information",Finnish,150,326,2208,Doctoral
+2025,82,03,"03 Social sciences, journalism and information",Foreign,37,84,467,Doctoral
+2025,82,04,"04 Business, administration and law",All,138,257,1745,Doctoral
+2025,82,04,"04 Business, administration and law",Finnish,104,155,1255,Doctoral
+2025,82,04,"04 Business, administration and law",Foreign,34,101,488,Doctoral
+2025,82,05,"05 Natural sciences, mathematics and statistics",All,335,426,2426,Doctoral
+2025,82,05,"05 Natural sciences, mathematics and statistics",Finnish,204,217,1498,Doctoral
+2025,82,05,"05 Natural sciences, mathematics and statistics",Foreign,131,209,928,Doctoral
+2025,82,06,06 Information and Communication Technologies (ICT),All,177,318,1925,Doctoral
+2025,82,06,06 Information and Communication Technologies (ICT),Finnish,81,123,905,Doctoral
+2025,82,06,06 Information and Communication Technologies (ICT),Foreign,96,195,1020,Doctoral
+2025,82,07,"07 Engineering, manufacturing and construction",All,410,434,3862,Doctoral
+2025,82,07,"07 Engineering, manufacturing and construction",Finnish,203,168,2198,Doctoral
+2025,82,07,"07 Engineering, manufacturing and construction",Foreign,206,266,1661,Doctoral
+2025,82,08,"08 Agriculture, forestry, fisheries and veterinary",All,51,84,495,Doctoral
+2025,82,08,"08 Agriculture, forestry, fisheries and veterinary",Finnish,36,59,341,Doctoral
+2025,82,08,"08 Agriculture, forestry, fisheries and veterinary",Foreign,14,25,154,Doctoral
+2025,82,09,09 Health and welfare,All,497,654,3940,Doctoral
+2025,82,09,09 Health and welfare,Finnish,413,461,3172,Doctoral
+2025,82,09,09 Health and welfare,Foreign,84,193,767,Doctoral
+2025,82,10,10 Services,All,15,33,285,Doctoral
+2025,82,10,10 Services,Finnish,13,27,261,Doctoral
+2025,82,10,10 Services,Foreign,2,6,24,Doctoral
+2025,82,SSS,Total,All,2131,3190,21835,Doctoral
+2025,82,SSS,Total,Finnish,1474,1966,15519,Doctoral
+2025,82,SSS,Total,Foreign,655,1223,6303,Doctoral
+2025,82,X,X Unknown,All,0,0,0,Doctoral
+2025,82,X,X Unknown,Finnish,0,0,0,Doctoral
+2025,82,X,X Unknown,Foreign,0,0,0,Doctoral
