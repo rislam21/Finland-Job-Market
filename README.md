@@ -4,7 +4,7 @@
 
 An automatically updated analysis of job vacancies and jobseekers in Finland by region and occupation, from 2009 to the present, built with **Python, GitHub Actions and Power BI**.
 
-**Live web dashboard:** https://rislam21.github.io/Finland-Job-Market/ – in English and Finnish, with a **career compass** (choose a field of education and see open jobs, competition, pay, graduate employment and where the jobs are). Links can be shared with a region, field and language, e.g. [`?region=Pirkanmaa&field=06&lang=fi#compass`](https://rislam21.github.io/Finland-Job-Market/?region=Pirkanmaa&field=06&lang=fi#compass). The [About section](https://rislam21.github.io/Finland-Job-Market/#about) explains the methods, data sources and limitations.
+**Live web dashboard:** https://rislam21.github.io/Finland-Job-Market/ – in English and Finnish, with a **career compass** (choose a field of education and see open jobs, competition, pay, graduate employment and where the jobs are). Links can be shared with a region, field and language, e.g. [`?region=Pirkanmaa&field=06&lang=fi#compass`](https://rislam21.github.io/Finland-Job-Market/?region=Pirkanmaa&field=06&lang=fi#compass). The [About section](https://rislam21.github.io/Finland-Job-Market/#about) explains the methods, data sources and limitations. Every chart has a **⬇ CSV** button, and all data files can be [downloaded in full](https://rislam21.github.io/Finland-Job-Market/#download).
 
 **Contact:** Rabiul Islam · [mdrabi@utu.fi](mailto:mdrabi@utu.fi) · [LinkedIn](https://www.linkedin.com/in/rabiul-islam24) · [CV (PDF)](docs/Rabiul_Islam_CV.pdf)
 
