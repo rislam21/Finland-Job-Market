@@ -26,6 +26,11 @@ Extra datasets for the Finland Job Market project.
                                        studying, unemployed...), by degree level and field,
                                        whole country and every region (by region of residence)
 
+5. Foreign students and graduates (Statistics Finland table 13sn, by citizenship, 2020-):
+     data/foreign_graduates.csv            new students, students and degrees at UAS and universities
+                                           by degree level and field: all, Finnish and foreign citizens
+     data/foreign_graduates_by_country.csv the same by country of citizenship (all fields)
+
 2. Salaries by occupation (StatFin table 15au, Statistics Finland earnings statistics):
      data/salaries_by_occupation.csv    median, mean, 10th and 90th percentile monthly pay
      data/shortage_vs_pay.csv           latest month vacancies and jobseekers per occupation
@@ -457,9 +462,74 @@ def graduate_outcomes():
     print(f"  graduate_outcomes: {len(w)} rows, {w['RegionName'].nunique()} areas")
 
 
+# ------------------------------------------------------------------ 5. foreign graduates
+URL_NAT = "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/opiskt/13sn.px"
+HE_LEVELS = {"62": "UAS bachelor's", "71": "UAS master's", "63": "University bachelor's",
+             "72": "University master's", "82": "Doctoral"}
+NAT_CONTENT = {"aloit_5": "new_students", "opp_5": "students", "tutk_5": "degrees"}
+
+
+def foreign_graduates():
+    meta = get_metadata(URL_NAT)
+    year = var_by(meta, lambda v: all(re.fullmatch(r"\d{4}", x) for x in v["values"]))
+    sector = var_by(meta, lambda v: "40" in v["values"] and "50" in v["values"] and "62" not in v["values"])
+    level = var_by(meta, lambda v: "62" in v["values"] and "72" in v["values"])
+    field = var_by(meta, lambda v: "06" in v["values"] and "09" in v["values"] and v is not level)
+    gender = var_by(meta, lambda v: set(v["values"]) <= {"SSS", "1", "2", "X"})
+    nat = var_by(meta, lambda v: "246" in v["values"])
+    content = var_by(meta, lambda v: "tutk_5" in v["values"])
+    levels = [l for l in HE_LEVELS if l in level["values"]]
+    labels = dict(zip(nat["values"], nat["valueTexts"]))
+    base = {year["code"]: year["values"], sector["code"]: ["SSS"], level["code"]: levels,
+            gender["code"]: ["SSS"], content["code"]: list(NAT_CONTENT)}
+
+    def tidy(df, extra):
+        df = df.copy()
+        df["value"] = pd.to_numeric(df["value"], errors="coerce").fillna(0)
+        df["measure"] = df[content["code"] + "_code"].map(NAT_CONTENT)
+        df = df.rename(columns={year["code"] + "_code": "year", level["code"] + "_code": "level_code"} | extra)
+        return df
+
+    print("Pulling students and degrees by citizenship ...")
+    a = tidy(query(base | {field["code"]: field["values"], nat["code"]: ["SSS", "246", "X"]}, URL_NAT),
+             {field["code"] + "_code": "field_code", field["code"]: "field", nat["code"] + "_code": "nat"})
+    w = a.pivot_table(index=["year", "level_code", "field_code", "field", "measure"], columns="nat",
+                      values="value", aggfunc="sum").reset_index()
+    w["Foreign"] = w["SSS"] - w["246"] - w.get("X", 0)
+    w = w.rename(columns={"SSS": "All", "246": "Finnish"})
+    long = w.melt(id_vars=["year", "level_code", "field_code", "field", "measure"],
+                  value_vars=["All", "Finnish", "Foreign"], var_name="citizenship", value_name="value")
+    out = long.pivot_table(index=["year", "level_code", "field_code", "field", "citizenship"], columns="measure",
+                           values="value").reset_index()
+    out.columns.name = None
+    out["level"] = out["level_code"].map(HE_LEVELS)
+    out["field"] = out["field"].str.replace(r"^SSS ", "", regex=True)
+    out["year"] = out["year"].astype(int)
+    for c in NAT_CONTENT.values():
+        out[c] = out[c].round().astype("Int64")
+    out.to_csv(DATA / "foreign_graduates.csv", index=False)
+
+    b = tidy(query(base | {field["code"]: ["SSS"], nat["code"]: nat["values"]}, URL_NAT),
+             {nat["code"] + "_code": "country_code"})
+    c = b.pivot_table(index=["year", "level_code", "country_code"], columns="measure", values="value",
+                      aggfunc="sum").reset_index()
+    c.columns.name = None
+    c["country"] = c["country_code"].map(labels)
+    c = c[~c["country_code"].isin(["SSS", "246"])]
+    c = c[(c[list(NAT_CONTENT.values())].sum(axis=1)) > 0]
+    c["level"] = c["level_code"].map(HE_LEVELS)
+    c["year"] = c["year"].astype(int)
+    for col in NAT_CONTENT.values():
+        c[col] = c[col].round().astype("Int64")
+    c.to_csv(DATA / "foreign_graduates_by_country.csv", index=False)
+    t = out[(out["field_code"] == "SSS") & (out["year"] == out["year"].max())].groupby("citizenship")["degrees"].sum()
+    print(f"  degrees {out['year'].max()} (UAS + university + doctoral): {t.to_dict()}")
+
+
 if __name__ == "__main__":
     jobseekers_by_area()
-    for step in (foreign_population, foreign_unemployment, graduates, degrees_by_region, graduate_outcomes):
+    for step in (foreign_population, foreign_unemployment, graduates, degrees_by_region, graduate_outcomes,
+                 foreign_graduates):
         try:
             step()
         except Exception as e:                       # one source failing shouldn't stop the others

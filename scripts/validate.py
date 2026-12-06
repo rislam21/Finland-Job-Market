@@ -140,6 +140,12 @@ if (DATA / "graduate_outcomes.csv").exists():
     check("graduate outcomes: whole country and 19 regions", go["RegionName"].nunique() >= 20,
           f"{go['RegionName'].nunique()} areas")
 
+if (DATA / "foreign_graduates.csv").exists():
+    fg = read("foreign_graduates.csv", dtype={"field_code": str, "level_code": str})
+    k = fg.pivot_table(index=["year", "level_code", "field_code"], columns="citizenship", values="degrees")
+    check("foreign graduates: Finnish + foreign <= all", ((k["Finnish"] + k["Foreign"]) <= k["All"] + 0.5).all())
+    check("foreign graduates: no negative counts", (fg[["new_students", "students", "degrees"]].fillna(0) >= 0).all().all())
+
 if (DATA / "salaries_by_occupation.csv").exists():
     s = read("salaries_by_occupation.csv", dtype={"occupation_code": str})
     med = s["median_pay"].dropna()
