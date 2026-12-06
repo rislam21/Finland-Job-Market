@@ -26,6 +26,8 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 
 11. **Foreign citizens are unemployed much more often.** 432,654 foreign citizens lived in Finland at the end of 2025 (7.7% of the population, up from 4.2% in 2015). In 2025 there were 14.3 unemployed jobseekers per 100 working-age foreign citizens, against 8.7 for Finnish citizens. The gap is largest in Kymenlaakso (18.6 vs 10.3) and smallest in Lapland (10.0 vs 7.9). In South-East Finland the number of foreign citizens grew fastest since 2022: +34% in Kymenlaakso and +49% in South Karelia.
 
+12. **Record numbers of graduates, especially in ICT.** 73,252 higher-education degrees were completed in 2025 (36,274 at universities of applied sciences and 36,978 at universities), 27% more than in 2022. ICT degrees rose 57% to 7,277. At the same time, UAS ICT graduates of 2023 had 14% unemployment one year after graduating (twice the 7% of 2021 graduates), while health and welfare graduates had only 2–4%. More ICT graduates are entering a market with fewer data and software vacancies.
+
 > **Caveat:** many professional and tech jobs are advertised on other channels (LinkedIn, company sites, private job boards) and never reach the public employment services. These figures describe the public register, not the whole job market.
 
 ## 12-month forecast
@@ -81,6 +83,9 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 | `data/salaries_by_occupation.csv` | Median, mean, 10th and 90th percentile monthly pay by occupation (Statistics Finland table 15au) |
 | `data/foreign_population_by_area.csv` | Whole country, regions and municipalities, 2010–: foreign citizens, born abroad, foreign-language speakers, foreign background – numbers and % (table 159t) |
 | `data/foreign_unemployment_by_region.csv` | Working-age (15–64) foreign and Finnish citizens (table 11rg) vs yearly average unemployed jobseekers (KEHA) |
+| `data/graduates_by_field.csv` | New students, students and degrees at universities of applied sciences and universities, by field (31 fields), whole country and Southwest Finland, 2010– (table 12dc) |
+| `data/degrees_by_region.csv` | Degrees, students and new students for every region (all fields and ICT), built from municipality data with Statistics Finland's municipality–region classification |
+| `data/graduate_outcomes.csv` | Employed, studying, unemployed and other, 1 and 3 years after graduation, by degree level and field, whole country and all 19 regions (table 111l) |
 | `data/shortage_vs_pay.csv` | Latest vacancies and jobseekers per occupation joined with median pay |
 | `data/web/` | Small summary files for the web dashboard |
 
@@ -88,9 +93,9 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 `.github/workflows/update-data.yml` runs on the 2nd, 10th and 20th of every month, and whenever the pipeline code changes:
 
 1. `finland_vacancies.py` downloads vacancies and jobseekers by region and occupation.
-2. `extra_data.py` downloads jobseeker groups, municipalities, foreign population and salaries (if this source fails, the rest still updates).
+2. `extra_data.py` downloads jobseeker groups, municipalities, foreign population, graduates and salaries (if this source fails, the rest still updates).
 3. `forecast.py` re-runs the backtest, writes the forecast and updates the monitoring files.
-4. `validate.py` runs 30 data quality checks (continuous months, no negative values, regions add up, forecast ranges in order, salary percentiles in order, 27 Southwest Finland municipalities…). **If any check fails, the run stops and the old data stays.**
+4. `validate.py` runs 48 data quality checks (continuous months, no negative values, regions add up, forecast ranges in order, salary percentiles in order, 27 Southwest Finland municipalities, graduate outcomes add up to all graduates…). **If any check fails, the run stops and the old data stays.**
 5. `web_data.py` writes small summary files for the web dashboard.
 6. The CSVs are committed only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
 
@@ -122,7 +127,7 @@ Step-by-step build guides with every DAX measure:
 ```
 .github/workflows/update-data.yml   monthly automation (data + forecast)
 scripts/finland_vacancies.py        downloads data from the StatFin PxWeb API
-scripts/extra_data.py               jobseeker groups, municipalities, foreign population, salaries
+scripts/extra_data.py               jobseeker groups, municipalities, foreign population, graduates, salaries
 scripts/forecast.py                 models, backtest, 12-month forecast and monitoring
 scripts/validate.py                 data quality checks (stop the pipeline if data looks wrong)
 scripts/web_data.py                 summary files for the web dashboard
