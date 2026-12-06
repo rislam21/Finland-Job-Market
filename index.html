@@ -126,7 +126,7 @@
     <h2>Graduates: new workers entering the market</h2>
     <p class="lead" id="gradLead">Degrees completed at universities of applied sciences (AMK) and universities, and what graduates do one year later.</p>
     <div class="toolbar" style="position:static;padding:0 0 8px">
-      <select id="gradArea"><option>Whole country</option><option>Southwest Finland</option></select>
+      <select id="gradArea"></select>
       <select id="gradLevel">
         <option value="62">UAS (AMK) bachelor's</option><option value="71">UAS (AMK) master's</option>
         <option value="63">University bachelor's</option><option value="72" selected>University master's</option>
@@ -144,7 +144,7 @@
         <div class="chart tall"><canvas id="gradFieldChart"></canvas></div>
       </div>
     </div>
-    <p class="note" id="gradNote">Source: Statistics Finland, students and qualifications (table 12dc) and transition from school to further education and work (table 111l). Southwest Finland: degrees by location of the institution, outcomes by the graduate's region of residence.</p>
+    <p class="note" id="gradNote">Source: Statistics Finland, students and qualifications (table 12dc) and transition from school to further education and work (table 111l). Regions: degrees by location of the institution (a region without a university has few or no degrees), outcomes by the graduate's region of residence. The region menu at the top of the page also changes this section.</p>
   </section>
 
   <section id="paySection">
@@ -226,7 +226,13 @@ async function init() {
 
   kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic();
   document.getElementById("muniSearch").addEventListener("input", e => foreignTable(e.target.value));
+  const ga = document.getElementById("gradArea");
+  if (D.degrees_summary) {
+    const gr = [...new Set(D.degrees_summary.map(r => r.RegionName))].sort((a, b) => a === "Whole country" ? -1 : b === "Whole country" ? 1 : a.localeCompare(b));
+    ga.innerHTML = gr.map(r => `<option>${r}</option>`).join("");
+  }
   ["gradArea", "gradLevel"].forEach(id => document.getElementById(id).addEventListener("change", graduates));
+  sel.addEventListener("change", () => { if ([...ga.options].some(o => o.value === sel.value)) { ga.value = sel.value; graduates(); } });
   graduates();
   regional("Whole country");
 }
@@ -341,14 +347,14 @@ function graduates() {
   const lvlName = document.getElementById("gradLevel").selectedOptions[0].text;
   // degrees per year
   const years = [...new Set(ds.map(r => r.year))].sort();
-  const sum = (sector, y, f) => ds.filter(r => r.area_name === area && r.sector === sector && r.year === y && (!f || Number(r.field_code) === f))
+  const sum = (sector, y, f) => ds.filter(r => r.RegionName === area && r.sector === sector && r.year === y && r.field === (f || "All fields"))
     .reduce((a, r) => a + (r.degrees || 0), 0);
   draw("degreesChart", { type: "bar", data: { labels: years, datasets: [
       { label: "UAS (AMK)", data: years.map(y => sum("UAS (AMK)", y)), backgroundColor: C.teal },
       { label: "University", data: years.map(y => sum("University", y)), backgroundColor: C.blue }]},
     options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } } } });
   const ly = years[years.length - 1], tot = y => sum("UAS (AMK)", y) + sum("University", y);
-  const ict = y => sum("UAS (AMK)", y, 61) + sum("University", y, 61);
+  const ict = y => sum("UAS (AMK)", y, "ICT") + sum("University", y, "ICT");
   // outcomes
   const oy = Math.max(...go.map(r => r.year));
   const f = go.filter(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code !== "SS" && r.graduates >= 20)

@@ -119,6 +119,14 @@ if (DATA / "graduates_by_field.csv").exists():
     check("graduates: more than 40,000 higher-education degrees a year nationally",
           (tot["Whole country"] > 40000).all(), f"min {tot['Whole country'].min()}")
 
+if (DATA / "degrees_by_region.csv").exists():
+    dr = read("degrees_by_region.csv")
+    a = dr[dr["field"] == "All fields"].groupby(["year", dr["RegionName"] == "Whole country"])["degrees"].sum().unstack()
+    gap = ((a[False] - a[True]).abs() / a[True]).max()
+    check("degrees by region: regions add up to the whole country (within 2%)", gap < 0.02, f"max gap {gap:.1%}")
+    check("degrees by region: 19 regions", dr.loc[dr["RegionName"] != "Whole country", "RegionName"].nunique() == 19,
+          f"{dr['RegionName'].nunique() - 1} regions")
+
 if (DATA / "graduate_outcomes.csv").exists():
     go = read("graduate_outcomes.csv", dtype={"field_code": str, "level_code": str})
     shares = go[go["measure_code"].str.endswith("osuus")]["value"].dropna()

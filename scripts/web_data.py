@@ -64,10 +64,9 @@ def main():
         w.columns.name = None
         w["level"] = w["level"].str.replace(r"^\d+ ", "", regex=True)
         w.to_csv(WEB / "graduate_outcomes_summary.csv", index=False)
-    if (DATA / "graduates_by_field.csv").exists():
-        gr = pd.read_csv(DATA / "graduates_by_field.csv", dtype={"field_code": str})
-        gs = gr.groupby(["area_name", "year", "sector", "field_code", "field"])["degrees"].sum().reset_index()
-        gs.to_csv(WEB / "degrees_summary.csv", index=False)
+    if (DATA / "degrees_by_region.csv").exists():
+        dr = pd.read_csv(DATA / "degrees_by_region.csv")
+        dr[["RegionName", "year", "sector", "field", "degrees"]].to_csv(WEB / "degrees_summary.csv", index=False)
     print(f"web data: {len(ol)} occupation rows, {len(da)} data/AI rows, {len(s)} accuracy rows")
 
 
