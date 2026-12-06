@@ -17,6 +17,63 @@ def region_name(region, code):
     return "Whole country" if code == "SSS" else region.split(" ", 1)[1]
 
 
+# Education field (Statistics Finland 2016 classification) -> related occupations (ISCO-08 code prefixes).
+# An approximation used by the career compass; the first matching field wins, longest prefixes first.
+FIELD_OCCUPATIONS = {
+    "06": ["25", "35"],                                            # ICT
+    "09": ["22", "32", "53", "2634", "2635", "3412"],              # Health and welfare
+    "01": ["23", "5312"],                                          # Education
+    "05": ["211", "212", "213", "314"],                            # Natural sciences, mathematics, statistics
+    "07": ["21", "31"],                                            # Engineering, manufacturing, construction
+    "04": ["12", "24", "261", "33"],                               # Business, administration and law
+    "02": ["264", "265", "343"],                                   # Arts and humanities
+    "03": ["262", "263"],                                          # Social sciences, journalism, information
+    "08": ["2132", "2250", "3142", "61", "62"],                    # Agriculture, forestry, veterinary
+    "10": ["51", "54"],                                            # Services
+}
+FIELD_NAMES = {"01": "Education", "02": "Arts and humanities", "03": "Social sciences, journalism and information",
+               "04": "Business, administration and law", "05": "Natural sciences, mathematics and statistics",
+               "06": "Information and Communication Technologies (ICT)",
+               "07": "Engineering, manufacturing and construction",
+               "08": "Agriculture, forestry, fisheries and veterinary", "09": "Health and welfare", "10": "Services"}
+
+
+def field_of(occ_code):
+    best, length = None, 0
+    for field, prefixes in FIELD_OCCUPATIONS.items():
+        for p in prefixes:
+            if occ_code.startswith(p) and len(p) > length:
+                best, length = field, len(p)
+    return best
+
+
+def career_compass(occ):
+    occ = occ.copy()
+    occ["field_code"] = occ["occupation_code"].map(field_of)
+    m = occ.dropna(subset=["field_code"])
+    fo = m[["occupation_code", "occupation", "field_code"]].drop_duplicates().sort_values("occupation_code")
+    fo.to_csv(WEB / "field_occupations.csv", index=False)
+    by_reg = m.groupby(["field_code", "RegionName", "month_code"])[["vacancies", "jobseekers"]].sum().reset_index()
+    whole = m.groupby(["field_code", "month_code"])[["vacancies", "jobseekers"]].sum().reset_index()
+    whole["RegionName"] = "Whole country"
+    fm = pd.concat([whole, by_reg], ignore_index=True)
+    for c in ["vacancies", "jobseekers"]:
+        fm[c] = fm[c].round().astype("Int64")
+    fm.to_csv(WEB / "field_monthly.csv", index=False)
+    if (DATA / "salaries_by_occupation.csv").exists():
+        pay = pd.read_csv(DATA / "salaries_by_occupation.csv", dtype={"occupation_code": str})
+        pay = pay[pay["year"] == pay["year"].max()].copy()
+        pay["field_code"] = pay["occupation_code"].map(field_of)
+        pay = pay.dropna(subset=["field_code", "median_pay", "earners"])
+        fp = (pay.groupby("field_code").apply(lambda g: pd.Series({
+            "median_pay_weighted": round((g["median_pay"] * g["earners"]).sum() / g["earners"].sum()),
+            "earners": int(g["earners"].sum()), "occupations": len(g), "pay_year": int(g["year"].iloc[0])}),
+            include_groups=False).reset_index())
+        fp["field"] = fp["field_code"].map(FIELD_NAMES)
+        fp.to_csv(WEB / "field_pay.csv", index=False)
+    print(f"career compass: {fo['field_code'].nunique()} fields, {len(fo)} occupations mapped")
+
+
 def main():
     WEB.mkdir(exist_ok=True)
     occ = pd.read_csv(DATA / "vacancies_region_occupation.csv", dtype={"occupation_code": str})
@@ -34,6 +91,8 @@ def main():
     for c in ["vacancies", "jobseekers"]:
         ol[c] = ol[c].round().astype("Int64")
     ol.to_csv(WEB / "occupations_latest.csv", index=False)
+
+    career_compass(occ)
 
     d = occ[occ["is_data_ai"]]
     da = pd.concat([
