@@ -144,6 +144,19 @@
         <div class="chart tall"><canvas id="gradFieldChart"></canvas></div>
       </div>
     </div>
+    <h3 style="font-size:16px;margin:18px 0 4px">Foreign students and graduates</h3>
+    <p class="lead" id="fgLead">Universities of applied sciences and universities, whole country, by citizenship.</p>
+    <div class="grid2" id="fgBlock">
+      <div>
+        <h3 style="font-size:15px;margin:0 0 6px">Degrees by citizenship</h3>
+        <div class="chart" style="height:260px"><canvas id="fgYearChart"></canvas></div>
+      </div>
+      <div>
+        <h3 style="font-size:15px;margin:0 0 6px" id="fgCountryTitle">Top 10 countries of citizenship</h3>
+        <div class="chart" style="height:260px"><canvas id="fgCountryChart"></canvas></div>
+      </div>
+    </div>
+    <p class="note">Do they stay? According to the Finnish National Agency for Education (Vipunen), about half of foreign higher-education graduates stay in Finland, and 52% of those who graduated in 2021 were employed in Finland three years later (2024). Foreign = not a Finnish citizen.</p>
     <p class="note" id="gradNote">Source: Statistics Finland, students and qualifications (table 12dc) and transition from school to further education and work (table 111l). Regions: degrees by location of the institution (a region without a university has few or no degrees), outcomes by the graduate's region of residence. The region menu at the top of the page also changes this section.</p>
   </section>
 
@@ -211,7 +224,8 @@ async function init() {
     "web/data_ai_monthly.csv", "jobseekers_by_area.csv", "municipalities_monthly.csv", "shortage_vs_pay.csv",
     "vacancies_location_type.csv", "last_updated.csv", "forecast_models.csv",
     "foreign_population_by_area.csv", "foreign_unemployment_by_region.csv",
-    "web/graduate_outcomes_summary.csv", "web/degrees_summary.csv"];
+    "web/graduate_outcomes_summary.csv", "web/degrees_summary.csv",
+    "foreign_graduates.csv", "foreign_graduates_by_country.csv"];
   const res = await Promise.all(files.map(load));
   files.forEach((f, i) => D[f.replace("web/", "").replace(".csv", "")] = res[i]);
   if (!D.vacancies_region_monthly) { document.getElementById("status").textContent = "Could not load data."; return; }
@@ -233,7 +247,7 @@ async function init() {
   }
   ["gradArea", "gradLevel"].forEach(id => document.getElementById(id).addEventListener("change", graduates));
   sel.addEventListener("change", () => { if ([...ga.options].some(o => o.value === sel.value)) { ga.value = sel.value; graduates(); } });
-  graduates();
+  graduates(); foreignGraduates();
   regional("Whole country");
 }
 
@@ -379,6 +393,35 @@ function graduates() {
     `(${pct((tot(ly) / tot(ly - 3) - 1) * 100, 0)} vs ${ly - 3}); ICT degrees ${fmt(ict(ly))} (${pct((ict(ly) / ict(ly - 3) - 1) * 100, 0)}). ` +
     (all ? `Of ${lvlName} graduates of ${oy - 1}, ${all.unemployed_pct} % were unemployed a year later` +
       (ictRow ? ` – in ICT ${ictRow.unemployed_pct} %.` : ".") : "");
+}
+
+function foreignGraduates() {
+  const fg = D.foreign_graduates, fc = D.foreign_graduates_by_country;
+  if (!fg || !fc) { document.getElementById("fgBlock").classList.add("hidden"); return; }
+  const tot = fg.filter(r => r.field_code === "SSS");
+  const years = [...new Set(tot.map(r => r.year))].sort();
+  const sum = (y, c, m) => tot.filter(r => r.year === y && r.citizenship === c).reduce((a, r) => a + (r[m] || 0), 0);
+  draw("fgYearChart", { type: "bar", data: { labels: years, datasets: [
+      { label: "Finnish citizens", data: years.map(y => sum(y, "Finnish", "degrees")), backgroundColor: C.blue2, yAxisID: "y" },
+      { label: "Foreign citizens", data: years.map(y => sum(y, "Foreign", "degrees")), backgroundColor: C.amber, yAxisID: "y" },
+      { type: "line", label: "Foreign share %", data: years.map(y => +(sum(y, "Foreign", "degrees") / sum(y, "All", "degrees") * 100).toFixed(1)),
+        borderColor: C.red, borderWidth: 2, pointRadius: 3, yAxisID: "y1" }]},
+    options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true },
+      y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "%" } } } } });
+  const ly = years[years.length - 1], fy = years[0];
+  const byC = {};
+  fc.filter(r => r.year === ly).forEach(r => { byC[r.country] = byC[r.country] || { d: 0, n: 0 }; byC[r.country].d += r.degrees || 0; byC[r.country].n += r.new_students || 0; });
+  const top = Object.entries(byC).sort((a, b) => b[1].d - a[1].d).slice(0, 10);
+  document.getElementById("fgCountryTitle").textContent = `Top 10 countries of citizenship, ${ly}`;
+  draw("fgCountryChart", { type: "bar", data: { labels: top.map(t => t[0].replace(", Islamic Republic of", "").replace("Russian Federation", "Russia")), datasets: [
+      { label: "Degrees", data: top.map(t => t[1].d), backgroundColor: C.amber },
+      { label: "New students", data: top.map(t => t[1].n), backgroundColor: C.grey }]},
+    options: { indexAxis: "y", maintainAspectRatio: false, scales: { x: { beginAtZero: true } } } });
+  const ict = fg.filter(r => r.year === ly && Number(r.field_code) === 6 && r.field_code !== "SSS");
+  const ictS = ict.length ? ict.filter(r => r.citizenship === "Foreign").reduce((a, r) => a + r.degrees, 0) / ict.filter(r => r.citizenship === "All").reduce((a, r) => a + r.degrees, 0) * 100 : NaN;
+  document.getElementById("fgLead").textContent = `${fmt(sum(ly, "Foreign", "degrees"))} higher-education degrees went to foreign citizens in ${ly} ` +
+    `(${(sum(ly, "Foreign", "degrees") / sum(ly, "All", "degrees") * 100).toFixed(1)} % of all, ${pct((sum(ly, "Foreign", "degrees") / sum(fy, "Foreign", "degrees") - 1) * 100, 0)} vs ${fy}). ` +
+    `In ICT the share was ${isNaN(ictS) ? "–" : ictS.toFixed(0)} %. ${fmt(sum(ly, "Foreign", "new_students"))} foreign new students started in ${ly}, so the number of foreign graduates will keep growing.`;
 }
 
 function foreignStatic() {
