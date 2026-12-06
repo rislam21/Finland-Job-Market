@@ -1,0 +1,211 @@
+occupation_code,occupation,field_code
+1211,1211 Finance managers,04
+1212,1212 Human resource managers,04
+1213,1213 Policy and planning managers,04
+1219,1219 Business services and administration managers not elsewhere classified,04
+1221,1221 Sales and marketing managers,04
+1222,1222 Advertising and public relations managers,04
+1223,1223 Research and development managers,04
+2111,2111 Physicists and astronomers,05
+2112,2112 Meteorologists,05
+2113,2113 Chemists,05
+2114,2114 Geologists and geophysicists,05
+2120,"2120 Mathematicians, actuaries and statisticians",05
+2131,"2131 Biologists, botanists, zoologists and related professionals",05
+2132,"2132 Farming, forestry and fisheries advisers",08
+2133,2133 Environmental protection professionals,05
+2141,2141 Industrial and production engineers,07
+2142,2142 Civil engineers,07
+2143,2143 Environmental engineers,07
+2144,2144 Mechanical engineers,07
+2145,2145 Chemical engineers,07
+2146,"2146 Mining engineers, metallurgists and related professionals",07
+2149,2149 Engineering professionals not elsewhere classified,07
+2151,2151 Electrical engineers,07
+2152,2152 Electronics engineers,07
+2153,2153 Telecommunications engineers,07
+2161,2161 Building architects,07
+2162,2162 Landscape architects,07
+2163,2163 Product and garment designers,07
+2164,2164 Town and traffic planners,07
+2165,2165 Cartographers and surveyors,07
+2166,2166 Graphic and multimedia designers,07
+2211,2211 Generalist medical practitioners,09
+2212,2212 Specialist medical practitioners,09
+2221,2221 Nursing professionals,09
+2250,2250 Veterinarians,08
+2261,2261 Dentists,09
+2262,2262 Pharmacists,09
+2263,2263 Environmental and occupational health and hygiene professionals,09
+2265,2265 Dieticians and nutritionists,09
+2266,2266 Audiologists and speech therapists,09
+2269,2269 Health professionals not elsewhere classified,09
+2310,2310 University and higher education teachers,01
+2320,2320 Vocational education teachers,01
+2330,2330 Secondary education teachers,01
+2341,2341 Primary school teachers,01
+2342,2342 Early childhood educators,01
+2351,2351 Education methods specialists,01
+2352,2352 Special needs teachers,01
+2353,2353 Other language teachers,01
+2354,2354 Other music teachers,01
+2355,2355 Other arts teachers,01
+2356,2356 Information technology trainers,01
+2359,2359 Career counsellors,01
+2411,2411 Accountants,04
+2412,2412 Financial and investment advisers,04
+2413,2413 Financial analysts,04
+2421,2421 Management and organization analysts,04
+2422,2422 Policy administration professionals,04
+2423,2423 Personnel and careers professionals,04
+2424,2424 Training and staff development professionals,04
+2431,2431 Advertising and marketing professionals,04
+2432,2432 Public relations professionals,04
+2433,2433 Technical and medical sales professionals (excluding ICT),04
+2434,2434 Information and communications technology sales professionals,04
+2511,2511 Systems analysts,06
+2512,2512 Software developers,06
+2513,2513 Web and multimedia developers,06
+2514,2514 Applications programmers,06
+2519,2519 Software and applications developers and analysts not elsewhere classified,06
+2521,2521 Database designers and administrators,06
+2522,2522 Systems administrators,06
+2523,2523 Computer network professionals,06
+2529,2529 Database and network professionals not elsewhere classified,06
+2611,2611 Lawyers,04
+2612,2612 Judges,04
+2619,2619 Legal professionals not elsewhere classified,04
+2621,2621 Archivists and curators,03
+2622,2622 Librarians and related information professionals,03
+2631,2631 Economists,03
+2632,"2632 Sociologists, anthropologists and related professionals",03
+2633,"2633 Philosophers, historians and political scientists",03
+2634,2634 Psychologists,09
+2635,2635 Social work and counselling professionals,09
+2636,2636 Religious professionals,03
+2641,2641 Authors and related writers,02
+2642,2642 Journalists,02
+2643,"2643 Translators, interpreters and other linguists",02
+2651,2651 Visual artists,02
+2652,"2652 Musicians, singers and composers",02
+2653,2653 Dancers and choreographers,02
+2654,"2654 Film, stage and related directors and producers",02
+2655,2655 Actors,02
+2656,"2656 Announcers on radio, television and other media",02
+2659,2659 Creative and performing artists not elsewhere classified,02
+3111,3111 Chemical and physical science technicians,07
+3112,3112 Building construction technicians,07
+3113,3113 Electrical engineering technicians,07
+3114,3114 Electronics engineering technicians,07
+3115,3115 Mechanical engineering technicians,07
+3116,3116 Chemical engineering technicians,07
+3117,3117 Mining and metallurgical technicians,07
+3118,3118 Draughtspersons,07
+3119,3119 Physical and engineering science technicians not elsewhere classified,07
+3121,3121 Mining supervisors,07
+3122,3122 Manufacturing supervisors,07
+3123,3123 Construction supervisors,07
+3131,3131 Power production plant operators,07
+3132,3132 Incinerator and water treatment plant operators,07
+3133,3133 Chemical processing plant controllers,07
+3134,3134 Petroleum and natural gas refining plant operators,07
+3135,3135 Metal production process controllers,07
+3139,3139 Process control technicians not elsewhere classified,07
+3141,3141 Life science technicians (excluding medical),05
+3142,3142 Agricultural technicians,08
+3143,3143 Forestry technicians,05
+3151,3151 Ships' engineers,07
+3152,3152 Ships's deck officers and pilots,07
+3153,3153 Aircraft pilots and related associate professionals,07
+3154,3154 Air traffic controllers,07
+3155,3155 Air traffic safety electronics technicians,07
+3211,3211 Medical imaging and therapeutic equipment technicians,09
+3212,3212 Medical and pathology laboratory technicians,09
+3213,3213 Pharmaceutical technicians and assistants,09
+3214,3214 Dental and prosthetist-orthotists technicians,09
+3221,3221 Nurses,09
+3222,3222 Midwifery associate professionals,09
+3230,3230 Traditional and complementary medicine associate professionals,09
+3240,3240 Veterinary technicians and assistants,09
+3251,3251 Dental assistants and therapists,09
+3254,3254 Dispensing opticians,09
+3255,3255 Physiotherapy technicians and assistants,09
+3256,Avustavat hoitotyöntekijät,09
+3257,3257 Environmental and occupational health inspectors and associates,09
+3258,3258 Ambulance workers,09
+3259,3259 Health associate professionals not elsewhere classified,09
+3311,3311 Securities and finance dealers and brokers,04
+3312,3312 Credit and loans officers,04
+3313,3313 Accounting associate professionals,04
+3314,"3314 Statistical, mathematical and related associate professionals",04
+3315,3315 Valuers and loss assessors,04
+3321,3321 Insurance representatives,04
+3322,3322 Commercial sales representatives,04
+3323,3323 Buyers,04
+3324,3324 Trade brokers,04
+3331,3331 Clearing and forwarding agents,04
+3332,3332 Conference and event planners,04
+3333,3333 Employment agents and contractors,04
+3334,3334 Real estate agents and property managers,04
+3339,3339 Business services agents not elsewhere classified,04
+3341,3341 Office supervisors,04
+3342,3342 Legal secretaries,04
+3343,3343 Administrative and executive secretaries,04
+3344,3344 Medical secretaries,04
+3351,3351 Customs and border inspectors,04
+3352,3352 Government tax and excise officials,04
+3353,3353 Government social benefits officials,04
+3354,3354 Government licensing officials,04
+3355,3355 Police inspectors and detectives,04
+3359,3359 Regulatory government associate professionals not elsewhere classified,04
+3412,3412 Social work associate professionals,09
+3431,3431 Photographers,02
+3432,3432 Interior designers and decorators,02
+3433,"3433 Gallery, museum and library technicians",02
+3434,3434 Chefs,02
+3435,3435 Other artistic and cultural associate professionals,02
+3511,3511 Information and communications technology operations technicians,06
+3512,3512 Information and communications technology user support technicians,06
+3513,3513 Computer network and systems technicians,06
+3514,3514 Web technicians,06
+3521,3521 Broadcasting and audio-visual technicians,06
+3522,3522 Telecommunications engineering technicians,06
+5111,5111 Travel attendants and travel stewards,10
+5112,5112 Transport conductors,10
+5113,5113 Travel guides,10
+5120,5120 Cooks,10
+5131,5131 Waiters,10
+5132,5132 Bartenders,10
+5141,5141 Hairdressers,10
+5142,5142 Beauticians and related workers,10
+5151,"5151 Cleaning and housekeeping supervisors in offices, hotels and other establishments",10
+5152,5152 Domestic housekeepers,10
+5153,5153 Building caretakers,10
+5161,"5161 Astrologers, fortune-tellers and related workers",10
+5163,5163 Undertakers and embalmers,10
+5164,5164 Pet groomers and animal care workers,10
+5165,5165 Driving instructors,10
+5169,5169 Personal services workers not elsewhere classified,10
+5311,5311 Child care workers,09
+5312,5312 Teachers' aides,01
+5321,5321 Health care assistants,09
+5322,5322 Kodinhoitajat (kotipalvelutoiminta),09
+5329,5329 Personal care workers in health services not elsewhere classified,09
+5411,5411 Fire-fighters,10
+5412,5412 Police officers,10
+5413,5413 Prison guards,10
+5414,5414 Security guards,10
+5419,5419 Protective services workers not elsewhere classified,10
+6111,6111 Field crop and vegetable growers,08
+6112,6112 Tree and shrub crop growers,08
+6113,"6113 Gardeners, horticultural and nursery growers",08
+6114,6114 Mixed crop growers,08
+6121,6121 Livestock and dairy producers,08
+6122,6122 Poultry producers,08
+6123,6123 Apiarists and sericulturists,08
+6129,6129 Fur and reindeer producers,08
+6130,6130 Mixed crop and animal producers,08
+6210,6210 Forestry and related workers,08
+6221,6221 Aquaculture workers,08
+6222,6222 Inland and coastal waters fishery workers,08
+6224,6224 Hunters and trappers,08

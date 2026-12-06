@@ -4,203 +4,406 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Finland Job Market Dashboard · Rabiul Islam</title>
-<meta name="description" content="Auto-updating dashboard of Finnish job vacancies, jobseekers, salaries and a 12-month forecast, built from KEHA Centre and Statistics Finland open data.">
+<meta name="description" content="Auto-updating dashboard of Finnish job vacancies, jobseekers, graduates, salaries and a 12-month forecast, with a career compass. Built from KEHA Centre and Statistics Finland open data.">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 <style>
-  :root { --ink:#1f2328; --muted:#5f6670; --line:#e4e6ea; --bg:#f6f7f9; --card:#fff;
-          --blue:#185FA5; --blue2:#85B7EB; --orange:#D85A30; --orange2:#F0997B; --teal:#1D9E75; --red:#C0392B; }
+  :root { --ink:#1f2328; --muted:#5f6670; --line:#e4e6ea; --bg:#f6f7f9; --card:#fff; --blue:#185FA5; --navy:#0c2d4e; }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 110px; }
   body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
-  header { background:#0c2d4e; color:#fff; padding:28px 20px 22px; }
-  header .wrap, main { max-width:1180px; margin:0 auto; }
+  header { background:var(--navy); color:#fff; padding:24px 20px 16px; }
+  header .wrap, main, .barwrap { max-width:1180px; margin:0 auto; }
   header h1 { margin:0 0 4px; font-size:28px; font-weight:650; }
   header p { margin:0; color:#c9d7e6; font-size:15px; }
   header a { color:#fff; }
-  main { padding:18px 16px 40px; }
-  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:18px; }
-  .kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .bar { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--line); box-shadow:0 1px 4px rgba(0,0,0,.04); }
+  .barwrap { padding:8px 16px; }
+  .controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .controls label { font-size:14px; font-weight:600; }
+  nav { display:flex; gap:4px; overflow-x:auto; padding-top:6px; scrollbar-width:none; }
+  nav::-webkit-scrollbar { display:none; }
+  nav a { white-space:nowrap; font-size:14px; color:var(--blue); text-decoration:none; padding:4px 10px; border-radius:20px; background:#eef4fb; }
+  nav a:hover, nav a.active { background:var(--blue); color:#fff; }
+  select, button, input { font-size:15px; padding:6px 10px; border-radius:8px; border:1px solid #c7cbd1; background:#fff; color:var(--ink); }
+  button { cursor:pointer; }
+  .lang button { padding:6px 9px; }
+  .lang button.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+  main { padding:16px 16px 40px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin-bottom:16px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
   .kpi .label { font-size:13px; color:var(--muted); }
-  .kpi .value { font-size:26px; font-weight:650; }
+  .kpi .value { font-size:25px; font-weight:650; }
   .kpi .sub { font-size:12.5px; color:var(--muted); }
-  .down { color:var(--red); } .up { color:var(--teal); }
+  .down { color:#C0392B; } .up { color:#1D9E75; }
   section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 18px 14px; margin-bottom:18px; }
-  section h2 { font-size:19px; margin:0 0 2px; font-weight:650; }
-  section .lead { color:var(--muted); font-size:14px; margin:0 0 12px; }
+  section h2 { font-size:20px; margin:0 0 2px; font-weight:650; }
+  h3 { font-size:15px; margin:0 0 6px; }
+  .lead { color:var(--muted); font-size:14px; margin:0 0 12px; }
   .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr)); gap:18px; }
   .chart { position:relative; height:320px; }
-  .chart.tall { height:460px; }
-  .toolbar { display:flex; align-items:center; gap:10px; flex-wrap:wrap; position:sticky; top:0; z-index:5;
-             background:var(--bg); padding:10px 0; margin-bottom:8px; }
-  select { font-size:15px; padding:7px 10px; border-radius:8px; border:1px solid #c7cbd1; background:#fff; }
+  .chart.tall { height:460px; } .chart.mid { height:250px; }
   table { width:100%; border-collapse:collapse; font-size:13.5px; }
   th, td { padding:6px 8px; border-bottom:1px solid var(--line); text-align:right; }
   th:first-child, td:first-child { text-align:left; }
   th { color:var(--muted); font-weight:600; }
   .note { font-size:13px; color:var(--muted); margin-top:8px; }
-  .pill { display:inline-block; font-size:12px; padding:2px 8px; border-radius:20px; background:#e6f1fb; color:var(--blue); }
+  .pill { display:inline-block; font-size:12px; padding:2px 8px; border-radius:20px; background:#e6f1fb; color:var(--blue); font-weight:500; }
+  .compass { border:2px solid var(--blue); }
+  .compass .kpi { background:#f7fafd; }
+  .scroll { max-height:300px; overflow:auto; }
+  #compassGrad { overflow-x:auto; }
+  @media (max-width:520px) { table { font-size:12.5px; } th, td { padding:5px 5px; } header h1 { font-size:23px; } section { padding:14px 12px 10px; } }
+  .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
-  .hidden { display:none; }
-  #status { color:var(--muted); font-size:14px; }
+  #toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:#1f2328; color:#fff; padding:8px 14px; border-radius:8px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; }
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <h1>Finland Job Market Dashboard</h1>
-  <p>Vacancies, jobseekers, salaries and a 12-month forecast · updates automatically every month ·
-     <span id="updated">loading…</span></p>
-  <p style="margin-top:6px">By <a href="https://github.com/rislam21">Rabiul Islam</a> ·
-     <a href="https://github.com/rislam21/Finland-Job-Market">Code, data and methods on GitHub</a></p>
+  <h1 data-i18n="title">Finland Job Market Dashboard</h1>
+  <p><span data-i18n="subtitle">Vacancies, jobseekers, graduates, salaries and a 12-month forecast · updates automatically every month</span> · <span id="updated"></span></p>
+  <p style="margin-top:6px"><span data-i18n="by">By</span> <a href="https://github.com/rislam21">Rabiul Islam</a> ·
+     <a href="https://github.com/rislam21/Finland-Job-Market" data-i18n="code">Code, data and methods on GitHub</a></p>
 </div></header>
 
-<main>
-  <div class="kpis" id="kpis"><div id="status">Loading data…</div></div>
-
-  <section>
-    <h2>Vacancies and jobseekers since 2009</h2>
-    <p class="lead">Whole country, during each month. The 2021–22 hiring boom has fully reversed.</p>
-    <div class="chart"><canvas id="trendChart"></canvas></div>
-  </section>
-
-  <div class="toolbar">
-    <label for="region"><b>Region</b></label>
+<div class="bar"><div class="barwrap">
+  <div class="controls">
+    <label for="region" data-i18n="region">Region</label>
     <select id="region"></select>
-    <span class="note" style="margin:0">Changes the forecast, occupations and jobseeker charts below.</span>
+    <span class="lang" role="group" aria-label="Language">
+      <button id="lang-en" type="button">EN</button><button id="lang-fi" type="button">FI</button>
+    </span>
+    <button id="copyLink" type="button" data-i18n="copy">🔗 Copy link</button>
+  </div>
+  <nav id="nav">
+    <a href="#overview" data-i18n="nav_overview">Overview</a>
+    <a href="#compass" data-i18n="nav_compass">Career compass</a>
+    <a href="#forecast" data-i18n="nav_forecast">Forecast</a>
+    <a href="#jobs" data-i18n="nav_jobs">Jobs</a>
+    <a href="#unemployed" data-i18n="nav_unemployed">Unemployed</a>
+    <a href="#foreign" data-i18n="nav_foreign">Foreign nationals</a>
+    <a href="#graduates" data-i18n="nav_graduates">Graduates</a>
+    <a href="#pay" data-i18n="nav_pay">Pay</a>
+    <a href="#regions" data-i18n="nav_regions">Regions</a>
+    <a href="#southwest" data-i18n="nav_southwest">Southwest Finland</a>
+  </nav>
+</div></div>
+
+<main>
+  <div id="overview">
+    <div class="kpis" id="kpis"><div class="kpi" data-i18n="loading">Loading data…</div></div>
+    <section>
+      <h2 data-i18n="trend_h">Vacancies and jobseekers since 2009</h2>
+      <p class="lead" data-i18n="trend_lead">Whole country, during each month. The 2021–22 hiring boom has fully reversed.</p>
+      <div class="chart"><canvas id="trendChart"></canvas></div>
+    </section>
   </div>
 
-  <section>
-    <h2>12-month forecast <span class="pill" id="modelPill"></span></h2>
-    <p class="lead">Last 3 years of actual data, the forecast, and an 80% range based on how wrong the model has been in the past.</p>
+  <section id="compass" class="compass">
+    <h2><span data-i18n="compass_h">Career compass</span> <span class="pill" id="compassRegion"></span></h2>
+    <p class="lead" data-i18n="compass_lead">Choose a field of education and see its job market: open jobs, competition, pay, graduates and where the jobs are.</p>
+    <div class="controls" style="margin-bottom:12px">
+      <label for="field" data-i18n="field">Field</label>
+      <select id="field" style="max-width:100%"></select>
+    </div>
+    <div class="kpis" id="compassKpis"></div>
+    <div class="grid2">
+      <div>
+        <h3 data-i18n="c_trend_h">Open jobs and jobseekers, last 24 months</h3>
+        <div class="chart mid"><canvas id="compassTrend"></canvas></div>
+        <h3 style="margin-top:14px" data-i18n="c_grad_h">One year after graduating in this field</h3>
+        <div id="compassGrad"></div>
+      </div>
+      <div>
+        <h3 data-i18n="c_top_h">Occupations with the most open jobs</h3>
+        <div class="scroll"><table id="compassOcc"></table></div>
+        <h3 style="margin-top:14px" data-i18n="c_reg_h">Where are the jobs?</h3>
+        <div class="scroll"><table id="compassRegions"></table></div>
+      </div>
+    </div>
+    <p class="note" id="compassNote"></p>
+  </section>
+
+  <section id="forecast">
+    <h2><span data-i18n="fc_h">12-month forecast</span> <span class="pill" id="modelPill"></span></h2>
+    <p class="lead" data-i18n="fc_lead">Last 3 years of actual data, the forecast, and an 80% range based on how wrong the model has been in the past.</p>
     <div class="grid2">
       <div class="chart"><canvas id="forecastChart"></canvas></div>
-      <div>
-        <div class="chart" style="height:250px"><canvas id="accuracyChart"></canvas></div>
-        <p class="note" id="accuracyNote"></p>
-      </div>
+      <div><div class="chart mid"><canvas id="accuracyChart"></canvas></div><p class="note" id="accuracyNote"></p></div>
     </div>
   </section>
 
-  <section>
-    <h2>Which jobs are open?</h2>
-    <p class="lead" id="occLead">Top 15 occupations by vacancies in the latest month.</p>
+  <section id="jobs">
+    <h2 data-i18n="jobs_h">Which jobs are open?</h2>
+    <p class="lead" id="occLead"></p>
     <div class="grid2">
       <div class="chart tall"><canvas id="occChart"></canvas></div>
       <div>
-        <h3 style="font-size:15px;margin:0 0 6px">Data, AI and software vacancies</h3>
-        <div class="chart" style="height:250px"><canvas id="aiChart"></canvas></div>
-        <p class="note">Occupations: statisticians, systems analysts, software, web and application developers, database and network professionals (ISCO 2120, 2511–2519, 2521, 2529). Many tech jobs are advertised elsewhere, so this register undercounts them.</p>
+        <h3 data-i18n="ai_h">Data, AI and software vacancies</h3>
+        <div class="chart mid"><canvas id="aiChart"></canvas></div>
+        <p class="note" data-i18n="ai_note"></p>
       </div>
     </div>
   </section>
 
-  <section id="groupsSection">
-    <h2>Who are the unemployed?</h2>
-    <p class="lead" id="groupsLead">Unemployed jobseekers at the end of each month, by group.</p>
+  <section id="unemployed">
+    <h2 data-i18n="groups_h">Who are the unemployed?</h2>
+    <p class="lead" id="groupsLead"></p>
     <div class="chart"><canvas id="groupsChart"></canvas></div>
   </section>
 
-  <section id="foreignSection">
-    <h2>Foreign nationals</h2>
-    <p class="lead" id="foreignLead">Foreign citizens living in Finland, and how many of them are unemployed jobseekers.</p>
+  <section id="foreign">
+    <h2 data-i18n="foreign_h">Foreign nationals</h2>
+    <p class="lead" id="foreignLead"></p>
     <div class="grid2">
       <div>
-        <h3 style="font-size:15px;margin:0 0 6px">Unemployed per 100 working-age (15–64) residents, <span id="fuYear"></span></h3>
+        <h3><span data-i18n="fr_h"></span>, <span id="fuYear"></span></h3>
         <div class="chart tall"><canvas id="foreignRateChart"></canvas></div>
-        <p class="note">Yearly average of unemployed jobseekers (KEHA) divided by the working-age population (Statistics Finland, 31 Dec). Not an official unemployment rate: the population also includes students and others outside the labour force.</p>
+        <p class="note" data-i18n="fr_note"></p>
       </div>
       <div>
-        <h3 style="font-size:15px;margin:0 0 6px" id="foreignTrendTitle">Foreign citizens living in the region</h3>
-        <div class="chart" style="height:250px"><canvas id="foreignTrendChart"></canvas></div>
-        <div style="display:flex;gap:8px;align-items:center;margin:12px 0 6px">
-          <label for="muniSearch"><b>Municipality</b></label>
-          <input id="muniSearch" placeholder="e.g. Kotka" style="font-size:15px;padding:6px 10px;border-radius:8px;border:1px solid #c7cbd1;flex:1">
+        <h3 id="foreignTrendTitle"></h3>
+        <div class="chart mid"><canvas id="foreignTrendChart"></canvas></div>
+        <div class="controls" style="margin:12px 0 6px">
+          <label for="muniSearch" data-i18n="municipality">Municipality</label>
+          <input id="muniSearch" placeholder="Kotka" style="flex:1">
         </div>
-        <div style="max-height:260px;overflow:auto"><table id="foreignTable"></table></div>
-        <p class="note">* Unemployed foreign nationals at the end of the latest month (KEHA register). Top 25 by number of foreign citizens; type a name to find any municipality.</p>
+        <div class="scroll"><table id="foreignTable"></table></div>
+        <p class="note" data-i18n="ft_note"></p>
       </div>
     </div>
   </section>
 
-  <section id="gradSection">
-    <h2>Graduates: new workers entering the market</h2>
-    <p class="lead" id="gradLead">Degrees completed at universities of applied sciences (AMK) and universities, and what graduates do one year later.</p>
-    <div class="toolbar" style="position:static;padding:0 0 8px">
-      <select id="gradArea"></select>
+  <section id="graduates">
+    <h2 data-i18n="grad_h">Graduates: new workers entering the market</h2>
+    <p class="lead" id="gradLead"></p>
+    <div class="controls" style="margin-bottom:10px">
       <select id="gradLevel">
-        <option value="62">UAS (AMK) bachelor's</option><option value="71">UAS (AMK) master's</option>
-        <option value="63">University bachelor's</option><option value="72" selected>University master's</option>
+        <option value="62" data-i18n="lvl62">UAS (AMK) bachelor's</option><option value="71" data-i18n="lvl71">UAS (AMK) master's</option>
+        <option value="63" data-i18n="lvl63">University bachelor's</option><option value="72" data-i18n="lvl72" selected>University master's</option>
       </select>
     </div>
     <div class="grid2">
       <div>
-        <h3 style="font-size:15px;margin:0 0 6px">Degrees completed per year</h3>
-        <div class="chart" style="height:250px"><canvas id="degreesChart"></canvas></div>
-        <h3 style="font-size:15px;margin:14px 0 6px">Unemployed one year after graduating, % (all fields)</h3>
+        <h3 data-i18n="deg_h">Degrees completed per year</h3>
+        <div class="chart mid"><canvas id="degreesChart"></canvas></div>
+        <h3 style="margin-top:14px" data-i18n="gtrend_h"></h3>
         <div class="chart" style="height:220px"><canvas id="gradTrendChart"></canvas></div>
       </div>
       <div>
-        <h3 style="font-size:15px;margin:0 0 6px" id="gradFieldTitle">Unemployed one year after graduating, by field</h3>
+        <h3 id="gradFieldTitle"></h3>
         <div class="chart tall"><canvas id="gradFieldChart"></canvas></div>
       </div>
     </div>
-    <h3 style="font-size:16px;margin:18px 0 4px">Foreign students and graduates</h3>
-    <p class="lead" id="fgLead">Universities of applied sciences and universities, whole country, by citizenship.</p>
+    <h3 style="font-size:16px;margin:18px 0 4px" data-i18n="fg_h">Foreign students and graduates</h3>
+    <p class="lead" id="fgLead"></p>
     <div class="grid2" id="fgBlock">
-      <div>
-        <h3 style="font-size:15px;margin:0 0 6px">Degrees by citizenship</h3>
-        <div class="chart" style="height:260px"><canvas id="fgYearChart"></canvas></div>
-      </div>
-      <div>
-        <h3 style="font-size:15px;margin:0 0 6px" id="fgCountryTitle">Top 10 countries of citizenship</h3>
-        <div class="chart" style="height:260px"><canvas id="fgCountryChart"></canvas></div>
-      </div>
+      <div><h3 data-i18n="fg_year_h">Degrees by citizenship</h3><div class="chart" style="height:260px"><canvas id="fgYearChart"></canvas></div></div>
+      <div><h3 id="fgCountryTitle"></h3><div class="chart" style="height:260px"><canvas id="fgCountryChart"></canvas></div></div>
     </div>
-    <p class="note">Do they stay? According to the Finnish National Agency for Education (Vipunen), about half of foreign higher-education graduates stay in Finland, and 52% of those who graduated in 2021 were employed in Finland three years later (2024). Foreign = not a Finnish citizen.</p>
-    <p class="note" id="gradNote">Source: Statistics Finland, students and qualifications (table 12dc) and transition from school to further education and work (table 111l). Regions: degrees by location of the institution (a region without a university has few or no degrees), outcomes by the graduate's region of residence. The region menu at the top of the page also changes this section.</p>
+    <p class="note" data-i18n="fg_note"></p>
+    <p class="note" data-i18n="grad_note"></p>
   </section>
 
-  <section id="paySection">
-    <h2>Do shortage jobs pay more?</h2>
-    <p class="lead">Each dot is an occupation with at least 50 vacancies (whole country, latest month). Low = few jobseekers per vacancy (shortage). Hover for names.</p>
+  <section id="pay">
+    <h2 data-i18n="pay_h">Do shortage jobs pay more?</h2>
+    <p class="lead" data-i18n="pay_lead"></p>
     <div class="grid2">
       <div class="chart tall"><canvas id="payChart"></canvas></div>
       <div><table id="shortageTable"></table><p class="note" id="payNote"></p></div>
     </div>
   </section>
 
-  <section>
-    <h2>Vacancies by region</h2>
-    <p class="lead" id="regionLead">Latest month. Jobseekers per vacancy in the tooltip.</p>
+  <section id="regions">
+    <h2 data-i18n="reg_h">Vacancies by region</h2>
+    <p class="lead" id="regionLead"></p>
     <div class="grid2">
       <div class="chart tall"><canvas id="regionChart"></canvas></div>
       <div>
-        <h3 style="font-size:15px;margin:0 0 6px">Vacancies with no fixed location</h3>
-        <div class="chart" style="height:250px"><canvas id="flexChart"></canvas></div>
-        <p class="note" id="flexNote">Share of vacancies whose location is "flexible" (remote or several places) rather than one region. The category exists in the statistics since 2025, so earlier years can't be compared.</p>
+        <h3 data-i18n="flex_h">Vacancies with no fixed location</h3>
+        <div class="chart mid"><canvas id="flexChart"></canvas></div>
+        <p class="note" data-i18n="flex_note"></p>
       </div>
     </div>
   </section>
 
-  <section id="muniSection">
-    <h2>Southwest Finland municipalities</h2>
-    <p class="lead" id="muniLead">Unemployment rate in the 27 municipalities of Varsinais-Suomi, latest month.</p>
+  <section id="southwest">
+    <h2 data-i18n="sw_h">Southwest Finland municipalities</h2>
+    <p class="lead" id="muniLead"></p>
     <div class="grid2">
       <div class="chart tall"><canvas id="muniChart"></canvas></div>
-      <div style="max-height:460px;overflow:auto"><table id="muniTable"></table></div>
+      <div class="scroll" style="max-height:460px"><table id="muniTable"></table></div>
     </div>
   </section>
 </main>
 
 <footer>
-  <p><b>Data:</b> KEHA Centre, Employment Service Statistics (StatFin tables 12tu and 12r5) and Statistics Finland earnings statistics (table 15au), via the StatFin PxWeb API. Vacancies cover only jobs reported to the public employment services.</p>
-  <p><b>Two unemployment rates:</b> this page uses the KEHA Centre's register (registered unemployed jobseekers as a share of the workforce). Statistics Finland's Labour Force Survey is a sample survey using the international ILO definition and usually gives a lower rate (10.0% in October 2026 vs 11.9% here). Both are official; they measure different things.</p>
-  <p><b>How it works:</b> a GitHub Actions pipeline downloads the data every month, runs data quality checks, re-trains the forecast models (seasonal-naive baseline, Holt-Winters, a global Ridge model and an ensemble, chosen by a 44-origin backtest) and saves the results to the repository. This page reads those files directly.</p>
+  <p data-i18n-html="foot_data"></p>
+  <p data-i18n-html="foot_rates"></p>
+  <p data-i18n-html="foot_how"></p>
 </footer>
+<div id="toast"></div>
 
 <script>
+// ------------------------------------------------------------------ translations
+const REGIONS_FI = { "Whole country":"Koko maa", "Uusimaa":"Uusimaa", "Southwest Finland":"Varsinais-Suomi", "Satakunta":"Satakunta",
+  "Kanta-Häme":"Kanta-Häme", "Pirkanmaa":"Pirkanmaa", "Päijät-Häme":"Päijät-Häme", "Kymenlaakso":"Kymenlaakso", "South Karelia":"Etelä-Karjala",
+  "South Savo":"Etelä-Savo", "North Savo":"Pohjois-Savo", "North Karelia":"Pohjois-Karjala", "Central Finland":"Keski-Suomi",
+  "South Ostrobothnia":"Etelä-Pohjanmaa", "Ostrobothnia":"Pohjanmaa", "Central Ostrobothnia":"Keski-Pohjanmaa",
+  "North Ostrobothnia":"Pohjois-Pohjanmaa", "Kainuu":"Kainuu", "Lapland":"Lappi", "Åland":"Ahvenanmaa" };
+const FIELDS = { 6:["ICT", "ICT (tieto- ja viestintätekniikka)"], 9:["Health and welfare", "Terveys- ja hyvinvointialat"],
+  7:["Engineering, manufacturing and construction", "Tekniikan alat"], 4:["Business, administration and law", "Kauppa, hallinto ja oikeustieteet"],
+  1:["Education", "Kasvatusalat"], 5:["Natural sciences, mathematics and statistics", "Luonnontieteet"],
+  2:["Arts and humanities", "Taiteet ja kulttuurialat"], 3:["Social sciences, journalism and information", "Yhteiskunnalliset alat"],
+  8:["Agriculture, forestry, fisheries and veterinary", "Maa- ja metsätalousalat"], 10:["Services", "Palvelualat"] };
+const T = {
+ en: {
+  title:"Finland Job Market Dashboard", subtitle:"Vacancies, jobseekers, graduates, salaries and a 12-month forecast · updates automatically every month",
+  by:"By", code:"Code, data and methods on GitHub", region:"Region", copy:"🔗 Copy link", copied:"Link copied", loading:"Loading data…",
+  nav_overview:"Overview", nav_compass:"Career compass", nav_forecast:"Forecast", nav_jobs:"Jobs", nav_unemployed:"Unemployed",
+  nav_foreign:"Foreign nationals", nav_graduates:"Graduates", nav_pay:"Pay", nav_regions:"Regions", nav_southwest:"Southwest Finland",
+  updated:"latest data {m}, refreshed {d} UTC",
+  trend_h:"Vacancies and jobseekers since 2009", trend_lead:"Whole country, during each month. The 2021–22 hiring boom has fully reversed.",
+  vacancies:"Vacancies", jobseekers:"Jobseekers", jobseekers_r:"Jobseekers (right axis)",
+  k_vac:"Vacancies, {m}", k_yago:"vs a year ago", k_js:"Jobseekers", k_jpv:"Jobseekers per vacancy", k_ago:"a year ago {v}",
+  k_rate:"Registered unemployment rate, {m}", k_rate_sub:"a year ago {v} % · KEHA register, not the Labour Force Survey",
+  k_peak:"Forecast peak (next 12 months)", k_range:"{m} · 80% range {a}–{b}",
+  compass_h:"Career compass", compass_lead:"Choose a field of education and see its job market: open jobs, competition, pay, graduates and where the jobs are.",
+  field:"Field", c_trend_h:"Open jobs and jobseekers, last 24 months", c_grad_h:"One year after graduating in this field",
+  c_top_h:"Occupations with the most open jobs", c_reg_h:"Where are the jobs?",
+  c_open:"Open jobs, {m}", c_comp:"Jobseekers per open job", c_comp_sub:"all occupations: {v}", c_pay:"Median monthly pay",
+  c_pay_sub:"whole country, {y}, full-time", c_deg:"Degrees in this field, {y}", c_deg_sub:"whole country · {p} % foreign citizens",
+  c_occ:"Occupation", c_open_s:"Open jobs", c_per:"Per job", c_reg:"Region",
+  c_g_level:"Degree", c_g_emp:"Employed", c_g_unemp:"Unemployed", c_g_study:"Studying", c_g_n:"Graduates",
+  c_g_none:"No graduate data for this field and region.",
+  c_note:"Open jobs and jobseekers: KEHA Centre, latest month, occupations related to the field (ISCO groups: {g}). The link between fields and occupations is an approximation. Pay: Statistics Finland earnings statistics. Graduates: Statistics Finland (graduated {gy}, situation one year later). Many vacancies, especially in ICT, are never reported to the public employment services.",
+  c_few:"Few vacancies in this field are reported to the public employment services, so the competition figure is uncertain.",
+  fc_h:"12-month forecast", fc_lead:"Last 3 years of actual data, the forecast, and an 80% range based on how wrong the model has been in the past.",
+  model:"model: {m}", actual:"Actual", forecast:"Forecast", range80:"80% range",
+  acc_title:"How wrong has it been? Error by months ahead", acc_bt:"Average error (MAPE %), backtest", acc_live:"Live forecasts",
+  acc_note:"Backtest: 44 past forecast dates since 2014. One month ahead the error is about {a} %, twelve months ahead {b} %. {c} % of real values fell inside the 80% range. ",
+  acc_live_n:"Live monitoring: {n} real forecasts checked so far.", acc_live_0:"Live monitoring starts when the next month's data arrives: every new forecast is saved and later compared with reality.",
+  jobs_h:"Which jobs are open?", occ_lead:"Top 15 occupations by vacancies, {r}, {m}.",
+  ai_h:"Data, AI and software vacancies",
+  ai_note:"Occupations: statisticians, systems analysts, software, web and application developers, database and network professionals (ISCO 2120, 2511–2519, 2521, 2529). Many tech jobs are advertised elsewhere, so this register undercounts them.",
+  per_vac:"Jobseekers: {n} ({r} per vacancy)",
+  groups_h:"Who are the unemployed?", groups_lead:"{r}: registered unemployment rate {u} % in {m}, {n} unemployed, of whom {l} long-term.",
+  g_long:"Long-term unemployed (1 year+)", g_25:"Under 25", g_50:"Over 50", g_for:"Foreign nationals", g_laid:"Fully laid off",
+  foreign_h:"Foreign nationals", fr_h:"Unemployed per 100 working-age (15–64) residents",
+  fr_note:"Yearly average of unemployed jobseekers (KEHA) divided by the working-age population (Statistics Finland, 31 Dec). Not an official unemployment rate: the population also includes students and others outside the labour force.",
+  f_foreign:"Foreign citizens", f_finnish:"Finnish citizens", f_tt:"{u} unemployed of {p} working-age foreign citizens",
+  f_lead:"{n} foreign citizens lived in Finland at the end of {y} ({p} % of the population; {l} % speak a foreign language as their native language). ",
+  f_lead2:"In {y}, there were {a} unemployed jobseekers per 100 working-age foreign citizens, compared with {b} for Finnish citizens.",
+  f_trend:"Foreign citizens living in {r}", f_pct:"% of population", municipality:"Municipality",
+  ft_note:"* Unemployed foreign nationals at the end of the latest month (KEHA register). Top 25 by number of foreign citizens; type a name to find any municipality.",
+  ft_h:["Municipality", "Foreign citizens {y}", "% of pop.", "vs {y}", "Unemployed foreign*"], ft_none:"No municipality found",
+  grad_h:"Graduates: new workers entering the market", lvl62:"UAS (AMK) bachelor's", lvl71:"UAS (AMK) master's", lvl63:"University bachelor's", lvl72:"University master's",
+  deg_h:"Degrees completed per year", gtrend_h:"Unemployed one year after graduating, % (all fields)", uas:"UAS (AMK)", univ:"University",
+  gf_title:"{l}: unemployed one year after graduating, by field (graduated {y})", unemp_pct:"Unemployed %", grad_year:"Year of graduation",
+  g_tt:"{n} graduates · employed {e} % · studying {s} % · unemployed after 3 years {u3} %",
+  g_lead:"{r}: {n} higher-education degrees in {y} ({c} vs {y0}); ICT degrees {i} ({ic}). ",
+  g_lead2:"Of {l} graduates of {y}, {u} % were unemployed a year later", g_lead_ict:" – in ICT {u} %.",
+  g_lead_whole:"(Degrees: whole country.) ",
+  fg_h:"Foreign students and graduates", fg_year_h:"Degrees by citizenship", fg_share:"Foreign share %", fg_country:"Top 10 countries of citizenship, {y}",
+  fg_deg:"Degrees", fg_new:"New students",
+  fg_lead:"{n} higher-education degrees went to foreign citizens in {y} ({p} % of all, {c} vs {y0}). In ICT the share was {i} %. {s} foreign new students started in {y}, so the number of foreign graduates will keep growing.",
+  fg_note:"Do they stay? According to the Finnish National Agency for Education (Vipunen), about half of foreign higher-education graduates stay in Finland, and 52% of those who graduated in 2021 were employed in Finland three years later (2024). Foreign = not a Finnish citizen.",
+  grad_note:"Source: Statistics Finland, students and qualifications (tables 12dc, 13sn) and transition from school to further education and work (table 111l). Regions: degrees by location of the institution, outcomes by the graduate's region of residence.",
+  pay_h:"Do shortage jobs pay more?", pay_lead:"Each dot is an occupation with at least 50 vacancies (whole country, latest month). Low = few jobseekers per vacancy (shortage). Hover for names.",
+  pay_x:"Median monthly pay (€)", pay_y:"Jobseekers per vacancy (log scale)", pay_tt:"{n}: {p} €/month, {r} jobseekers per vacancy ({v} vacancies)",
+  pay_th:["Biggest shortages", "Vacancies", "Per vacancy", "Median pay"],
+  pay_note:"Median pay of shortage occupations (under 3 jobseekers per vacancy): {a} €; other occupations: {b} €. Pay: Statistics Finland earnings statistics, {y}, full-time employees, total earnings.",
+  reg_h:"Vacancies by region", reg_lead:"{m}. Hover for jobseekers per vacancy.", flex_h:"Vacancies with no fixed location",
+  flex_note:"Share of vacancies whose location is \"flexible\" (remote or several places) rather than one region. The category exists in the statistics since 2025, so earlier years can't be compared.",
+  flex_l:"Flexible location, % of vacancies",
+  sw_h:"Southwest Finland municipalities", sw_lead:"Unemployment rate in the 27 municipalities of Varsinais-Suomi, {m}.", sw_rate:"Unemployment rate %",
+  sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
+  foot_data:"<b>Data:</b> KEHA Centre, Employment Service Statistics (StatFin tables 12tu and 12r5); Statistics Finland population structure (159t, 11rg), students and qualifications (12dc, 13sn), transition to work (111l) and earnings statistics (15au), via the StatFin PxWeb API. Vacancies cover only jobs reported to the public employment services.",
+  foot_rates:"<b>Two unemployment rates:</b> this page uses the KEHA Centre's register (registered unemployed jobseekers as a share of the workforce). Statistics Finland's Labour Force Survey is a sample survey using the international ILO definition and usually gives a lower rate (10.0% in October 2026 vs 11.9% here). Both are official; they measure different things.",
+  foot_how:"<b>How it works:</b> a GitHub Actions pipeline downloads the data every month, runs data quality checks, re-trains the forecast models (seasonal-naive baseline, Holt-Winters, a global Ridge model and an ensemble, chosen by a 44-origin backtest) and saves the results to the repository. This page reads those files directly. <a href=\"https://github.com/rislam21/Finland-Job-Market\">Code and documentation</a>."
+ },
+ fi: {
+  title:"Suomen työmarkkinat – kojelauta", subtitle:"Avoimet työpaikat, työnhakijat, valmistuneet, palkat ja 12 kuukauden ennuste · päivittyy automaattisesti kuukausittain",
+  by:"Tekijä", code:"Koodi, data ja menetelmät GitHubissa", region:"Alue", copy:"🔗 Kopioi linkki", copied:"Linkki kopioitu", loading:"Ladataan tietoja…",
+  nav_overview:"Yleiskatsaus", nav_compass:"Urakompassi", nav_forecast:"Ennuste", nav_jobs:"Työpaikat", nav_unemployed:"Työttömät",
+  nav_foreign:"Ulkomaalaiset", nav_graduates:"Valmistuneet", nav_pay:"Palkat", nav_regions:"Alueet", nav_southwest:"Varsinais-Suomi",
+  updated:"uusin tieto {m}, päivitetty {d} UTC",
+  trend_h:"Avoimet työpaikat ja työnhakijat vuodesta 2009", trend_lead:"Koko maa, kuukauden aikana. Vuosien 2021–22 rekrytointibuumi on purkautunut kokonaan.",
+  vacancies:"Avoimet työpaikat", jobseekers:"Työnhakijat", jobseekers_r:"Työnhakijat (oikea akseli)",
+  k_vac:"Avoimet työpaikat, {m}", k_yago:"vuoden takaisesta", k_js:"Työnhakijat", k_jpv:"Työnhakijoita per avoin paikka", k_ago:"vuosi sitten {v}",
+  k_rate:"Rekisteröity työttömyysaste, {m}", k_rate_sub:"vuosi sitten {v} % · KEHA-rekisteri, ei työvoimatutkimus",
+  k_peak:"Ennusteen huippu (12 kk)", k_range:"{m} · 80 %:n vaihteluväli {a}–{b}",
+  compass_h:"Urakompassi", compass_lead:"Valitse koulutusala ja näe sen työmarkkinat: avoimet paikat, kilpailu, palkat, valmistuneet ja missä työpaikat ovat.",
+  field:"Ala", c_trend_h:"Avoimet paikat ja työnhakijat, 24 kuukautta", c_grad_h:"Vuosi valmistumisen jälkeen tällä alalla",
+  c_top_h:"Ammatit, joissa eniten avoimia paikkoja", c_reg_h:"Missä työpaikat ovat?",
+  c_open:"Avoimet paikat, {m}", c_comp:"Työnhakijoita per avoin paikka", c_comp_sub:"kaikki ammatit: {v}", c_pay:"Mediaanikuukausipalkka",
+  c_pay_sub:"koko maa, {y}, kokoaikaiset", c_deg:"Alan tutkinnot, {y}", c_deg_sub:"koko maa · {p} % ulkomaan kansalaisia",
+  c_occ:"Ammatti", c_open_s:"Avoimia", c_per:"Per paikka", c_reg:"Alue",
+  c_g_level:"Tutkinto", c_g_emp:"Työllinen", c_g_unemp:"Työtön", c_g_study:"Opiskelija", c_g_n:"Valmistuneita",
+  c_g_none:"Ei valmistumistietoja tälle alalle ja alueelle.",
+  c_note:"Avoimet paikat ja työnhakijat: KEHA-keskus, uusin kuukausi, alaan liittyvät ammatit (ISCO-ryhmät: {g}). Alan ja ammattien yhteys on suuntaa-antava. Palkat: Tilastokeskuksen palkkarakennetilasto. Valmistuneet: Tilastokeskus (valmistuneet {gy}, tilanne vuotta myöhemmin). Moni avoin paikka, etenkin ICT-alalla, ei tule julkisten työvoimapalvelujen tietoon.",
+  c_few:"Alan avoimia paikkoja ilmoitetaan julkisiin työvoimapalveluihin vähän, joten kilpailuluku on epävarma.",
+  fc_h:"12 kuukauden ennuste", fc_lead:"Kolmen viime vuoden toteutunut data, ennuste ja 80 %:n vaihteluväli, joka perustuu mallin aiempiin virheisiin.",
+  model:"malli: {m}", actual:"Toteutunut", forecast:"Ennuste", range80:"80 %:n vaihteluväli",
+  acc_title:"Kuinka paljon malli on erehtynyt? Virhe kuukausia eteenpäin", acc_bt:"Keskivirhe (MAPE %), testijakso", acc_live:"Todelliset ennusteet",
+  acc_note:"Testi: 44 aiempaa ennusteajankohtaa vuodesta 2014. Kuukauden päähän virhe on noin {a} %, 12 kuukauden päähän {b} %. {c} % toteutuneista arvoista osui 80 %:n vaihteluvälille. ",
+  acc_live_n:"Seuranta: {n} todellista ennustetta tarkistettu.", acc_live_0:"Seuranta alkaa, kun seuraavan kuukauden tiedot tulevat: jokainen ennuste tallennetaan ja verrataan myöhemmin toteutuneeseen.",
+  jobs_h:"Mitä työpaikkoja on avoinna?", occ_lead:"15 ammattia, joissa eniten avoimia paikkoja, {r}, {m}.",
+  ai_h:"Data-, tekoäly- ja ohjelmistotyöpaikat",
+  ai_note:"Ammatit: tilastotieteilijät, järjestelmäasiantuntijat, ohjelmisto-, verkko- ja sovelluskehittäjät, tietokanta- ja verkkoasiantuntijat (ISCO 2120, 2511–2519, 2521, 2529). Moni teknologiatyöpaikka ilmoitetaan muualla, joten rekisteri aliarvioi niitä.",
+  per_vac:"Työnhakijoita: {n} ({r} per paikka)",
+  groups_h:"Keitä työttömät ovat?", groups_lead:"{r}: rekisteröity työttömyysaste {u} % ({m}), {n} työtöntä, joista {l} pitkäaikaistyöttömiä.",
+  g_long:"Pitkäaikaistyöttömät (yli vuosi)", g_25:"Alle 25-vuotiaat", g_50:"Yli 50-vuotiaat", g_for:"Ulkomaan kansalaiset", g_laid:"Kokoaikaisesti lomautetut",
+  foreign_h:"Ulkomaalaiset", fr_h:"Työttömiä per 100 työikäistä (15–64)",
+  fr_note:"Työttömien työnhakijoiden vuosikeskiarvo (KEHA) jaettuna työikäisellä väestöllä (Tilastokeskus, 31.12.). Ei virallinen työttömyysaste: väestöön kuuluu myös opiskelijoita ja muita työvoiman ulkopuolella olevia.",
+  f_foreign:"Ulkomaan kansalaiset", f_finnish:"Suomen kansalaiset", f_tt:"{u} työtöntä / {p} työikäistä ulkomaan kansalaista",
+  f_lead:"Suomessa asui {n} ulkomaan kansalaista vuoden {y} lopussa ({p} % väestöstä; {l} % puhuu äidinkielenään vierasta kieltä). ",
+  f_lead2:"Vuonna {y} työttömiä työnhakijoita oli {a} sataa työikäistä ulkomaan kansalaista kohden ja {b} Suomen kansalaisilla.",
+  f_trend:"Ulkomaan kansalaiset: {r}", f_pct:"% väestöstä", municipality:"Kunta",
+  ft_note:"* Työttömät ulkomaan kansalaiset uusimman kuukauden lopussa (KEHA-rekisteri). 25 kuntaa, joissa eniten ulkomaan kansalaisia; kirjoita nimi löytääksesi minkä tahansa kunnan.",
+  ft_h:["Kunta", "Ulkomaan kans. {y}", "% väest.", "vs {y}", "Työttömiä ulk.*"], ft_none:"Kuntaa ei löytynyt",
+  grad_h:"Valmistuneet: uudet työntekijät markkinoille", lvl62:"AMK-tutkinto", lvl71:"Ylempi AMK-tutkinto", lvl63:"Alempi korkeakoulututkinto", lvl72:"Ylempi korkeakoulututkinto",
+  deg_h:"Suoritetut tutkinnot vuosittain", gtrend_h:"Työttömänä vuosi valmistumisen jälkeen, % (kaikki alat)", uas:"AMK", univ:"Yliopisto",
+  gf_title:"{l}: työttömänä vuosi valmistumisen jälkeen aloittain (valmistuneet {y})", unemp_pct:"Työttömiä %", grad_year:"Valmistumisvuosi",
+  g_tt:"{n} valmistunutta · työllisiä {e} % · opiskelijoita {s} % · työttömiä 3 vuoden päästä {u3} %",
+  g_lead:"{r}: {n} korkeakoulututkintoa vuonna {y} ({c} vs {y0}); ICT-tutkintoja {i} ({ic}). ",
+  g_lead2:"Vuonna {y} valmistuneista ({l}) {u} % oli työttömänä vuoden päästä", g_lead_ict:" – ICT-alalla {u} %.",
+  g_lead_whole:"(Tutkinnot: koko maa.) ",
+  fg_h:"Ulkomaalaiset opiskelijat ja valmistuneet", fg_year_h:"Tutkinnot kansalaisuuden mukaan", fg_share:"Ulkomaalaisten osuus %", fg_country:"10 suurinta kansalaisuutta, {y}",
+  fg_deg:"Tutkinnot", fg_new:"Uudet opiskelijat",
+  fg_lead:"Ulkomaan kansalaiset suorittivat {n} korkeakoulututkintoa vuonna {y} ({p} % kaikista, {c} vs {y0}). ICT-alalla osuus oli {i} %. Vuonna {y} aloitti {s} ulkomaalaista uutta opiskelijaa, joten valmistuneiden määrä kasvaa edelleen.",
+  fg_note:"Jäävätkö he Suomeen? Opetushallituksen (Vipunen) mukaan noin puolet ulkomaalaisista korkeakoulututkinnon suorittaneista jää Suomeen, ja vuonna 2021 valmistuneista 52 % oli töissä Suomessa kolme vuotta myöhemmin (2024). Ulkomaalainen = ei Suomen kansalainen.",
+  grad_note:"Lähde: Tilastokeskus, opiskelijat ja tutkinnot (taulukot 12dc, 13sn) sekä koulutuksesta työelämään (taulukko 111l). Alueet: tutkinnot oppilaitoksen sijainnin mukaan, sijoittuminen valmistuneen asuinalueen mukaan.",
+  pay_h:"Maksavatko pula-alat paremmin?", pay_lead:"Jokainen piste on ammatti, jossa vähintään 50 avointa paikkaa (koko maa, uusin kuukausi). Alhaalla = vähän työnhakijoita per paikka (pula). Vie hiiri pisteen päälle.",
+  pay_x:"Mediaanikuukausipalkka (€)", pay_y:"Työnhakijoita per paikka (log-asteikko)", pay_tt:"{n}: {p} €/kk, {r} työnhakijaa per paikka ({v} avointa)",
+  pay_th:["Suurimmat pulat", "Avoimia", "Per paikka", "Mediaanipalkka"],
+  pay_note:"Pula-ammattien (alle 3 työnhakijaa per paikka) mediaanipalkka: {a} €; muut ammatit: {b} €. Palkat: Tilastokeskuksen palkkarakennetilasto, {y}, kokoaikaiset, kokonaisansio.",
+  reg_h:"Avoimet työpaikat alueittain", reg_lead:"{m}. Vie hiiri palkin päälle nähdäksesi työnhakijat per paikka.", flex_h:"Paikat ilman kiinteää sijaintia",
+  flex_note:"Avoimien paikkojen osuus, joiden sijainti on \"joustava\" (etätyö tai useita paikkoja). Luokka on ollut tilastossa vuodesta 2025, joten aiempiin vuosiin ei voi verrata.",
+  flex_l:"Joustava sijainti, % avoimista",
+  sw_h:"Varsinais-Suomen kunnat", sw_lead:"Työttömyysaste Varsinais-Suomen 27 kunnassa, {m}.", sw_rate:"Työttömyysaste %",
+  sw_th:["Kunta", "Aste", "Työttömiä", "vs vuosi sitten", "Pitkäaikais.", "Avoimia"],
+  foot_data:"<b>Data:</b> KEHA-keskus, työnvälitystilasto (StatFin-taulukot 12tu ja 12r5); Tilastokeskus: väestörakenne (159t, 11rg), opiskelijat ja tutkinnot (12dc, 13sn), koulutuksesta työelämään (111l) ja palkkarakenne (15au), StatFin PxWeb -rajapinnan kautta. Avoimet paikat kattavat vain julkisiin työvoimapalveluihin ilmoitetut paikat.",
+  foot_rates:"<b>Kaksi työttömyysastetta:</b> tämä sivu käyttää KEHA-keskuksen rekisteriä (työttömät työnhakijat suhteessa työvoimaan). Tilastokeskuksen työvoimatutkimus on otostutkimus kansainvälisellä ILO-määritelmällä ja antaa yleensä pienemmän luvun (10,0 % lokakuussa 2026, täällä 11,9 %). Molemmat ovat virallisia; ne mittaavat eri asioita.",
+  foot_how:"<b>Miten tämä toimii:</b> GitHub Actions -putki lataa tiedot kuukausittain, tarkistaa datan laadun, kouluttaa ennustemallit uudelleen (kausinaiivi vertailumalli, Holt-Winters, globaali Ridge-malli ja yhdistelmä, valittu 44 testijakson perusteella) ja tallentaa tulokset. Tämä sivu lukee tiedostot suoraan. <a href=\"https://github.com/rislam21/Finland-Job-Market\">Koodi ja dokumentaatio</a>."
+ }
+};
+let LANG = "en";
+function t(key, vars = {}) {
+  let s = (T[LANG] && T[LANG][key] !== undefined) ? T[LANG][key] : T.en[key];
+  if (typeof s !== "string") return s;
+  return s.replace(/\{(\w+)\}/g, (_, k) => vars[k] !== undefined ? vars[k] : "");
+}
+const rn = r => LANG === "fi" ? (REGIONS_FI[r] || r) : r;
+const fieldName = code => (FIELDS[Number(code)] || [String(code), String(code)])[LANG === "fi" ? 1 : 0];
+
+// ------------------------------------------------------------------ helpers
+const dec = s => LANG === "fi" ? String(s).replace(".", ",") : String(s);
+const num = (n, d = 1) => n == null || isNaN(n) ? "–" : dec((+n).toFixed(d));
 const fmt = n => n == null || isNaN(n) ? "–" : Math.round(n).toLocaleString("en-US").replace(/,/g, " ");
-const pct = (n, d = 1) => { if (n == null || isNaN(n)) return "–"; const r = +n.toFixed(d); return (r > 0 ? "+" : r < 0 ? "−" : "±") + Math.abs(r).toFixed(d) + " %"; };
+const pct = (n, d = 1) => { if (n == null || isNaN(n)) return "–"; const r = +n.toFixed(d); return (r > 0 ? "+" : r < 0 ? "−" : "±") + dec(Math.abs(r).toFixed(d)) + " %"; };
 const C = { blue:"#185FA5", blue2:"#85B7EB", orange:"#D85A30", orange2:"rgba(216,90,48,.18)", teal:"#1D9E75",
             purple:"#7F77DD", red:"#C0392B", grey:"#888780", amber:"#BA7517" };
 Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
@@ -208,322 +411,390 @@ Chart.defaults.color = "#5f6670";
 Chart.defaults.plugins.legend.labels.boxWidth = 12;
 const charts = {};
 function draw(id, config) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), config); }
-const ym = s => s.replace("M", "-").slice(0, 7);
-
+const ym = s => String(s).replace("M", "-").slice(0, 7);
+const series = (rows, key) => rows.map(r => r[key]);
+const sortRegions = list => list.sort((a, b) => a === "Whole country" ? -1 : b === "Whole country" ? 1 : rn(a).localeCompare(rn(b), "fi"));
+const $ = id => document.getElementById(id);
 function load(name) {
   return new Promise(resolve => Papa.parse("data/" + name + "?v=" + Date.now(), {
     download: true, header: true, dynamicTyping: true, skipEmptyLines: true,
-    complete: r => resolve(r.data), error: () => resolve(null)
-  }));
+    complete: r => resolve(r.data), error: () => resolve(null) }));
 }
 const regionName = (region, code) => code === "SSS" ? "Whole country" : String(region).split(" ").slice(1).join(" ");
 
+// ------------------------------------------------------------------ state, URL, language
+const state = { region: "Whole country", field: 6 };
+function readURL() {
+  const p = new URLSearchParams(location.search);
+  if (p.get("lang") === "fi" || p.get("lang") === "en") LANG = p.get("lang");
+  else if ((navigator.language || "").toLowerCase().startsWith("fi")) LANG = "fi";
+  if (p.get("region")) state.region = p.get("region");
+  if (p.get("field") && FIELDS[Number(p.get("field"))]) state.field = Number(p.get("field"));
+}
+function writeURL() {
+  const p = new URLSearchParams();
+  if (state.region !== "Whole country") p.set("region", state.region);
+  if (state.field !== 6) p.set("field", String(state.field).padStart(2, "0"));
+  p.set("lang", LANG);
+  history.replaceState(null, "", location.pathname + "?" + p.toString() + location.hash);
+}
+function toast(msg) { const el = $("toast"); el.textContent = msg; el.style.opacity = 1; setTimeout(() => el.style.opacity = 0, 1600); }
+function applyStatic() {
+  document.documentElement.lang = LANG;
+  document.title = t("title") + " · Rabiul Islam";
+  document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
+  document.querySelectorAll("[data-i18n-html]").forEach(el => el.innerHTML = t(el.dataset.i18nHtml));
+  $("lang-en").classList.toggle("on", LANG === "en"); $("lang-fi").classList.toggle("on", LANG === "fi");
+}
+
+// ------------------------------------------------------------------ init
 let D = {};
 async function init() {
+  readURL(); applyStatic();
   const files = ["vacancies_region_monthly.csv", "forecast.csv", "web/accuracy_summary.csv", "web/occupations_latest.csv",
     "web/data_ai_monthly.csv", "jobseekers_by_area.csv", "municipalities_monthly.csv", "shortage_vs_pay.csv",
     "vacancies_location_type.csv", "last_updated.csv", "forecast_models.csv",
     "foreign_population_by_area.csv", "foreign_unemployment_by_region.csv",
-    "web/graduate_outcomes_summary.csv", "web/degrees_summary.csv",
-    "foreign_graduates.csv", "foreign_graduates_by_country.csv"];
+    "web/graduate_outcomes_summary.csv", "web/degrees_summary.csv", "foreign_graduates.csv", "foreign_graduates_by_country.csv",
+    "web/field_monthly.csv", "web/field_occupations.csv", "web/field_pay.csv", "graduates_by_field.csv"];
   const res = await Promise.all(files.map(load));
   files.forEach((f, i) => D[f.replace("web/", "").replace(".csv", "")] = res[i]);
-  if (!D.vacancies_region_monthly) { document.getElementById("status").textContent = "Could not load data."; return; }
+  if (!D.vacancies_region_monthly) { $("kpis").textContent = "Could not load data."; return; }
   D.vacancies_region_monthly.forEach(r => r.RegionName = regionName(r.region, r.region_code));
-  const lu = D.last_updated && D.last_updated[0];
-  document.getElementById("updated").textContent = lu ? `latest data ${ym(lu.latest_month)}, refreshed ${lu.updated_utc} UTC` : "";
+  D.regions = sortRegions([...new Set(D.forecast.map(r => r.RegionName))]);
+  if (!D.regions.includes(state.region)) state.region = "Whole country";
 
-  const regions = [...new Set(D.forecast.map(r => r.RegionName))].sort((a, b) => a === "Whole country" ? -1 : b === "Whole country" ? 1 : a.localeCompare(b));
-  const sel = document.getElementById("region");
-  sel.innerHTML = regions.map(r => `<option>${r}</option>`).join("");
-  sel.addEventListener("change", () => regional(sel.value));
-
-  kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic();
-  document.getElementById("muniSearch").addEventListener("input", e => foreignTable(e.target.value));
-  const ga = document.getElementById("gradArea");
-  if (D.degrees_summary) {
-    const gr = [...new Set(D.degrees_summary.map(r => r.RegionName))].sort((a, b) => a === "Whole country" ? -1 : b === "Whole country" ? 1 : a.localeCompare(b));
-    ga.innerHTML = gr.map(r => `<option>${r}</option>`).join("");
-  }
-  ["gradArea", "gradLevel"].forEach(id => document.getElementById(id).addEventListener("change", graduates));
-  sel.addEventListener("change", () => { if ([...ga.options].some(o => o.value === sel.value)) { ga.value = sel.value; graduates(); } });
-  graduates(); foreignGraduates();
-  regional("Whole country");
+  $("region").addEventListener("change", e => { state.region = e.target.value; writeURL(); regional(); });
+  $("field").addEventListener("change", e => { state.field = Number(e.target.value); writeURL(); compass(); });
+  $("gradLevel").addEventListener("change", graduates);
+  $("muniSearch").addEventListener("input", e => foreignTable(e.target.value));
+  ["en", "fi"].forEach(l => $("lang-" + l).addEventListener("click", () => { LANG = l; writeURL(); renderAll(); }));
+  $("copyLink").addEventListener("click", () => {
+    writeURL();
+    const done = () => toast(t("copied"));
+    if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, done); else done();
+  });
+  const links = [...document.querySelectorAll("nav a")];
+  links.forEach(a => a.addEventListener("click", () => setTimeout(() => history.replaceState(null, "", location.pathname + location.search + a.getAttribute("href")), 0)));
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id)); }),
+    { rootMargin: "-40% 0px -55% 0px" });
+  links.forEach(a => { const s = document.querySelector(a.getAttribute("href")); if (s) obs.observe(s); });
+  renderAll();
+  if (location.hash) { const s = document.querySelector(location.hash); if (s) setTimeout(() => s.scrollIntoView(), 80); }
 }
 
-function series(rows, key) { return rows.map(r => r[key]); }
+function renderAll() {
+  applyStatic();
+  $("region").innerHTML = D.regions.map(r => `<option value="${r}">${rn(r)}</option>`).join("");
+  $("region").value = state.region;
+  $("field").innerHTML = Object.keys(FIELDS).map(Number).sort((a, b) => fieldName(a).localeCompare(fieldName(b), LANG))
+    .map(k => `<option value="${k}">${fieldName(k)}</option>`).join("");
+  $("field").value = state.field;
+  const lu = D.last_updated && D.last_updated[0];
+  $("updated").textContent = lu ? t("updated", { m: ym(lu.latest_month), d: lu.updated_utc }) : "";
+  kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic(); foreignGraduates();
+  regional();
+}
+function regional() { compass(); forecastSection(); jobs(); groups(); foreignRegional(state.region); graduates(); }
 
+// ------------------------------------------------------------------ overview
 function kpis() {
   const w = D.vacancies_region_monthly.filter(r => r.region_code === "SSS").sort((a, b) => a.month_code.localeCompare(b.month_code));
-  const last = w[w.length - 1], yearAgo = w[w.length - 13];
-  const ch = (last.vacancies / yearAgo.vacancies - 1) * 100;
-  let html = `
-    <div class="kpi"><div class="label">Vacancies, ${ym(last.month_code)}</div><div class="value">${fmt(last.vacancies)}</div>
-      <div class="sub ${ch < 0 ? "down" : "up"}">${pct(ch)} vs a year ago</div></div>
-    <div class="kpi"><div class="label">Jobseekers</div><div class="value">${fmt(last.jobseekers)}</div>
-      <div class="sub">${pct((last.jobseekers / yearAgo.jobseekers - 1) * 100)} vs a year ago</div></div>
-    <div class="kpi"><div class="label">Jobseekers per vacancy</div><div class="value">${(last.jobseekers / last.vacancies).toFixed(1)}</div>
-      <div class="sub">a year ago ${(yearAgo.jobseekers / yearAgo.vacancies).toFixed(1)}</div></div>`;
+  const last = w[w.length - 1], ago = w[w.length - 13];
+  const ch = (last.vacancies / ago.vacancies - 1) * 100;
+  let h = `<div class="kpi"><div class="label">${t("k_vac", { m: ym(last.month_code) })}</div><div class="value">${fmt(last.vacancies)}</div>
+      <div class="sub ${ch < 0 ? "down" : "up"}">${pct(ch)} ${t("k_yago")}</div></div>
+    <div class="kpi"><div class="label">${t("k_js")}</div><div class="value">${fmt(last.jobseekers)}</div>
+      <div class="sub">${pct((last.jobseekers / ago.jobseekers - 1) * 100)} ${t("k_yago")}</div></div>
+    <div class="kpi"><div class="label">${t("k_jpv")}</div><div class="value">${num(last.jobseekers / last.vacancies)}</div>
+      <div class="sub">${t("k_ago", { v: num(ago.jobseekers / ago.vacancies) })}</div></div>`;
   if (D.jobseekers_by_area) {
     const j = D.jobseekers_by_area.filter(r => r.area_code === "SSS").sort((a, b) => a.month_code.localeCompare(b.month_code));
     const l = j[j.length - 1], p = j[j.length - 13];
-    html += `<div class="kpi"><div class="label">Registered unemployment rate, ${ym(l.month_code)}</div><div class="value">${l.unemployment_rate.toFixed(1)} %</div>
-      <div class="sub">a year ago ${p.unemployment_rate.toFixed(1)} % · KEHA register, not the Labour Force Survey</div></div>`;
+    h += `<div class="kpi"><div class="label">${t("k_rate", { m: ym(l.month_code) })}</div><div class="value">${num(l.unemployment_rate)} %</div>
+      <div class="sub">${t("k_rate_sub", { v: num(p.unemployment_rate) })}</div></div>`;
   }
   const f = D.forecast.filter(r => r.RegionName === "Whole country" && r.type === "Forecast");
   const peak = f.reduce((a, b) => b.forecast > a.forecast ? b : a);
-  html += `<div class="kpi"><div class="label">Forecast peak (next 12 months)</div><div class="value">${fmt(peak.forecast)}</div>
-      <div class="sub">${peak.date.slice(0, 7)} · 80% range ${fmt(peak.lower_80)}–${fmt(peak.upper_80)}</div></div>`;
-  document.getElementById("kpis").innerHTML = html;
+  h += `<div class="kpi"><div class="label">${t("k_peak")}</div><div class="value">${fmt(peak.forecast)}</div>
+      <div class="sub">${t("k_range", { m: String(peak.date).slice(0, 7), a: fmt(peak.lower_80), b: fmt(peak.upper_80) })}</div></div>`;
+  $("kpis").innerHTML = h;
 }
-
 function trend() {
   const w = D.vacancies_region_monthly.filter(r => r.region_code === "SSS").sort((a, b) => a.month_code.localeCompare(b.month_code));
   draw("trendChart", { type: "line", data: { labels: w.map(r => ym(r.month_code)), datasets: [
-      { label: "Vacancies", data: series(w, "vacancies"), borderColor: C.blue, borderWidth: 2, pointRadius: 0, yAxisID: "y" },
-      { label: "Jobseekers (right axis)", data: series(w, "jobseekers"), borderColor: C.grey, borderWidth: 1.5, pointRadius: 0, yAxisID: "y1" }]},
+      { label: t("vacancies"), data: series(w, "vacancies"), borderColor: C.blue, borderWidth: 2, pointRadius: 0, yAxisID: "y" },
+      { label: t("jobseekers_r"), data: series(w, "jobseekers"), borderColor: C.grey, borderWidth: 1.5, pointRadius: 0, yAxisID: "y1" }]},
     options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
-      scales: { x: { ticks: { maxTicksLimit: 10 } }, y: { beginAtZero: true, title: { display: true, text: "Vacancies" } },
-                y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "Jobseekers" } } } } });
+      scales: { x: { ticks: { maxTicksLimit: 10 } }, y: { beginAtZero: true, title: { display: true, text: t("vacancies") } },
+                y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: t("jobseekers") } } } } });
 }
 
-function regional(region) {
-  // forecast
-  const f = D.forecast.filter(r => r.RegionName === region);
-  const labels = f.map(r => r.date.slice(0, 7));
-  const actual = f.map(r => r.type === "Actual" ? r.vacancies : null);
-  const lastIdx = actual.reduce((a, v, i) => v != null ? i : a, 0);
-  const fc = f.map((r, i) => r.type === "Forecast" ? r.forecast : i === lastIdx ? actual[i] : null);
-  const lo = f.map((r, i) => r.type === "Forecast" ? r.lower_80 : i === lastIdx ? actual[i] : null);
-  const hi = f.map((r, i) => r.type === "Forecast" ? r.upper_80 : i === lastIdx ? actual[i] : null);
-  const model = D.forecast_models ? D.forecast_models.find(r => String(r.selected).toLowerCase() === "true") : null;
-  document.getElementById("modelPill").textContent = model ? "model: " + model.model : "";
-  draw("forecastChart", { type: "line", data: { labels, datasets: [
-      { label: "80% range", data: hi, borderColor: "transparent", backgroundColor: C.orange2, pointRadius: 0, fill: "+1" },
-      { label: "lower", data: lo, borderColor: "transparent", pointRadius: 0, fill: false },
-      { label: "Actual", data: actual, borderColor: C.blue, borderWidth: 2, pointRadius: 0 },
-      { label: "Forecast", data: fc, borderColor: C.orange, borderWidth: 2.5, borderDash: [6, 4], pointRadius: 0 }]},
+// ------------------------------------------------------------------ career compass
+function compass() {
+  const region = state.region, fc = state.field;
+  $("compassRegion").textContent = rn(region);
+  const fm = (D.field_monthly || []).filter(r => Number(r.field_code) === fc && r.RegionName === region).sort((a, b) => a.month_code.localeCompare(b.month_code));
+  const k = [];
+  let few = false;
+  if (fm.length) {
+    const l = fm[fm.length - 1], p = fm.find(r => r.month_code === (+l.month_code.slice(0, 4) - 1) + l.month_code.slice(4));
+    const ch = p && p.vacancies ? (l.vacancies / p.vacancies - 1) * 100 : NaN;
+    const all = D.vacancies_region_monthly.find(r => r.RegionName === region && r.month_code === l.month_code);
+    k.push(`<div class="kpi"><div class="label">${t("c_open", { m: ym(l.month_code) })}</div><div class="value">${fmt(l.vacancies)}</div>
+      <div class="sub ${ch < 0 ? "down" : "up"}">${pct(ch, 0)} ${t("k_yago")}</div></div>`);
+    k.push(`<div class="kpi"><div class="label">${t("c_comp")}</div><div class="value">${l.vacancies ? num(l.jobseekers / l.vacancies) : "–"}</div>
+      <div class="sub">${t("c_comp_sub", { v: all ? num(all.jobseekers / all.vacancies) : "–" })}</div></div>`);
+    few = l.vacancies < 50;
+  }
+  const fp = (D.field_pay || []).find(r => Number(r.field_code) === fc);
+  if (fp) k.push(`<div class="kpi"><div class="label">${t("c_pay")}</div><div class="value">${fmt(fp.median_pay_weighted)} €</div>
+      <div class="sub">${t("c_pay_sub", { y: fp.pay_year })}</div></div>`);
+  const gb = (D.graduates_by_field || []).filter(r => r.area_name === "Whole country" && Number(r.broad_field_code) === fc);
+  if (gb.length) {
+    const gy = Math.max(...gb.map(r => r.year));
+    const deg = gb.filter(r => r.year === gy).reduce((a, r) => a + (r.degrees || 0), 0);
+    const fg = (D.foreign_graduates || []).filter(r => r.year === gy && r.field_code !== "SSS" && Number(r.field_code) === fc);
+    const fs = fg.length ? fg.filter(r => r.citizenship === "Foreign").reduce((a, r) => a + r.degrees, 0) / fg.filter(r => r.citizenship === "All").reduce((a, r) => a + r.degrees, 0) * 100 : NaN;
+    k.push(`<div class="kpi"><div class="label">${t("c_deg", { y: gy })}</div><div class="value">${fmt(deg)}</div>
+      <div class="sub">${t("c_deg_sub", { p: num(fs, 0) })}</div></div>`);
+  }
+  $("compassKpis").innerHTML = k.join("");
+
+  draw("compassTrend", { type: "line", data: { labels: fm.map(r => ym(r.month_code)), datasets: [
+      { label: t("vacancies"), data: series(fm, "vacancies"), borderColor: C.blue, borderWidth: 2, pointRadius: 2, yAxisID: "y" },
+      { label: t("jobseekers_r"), data: series(fm, "jobseekers"), borderColor: C.grey, borderWidth: 1.5, pointRadius: 0, yAxisID: "y1" }]},
     options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
-      plugins: { legend: { labels: { filter: i => i.text !== "lower" } }, title: { display: true, text: region } },
+      scales: { x: { ticks: { maxTicksLimit: 8 } }, y: { beginAtZero: true }, y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false } } } } });
+
+  const fo = new Set((D.field_occupations || []).filter(r => Number(r.field_code) === fc).map(r => String(r.occupation_code).padStart(4, "0")));
+  const occ = (D.occupations_latest || []).filter(r => fo.has(String(r.occupation_code).padStart(4, "0")));
+  const top = occ.filter(r => r.RegionName === region && r.vacancies > 0).sort((a, b) => b.vacancies - a.vacancies).slice(0, 10);
+  $("compassOcc").innerHTML = `<tr><th>${t("c_occ")}</th><th>${t("c_open_s")}</th><th>${t("c_per")}</th></tr>` +
+    (top.length ? top.map(r => `<tr><td>${String(r.occupation).replace(/^\d{4} /, "")}</td><td>${fmt(r.vacancies)}</td><td>${r.jobseekers ? num(r.jobseekers / r.vacancies) : "–"}</td></tr>`).join("")
+     : `<tr><td colspan="3">–</td></tr>`);
+  const byReg = {};
+  occ.filter(r => r.RegionName !== "Whole country").forEach(r => { const b = byReg[r.RegionName] = byReg[r.RegionName] || { v: 0, j: 0 }; b.v += r.vacancies || 0; b.j += r.jobseekers || 0; });
+  const regs = Object.entries(byReg).filter(e => e[1].v > 0).sort((a, b) => b[1].v - a[1].v);
+  $("compassRegions").innerHTML = `<tr><th>${t("c_reg")}</th><th>${t("c_open_s")}</th><th>${t("c_per")}</th></tr>` +
+    regs.map(([r, b]) => `<tr${r === region ? ' style="font-weight:600;background:#eef4fb"' : ""}><td>${rn(r)}</td><td>${fmt(b.v)}</td><td>${num(b.j / b.v)}</td></tr>`).join("");
+
+  const go = D.graduate_outcomes_summary || [];
+  const oy = go.length ? Math.max(...go.map(r => r.year)) : null;
+  const rows = ["62", "71", "63", "72"].map(lv => go.find(r => r.year === oy && r.RegionName === region && String(r.level_code) === lv && r.field_code !== "SS" && Number(r.field_code) === fc))
+    .filter(r => r && r.graduates >= 10);
+  $("compassGrad").innerHTML = rows.length ? `<table><tr><th>${t("c_g_level")}</th><th>${t("c_g_n")}</th><th>${t("c_g_emp")}</th><th>${t("c_g_study")}</th><th>${t("c_g_unemp")}</th></tr>` +
+    rows.map(r => `<tr><td>${t("lvl" + r.level_code)}</td><td>${fmt(r.graduates)}</td><td>${r.employed_pct ?? "–"} %</td><td>${r.studying_pct ?? "–"} %</td><td>${r.unemployed_pct ?? "–"} %</td></tr>`).join("") + "</table>"
+    : `<p class="note">${t("c_g_none")}</p>`;
+  const grp = { 6:"25, 35", 9:"22, 32, 53, 2634, 2635, 3412", 7:"21, 31", 4:"12, 24, 261, 33", 1:"23, 5312", 5:"211–213, 314",
+                2:"264, 265, 343", 3:"262, 263", 8:"2132, 2250, 3142, 61, 62", 10:"51, 54" }[fc];
+  $("compassNote").textContent = (few ? t("c_few") + " " : "") + t("c_note", { g: grp, gy: oy ? oy - 1 : "–" });
+}
+
+// ------------------------------------------------------------------ forecast
+function forecastSection() {
+  const region = state.region;
+  const f = D.forecast.filter(r => r.RegionName === region);
+  const labels = f.map(r => String(r.date).slice(0, 7));
+  const actual = f.map(r => r.type === "Actual" ? r.vacancies : null);
+  const li = actual.reduce((a, v, i) => v != null ? i : a, 0);
+  const pick = k => f.map((r, i) => r.type === "Forecast" ? r[k] : i === li ? actual[i] : null);
+  const model = D.forecast_models ? D.forecast_models.find(r => String(r.selected).toLowerCase() === "true") : null;
+  $("modelPill").textContent = model ? t("model", { m: model.model }) : "";
+  draw("forecastChart", { type: "line", data: { labels, datasets: [
+      { label: t("range80"), data: pick("upper_80"), borderColor: "transparent", backgroundColor: C.orange2, pointRadius: 0, fill: "+1" },
+      { label: "lower", data: pick("lower_80"), borderColor: "transparent", pointRadius: 0, fill: false },
+      { label: t("actual"), data: actual, borderColor: C.blue, borderWidth: 2, pointRadius: 0 },
+      { label: t("forecast"), data: pick("forecast"), borderColor: C.orange, borderWidth: 2.5, borderDash: [6, 4], pointRadius: 0 }]},
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+      plugins: { legend: { labels: { filter: i => i.text !== "lower" } }, title: { display: true, text: rn(region) } },
       scales: { x: { ticks: { maxTicksLimit: 8 } }, y: { beginAtZero: true } } } });
-
-  // accuracy
   const a = (D.accuracy_summary || []).filter(r => r.RegionName === region);
-  const bt = a.filter(r => r.source === "backtest").sort((x, y) => x.horizon - y.horizon);
-  const live = a.filter(r => r.source === "live");
-  draw("accuracyChart", { type: "bar", data: { labels: bt.map(r => r.horizon + " m"), datasets: [
-      { label: "Average error (MAPE %), backtest", data: series(bt, "mape"), backgroundColor: C.blue2 },
-      ...(live.length ? [{ label: "Live forecasts", data: bt.map(b => (live.find(l => l.horizon === b.horizon) || {}).mape ?? null), backgroundColor: C.orange }] : [])]},
-    options: { maintainAspectRatio: false, plugins: { title: { display: true, text: "How wrong has it been? Error by months ahead" } },
-      scales: { y: { beginAtZero: true, title: { display: true, text: "%" } } } } });
-  const nLive = live.reduce((s, r) => s + r.n, 0);
-  const cover = bt.length ? (bt.reduce((s, r) => s + r.inside_80 * r.n, 0) / bt.reduce((s, r) => s + r.n, 0)).toFixed(0) : "–";
-  document.getElementById("accuracyNote").textContent =
-    `Backtest: 44 past forecast dates since 2014. One month ahead the error is about ${bt[0] ? bt[0].mape : "–"} %, twelve months ahead ${bt[11] ? bt[11].mape : "–"} %. ` +
-    `${cover} % of real values fell inside the 80% range. ` +
-    (nLive ? `Live monitoring: ${nLive} real forecasts checked so far.` : "Live monitoring starts when the next month's data arrives: every new forecast is saved and later compared with reality.");
+  const bt = a.filter(r => r.source === "backtest").sort((x, y) => x.horizon - y.horizon), live = a.filter(r => r.source === "live");
+  draw("accuracyChart", { type: "bar", data: { labels: bt.map(r => r.horizon + (LANG === "fi" ? " kk" : " m")), datasets: [
+      { label: t("acc_bt"), data: series(bt, "mape"), backgroundColor: C.blue2 },
+      ...(live.length ? [{ label: t("acc_live"), data: bt.map(b => (live.find(l => l.horizon === b.horizon) || {}).mape ?? null), backgroundColor: C.orange }] : [])]},
+    options: { maintainAspectRatio: false, plugins: { title: { display: true, text: t("acc_title") } }, scales: { y: { beginAtZero: true, title: { display: true, text: "%" } } } } });
+  const n = live.reduce((s, r) => s + r.n, 0);
+  const cover = bt.length ? bt.reduce((s, r) => s + r.inside_80 * r.n, 0) / bt.reduce((s, r) => s + r.n, 0) : NaN;
+  $("accuracyNote").textContent = t("acc_note", { a: bt[0] ? num(bt[0].mape) : "–", b: bt[11] ? num(bt[11].mape) : "–", c: num(cover, 0) }) +
+    (n ? t("acc_live_n", { n }) : t("acc_live_0"));
+}
 
-  // occupations
-  const occ = (D.occupations_latest || []).filter(r => r.RegionName === region && r.vacancies > 0)
-    .sort((x, y) => y.vacancies - x.vacancies).slice(0, 15);
-  document.getElementById("occLead").textContent = `Top 15 occupations by vacancies, ${region}, ${occ[0] ? ym(occ[0].month_code) : ""}.`;
+// ------------------------------------------------------------------ jobs and groups
+function jobs() {
+  const region = state.region;
+  const occ = (D.occupations_latest || []).filter(r => r.RegionName === region && r.vacancies > 0).sort((x, y) => y.vacancies - x.vacancies).slice(0, 15);
+  $("occLead").textContent = t("occ_lead", { r: rn(region), m: occ[0] ? ym(occ[0].month_code) : "" });
   draw("occChart", { type: "bar", data: { labels: occ.map(r => String(r.occupation).replace(/^\d{4} /, "")), datasets: [
-      { label: "Vacancies", data: series(occ, "vacancies"), backgroundColor: occ.map(r => String(r.is_data_ai).toLowerCase() === "true" ? C.orange : C.blue) }]},
+      { label: t("vacancies"), data: series(occ, "vacancies"), backgroundColor: occ.map(r => String(r.is_data_ai).toLowerCase() === "true" ? C.orange : C.blue) }]},
     options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
-      tooltip: { callbacks: { afterLabel: c => { const r = occ[c.dataIndex]; return r.jobseekers ? `Jobseekers: ${fmt(r.jobseekers)} (${(r.jobseekers / r.vacancies).toFixed(1)} per vacancy)` : ""; } } } } } });
-
+      tooltip: { callbacks: { afterLabel: c => { const r = occ[c.dataIndex]; return r.jobseekers ? t("per_vac", { n: fmt(r.jobseekers), r: num(r.jobseekers / r.vacancies) }) : ""; } } } } } });
   const ai = (D.data_ai_monthly || []).filter(r => r.RegionName === region).sort((x, y) => x.month_code.localeCompare(y.month_code));
   draw("aiChart", { type: "line", data: { labels: ai.map(r => ym(r.month_code)), datasets: [
-      { label: "Vacancies", data: series(ai, "vacancies"), borderColor: C.orange, borderWidth: 2, pointRadius: 2 }]},
+      { label: t("vacancies"), data: series(ai, "vacancies"), borderColor: C.orange, borderWidth: 2, pointRadius: 2 }]},
     options: { maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } } });
-
-  // jobseeker groups
-  if (D.jobseekers_by_area) {
-    const j = D.jobseekers_by_area.filter(r => r.RegionName === region && r.month_code >= "2015M01").sort((x, y) => x.month_code.localeCompare(y.month_code));
-    const groups = [["long_term_unemployed", "Long-term unemployed (1 year+)", C.red], ["unemployed_under_25", "Under 25", C.teal],
-                    ["unemployed_over_50", "Over 50", C.purple], ["unemployed_foreign", "Foreign nationals", C.amber],
-                    ["laid_off", "Fully laid off", C.grey]];
-    const l = j[j.length - 1];
-    document.getElementById("groupsLead").textContent = l ? `${region}: registered unemployment rate ${l.unemployment_rate.toFixed(1)} % in ${ym(l.month_code)}, ` +
-      `${fmt(l.unemployed)} unemployed, of whom ${fmt(l.long_term_unemployed)} long-term.` : "";
-    draw("groupsChart", { type: "line", data: { labels: j.map(r => ym(r.month_code)), datasets:
-        groups.filter(g => j.length && g[0] in j[0]).map(g => ({ label: g[1], data: series(j, g[0]), borderColor: g[2], borderWidth: 2, pointRadius: 0 })) },
-      options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
-        scales: { x: { ticks: { maxTicksLimit: 10 } }, y: { beginAtZero: true } } } });
-  } else document.getElementById("groupsSection").classList.add("hidden");
-  foreignRegional(region);
+}
+function groups() {
+  if (!D.jobseekers_by_area) { $("unemployed").classList.add("hidden"); return; }
+  const region = state.region;
+  const j = D.jobseekers_by_area.filter(r => r.RegionName === region && r.month_code >= "2015M01").sort((x, y) => x.month_code.localeCompare(y.month_code));
+  const g = [["long_term_unemployed", "g_long", C.red], ["unemployed_under_25", "g_25", C.teal], ["unemployed_over_50", "g_50", C.purple],
+             ["unemployed_foreign", "g_for", C.amber], ["laid_off", "g_laid", C.grey]];
+  const l = j[j.length - 1];
+  $("groupsLead").textContent = l ? t("groups_lead", { r: rn(region), u: num(l.unemployment_rate), m: ym(l.month_code), n: fmt(l.unemployed), l: fmt(l.long_term_unemployed) }) : "";
+  draw("groupsChart", { type: "line", data: { labels: j.map(r => ym(r.month_code)), datasets:
+      g.filter(x => j.length && x[0] in j[0]).map(x => ({ label: t(x[1]), data: series(j, x[0]), borderColor: x[2], borderWidth: 2, pointRadius: 0 })) },
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false }, scales: { x: { ticks: { maxTicksLimit: 10 } }, y: { beginAtZero: true } } } });
 }
 
-function graduates() {
-  const go = D.graduate_outcomes_summary, ds = D.degrees_summary;
-  if (!go || !ds) { document.getElementById("gradSection").classList.add("hidden"); return; }
-  const area = document.getElementById("gradArea").value, lvl = document.getElementById("gradLevel").value;
-  const lvlName = document.getElementById("gradLevel").selectedOptions[0].text;
-  // degrees per year
-  const years = [...new Set(ds.map(r => r.year))].sort();
-  const sum = (sector, y, f) => ds.filter(r => r.RegionName === area && r.sector === sector && r.year === y && r.field === (f || "All fields"))
-    .reduce((a, r) => a + (r.degrees || 0), 0);
-  draw("degreesChart", { type: "bar", data: { labels: years, datasets: [
-      { label: "UAS (AMK)", data: years.map(y => sum("UAS (AMK)", y)), backgroundColor: C.teal },
-      { label: "University", data: years.map(y => sum("University", y)), backgroundColor: C.blue }]},
-    options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } } } });
-  const ly = years[years.length - 1], tot = y => sum("UAS (AMK)", y) + sum("University", y);
-  const ict = y => sum("UAS (AMK)", y, "ICT") + sum("University", y, "ICT");
-  // outcomes
-  const oy = Math.max(...go.map(r => r.year));
-  const f = go.filter(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code !== "SS" && r.graduates >= 20)
-    .sort((a, b) => b.unemployed_pct - a.unemployed_pct);
-  document.getElementById("gradFieldTitle").textContent = `${lvlName}: unemployed one year after graduating, by field (graduated ${oy - 1})`;
-  draw("gradFieldChart", { type: "bar", data: { labels: f.map(r => r.field), datasets: [
-      { label: "Unemployed %", data: series(f, "unemployed_pct"), backgroundColor: f.map(r => Number(r.field_code) === 6 ? C.orange : r.unemployed_pct >= 10 ? C.red : C.blue2) }]},
-    options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
-      tooltip: { callbacks: { afterLabel: c => { const r = f[c.dataIndex];
-        return `${fmt(r.graduates)} graduates · employed ${r.employed_pct} % · studying ${r.studying_pct ?? "–"} % · unemployed after 3 years ${r.unemployed_3y_pct ?? "–"} %`; } } } },
-      scales: { x: { beginAtZero: true, title: { display: true, text: "%" } } } } });
-  const levels = [["62", "UAS bachelor's", C.teal], ["71", "UAS master's", C.purple], ["63", "Univ. bachelor's", C.grey], ["72", "Univ. master's", C.blue]];
-  const ty = [...new Set(go.map(r => r.year))].sort();
-  draw("gradTrendChart", { type: "line", data: { labels: ty.map(y => y - 1), datasets: levels.map(([code, name, col]) => ({
-      label: name, data: ty.map(y => (go.find(r => r.year === y && r.RegionName === area && String(r.level_code) === code && r.field_code === "SS") || {}).unemployed_pct ?? null),
-      borderColor: col, borderWidth: code === lvl ? 3 : 1.5, pointRadius: 0 })) },
-    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
-      scales: { x: { title: { display: true, text: "Year of graduation" }, ticks: { maxTicksLimit: 9 } }, y: { beginAtZero: true } } } });
-  const all = go.find(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code === "SS");
-  const ictRow = go.find(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code !== "SS" && Number(r.field_code) === 6);
-  document.getElementById("gradLead").textContent = `${area}: ${fmt(tot(ly))} higher-education degrees in ${ly} ` +
-    `(${pct((tot(ly) / tot(ly - 3) - 1) * 100, 0)} vs ${ly - 3}); ICT degrees ${fmt(ict(ly))} (${pct((ict(ly) / ict(ly - 3) - 1) * 100, 0)}). ` +
-    (all ? `Of ${lvlName} graduates of ${oy - 1}, ${all.unemployed_pct} % were unemployed a year later` +
-      (ictRow ? ` – in ICT ${ictRow.unemployed_pct} %.` : ".") : "");
-}
-
-function foreignGraduates() {
-  const fg = D.foreign_graduates, fc = D.foreign_graduates_by_country;
-  if (!fg || !fc) { document.getElementById("fgBlock").classList.add("hidden"); return; }
-  const tot = fg.filter(r => r.field_code === "SSS");
-  const years = [...new Set(tot.map(r => r.year))].sort();
-  const sum = (y, c, m) => tot.filter(r => r.year === y && r.citizenship === c).reduce((a, r) => a + (r[m] || 0), 0);
-  draw("fgYearChart", { type: "bar", data: { labels: years, datasets: [
-      { label: "Finnish citizens", data: years.map(y => sum(y, "Finnish", "degrees")), backgroundColor: C.blue2, yAxisID: "y" },
-      { label: "Foreign citizens", data: years.map(y => sum(y, "Foreign", "degrees")), backgroundColor: C.amber, yAxisID: "y" },
-      { type: "line", label: "Foreign share %", data: years.map(y => +(sum(y, "Foreign", "degrees") / sum(y, "All", "degrees") * 100).toFixed(1)),
-        borderColor: C.red, borderWidth: 2, pointRadius: 3, yAxisID: "y1" }]},
-    options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true },
-      y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "%" } } } } });
-  const ly = years[years.length - 1], fy = years[0];
-  const byC = {};
-  fc.filter(r => r.year === ly).forEach(r => { byC[r.country] = byC[r.country] || { d: 0, n: 0 }; byC[r.country].d += r.degrees || 0; byC[r.country].n += r.new_students || 0; });
-  const top = Object.entries(byC).sort((a, b) => b[1].d - a[1].d).slice(0, 10);
-  document.getElementById("fgCountryTitle").textContent = `Top 10 countries of citizenship, ${ly}`;
-  draw("fgCountryChart", { type: "bar", data: { labels: top.map(t => t[0].replace(", Islamic Republic of", "").replace("Russian Federation", "Russia")), datasets: [
-      { label: "Degrees", data: top.map(t => t[1].d), backgroundColor: C.amber },
-      { label: "New students", data: top.map(t => t[1].n), backgroundColor: C.grey }]},
-    options: { indexAxis: "y", maintainAspectRatio: false, scales: { x: { beginAtZero: true } } } });
-  const ict = fg.filter(r => r.year === ly && Number(r.field_code) === 6 && r.field_code !== "SSS");
-  const ictS = ict.length ? ict.filter(r => r.citizenship === "Foreign").reduce((a, r) => a + r.degrees, 0) / ict.filter(r => r.citizenship === "All").reduce((a, r) => a + r.degrees, 0) * 100 : NaN;
-  document.getElementById("fgLead").textContent = `${fmt(sum(ly, "Foreign", "degrees"))} higher-education degrees went to foreign citizens in ${ly} ` +
-    `(${(sum(ly, "Foreign", "degrees") / sum(ly, "All", "degrees") * 100).toFixed(1)} % of all, ${pct((sum(ly, "Foreign", "degrees") / sum(fy, "Foreign", "degrees") - 1) * 100, 0)} vs ${fy}). ` +
-    `In ICT the share was ${isNaN(ictS) ? "–" : ictS.toFixed(0)} %. ${fmt(sum(ly, "Foreign", "new_students"))} foreign new students started in ${ly}, so the number of foreign graduates will keep growing.`;
-}
-
+// ------------------------------------------------------------------ foreign nationals
 function foreignStatic() {
   const fu = D.foreign_unemployment_by_region, fp = D.foreign_population_by_area;
-  if (!fu || !fp) { document.getElementById("foreignSection").classList.add("hidden"); return; }
+  if (!fu || !fp) { $("foreign").classList.add("hidden"); return; }
   const y = Math.max(...fu.filter(r => r.foreign_unemployed_per_100 != null).map(r => r.year));
-  document.getElementById("fuYear").textContent = y;
+  $("fuYear").textContent = y;
   const r = fu.filter(x => x.year === y && x.RegionName !== "Unknown").sort((a, b) => b.foreign_unemployed_per_100 - a.foreign_unemployed_per_100);
-  draw("foreignRateChart", { type: "bar", data: { labels: r.map(x => x.RegionName), datasets: [
-      { label: "Foreign citizens", data: series(r, "foreign_unemployed_per_100"), backgroundColor: r.map(x => x.RegionName === "Whole country" ? "#854F0B" : C.amber) },
-      { label: "Finnish citizens", data: series(r, "finnish_unemployed_per_100"), backgroundColor: C.blue2 }]},
+  draw("foreignRateChart", { type: "bar", data: { labels: r.map(x => rn(x.RegionName)), datasets: [
+      { label: t("f_foreign"), data: series(r, "foreign_unemployed_per_100"), backgroundColor: r.map(x => x.RegionName === "Whole country" ? "#854F0B" : C.amber) },
+      { label: t("f_finnish"), data: series(r, "finnish_unemployed_per_100"), backgroundColor: C.blue2 }]},
     options: { indexAxis: "y", maintainAspectRatio: false, scales: { x: { beginAtZero: true } },
-      plugins: { tooltip: { callbacks: { afterBody: c => { const x = r[c[0].dataIndex];
-        return `${fmt(x.unemployed_foreign_avg)} unemployed of ${fmt(x.foreign_citizens_15_64)} working-age foreign citizens`; } } } } } });
+      plugins: { tooltip: { callbacks: { afterBody: c => { const x = r[c[0].dataIndex]; return t("f_tt", { u: fmt(x.unemployed_foreign_avg), p: fmt(x.foreign_citizens_15_64) }); } } } } } });
   const w = fp.filter(x => x.area_code === "SSS").sort((a, b) => a.year - b.year), l = w[w.length - 1];
   const wc = r.find(x => x.RegionName === "Whole country");
-  document.getElementById("foreignLead").textContent = `${fmt(l.foreign_citizens)} foreign citizens lived in Finland at the end of ${l.year} ` +
-    `(${l.foreign_citizens_pct} % of the population; ${l.foreign_language_pct} % speak a foreign language as their native language). ` +
-    (wc ? `In ${y}, there were ${wc.foreign_unemployed_per_100} unemployed jobseekers per 100 working-age foreign citizens, compared with ${wc.finnish_unemployed_per_100} for Finnish citizens.` : "");
-  foreignTable("");
+  $("foreignLead").textContent = t("f_lead", { n: fmt(l.foreign_citizens), y: l.year, p: num(l.foreign_citizens_pct), l: num(l.foreign_language_pct) }) +
+    (wc ? t("f_lead2", { y, a: num(wc.foreign_unemployed_per_100), b: num(wc.finnish_unemployed_per_100) }) : "");
+  foreignTable($("muniSearch").value);
 }
-
 function foreignRegional(region) {
   const fp = D.foreign_population_by_area; if (!fp) return;
   const w = fp.filter(x => x.RegionName === region).sort((a, b) => a.year - b.year);
-  document.getElementById("foreignTrendTitle").textContent = `Foreign citizens living in ${region === "Whole country" ? "Finland" : region}`;
+  $("foreignTrendTitle").textContent = t("f_trend", { r: region === "Whole country" ? (LANG === "fi" ? "koko maa" : "Finland") : rn(region) });
   draw("foreignTrendChart", { type: "bar", data: { labels: w.map(x => x.year), datasets: [
-      { label: "Foreign citizens", data: series(w, "foreign_citizens"), backgroundColor: C.amber, yAxisID: "y" },
-      { type: "line", label: "% of population", data: series(w, "foreign_citizens_pct"), borderColor: C.blue, borderWidth: 2, pointRadius: 2, yAxisID: "y1" }]},
+      { label: t("f_foreign"), data: series(w, "foreign_citizens"), backgroundColor: C.amber, yAxisID: "y" },
+      { type: "line", label: t("f_pct"), data: series(w, "foreign_citizens_pct"), borderColor: C.blue, borderWidth: 2, pointRadius: 2, yAxisID: "y1" }]},
     options: { maintainAspectRatio: false, scales: { y: { beginAtZero: true }, y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "%" } } } } });
 }
-
 function foreignTable(q) {
   const fp = D.foreign_population_by_area; if (!fp) return;
   const y = Math.max(...fp.map(x => x.year));
   const prev = Object.fromEntries(fp.filter(x => x.year === y - 3 && x.level === "Municipality").map(x => [x.area_code, x]));
-  const mu = Object.fromEntries((D.municipalities_monthly || []).filter(x => x.month_code === (D.municipalities_monthly || []).reduce((a, r) => r.month_code > a ? r.month_code : a, ""))
-    .map(x => ["KU" + String(x.municipality_code).padStart(3, "0"), x]));
+  const mm = D.municipalities_monthly || [], lm = mm.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
+  const mu = Object.fromEntries(mm.filter(x => x.month_code === lm).map(x => ["KU" + String(x.municipality_code).padStart(3, "0"), x]));
   let rows = fp.filter(x => x.year === y && x.level === "Municipality");
   if (q) rows = rows.filter(x => String(x.area).toLowerCase().includes(q.toLowerCase()));
   rows = rows.sort((a, b) => b.foreign_citizens - a.foreign_citizens).slice(0, q ? 50 : 25);
-  document.getElementById("foreignTable").innerHTML = `<tr><th>Municipality</th><th>Foreign citizens ${y}</th><th>% of pop.</th><th>vs ${y - 3}</th><th>Unemployed foreign*</th></tr>` +
+  const h = t("ft_h");
+  $("foreignTable").innerHTML = `<tr><th>${h[0]}</th><th>${h[1].replace("{y}", y)}</th><th>${h[2]}</th><th>${h[3].replace("{y}", y - 3)}</th><th>${h[4]}</th></tr>` +
     rows.map(x => { const p = prev[x.area_code], c = p && p.foreign_citizens ? (x.foreign_citizens / p.foreign_citizens - 1) * 100 : NaN, m = mu[x.area_code];
-      return `<tr><td>${x.area}</td><td>${fmt(x.foreign_citizens)}</td><td>${x.foreign_citizens_pct} %</td><td>${pct(c, 0)}</td><td>${m ? fmt(m.unemployed_foreign) : "–"}</td></tr>`; }).join("") +
-    (rows.length ? "" : "<tr><td colspan=5>No municipality found</td></tr>");
+      return `<tr><td>${x.area}</td><td>${fmt(x.foreign_citizens)}</td><td>${num(x.foreign_citizens_pct)} %</td><td>${pct(c, 0)}</td><td>${m ? fmt(m.unemployed_foreign) : "–"}</td></tr>`; }).join("") +
+    (rows.length ? "" : `<tr><td colspan=5>${t("ft_none")}</td></tr>`);
 }
 
-function regionChart() {
-  const m = D.vacancies_region_monthly;
-  const latest = m.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
-  const r = m.filter(x => x.month_code === latest && x.region_code !== "SSS").sort((a, b) => b.vacancies - a.vacancies);
-  document.getElementById("regionLead").textContent = `${ym(latest)}. Hover for jobseekers per vacancy.`;
-  draw("regionChart", { type: "bar", data: { labels: r.map(x => x.RegionName), datasets: [{ label: "Vacancies", data: series(r, "vacancies"), backgroundColor: C.blue }]},
+// ------------------------------------------------------------------ graduates
+function graduates() {
+  const go = D.graduate_outcomes_summary, ds = D.degrees_summary;
+  if (!go || !ds) { $("graduates").classList.add("hidden"); return; }
+  const area = state.region, lvl = $("gradLevel").value, lvlName = t("lvl" + lvl);
+  const years = [...new Set(ds.map(r => r.year))].sort();
+  const hasArea = ds.some(r => r.RegionName === area), dArea = hasArea ? area : "Whole country";
+  const sum = (sector, y, f) => ds.filter(r => r.RegionName === dArea && r.sector === sector && r.year === y && r.field === (f || "All fields")).reduce((a, r) => a + (r.degrees || 0), 0);
+  draw("degreesChart", { type: "bar", data: { labels: years, datasets: [
+      { label: t("uas"), data: years.map(y => sum("UAS (AMK)", y)), backgroundColor: C.teal },
+      { label: t("univ"), data: years.map(y => sum("University", y)), backgroundColor: C.blue }]},
+    options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } } } });
+  const ly = years[years.length - 1], tot = y => sum("UAS (AMK)", y) + sum("University", y), ict = y => sum("UAS (AMK)", y, "ICT") + sum("University", y, "ICT");
+  const oy = Math.max(...go.map(r => r.year));
+  const f = go.filter(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code !== "SS" && r.graduates >= 20).sort((a, b) => b.unemployed_pct - a.unemployed_pct);
+  $("gradFieldTitle").textContent = t("gf_title", { l: lvlName, y: oy - 1 });
+  draw("gradFieldChart", { type: "bar", data: { labels: f.map(r => fieldName(r.field_code)), datasets: [
+      { label: t("unemp_pct"), data: series(f, "unemployed_pct"), backgroundColor: f.map(r => Number(r.field_code) === 6 ? C.orange : r.unemployed_pct >= 10 ? C.red : C.blue2) }]},
     options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
-      tooltip: { callbacks: { afterLabel: c => `Jobseekers per vacancy: ${(r[c.dataIndex].jobseekers / r[c.dataIndex].vacancies).toFixed(1)}` } } } } });
+      tooltip: { callbacks: { afterLabel: c => { const r = f[c.dataIndex]; return t("g_tt", { n: fmt(r.graduates), e: r.employed_pct, s: r.studying_pct ?? "–", u3: r.unemployed_3y_pct ?? "–" }); } } } },
+      scales: { x: { beginAtZero: true, title: { display: true, text: "%" } } } } });
+  const lv = [["62", "lvl62", C.teal], ["71", "lvl71", C.purple], ["63", "lvl63", C.grey], ["72", "lvl72", C.blue]];
+  const ty = [...new Set(go.map(r => r.year))].sort();
+  draw("gradTrendChart", { type: "line", data: { labels: ty.map(y => y - 1), datasets: lv.map(([code, key, col]) => ({
+      label: t(key), data: ty.map(y => (go.find(r => r.year === y && r.RegionName === area && String(r.level_code) === code && r.field_code === "SS") || {}).unemployed_pct ?? null),
+      borderColor: col, borderWidth: code === lvl ? 3 : 1.5, pointRadius: 0 })) },
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+      scales: { x: { title: { display: true, text: t("grad_year") }, ticks: { maxTicksLimit: 9 } }, y: { beginAtZero: true } } } });
+  const all = go.find(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code === "SS");
+  const ir = go.find(r => r.year === oy && r.RegionName === area && String(r.level_code) === lvl && r.field_code !== "SS" && Number(r.field_code) === 6);
+  $("gradLead").textContent = (hasArea ? "" : t("g_lead_whole")) +
+    t("g_lead", { r: rn(dArea), n: fmt(tot(ly)), y: ly, c: pct((tot(ly) / tot(ly - 3) - 1) * 100, 0), y0: ly - 3, i: fmt(ict(ly)), ic: pct((ict(ly) / ict(ly - 3) - 1) * 100, 0) }) +
+    (all ? t("g_lead2", { l: lvlName, y: oy - 1, u: all.unemployed_pct }) + (ir ? t("g_lead_ict", { u: ir.unemployed_pct }) : ".") : "");
+}
+function foreignGraduates() {
+  const fg = D.foreign_graduates, fc = D.foreign_graduates_by_country;
+  if (!fg || !fc) { $("fgBlock").classList.add("hidden"); return; }
+  const tot = fg.filter(r => r.field_code === "SSS"), years = [...new Set(tot.map(r => r.year))].sort();
+  const sum = (y, c, m) => tot.filter(r => r.year === y && r.citizenship === c).reduce((a, r) => a + (r[m] || 0), 0);
+  draw("fgYearChart", { type: "bar", data: { labels: years, datasets: [
+      { label: t("f_finnish"), data: years.map(y => sum(y, "Finnish", "degrees")), backgroundColor: C.blue2, yAxisID: "y" },
+      { label: t("f_foreign"), data: years.map(y => sum(y, "Foreign", "degrees")), backgroundColor: C.amber, yAxisID: "y" },
+      { type: "line", label: t("fg_share"), data: years.map(y => +(sum(y, "Foreign", "degrees") / sum(y, "All", "degrees") * 100).toFixed(1)), borderColor: C.red, borderWidth: 2, pointRadius: 3, yAxisID: "y1" }]},
+    options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true },
+      y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "%" } } } } });
+  const ly = years[years.length - 1], fy = years[0], byC = {};
+  fc.filter(r => r.year === ly).forEach(r => { const b = byC[r.country] = byC[r.country] || { d: 0, n: 0 }; b.d += r.degrees || 0; b.n += r.new_students || 0; });
+  const top = Object.entries(byC).sort((a, b) => b[1].d - a[1].d).slice(0, 10);
+  $("fgCountryTitle").textContent = t("fg_country", { y: ly });
+  draw("fgCountryChart", { type: "bar", data: { labels: top.map(x => x[0].replace(", Islamic Republic of", "").replace("Russian Federation", "Russia")), datasets: [
+      { label: t("fg_deg"), data: top.map(x => x[1].d), backgroundColor: C.amber }, { label: t("fg_new"), data: top.map(x => x[1].n), backgroundColor: C.grey }]},
+    options: { indexAxis: "y", maintainAspectRatio: false, scales: { x: { beginAtZero: true } } } });
+  const ict = fg.filter(r => r.year === ly && r.field_code !== "SSS" && Number(r.field_code) === 6);
+  const is = ict.length ? ict.filter(r => r.citizenship === "Foreign").reduce((a, r) => a + r.degrees, 0) / ict.filter(r => r.citizenship === "All").reduce((a, r) => a + r.degrees, 0) * 100 : NaN;
+  $("fgLead").textContent = t("fg_lead", { n: fmt(sum(ly, "Foreign", "degrees")), y: ly, p: num(sum(ly, "Foreign", "degrees") / sum(ly, "All", "degrees") * 100),
+    c: pct((sum(ly, "Foreign", "degrees") / sum(fy, "Foreign", "degrees") - 1) * 100, 0), y0: fy, i: num(is, 0), s: fmt(sum(ly, "Foreign", "new_students")) });
 }
 
-function flex() {
-  const all = (D.vacancies_location_type || []).filter(r => r.flexible_share_pct != null).sort((a, b) => a.month_code.localeCompare(b.month_code));
-  const first = all.findIndex(r => r.flexible > 0);
-  const t = first >= 0 ? all.slice(first) : [];
-  if (!t.length) { document.getElementById("flexChart").parentElement.parentElement.classList.add("hidden"); return; }
-  draw("flexChart", { type: "line", data: { labels: t.map(r => ym(r.month_code)), datasets: [
-      { label: "Flexible location, % of vacancies", data: series(t, "flexible_share_pct"), borderColor: C.purple, borderWidth: 2, pointRadius: 0, fill: true, backgroundColor: "rgba(127,119,221,.12)" }]},
-    options: { maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { maxTicksLimit: 8 } }, y: { beginAtZero: true, title: { display: true, text: "%" } } } } });
-}
-
+// ------------------------------------------------------------------ pay, regions, southwest
 function pay() {
   const s = (D.shortage_vs_pay || []).filter(r => r.vacancies >= 50 && r.median_pay > 0 && r.jobseekers > 0);
-  if (!s.length) { document.getElementById("paySection").classList.add("hidden"); return; }
+  if (!s.length) { $("pay").classList.add("hidden"); return; }
   const pts = s.map(r => ({ x: r.median_pay, y: r.jobseekers / r.vacancies, name: String(r.occupation).replace(/^\d{4} /, ""), v: r.vacancies }));
-  draw("payChart", { type: "scatter", data: { datasets: [{ label: "Occupations", data: pts,
+  draw("payChart", { type: "scatter", data: { datasets: [{ data: pts,
       backgroundColor: pts.map(p => p.y < 3 ? C.red : p.y < 10 ? C.amber : C.blue2), pointRadius: pts.map(p => Math.max(3, Math.min(10, Math.sqrt(p.v) / 4))) }]},
     options: { maintainAspectRatio: false, plugins: { legend: { display: false },
-      tooltip: { callbacks: { label: c => `${c.raw.name}: ${fmt(c.raw.x)} €/month, ${c.raw.y.toFixed(1)} jobseekers per vacancy (${fmt(c.raw.v)} vacancies)` } } },
-      scales: { x: { title: { display: true, text: "Median monthly pay (€)" } },
-                y: { type: "logarithmic", title: { display: true, text: "Jobseekers per vacancy (log scale)" } } } } });
-  const top = [...s].sort((a, b) => a.jobseekers / a.vacancies - b.jobseekers / b.vacancies).slice(0, 12);
-  document.getElementById("shortageTable").innerHTML = "<tr><th>Biggest shortages</th><th>Vacancies</th><th>Per vacancy</th><th>Median pay</th></tr>" +
-    top.map(r => `<tr><td>${String(r.occupation).replace(/^\d{4} /, "")}</td><td>${fmt(r.vacancies)}</td><td>${(r.jobseekers / r.vacancies).toFixed(1)}</td><td>${fmt(r.median_pay)} €</td></tr>`).join("");
-  const short = s.filter(r => r.jobseekers / r.vacancies < 3), rest = s.filter(r => r.jobseekers / r.vacancies >= 3);
+      tooltip: { callbacks: { label: c => t("pay_tt", { n: c.raw.name, p: fmt(c.raw.x), r: num(c.raw.y), v: fmt(c.raw.v) }) } } },
+      scales: { x: { title: { display: true, text: t("pay_x") } }, y: { type: "logarithmic", title: { display: true, text: t("pay_y") } } } } });
+  const top = [...s].sort((a, b) => a.jobseekers / a.vacancies - b.jobseekers / b.vacancies).slice(0, 12), h = t("pay_th");
+  $("shortageTable").innerHTML = `<tr>${h.map(x => `<th>${x}</th>`).join("")}</tr>` +
+    top.map(r => `<tr><td>${String(r.occupation).replace(/^\d{4} /, "")}</td><td>${fmt(r.vacancies)}</td><td>${num(r.jobseekers / r.vacancies)}</td><td>${fmt(r.median_pay)} €</td></tr>`).join("");
   const med = a => { const v = a.map(r => r.median_pay).sort((x, y) => x - y); return v.length ? v[Math.floor(v.length / 2)] : NaN; };
-  document.getElementById("payNote").textContent = `Median pay of shortage occupations (under 3 jobseekers per vacancy): ${fmt(med(short))} €; ` +
-    `other occupations: ${fmt(med(rest))} €. Pay: Statistics Finland earnings statistics, ${s[0].pay_year}, full-time employees, total earnings.`;
+  $("payNote").textContent = t("pay_note", { a: fmt(med(s.filter(r => r.jobseekers / r.vacancies < 3))), b: fmt(med(s.filter(r => r.jobseekers / r.vacancies >= 3))), y: s[0].pay_year });
 }
-
+function regionChart() {
+  const m = D.vacancies_region_monthly, latest = m.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
+  const r = m.filter(x => x.month_code === latest && x.region_code !== "SSS").sort((a, b) => b.vacancies - a.vacancies);
+  $("regionLead").textContent = t("reg_lead", { m: ym(latest) });
+  draw("regionChart", { type: "bar", data: { labels: r.map(x => rn(x.RegionName)), datasets: [{ label: t("vacancies"), data: series(r, "vacancies"), backgroundColor: C.blue }]},
+    options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
+      tooltip: { callbacks: { afterLabel: c => t("k_jpv") + ": " + num(r[c.dataIndex].jobseekers / r[c.dataIndex].vacancies) } } } } });
+}
+function flex() {
+  const all = (D.vacancies_location_type || []).filter(r => r.flexible_share_pct != null).sort((a, b) => a.month_code.localeCompare(b.month_code));
+  const i = all.findIndex(r => r.flexible > 0), tt = i >= 0 ? all.slice(i) : [];
+  if (!tt.length) return;
+  draw("flexChart", { type: "line", data: { labels: tt.map(r => ym(r.month_code)), datasets: [
+      { label: t("flex_l"), data: series(tt, "flexible_share_pct"), borderColor: C.purple, borderWidth: 2, pointRadius: 0, fill: true, backgroundColor: "rgba(127,119,221,.12)" }]},
+    options: { maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { maxTicksLimit: 8 } }, y: { beginAtZero: true, title: { display: true, text: "%" } } } } });
+}
 function munis() {
   const m = (D.municipalities_monthly || []).filter(r => String(r.in_southwest).toLowerCase() === "true");
-  if (!m.length) { document.getElementById("muniSection").classList.add("hidden"); return; }
-  const latest = m.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
-  const yr = (+latest.slice(0, 4) - 1) + latest.slice(4);
+  if (!m.length) { $("southwest").classList.add("hidden"); return; }
+  const latest = m.reduce((a, r) => r.month_code > a ? r.month_code : a, ""), yr = (+latest.slice(0, 4) - 1) + latest.slice(4);
   const now = m.filter(r => r.month_code === latest).sort((a, b) => b.unemployment_rate - a.unemployment_rate);
   const prev = Object.fromEntries(m.filter(r => r.month_code === yr).map(r => [r.municipality, r]));
-  document.getElementById("muniLead").textContent = `Unemployment rate in the 27 municipalities of Varsinais-Suomi, ${ym(latest)}.`;
+  $("muniLead").textContent = t("sw_lead", { m: ym(latest) });
   draw("muniChart", { type: "bar", data: { labels: now.map(r => r.municipality), datasets: [
-      { label: "Unemployment rate %", data: series(now, "unemployment_rate"), backgroundColor: now.map(r => r.municipality === "Turku" ? C.orange : C.blue) }]},
+      { label: t("sw_rate"), data: series(now, "unemployment_rate"), backgroundColor: now.map(r => r.municipality === "Turku" ? C.orange : C.blue) }]},
     options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, title: { display: true, text: "%" } } } } });
-  document.getElementById("muniTable").innerHTML = "<tr><th>Municipality</th><th>Rate</th><th>Unemployed</th><th>vs year ago</th><th>Long-term</th><th>Vacancies</th></tr>" +
-    [...now].sort((a, b) => b.unemployed - a.unemployed).map(r => {
-      const p = prev[r.municipality]; const c = p && p.unemployed ? (r.unemployed / p.unemployed - 1) * 100 : NaN;
-      return `<tr><td>${r.municipality}</td><td>${r.unemployment_rate.toFixed(1)} %</td><td>${fmt(r.unemployed)}</td><td class="${c > 0 ? "down" : "up"}">${pct(c, 0)}</td><td>${fmt(r.long_term_unemployed)}</td><td>${fmt(r.vacancies_end_of_month)}</td></tr>`;
-    }).join("");
+  const h = t("sw_th");
+  $("muniTable").innerHTML = `<tr>${h.map(x => `<th>${x}</th>`).join("")}</tr>` +
+    [...now].sort((a, b) => b.unemployed - a.unemployed).map(r => { const p = prev[r.municipality], c = p && p.unemployed ? (r.unemployed / p.unemployed - 1) * 100 : NaN;
+      return `<tr><td>${r.municipality}</td><td>${num(r.unemployment_rate)} %</td><td>${fmt(r.unemployed)}</td><td class="${c > 0 ? "down" : "up"}">${pct(c, 0)}</td><td>${fmt(r.long_term_unemployed)}</td><td>${fmt(r.vacancies_end_of_month)}</td></tr>`; }).join("");
 }
 
 init();

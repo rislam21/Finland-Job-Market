@@ -1,0 +1,4801 @@
+field_code,month_code,vacancies,jobseekers,RegionName
+01,2024M11,1705,17128,Whole country
+01,2024M12,1399,18838,Whole country
+01,2025M01,3547,19283,Whole country
+01,2025M02,4076,18599,Whole country
+01,2025M03,6370,18403,Whole country
+01,2025M04,6902,18229,Whole country
+01,2025M05,7471,22262,Whole country
+01,2025M06,3742,28382,Whole country
+01,2025M07,1163,28256,Whole country
+01,2025M08,1294,28213,Whole country
+01,2025M09,1118,19999,Whole country
+01,2025M10,1220,20239,Whole country
+01,2025M11,1583,18721,Whole country
+01,2025M12,1314,20093,Whole country
+01,2026M01,3025,20248,Whole country
+01,2026M02,4006,19258,Whole country
+01,2026M03,6046,19058,Whole country
+01,2026M04,6195,18706,Whole country
+01,2026M05,5233,24467,Whole country
+01,2026M06,2777,28017,Whole country
+01,2026M07,1039,28552,Whole country
+01,2026M08,1163,29387,Whole country
+01,2026M09,1077,19556,Whole country
+01,2026M10,1323,19811,Whole country
+02,2024M11,451,13504,Whole country
+02,2024M12,378,14365,Whole country
+02,2025M01,494,14634,Whole country
+02,2025M02,766,14449,Whole country
+02,2025M03,693,14657,Whole country
+02,2025M04,480,14596,Whole country
+02,2025M05,620,15082,Whole country
+02,2025M06,353,15387,Whole country
+02,2025M07,280,15051,Whole country
+02,2025M08,220,15821,Whole country
+02,2025M09,170,15301,Whole country
+02,2025M10,163,15200,Whole country
+02,2025M11,123,15236,Whole country
+02,2025M12,145,15587,Whole country
+02,2026M01,234,15921,Whole country
+02,2026M02,397,15499,Whole country
+02,2026M03,416,15611,Whole country
+02,2026M04,325,15422,Whole country
+02,2026M05,290,15870,Whole country
+02,2026M06,292,15791,Whole country
+02,2026M07,300,15503,Whole country
+02,2026M08,374,16348,Whole country
+02,2026M09,459,15466,Whole country
+02,2026M10,392,15277,Whole country
+03,2024M11,33,2857,Whole country
+03,2024M12,23,3058,Whole country
+03,2025M01,39,3202,Whole country
+03,2025M02,65,3122,Whole country
+03,2025M03,37,3141,Whole country
+03,2025M04,18,3060,Whole country
+03,2025M05,43,3170,Whole country
+03,2025M06,10,3239,Whole country
+03,2025M07,0,3161,Whole country
+03,2025M08,39,3425,Whole country
+03,2025M09,28,3318,Whole country
+03,2025M10,40,3257,Whole country
+03,2025M11,30,3277,Whole country
+03,2025M12,24,3429,Whole country
+03,2026M01,61,3560,Whole country
+03,2026M02,81,3458,Whole country
+03,2026M03,41,3477,Whole country
+03,2026M04,38,3449,Whole country
+03,2026M05,25,3524,Whole country
+03,2026M06,17,3529,Whole country
+03,2026M07,13,3510,Whole country
+03,2026M08,5,3716,Whole country
+03,2026M09,13,3612,Whole country
+03,2026M10,42,3553,Whole country
+04,2024M11,1854,33308,Whole country
+04,2024M12,1230,35807,Whole country
+04,2025M01,2186,36440,Whole country
+04,2025M02,2280,35796,Whole country
+04,2025M03,2100,36346,Whole country
+04,2025M04,1936,35560,Whole country
+04,2025M05,2017,36364,Whole country
+04,2025M06,1402,36866,Whole country
+04,2025M07,1038,35927,Whole country
+04,2025M08,1009,37986,Whole country
+04,2025M09,1048,37433,Whole country
+04,2025M10,1150,38278,Whole country
+04,2025M11,1268,38539,Whole country
+04,2025M12,1136,39511,Whole country
+04,2026M01,1419,40606,Whole country
+04,2026M02,1606,39579,Whole country
+04,2026M03,1596,39895,Whole country
+04,2026M04,1723,38688,Whole country
+04,2026M05,1602,39305,Whole country
+04,2026M06,1481,39359,Whole country
+04,2026M07,1030,38703,Whole country
+04,2026M08,1450,40619,Whole country
+04,2026M09,1127,39398,Whole country
+04,2026M10,1351,39165,Whole country
+05,2024M11,16,4400,Whole country
+05,2024M12,52,4510,Whole country
+05,2025M01,172,4553,Whole country
+05,2025M02,222,4441,Whole country
+05,2025M03,113,4431,Whole country
+05,2025M04,43,4355,Whole country
+05,2025M05,61,4450,Whole country
+05,2025M06,50,4665,Whole country
+05,2025M07,18,4553,Whole country
+05,2025M08,29,4840,Whole country
+05,2025M09,31,4827,Whole country
+05,2025M10,58,4907,Whole country
+05,2025M11,27,4977,Whole country
+05,2025M12,40,5135,Whole country
+05,2026M01,170,5253,Whole country
+05,2026M02,143,5138,Whole country
+05,2026M03,73,5278,Whole country
+05,2026M04,35,5038,Whole country
+05,2026M05,24,5052,Whole country
+05,2026M06,17,4804,Whole country
+05,2026M07,10,4720,Whole country
+05,2026M08,13,5098,Whole country
+05,2026M09,11,4933,Whole country
+05,2026M10,5,4977,Whole country
+06,2024M11,165,13638,Whole country
+06,2024M12,118,14416,Whole country
+06,2025M01,202,14847,Whole country
+06,2025M02,278,14803,Whole country
+06,2025M03,235,15242,Whole country
+06,2025M04,169,15157,Whole country
+06,2025M05,166,15774,Whole country
+06,2025M06,108,16218,Whole country
+06,2025M07,59,16034,Whole country
+06,2025M08,84,16694,Whole country
+06,2025M09,84,16436,Whole country
+06,2025M10,102,16647,Whole country
+06,2025M11,112,16743,Whole country
+06,2025M12,92,17147,Whole country
+06,2026M01,128,17755,Whole country
+06,2026M02,125,17460,Whole country
+06,2026M03,200,17706,Whole country
+06,2026M04,231,17580,Whole country
+06,2026M05,280,18279,Whole country
+06,2026M06,257,18845,Whole country
+06,2026M07,104,18464,Whole country
+06,2026M08,126,19363,Whole country
+06,2026M09,117,18591,Whole country
+06,2026M10,138,18462,Whole country
+07,2024M11,823,28102,Whole country
+07,2024M12,1173,30512,Whole country
+07,2025M01,2514,31158,Whole country
+07,2025M02,2769,30465,Whole country
+07,2025M03,2299,30699,Whole country
+07,2025M04,1171,29758,Whole country
+07,2025M05,1271,30049,Whole country
+07,2025M06,852,29705,Whole country
+07,2025M07,539,28449,Whole country
+07,2025M08,640,30279,Whole country
+07,2025M09,631,30508,Whole country
+07,2025M10,596,31332,Whole country
+07,2025M11,678,31823,Whole country
+07,2025M12,1372,32989,Whole country
+07,2026M01,2290,33875,Whole country
+07,2026M02,2446,32655,Whole country
+07,2026M03,1112,32814,Whole country
+07,2026M04,912,31490,Whole country
+07,2026M05,925,31121,Whole country
+07,2026M06,916,30962,Whole country
+07,2026M07,784,30300,Whole country
+07,2026M08,957,31708,Whole country
+07,2026M09,969,30756,Whole country
+07,2026M10,1106,31404,Whole country
+08,2024M11,192,10013,Whole country
+08,2024M12,739,10337,Whole country
+08,2025M01,3056,10354,Whole country
+08,2025M02,3715,10083,Whole country
+08,2025M03,2656,9996,Whole country
+08,2025M04,1084,9650,Whole country
+08,2025M05,669,8583,Whole country
+08,2025M06,264,7801,Whole country
+08,2025M07,143,7435,Whole country
+08,2025M08,72,7585,Whole country
+08,2025M09,67,7352,Whole country
+08,2025M10,51,7622,Whole country
+08,2025M11,82,8057,Whole country
+08,2025M12,138,8095,Whole country
+08,2026M01,1088,8217,Whole country
+08,2026M02,1590,8060,Whole country
+08,2026M03,1039,7969,Whole country
+08,2026M04,226,7744,Whole country
+08,2026M05,167,7010,Whole country
+08,2026M06,122,6348,Whole country
+08,2026M07,89,6132,Whole country
+08,2026M08,22,6350,Whole country
+08,2026M09,27,6140,Whole country
+08,2026M10,17,6431,Whole country
+09,2024M11,8785,40971,Whole country
+09,2024M12,9382,41815,Whole country
+09,2025M01,17585,44388,Whole country
+09,2025M02,19844,43523,Whole country
+09,2025M03,16749,43660,Whole country
+09,2025M04,13121,42821,Whole country
+09,2025M05,12786,45553,Whole country
+09,2025M06,7666,49268,Whole country
+09,2025M07,5326,48189,Whole country
+09,2025M08,5888,51695,Whole country
+09,2025M09,6076,48101,Whole country
+09,2025M10,5459,49407,Whole country
+09,2025M11,5404,50423,Whole country
+09,2025M12,5436,52230,Whole country
+09,2026M01,10773,54842,Whole country
+09,2026M02,13686,53074,Whole country
+09,2026M03,11769,53443,Whole country
+09,2026M04,9305,51654,Whole country
+09,2026M05,8053,54046,Whole country
+09,2026M06,6263,55696,Whole country
+09,2026M07,5086,54870,Whole country
+09,2026M08,5245,60139,Whole country
+09,2026M09,5018,54371,Whole country
+09,2026M10,4939,55125,Whole country
+10,2024M11,5108,35073,Whole country
+10,2024M12,5294,36932,Whole country
+10,2025M01,10132,37843,Whole country
+10,2025M02,11436,36881,Whole country
+10,2025M03,10184,37439,Whole country
+10,2025M04,7791,37379,Whole country
+10,2025M05,7246,38145,Whole country
+10,2025M06,4911,38410,Whole country
+10,2025M07,4493,37060,Whole country
+10,2025M08,5472,38710,Whole country
+10,2025M09,5269,37939,Whole country
+10,2025M10,4636,38414,Whole country
+10,2025M11,4454,38048,Whole country
+10,2025M12,4727,39222,Whole country
+10,2026M01,6307,39976,Whole country
+10,2026M02,8164,38736,Whole country
+10,2026M03,7355,39398,Whole country
+10,2026M04,5166,39331,Whole country
+10,2026M05,4948,40007,Whole country
+10,2026M06,4405,39466,Whole country
+10,2026M07,5558,38522,Whole country
+10,2026M08,5634,40472,Whole country
+10,2026M09,4445,38777,Whole country
+10,2026M10,3805,39228,Whole country
+01,2024M11,22,1034,Central Finland
+01,2024M12,24,1195,Central Finland
+01,2025M01,24,1195,Central Finland
+01,2025M02,37,1103,Central Finland
+01,2025M03,151,1095,Central Finland
+01,2025M04,166,1094,Central Finland
+01,2025M05,151,1341,Central Finland
+01,2025M06,74,1675,Central Finland
+01,2025M07,12,1656,Central Finland
+01,2025M08,40,1711,Central Finland
+01,2025M09,35,1215,Central Finland
+01,2025M10,33,1162,Central Finland
+01,2025M11,30,1102,Central Finland
+01,2025M12,28,1178,Central Finland
+01,2026M01,29,1187,Central Finland
+01,2026M02,42,1153,Central Finland
+01,2026M03,144,1122,Central Finland
+01,2026M04,182,1110,Central Finland
+01,2026M05,112,1498,Central Finland
+01,2026M06,54,1623,Central Finland
+01,2026M07,13,1629,Central Finland
+01,2026M08,31,1727,Central Finland
+01,2026M09,15,1168,Central Finland
+01,2026M10,24,1130,Central Finland
+01,2024M11,11,238,Central Ostrobothnia
+01,2024M12,8,263,Central Ostrobothnia
+01,2025M01,29,251,Central Ostrobothnia
+01,2025M02,75,246,Central Ostrobothnia
+01,2025M03,94,250,Central Ostrobothnia
+01,2025M04,118,270,Central Ostrobothnia
+01,2025M05,105,348,Central Ostrobothnia
+01,2025M06,31,443,Central Ostrobothnia
+01,2025M07,5,436,Central Ostrobothnia
+01,2025M08,5,466,Central Ostrobothnia
+01,2025M09,0,273,Central Ostrobothnia
+01,2025M10,0,290,Central Ostrobothnia
+01,2025M11,0,264,Central Ostrobothnia
+01,2025M12,0,293,Central Ostrobothnia
+01,2026M01,41,278,Central Ostrobothnia
+01,2026M02,59,279,Central Ostrobothnia
+01,2026M03,84,271,Central Ostrobothnia
+01,2026M04,82,257,Central Ostrobothnia
+01,2026M05,65,362,Central Ostrobothnia
+01,2026M06,18,458,Central Ostrobothnia
+01,2026M07,5,436,Central Ostrobothnia
+01,2026M08,0,498,Central Ostrobothnia
+01,2026M09,5,271,Central Ostrobothnia
+01,2026M10,0,286,Central Ostrobothnia
+01,2024M11,7,171,Kainuu
+01,2024M12,5,239,Kainuu
+01,2025M01,13,214,Kainuu
+01,2025M02,59,189,Kainuu
+01,2025M03,87,215,Kainuu
+01,2025M04,129,186,Kainuu
+01,2025M05,192,245,Kainuu
+01,2025M06,95,339,Kainuu
+01,2025M07,12,365,Kainuu
+01,2025M08,10,313,Kainuu
+01,2025M09,17,182,Kainuu
+01,2025M10,12,232,Kainuu
+01,2025M11,23,170,Kainuu
+01,2025M12,6,245,Kainuu
+01,2026M01,6,218,Kainuu
+01,2026M02,68,174,Kainuu
+01,2026M03,84,187,Kainuu
+01,2026M04,165,148,Kainuu
+01,2026M05,145,230,Kainuu
+01,2026M06,33,317,Kainuu
+01,2026M07,5,356,Kainuu
+01,2026M08,27,341,Kainuu
+01,2026M09,11,164,Kainuu
+01,2026M10,12,228,Kainuu
+01,2024M11,14,435,Kanta-Häme
+01,2024M12,23,477,Kanta-Häme
+01,2025M01,54,475,Kanta-Häme
+01,2025M02,68,482,Kanta-Häme
+01,2025M03,201,455,Kanta-Häme
+01,2025M04,157,444,Kanta-Häme
+01,2025M05,233,524,Kanta-Häme
+01,2025M06,102,654,Kanta-Häme
+01,2025M07,18,651,Kanta-Häme
+01,2025M08,30,639,Kanta-Häme
+01,2025M09,10,454,Kanta-Häme
+01,2025M10,23,461,Kanta-Häme
+01,2025M11,16,434,Kanta-Häme
+01,2025M12,12,458,Kanta-Häme
+01,2026M01,25,483,Kanta-Häme
+01,2026M02,55,454,Kanta-Häme
+01,2026M03,168,446,Kanta-Häme
+01,2026M04,200,447,Kanta-Häme
+01,2026M05,180,591,Kanta-Häme
+01,2026M06,64,639,Kanta-Häme
+01,2026M07,11,665,Kanta-Häme
+01,2026M08,25,703,Kanta-Häme
+01,2026M09,16,492,Kanta-Häme
+01,2026M10,5,493,Kanta-Häme
+01,2024M11,5,404,Kymenlaakso
+01,2024M12,11,473,Kymenlaakso
+01,2025M01,8,474,Kymenlaakso
+01,2025M02,73,451,Kymenlaakso
+01,2025M03,132,449,Kymenlaakso
+01,2025M04,158,463,Kymenlaakso
+01,2025M05,287,574,Kymenlaakso
+01,2025M06,106,731,Kymenlaakso
+01,2025M07,12,729,Kymenlaakso
+01,2025M08,7,702,Kymenlaakso
+01,2025M09,0,483,Kymenlaakso
+01,2025M10,14,486,Kymenlaakso
+01,2025M11,19,444,Kymenlaakso
+01,2025M12,0,479,Kymenlaakso
+01,2026M01,15,490,Kymenlaakso
+01,2026M02,60,448,Kymenlaakso
+01,2026M03,117,467,Kymenlaakso
+01,2026M04,143,445,Kymenlaakso
+01,2026M05,189,580,Kymenlaakso
+01,2026M06,120,700,Kymenlaakso
+01,2026M07,8,732,Kymenlaakso
+01,2026M08,5,738,Kymenlaakso
+01,2026M09,5,480,Kymenlaakso
+01,2026M10,11,456,Kymenlaakso
+01,2024M11,94,353,Lapland
+01,2024M12,55,442,Lapland
+01,2025M01,211,425,Lapland
+01,2025M02,274,379,Lapland
+01,2025M03,234,429,Lapland
+01,2025M04,290,379,Lapland
+01,2025M05,295,513,Lapland
+01,2025M06,176,816,Lapland
+01,2025M07,57,777,Lapland
+01,2025M08,48,660,Lapland
+01,2025M09,64,410,Lapland
+01,2025M10,61,486,Lapland
+01,2025M11,73,381,Lapland
+01,2025M12,50,458,Lapland
+01,2026M01,186,434,Lapland
+01,2026M02,384,378,Lapland
+01,2026M03,363,424,Lapland
+01,2026M04,246,373,Lapland
+01,2026M05,207,588,Lapland
+01,2026M06,121,795,Lapland
+01,2026M07,45,808,Lapland
+01,2026M08,31,726,Lapland
+01,2026M09,55,395,Lapland
+01,2026M10,56,476,Lapland
+01,2024M11,28,691,North Karelia
+01,2024M12,25,760,North Karelia
+01,2025M01,18,751,North Karelia
+01,2025M02,79,708,North Karelia
+01,2025M03,162,719,North Karelia
+01,2025M04,157,694,North Karelia
+01,2025M05,126,855,North Karelia
+01,2025M06,102,1089,North Karelia
+01,2025M07,6,1064,North Karelia
+01,2025M08,8,1096,North Karelia
+01,2025M09,0,724,North Karelia
+01,2025M10,9,706,North Karelia
+01,2025M11,36,677,North Karelia
+01,2025M12,26,699,North Karelia
+01,2026M01,26,709,North Karelia
+01,2026M02,96,668,North Karelia
+01,2026M03,162,678,North Karelia
+01,2026M04,113,682,North Karelia
+01,2026M05,107,929,North Karelia
+01,2026M06,80,1060,North Karelia
+01,2026M07,26,1077,North Karelia
+01,2026M08,25,1139,North Karelia
+01,2026M09,0,687,North Karelia
+01,2026M10,16,670,North Karelia
+01,2024M11,157,1456,North Ostrobothnia
+01,2024M12,126,1596,North Ostrobothnia
+01,2025M01,128,1630,North Ostrobothnia
+01,2025M02,246,1511,North Ostrobothnia
+01,2025M03,489,1580,North Ostrobothnia
+01,2025M04,646,1523,North Ostrobothnia
+01,2025M05,690,1954,North Ostrobothnia
+01,2025M06,430,2690,North Ostrobothnia
+01,2025M07,123,2775,North Ostrobothnia
+01,2025M08,140,2505,North Ostrobothnia
+01,2025M09,112,1590,North Ostrobothnia
+01,2025M10,121,1675,North Ostrobothnia
+01,2025M11,151,1515,North Ostrobothnia
+01,2025M12,147,1659,North Ostrobothnia
+01,2026M01,111,1671,North Ostrobothnia
+01,2026M02,214,1538,North Ostrobothnia
+01,2026M03,419,1604,North Ostrobothnia
+01,2026M04,653,1560,North Ostrobothnia
+01,2026M05,549,2175,North Ostrobothnia
+01,2026M06,317,2651,North Ostrobothnia
+01,2026M07,135,2766,North Ostrobothnia
+01,2026M08,127,2640,North Ostrobothnia
+01,2026M09,93,1563,North Ostrobothnia
+01,2026M10,112,1667,North Ostrobothnia
+01,2024M11,71,663,North Savo
+01,2024M12,55,717,North Savo
+01,2025M01,36,736,North Savo
+01,2025M02,89,664,North Savo
+01,2025M03,191,709,North Savo
+01,2025M04,193,673,North Savo
+01,2025M05,229,829,North Savo
+01,2025M06,111,1144,North Savo
+01,2025M07,34,1090,North Savo
+01,2025M08,35,1072,North Savo
+01,2025M09,31,755,North Savo
+01,2025M10,89,797,North Savo
+01,2025M11,103,724,North Savo
+01,2025M12,45,790,North Savo
+01,2026M01,51,815,North Savo
+01,2026M02,133,734,North Savo
+01,2026M03,197,773,North Savo
+01,2026M04,173,749,North Savo
+01,2026M05,170,960,North Savo
+01,2026M06,115,1104,North Savo
+01,2026M07,33,1117,North Savo
+01,2026M08,29,1154,North Savo
+01,2026M09,50,745,North Savo
+01,2026M10,61,774,North Savo
+01,2024M11,53,546,Ostrobothnia
+01,2024M12,37,573,Ostrobothnia
+01,2025M01,48,599,Ostrobothnia
+01,2025M02,300,576,Ostrobothnia
+01,2025M03,250,562,Ostrobothnia
+01,2025M04,156,558,Ostrobothnia
+01,2025M05,149,685,Ostrobothnia
+01,2025M06,57,856,Ostrobothnia
+01,2025M07,23,889,Ostrobothnia
+01,2025M08,19,938,Ostrobothnia
+01,2025M09,18,599,Ostrobothnia
+01,2025M10,25,609,Ostrobothnia
+01,2025M11,33,558,Ostrobothnia
+01,2025M12,24,602,Ostrobothnia
+01,2026M01,65,619,Ostrobothnia
+01,2026M02,291,599,Ostrobothnia
+01,2026M03,300,571,Ostrobothnia
+01,2026M04,143,564,Ostrobothnia
+01,2026M05,105,718,Ostrobothnia
+01,2026M06,50,866,Ostrobothnia
+01,2026M07,29,882,Ostrobothnia
+01,2026M08,20,941,Ostrobothnia
+01,2026M09,11,579,Ostrobothnia
+01,2026M10,33,555,Ostrobothnia
+01,2024M11,102,1698,Pirkanmaa
+01,2024M12,66,1820,Pirkanmaa
+01,2025M01,237,1922,Pirkanmaa
+01,2025M02,289,1872,Pirkanmaa
+01,2025M03,378,1837,Pirkanmaa
+01,2025M04,425,1844,Pirkanmaa
+01,2025M05,602,2340,Pirkanmaa
+01,2025M06,325,2889,Pirkanmaa
+01,2025M07,63,2827,Pirkanmaa
+01,2025M08,74,2939,Pirkanmaa
+01,2025M09,76,1999,Pirkanmaa
+01,2025M10,84,1971,Pirkanmaa
+01,2025M11,110,1807,Pirkanmaa
+01,2025M12,119,1902,Pirkanmaa
+01,2026M01,226,1912,Pirkanmaa
+01,2026M02,359,1836,Pirkanmaa
+01,2026M03,369,1852,Pirkanmaa
+01,2026M04,416,1818,Pirkanmaa
+01,2026M05,313,2531,Pirkanmaa
+01,2026M06,150,2807,Pirkanmaa
+01,2026M07,26,2760,Pirkanmaa
+01,2026M08,55,2827,Pirkanmaa
+01,2026M09,112,1828,Pirkanmaa
+01,2026M10,100,1761,Pirkanmaa
+01,2024M11,61,555,Päijät-Häme
+01,2024M12,50,646,Päijät-Häme
+01,2025M01,88,630,Päijät-Häme
+01,2025M02,57,624,Päijät-Häme
+01,2025M03,211,593,Päijät-Häme
+01,2025M04,125,585,Päijät-Häme
+01,2025M05,251,676,Päijät-Häme
+01,2025M06,91,876,Päijät-Häme
+01,2025M07,36,891,Päijät-Häme
+01,2025M08,24,896,Päijät-Häme
+01,2025M09,27,650,Päijät-Häme
+01,2025M10,18,676,Päijät-Häme
+01,2025M11,10,629,Päijät-Häme
+01,2025M12,5,696,Päijät-Häme
+01,2026M01,64,709,Päijät-Häme
+01,2026M02,132,667,Päijät-Häme
+01,2026M03,242,648,Päijät-Häme
+01,2026M04,92,624,Päijät-Häme
+01,2026M05,194,780,Päijät-Häme
+01,2026M06,100,861,Päijät-Häme
+01,2026M07,12,917,Päijät-Häme
+01,2026M08,39,982,Päijät-Häme
+01,2026M09,10,672,Päijät-Häme
+01,2026M10,40,717,Päijät-Häme
+01,2024M11,25,445,Satakunta
+01,2024M12,25,500,Satakunta
+01,2025M01,22,520,Satakunta
+01,2025M02,122,499,Satakunta
+01,2025M03,263,483,Satakunta
+01,2025M04,277,457,Satakunta
+01,2025M05,146,704,Satakunta
+01,2025M06,65,984,Satakunta
+01,2025M07,6,1018,Satakunta
+01,2025M08,14,983,Satakunta
+01,2025M09,15,522,Satakunta
+01,2025M10,16,536,Satakunta
+01,2025M11,20,473,Satakunta
+01,2025M12,13,527,Satakunta
+01,2026M01,40,519,Satakunta
+01,2026M02,116,514,Satakunta
+01,2026M03,174,464,Satakunta
+01,2026M04,224,463,Satakunta
+01,2026M05,136,820,Satakunta
+01,2026M06,38,893,Satakunta
+01,2026M07,14,933,Satakunta
+01,2026M08,23,921,Satakunta
+01,2026M09,20,495,Satakunta
+01,2026M10,32,535,Satakunta
+01,2024M11,10,356,South Karelia
+01,2024M12,9,418,South Karelia
+01,2025M01,24,395,South Karelia
+01,2025M02,27,391,South Karelia
+01,2025M03,11,388,South Karelia
+01,2025M04,85,370,South Karelia
+01,2025M05,173,480,South Karelia
+01,2025M06,89,727,South Karelia
+01,2025M07,7,668,South Karelia
+01,2025M08,7,672,South Karelia
+01,2025M09,14,440,South Karelia
+01,2025M10,0,470,South Karelia
+01,2025M11,0,405,South Karelia
+01,2025M12,31,457,South Karelia
+01,2026M01,45,443,South Karelia
+01,2026M02,30,417,South Karelia
+01,2026M03,34,409,South Karelia
+01,2026M04,79,370,South Karelia
+01,2026M05,108,529,South Karelia
+01,2026M06,12,637,South Karelia
+01,2026M07,0,680,South Karelia
+01,2026M08,0,685,South Karelia
+01,2026M09,5,407,South Karelia
+01,2026M10,8,446,South Karelia
+01,2024M11,49,429,South Ostrobothnia
+01,2024M12,34,495,South Ostrobothnia
+01,2025M01,33,513,South Ostrobothnia
+01,2025M02,64,560,South Ostrobothnia
+01,2025M03,168,455,South Ostrobothnia
+01,2025M04,196,460,South Ostrobothnia
+01,2025M05,271,585,South Ostrobothnia
+01,2025M06,125,863,South Ostrobothnia
+01,2025M07,39,825,South Ostrobothnia
+01,2025M08,34,829,South Ostrobothnia
+01,2025M09,20,540,South Ostrobothnia
+01,2025M10,20,604,South Ostrobothnia
+01,2025M11,28,499,South Ostrobothnia
+01,2025M12,28,562,South Ostrobothnia
+01,2026M01,32,579,South Ostrobothnia
+01,2026M02,66,583,South Ostrobothnia
+01,2026M03,122,513,South Ostrobothnia
+01,2026M04,171,505,South Ostrobothnia
+01,2026M05,169,695,South Ostrobothnia
+01,2026M06,66,837,South Ostrobothnia
+01,2026M07,6,878,South Ostrobothnia
+01,2026M08,35,857,South Ostrobothnia
+01,2026M09,30,526,South Ostrobothnia
+01,2026M10,39,605,South Ostrobothnia
+01,2024M11,19,363,South Savo
+01,2024M12,33,417,South Savo
+01,2025M01,31,409,South Savo
+01,2025M02,27,393,South Savo
+01,2025M03,136,377,South Savo
+01,2025M04,118,367,South Savo
+01,2025M05,98,443,South Savo
+01,2025M06,56,538,South Savo
+01,2025M07,31,521,South Savo
+01,2025M08,35,531,South Savo
+01,2025M09,18,376,South Savo
+01,2025M10,26,388,South Savo
+01,2025M11,40,370,South Savo
+01,2025M12,52,399,South Savo
+01,2026M01,37,394,South Savo
+01,2026M02,65,362,South Savo
+01,2026M03,174,359,South Savo
+01,2026M04,137,371,South Savo
+01,2026M05,78,459,South Savo
+01,2026M06,44,524,South Savo
+01,2026M07,22,523,South Savo
+01,2026M08,23,534,South Savo
+01,2026M09,17,355,South Savo
+01,2026M10,40,363,South Savo
+01,2024M11,151,1600,Southwest Finland
+01,2024M12,100,1799,Southwest Finland
+01,2025M01,133,1864,Southwest Finland
+01,2025M02,279,1836,Southwest Finland
+01,2025M03,571,1761,Southwest Finland
+01,2025M04,552,1769,Southwest Finland
+01,2025M05,529,2216,Southwest Finland
+01,2025M06,261,2892,Southwest Finland
+01,2025M07,108,2932,Southwest Finland
+01,2025M08,93,2863,Southwest Finland
+01,2025M09,96,1914,Southwest Finland
+01,2025M10,99,2004,Southwest Finland
+01,2025M11,167,1793,Southwest Finland
+01,2025M12,128,1949,Southwest Finland
+01,2026M01,140,1940,Southwest Finland
+01,2026M02,212,1860,Southwest Finland
+01,2026M03,401,1736,Southwest Finland
+01,2026M04,517,1759,Southwest Finland
+01,2026M05,421,2318,Southwest Finland
+01,2026M06,265,2816,Southwest Finland
+01,2026M07,100,2820,Southwest Finland
+01,2026M08,90,2869,Southwest Finland
+01,2026M09,100,1769,Southwest Finland
+01,2026M10,121,1862,Southwest Finland
+01,2024M11,809,5665,Uusimaa
+01,2024M12,688,5983,Uusimaa
+01,2025M01,2384,6253,Uusimaa
+01,2025M02,1831,6084,Uusimaa
+01,2025M03,2532,6022,Uusimaa
+01,2025M04,2894,6061,Uusimaa
+01,2025M05,2900,6922,Uusimaa
+01,2025M06,1426,8119,Uusimaa
+01,2025M07,560,8098,Uusimaa
+01,2025M08,671,8352,Uusimaa
+01,2025M09,565,6843,Uusimaa
+01,2025M10,560,6654,Uusimaa
+01,2025M11,710,6453,Uusimaa
+01,2025M12,600,6710,Uusimaa
+01,2026M01,1886,6822,Uusimaa
+01,2026M02,1593,6568,Uusimaa
+01,2026M03,2391,6509,Uusimaa
+01,2026M04,2360,6437,Uusimaa
+01,2026M05,1974,7672,Uusimaa
+01,2026M06,1125,8377,Uusimaa
+01,2026M07,549,8533,Uusimaa
+01,2026M08,572,9060,Uusimaa
+01,2026M09,522,6933,Uusimaa
+01,2026M10,613,6761,Uusimaa
+01,2024M11,17,26,Åland
+01,2024M12,25,25,Åland
+01,2025M01,26,27,Åland
+01,2025M02,80,31,Åland
+01,2025M03,109,24,Åland
+01,2025M04,60,32,Åland
+01,2025M05,44,28,Åland
+01,2025M06,20,57,Åland
+01,2025M07,11,44,Åland
+01,2025M08,0,46,Åland
+01,2025M09,0,30,Åland
+01,2025M10,10,32,Åland
+01,2025M11,14,23,Åland
+01,2025M12,0,30,Åland
+01,2026M01,0,26,Åland
+01,2026M02,31,26,Åland
+01,2026M03,101,25,Åland
+01,2026M04,99,24,Åland
+01,2026M05,11,32,Åland
+01,2026M06,5,52,Åland
+01,2026M07,0,40,Åland
+01,2026M08,6,45,Åland
+01,2026M09,0,27,Åland
+01,2026M10,0,26,Åland
+02,2024M11,11,550,Central Finland
+02,2024M12,11,579,Central Finland
+02,2025M01,23,593,Central Finland
+02,2025M02,27,588,Central Finland
+02,2025M03,19,576,Central Finland
+02,2025M04,16,573,Central Finland
+02,2025M05,21,611,Central Finland
+02,2025M06,17,632,Central Finland
+02,2025M07,17,621,Central Finland
+02,2025M08,5,658,Central Finland
+02,2025M09,7,634,Central Finland
+02,2025M10,5,625,Central Finland
+02,2025M11,0,619,Central Finland
+02,2025M12,6,647,Central Finland
+02,2026M01,8,662,Central Finland
+02,2026M02,14,648,Central Finland
+02,2026M03,10,669,Central Finland
+02,2026M04,6,663,Central Finland
+02,2026M05,5,707,Central Finland
+02,2026M06,0,712,Central Finland
+02,2026M07,0,686,Central Finland
+02,2026M08,6,729,Central Finland
+02,2026M09,7,678,Central Finland
+02,2026M10,0,661,Central Finland
+02,2024M11,0,55,Central Ostrobothnia
+02,2024M12,0,63,Central Ostrobothnia
+02,2025M01,0,68,Central Ostrobothnia
+02,2025M02,0,64,Central Ostrobothnia
+02,2025M03,0,77,Central Ostrobothnia
+02,2025M04,0,81,Central Ostrobothnia
+02,2025M05,0,82,Central Ostrobothnia
+02,2025M06,0,84,Central Ostrobothnia
+02,2025M07,0,76,Central Ostrobothnia
+02,2025M08,0,88,Central Ostrobothnia
+02,2025M09,0,85,Central Ostrobothnia
+02,2025M10,0,87,Central Ostrobothnia
+02,2025M11,0,85,Central Ostrobothnia
+02,2025M12,0,89,Central Ostrobothnia
+02,2026M01,0,96,Central Ostrobothnia
+02,2026M02,0,95,Central Ostrobothnia
+02,2026M03,0,92,Central Ostrobothnia
+02,2026M04,0,93,Central Ostrobothnia
+02,2026M05,0,98,Central Ostrobothnia
+02,2026M06,0,96,Central Ostrobothnia
+02,2026M07,0,90,Central Ostrobothnia
+02,2026M08,0,96,Central Ostrobothnia
+02,2026M09,0,90,Central Ostrobothnia
+02,2026M10,0,94,Central Ostrobothnia
+02,2024M11,0,84,Kainuu
+02,2024M12,0,85,Kainuu
+02,2025M01,0,79,Kainuu
+02,2025M02,0,76,Kainuu
+02,2025M03,0,85,Kainuu
+02,2025M04,0,83,Kainuu
+02,2025M05,0,87,Kainuu
+02,2025M06,0,84,Kainuu
+02,2025M07,0,72,Kainuu
+02,2025M08,0,82,Kainuu
+02,2025M09,0,81,Kainuu
+02,2025M10,0,78,Kainuu
+02,2025M11,0,76,Kainuu
+02,2025M12,0,82,Kainuu
+02,2026M01,0,87,Kainuu
+02,2026M02,0,79,Kainuu
+02,2026M03,0,83,Kainuu
+02,2026M04,0,80,Kainuu
+02,2026M05,0,94,Kainuu
+02,2026M06,0,92,Kainuu
+02,2026M07,0,82,Kainuu
+02,2026M08,0,97,Kainuu
+02,2026M09,0,90,Kainuu
+02,2026M10,0,77,Kainuu
+02,2024M11,0,249,Kanta-Häme
+02,2024M12,5,257,Kanta-Häme
+02,2025M01,5,262,Kanta-Häme
+02,2025M02,6,267,Kanta-Häme
+02,2025M03,0,274,Kanta-Häme
+02,2025M04,0,275,Kanta-Häme
+02,2025M05,0,273,Kanta-Häme
+02,2025M06,0,285,Kanta-Häme
+02,2025M07,0,275,Kanta-Häme
+02,2025M08,0,286,Kanta-Häme
+02,2025M09,0,276,Kanta-Häme
+02,2025M10,0,271,Kanta-Häme
+02,2025M11,0,285,Kanta-Häme
+02,2025M12,0,293,Kanta-Häme
+02,2026M01,0,295,Kanta-Häme
+02,2026M02,0,277,Kanta-Häme
+02,2026M03,0,289,Kanta-Häme
+02,2026M04,0,280,Kanta-Häme
+02,2026M05,0,291,Kanta-Häme
+02,2026M06,0,302,Kanta-Häme
+02,2026M07,0,286,Kanta-Häme
+02,2026M08,0,306,Kanta-Häme
+02,2026M09,5,291,Kanta-Häme
+02,2026M10,5,278,Kanta-Häme
+02,2024M11,0,214,Kymenlaakso
+02,2024M12,0,230,Kymenlaakso
+02,2025M01,0,244,Kymenlaakso
+02,2025M02,0,236,Kymenlaakso
+02,2025M03,5,254,Kymenlaakso
+02,2025M04,7,236,Kymenlaakso
+02,2025M05,0,265,Kymenlaakso
+02,2025M06,5,259,Kymenlaakso
+02,2025M07,8,239,Kymenlaakso
+02,2025M08,6,256,Kymenlaakso
+02,2025M09,0,254,Kymenlaakso
+02,2025M10,0,250,Kymenlaakso
+02,2025M11,0,241,Kymenlaakso
+02,2025M12,0,240,Kymenlaakso
+02,2026M01,0,258,Kymenlaakso
+02,2026M02,0,254,Kymenlaakso
+02,2026M03,6,250,Kymenlaakso
+02,2026M04,6,261,Kymenlaakso
+02,2026M05,0,268,Kymenlaakso
+02,2026M06,0,262,Kymenlaakso
+02,2026M07,0,254,Kymenlaakso
+02,2026M08,0,260,Kymenlaakso
+02,2026M09,6,256,Kymenlaakso
+02,2026M10,8,267,Kymenlaakso
+02,2024M11,51,258,Lapland
+02,2024M12,31,252,Lapland
+02,2025M01,23,262,Lapland
+02,2025M02,23,270,Lapland
+02,2025M03,27,288,Lapland
+02,2025M04,34,306,Lapland
+02,2025M05,64,335,Lapland
+02,2025M06,61,353,Lapland
+02,2025M07,59,321,Lapland
+02,2025M08,85,332,Lapland
+02,2025M09,86,314,Lapland
+02,2025M10,80,330,Lapland
+02,2025M11,44,315,Lapland
+02,2025M12,47,286,Lapland
+02,2026M01,40,307,Lapland
+02,2026M02,36,296,Lapland
+02,2026M03,23,294,Lapland
+02,2026M04,35,330,Lapland
+02,2026M05,42,360,Lapland
+02,2026M06,45,342,Lapland
+02,2026M07,61,331,Lapland
+02,2026M08,60,351,Lapland
+02,2026M09,85,340,Lapland
+02,2026M10,56,335,Lapland
+02,2024M11,10,392,North Karelia
+02,2024M12,10,405,North Karelia
+02,2025M01,10,399,North Karelia
+02,2025M02,0,396,North Karelia
+02,2025M03,6,404,North Karelia
+02,2025M04,0,397,North Karelia
+02,2025M05,0,417,North Karelia
+02,2025M06,0,412,North Karelia
+02,2025M07,0,392,North Karelia
+02,2025M08,0,416,North Karelia
+02,2025M09,0,397,North Karelia
+02,2025M10,0,395,North Karelia
+02,2025M11,0,392,North Karelia
+02,2025M12,0,416,North Karelia
+02,2026M01,11,436,North Karelia
+02,2026M02,14,424,North Karelia
+02,2026M03,5,424,North Karelia
+02,2026M04,0,429,North Karelia
+02,2026M05,0,436,North Karelia
+02,2026M06,0,442,North Karelia
+02,2026M07,0,421,North Karelia
+02,2026M08,0,435,North Karelia
+02,2026M09,0,428,North Karelia
+02,2026M10,0,402,North Karelia
+02,2024M11,33,666,North Ostrobothnia
+02,2024M12,10,709,North Ostrobothnia
+02,2025M01,25,705,North Ostrobothnia
+02,2025M02,38,698,North Ostrobothnia
+02,2025M03,35,691,North Ostrobothnia
+02,2025M04,37,699,North Ostrobothnia
+02,2025M05,61,743,North Ostrobothnia
+02,2025M06,22,745,North Ostrobothnia
+02,2025M07,32,730,North Ostrobothnia
+02,2025M08,38,771,North Ostrobothnia
+02,2025M09,25,740,North Ostrobothnia
+02,2025M10,16,735,North Ostrobothnia
+02,2025M11,12,736,North Ostrobothnia
+02,2025M12,14,758,North Ostrobothnia
+02,2026M01,26,769,North Ostrobothnia
+02,2026M02,37,756,North Ostrobothnia
+02,2026M03,40,748,North Ostrobothnia
+02,2026M04,30,749,North Ostrobothnia
+02,2026M05,29,791,North Ostrobothnia
+02,2026M06,25,761,North Ostrobothnia
+02,2026M07,35,737,North Ostrobothnia
+02,2026M08,59,800,North Ostrobothnia
+02,2026M09,64,749,North Ostrobothnia
+02,2026M10,44,744,North Ostrobothnia
+02,2024M11,21,395,North Savo
+02,2024M12,15,405,North Savo
+02,2025M01,28,402,North Savo
+02,2025M02,126,391,North Savo
+02,2025M03,125,394,North Savo
+02,2025M04,21,399,North Savo
+02,2025M05,40,407,North Savo
+02,2025M06,24,410,North Savo
+02,2025M07,34,403,North Savo
+02,2025M08,10,426,North Savo
+02,2025M09,0,393,North Savo
+02,2025M10,8,392,North Savo
+02,2025M11,19,391,North Savo
+02,2025M12,9,422,North Savo
+02,2026M01,23,414,North Savo
+02,2026M02,62,403,North Savo
+02,2026M03,47,405,North Savo
+02,2026M04,6,409,North Savo
+02,2026M05,5,426,North Savo
+02,2026M06,5,419,North Savo
+02,2026M07,0,414,North Savo
+02,2026M08,10,429,North Savo
+02,2026M09,9,405,North Savo
+02,2026M10,10,410,North Savo
+02,2024M11,16,236,Ostrobothnia
+02,2024M12,16,251,Ostrobothnia
+02,2025M01,20,271,Ostrobothnia
+02,2025M02,22,255,Ostrobothnia
+02,2025M03,15,265,Ostrobothnia
+02,2025M04,17,265,Ostrobothnia
+02,2025M05,21,266,Ostrobothnia
+02,2025M06,5,275,Ostrobothnia
+02,2025M07,5,268,Ostrobothnia
+02,2025M08,0,300,Ostrobothnia
+02,2025M09,0,277,Ostrobothnia
+02,2025M10,0,290,Ostrobothnia
+02,2025M11,0,287,Ostrobothnia
+02,2025M12,0,326,Ostrobothnia
+02,2026M01,11,316,Ostrobothnia
+02,2026M02,33,299,Ostrobothnia
+02,2026M03,26,300,Ostrobothnia
+02,2026M04,14,288,Ostrobothnia
+02,2026M05,0,297,Ostrobothnia
+02,2026M06,0,291,Ostrobothnia
+02,2026M07,0,297,Ostrobothnia
+02,2026M08,5,336,Ostrobothnia
+02,2026M09,0,279,Ostrobothnia
+02,2026M10,0,283,Ostrobothnia
+02,2024M11,31,1551,Pirkanmaa
+02,2024M12,26,1605,Pirkanmaa
+02,2025M01,51,1644,Pirkanmaa
+02,2025M02,63,1623,Pirkanmaa
+02,2025M03,46,1649,Pirkanmaa
+02,2025M04,38,1685,Pirkanmaa
+02,2025M05,71,1734,Pirkanmaa
+02,2025M06,35,1771,Pirkanmaa
+02,2025M07,22,1743,Pirkanmaa
+02,2025M08,8,1813,Pirkanmaa
+02,2025M09,8,1778,Pirkanmaa
+02,2025M10,9,1747,Pirkanmaa
+02,2025M11,9,1716,Pirkanmaa
+02,2025M12,15,1782,Pirkanmaa
+02,2026M01,19,1799,Pirkanmaa
+02,2026M02,34,1735,Pirkanmaa
+02,2026M03,22,1776,Pirkanmaa
+02,2026M04,11,1740,Pirkanmaa
+02,2026M05,17,1766,Pirkanmaa
+02,2026M06,69,1776,Pirkanmaa
+02,2026M07,66,1761,Pirkanmaa
+02,2026M08,70,1778,Pirkanmaa
+02,2026M09,86,1716,Pirkanmaa
+02,2026M10,60,1706,Pirkanmaa
+02,2024M11,10,352,Päijät-Häme
+02,2024M12,10,359,Päijät-Häme
+02,2025M01,16,383,Päijät-Häme
+02,2025M02,43,384,Päijät-Häme
+02,2025M03,45,385,Päijät-Häme
+02,2025M04,17,390,Päijät-Häme
+02,2025M05,35,396,Päijät-Häme
+02,2025M06,15,404,Päijät-Häme
+02,2025M07,10,405,Päijät-Häme
+02,2025M08,0,425,Päijät-Häme
+02,2025M09,0,412,Päijät-Häme
+02,2025M10,0,408,Päijät-Häme
+02,2025M11,0,398,Päijät-Häme
+02,2025M12,0,409,Päijät-Häme
+02,2026M01,7,418,Päijät-Häme
+02,2026M02,30,421,Päijät-Häme
+02,2026M03,25,406,Päijät-Häme
+02,2026M04,0,418,Päijät-Häme
+02,2026M05,8,442,Päijät-Häme
+02,2026M06,6,445,Päijät-Häme
+02,2026M07,0,446,Päijät-Häme
+02,2026M08,0,453,Päijät-Häme
+02,2026M09,0,425,Päijät-Häme
+02,2026M10,0,434,Päijät-Häme
+02,2024M11,10,232,Satakunta
+02,2024M12,15,244,Satakunta
+02,2025M01,17,248,Satakunta
+02,2025M02,16,262,Satakunta
+02,2025M03,15,258,Satakunta
+02,2025M04,10,256,Satakunta
+02,2025M05,25,273,Satakunta
+02,2025M06,10,274,Satakunta
+02,2025M07,10,257,Satakunta
+02,2025M08,0,287,Satakunta
+02,2025M09,0,296,Satakunta
+02,2025M10,0,286,Satakunta
+02,2025M11,0,290,Satakunta
+02,2025M12,0,294,Satakunta
+02,2026M01,5,295,Satakunta
+02,2026M02,12,287,Satakunta
+02,2026M03,10,278,Satakunta
+02,2026M04,9,290,Satakunta
+02,2026M05,6,290,Satakunta
+02,2026M06,0,302,Satakunta
+02,2026M07,6,290,Satakunta
+02,2026M08,12,308,Satakunta
+02,2026M09,14,307,Satakunta
+02,2026M10,0,289,Satakunta
+02,2024M11,0,195,South Karelia
+02,2024M12,0,203,South Karelia
+02,2025M01,0,219,South Karelia
+02,2025M02,0,210,South Karelia
+02,2025M03,0,212,South Karelia
+02,2025M04,0,201,South Karelia
+02,2025M05,0,208,South Karelia
+02,2025M06,0,218,South Karelia
+02,2025M07,0,195,South Karelia
+02,2025M08,0,208,South Karelia
+02,2025M09,0,214,South Karelia
+02,2025M10,0,220,South Karelia
+02,2025M11,0,221,South Karelia
+02,2025M12,0,217,South Karelia
+02,2026M01,0,226,South Karelia
+02,2026M02,0,211,South Karelia
+02,2026M03,0,215,South Karelia
+02,2026M04,0,218,South Karelia
+02,2026M05,0,231,South Karelia
+02,2026M06,0,220,South Karelia
+02,2026M07,0,204,South Karelia
+02,2026M08,0,215,South Karelia
+02,2026M09,0,196,South Karelia
+02,2026M10,0,202,South Karelia
+02,2024M11,0,153,South Ostrobothnia
+02,2024M12,0,171,South Ostrobothnia
+02,2025M01,6,197,South Ostrobothnia
+02,2025M02,14,185,South Ostrobothnia
+02,2025M03,14,186,South Ostrobothnia
+02,2025M04,19,185,South Ostrobothnia
+02,2025M05,14,197,South Ostrobothnia
+02,2025M06,7,203,South Ostrobothnia
+02,2025M07,6,190,South Ostrobothnia
+02,2025M08,0,198,South Ostrobothnia
+02,2025M09,5,179,South Ostrobothnia
+02,2025M10,0,173,South Ostrobothnia
+02,2025M11,0,179,South Ostrobothnia
+02,2025M12,5,186,South Ostrobothnia
+02,2026M01,0,201,South Ostrobothnia
+02,2026M02,0,192,South Ostrobothnia
+02,2026M03,0,203,South Ostrobothnia
+02,2026M04,0,202,South Ostrobothnia
+02,2026M05,0,212,South Ostrobothnia
+02,2026M06,0,203,South Ostrobothnia
+02,2026M07,0,204,South Ostrobothnia
+02,2026M08,11,206,South Ostrobothnia
+02,2026M09,11,189,South Ostrobothnia
+02,2026M10,10,193,South Ostrobothnia
+02,2024M11,11,165,South Savo
+02,2024M12,10,175,South Savo
+02,2025M01,13,174,South Savo
+02,2025M02,16,167,South Savo
+02,2025M03,15,163,South Savo
+02,2025M04,15,167,South Savo
+02,2025M05,11,178,South Savo
+02,2025M06,0,173,South Savo
+02,2025M07,0,168,South Savo
+02,2025M08,0,183,South Savo
+02,2025M09,0,173,South Savo
+02,2025M10,0,172,South Savo
+02,2025M11,0,168,South Savo
+02,2025M12,0,178,South Savo
+02,2026M01,6,185,South Savo
+02,2026M02,14,177,South Savo
+02,2026M03,28,177,South Savo
+02,2026M04,27,178,South Savo
+02,2026M05,13,178,South Savo
+02,2026M06,0,176,South Savo
+02,2026M07,0,162,South Savo
+02,2026M08,0,186,South Savo
+02,2026M09,0,168,South Savo
+02,2026M10,0,173,South Savo
+02,2024M11,40,1050,Southwest Finland
+02,2024M12,40,1131,Southwest Finland
+02,2025M01,54,1162,Southwest Finland
+02,2025M02,99,1143,Southwest Finland
+02,2025M03,110,1134,Southwest Finland
+02,2025M04,38,1120,Southwest Finland
+02,2025M05,56,1157,Southwest Finland
+02,2025M06,45,1168,Southwest Finland
+02,2025M07,23,1169,Southwest Finland
+02,2025M08,19,1221,Southwest Finland
+02,2025M09,8,1190,Southwest Finland
+02,2025M10,8,1176,Southwest Finland
+02,2025M11,7,1187,Southwest Finland
+02,2025M12,10,1207,Southwest Finland
+02,2026M01,17,1242,Southwest Finland
+02,2026M02,25,1229,Southwest Finland
+02,2026M03,32,1253,Southwest Finland
+02,2026M04,50,1214,Southwest Finland
+02,2026M05,36,1241,Southwest Finland
+02,2026M06,34,1248,Southwest Finland
+02,2026M07,36,1242,Southwest Finland
+02,2026M08,39,1329,Southwest Finland
+02,2026M09,51,1278,Southwest Finland
+02,2026M10,39,1272,Southwest Finland
+02,2024M11,207,6700,Uusimaa
+02,2024M12,179,7225,Uusimaa
+02,2025M01,193,7307,Uusimaa
+02,2025M02,263,7206,Uusimaa
+02,2025M03,216,7347,Uusimaa
+02,2025M04,211,7262,Uusimaa
+02,2025M05,201,7439,Uusimaa
+02,2025M06,107,7621,Uusimaa
+02,2025M07,54,7514,Uusimaa
+02,2025M08,49,7853,Uusimaa
+02,2025M09,31,7575,Uusimaa
+02,2025M10,32,7534,Uusimaa
+02,2025M11,32,7622,Uusimaa
+02,2025M12,39,7727,Uusimaa
+02,2026M01,40,7876,Uusimaa
+02,2026M02,64,7689,Uusimaa
+02,2026M03,120,7728,Uusimaa
+02,2026M04,118,7560,Uusimaa
+02,2026M05,117,7710,Uusimaa
+02,2026M06,108,7667,Uusimaa
+02,2026M07,96,7570,Uusimaa
+02,2026M08,97,7993,Uusimaa
+02,2026M09,121,7535,Uusimaa
+02,2026M10,154,7411,Uusimaa
+02,2024M11,0,7,Åland
+02,2024M12,0,16,Åland
+02,2025M01,10,15,Åland
+02,2025M02,10,28,Åland
+02,2025M03,0,15,Åland
+02,2025M04,0,16,Åland
+02,2025M05,0,14,Åland
+02,2025M06,0,16,Åland
+02,2025M07,0,13,Åland
+02,2025M08,0,18,Åland
+02,2025M09,0,33,Åland
+02,2025M10,5,31,Åland
+02,2025M11,0,28,Åland
+02,2025M12,0,28,Åland
+02,2026M01,21,39,Åland
+02,2026M02,22,27,Åland
+02,2026M03,22,21,Åland
+02,2026M04,13,20,Åland
+02,2026M05,12,32,Åland
+02,2026M06,0,35,Åland
+02,2026M07,0,26,Åland
+02,2026M08,5,41,Åland
+02,2026M09,0,46,Åland
+02,2026M10,6,46,Åland
+03,2024M11,0,176,Central Finland
+03,2024M12,0,194,Central Finland
+03,2025M01,0,201,Central Finland
+03,2025M02,9,190,Central Finland
+03,2025M03,7,187,Central Finland
+03,2025M04,0,180,Central Finland
+03,2025M05,0,191,Central Finland
+03,2025M06,0,183,Central Finland
+03,2025M07,0,180,Central Finland
+03,2025M08,0,189,Central Finland
+03,2025M09,0,178,Central Finland
+03,2025M10,0,177,Central Finland
+03,2025M11,0,177,Central Finland
+03,2025M12,0,196,Central Finland
+03,2026M01,0,195,Central Finland
+03,2026M02,0,188,Central Finland
+03,2026M03,0,188,Central Finland
+03,2026M04,0,186,Central Finland
+03,2026M05,0,188,Central Finland
+03,2026M06,0,187,Central Finland
+03,2026M07,0,182,Central Finland
+03,2026M08,0,191,Central Finland
+03,2026M09,0,184,Central Finland
+03,2026M10,0,184,Central Finland
+03,2024M11,0,12,Central Ostrobothnia
+03,2024M12,0,12,Central Ostrobothnia
+03,2025M01,0,7,Central Ostrobothnia
+03,2025M02,0,6,Central Ostrobothnia
+03,2025M03,0,6,Central Ostrobothnia
+03,2025M04,0,6,Central Ostrobothnia
+03,2025M05,0,7,Central Ostrobothnia
+03,2025M06,0,10,Central Ostrobothnia
+03,2025M07,0,8,Central Ostrobothnia
+03,2025M08,0,8,Central Ostrobothnia
+03,2025M09,0,7,Central Ostrobothnia
+03,2025M10,0,7,Central Ostrobothnia
+03,2025M11,0,11,Central Ostrobothnia
+03,2025M12,0,8,Central Ostrobothnia
+03,2026M01,0,19,Central Ostrobothnia
+03,2026M02,0,8,Central Ostrobothnia
+03,2026M03,0,10,Central Ostrobothnia
+03,2026M04,0,8,Central Ostrobothnia
+03,2026M05,0,11,Central Ostrobothnia
+03,2026M06,0,6,Central Ostrobothnia
+03,2026M07,0,5,Central Ostrobothnia
+03,2026M08,0,5,Central Ostrobothnia
+03,2026M09,0,5,Central Ostrobothnia
+03,2026M10,0,6,Central Ostrobothnia
+03,2024M11,0,0,Kainuu
+03,2024M12,0,5,Kainuu
+03,2025M01,0,6,Kainuu
+03,2025M02,0,0,Kainuu
+03,2025M03,0,0,Kainuu
+03,2025M04,0,5,Kainuu
+03,2025M05,0,5,Kainuu
+03,2025M06,0,6,Kainuu
+03,2025M07,0,0,Kainuu
+03,2025M08,0,5,Kainuu
+03,2025M09,0,0,Kainuu
+03,2025M10,0,5,Kainuu
+03,2025M11,0,5,Kainuu
+03,2025M12,0,5,Kainuu
+03,2026M01,0,5,Kainuu
+03,2026M02,0,7,Kainuu
+03,2026M03,0,7,Kainuu
+03,2026M04,0,6,Kainuu
+03,2026M05,0,5,Kainuu
+03,2026M06,0,5,Kainuu
+03,2026M07,0,10,Kainuu
+03,2026M08,0,12,Kainuu
+03,2026M09,0,7,Kainuu
+03,2026M10,0,7,Kainuu
+03,2024M11,0,58,Kanta-Häme
+03,2024M12,0,60,Kanta-Häme
+03,2025M01,0,63,Kanta-Häme
+03,2025M02,0,62,Kanta-Häme
+03,2025M03,0,61,Kanta-Häme
+03,2025M04,5,51,Kanta-Häme
+03,2025M05,0,51,Kanta-Häme
+03,2025M06,0,55,Kanta-Häme
+03,2025M07,0,53,Kanta-Häme
+03,2025M08,0,57,Kanta-Häme
+03,2025M09,6,55,Kanta-Häme
+03,2025M10,0,50,Kanta-Häme
+03,2025M11,0,50,Kanta-Häme
+03,2025M12,0,49,Kanta-Häme
+03,2026M01,0,45,Kanta-Häme
+03,2026M02,0,46,Kanta-Häme
+03,2026M03,5,49,Kanta-Häme
+03,2026M04,0,50,Kanta-Häme
+03,2026M05,0,52,Kanta-Häme
+03,2026M06,0,52,Kanta-Häme
+03,2026M07,0,49,Kanta-Häme
+03,2026M08,0,58,Kanta-Häme
+03,2026M09,0,58,Kanta-Häme
+03,2026M10,0,60,Kanta-Häme
+03,2024M11,10,32,Kymenlaakso
+03,2024M12,10,31,Kymenlaakso
+03,2025M01,0,39,Kymenlaakso
+03,2025M02,0,34,Kymenlaakso
+03,2025M03,0,40,Kymenlaakso
+03,2025M04,0,40,Kymenlaakso
+03,2025M05,0,38,Kymenlaakso
+03,2025M06,0,33,Kymenlaakso
+03,2025M07,0,34,Kymenlaakso
+03,2025M08,0,35,Kymenlaakso
+03,2025M09,0,37,Kymenlaakso
+03,2025M10,10,33,Kymenlaakso
+03,2025M11,10,32,Kymenlaakso
+03,2025M12,0,30,Kymenlaakso
+03,2026M01,0,29,Kymenlaakso
+03,2026M02,0,31,Kymenlaakso
+03,2026M03,0,31,Kymenlaakso
+03,2026M04,0,34,Kymenlaakso
+03,2026M05,0,37,Kymenlaakso
+03,2026M06,0,32,Kymenlaakso
+03,2026M07,0,34,Kymenlaakso
+03,2026M08,0,37,Kymenlaakso
+03,2026M09,0,36,Kymenlaakso
+03,2026M10,14,35,Kymenlaakso
+03,2024M11,0,37,Lapland
+03,2024M12,0,43,Lapland
+03,2025M01,0,47,Lapland
+03,2025M02,0,46,Lapland
+03,2025M03,0,44,Lapland
+03,2025M04,0,37,Lapland
+03,2025M05,0,39,Lapland
+03,2025M06,0,49,Lapland
+03,2025M07,0,46,Lapland
+03,2025M08,0,61,Lapland
+03,2025M09,0,51,Lapland
+03,2025M10,0,51,Lapland
+03,2025M11,0,47,Lapland
+03,2025M12,0,42,Lapland
+03,2026M01,5,54,Lapland
+03,2026M02,0,49,Lapland
+03,2026M03,0,50,Lapland
+03,2026M04,0,52,Lapland
+03,2026M05,0,54,Lapland
+03,2026M06,0,52,Lapland
+03,2026M07,0,56,Lapland
+03,2026M08,0,62,Lapland
+03,2026M09,0,61,Lapland
+03,2026M10,0,45,Lapland
+03,2024M11,0,150,North Karelia
+03,2024M12,0,154,North Karelia
+03,2025M01,0,153,North Karelia
+03,2025M02,0,144,North Karelia
+03,2025M03,0,141,North Karelia
+03,2025M04,0,143,North Karelia
+03,2025M05,0,134,North Karelia
+03,2025M06,0,141,North Karelia
+03,2025M07,0,138,North Karelia
+03,2025M08,0,145,North Karelia
+03,2025M09,0,140,North Karelia
+03,2025M10,0,145,North Karelia
+03,2025M11,0,141,North Karelia
+03,2025M12,0,151,North Karelia
+03,2026M01,0,163,North Karelia
+03,2026M02,0,159,North Karelia
+03,2026M03,0,157,North Karelia
+03,2026M04,0,156,North Karelia
+03,2026M05,0,157,North Karelia
+03,2026M06,0,166,North Karelia
+03,2026M07,0,162,North Karelia
+03,2026M08,0,162,North Karelia
+03,2026M09,0,165,North Karelia
+03,2026M10,0,161,North Karelia
+03,2024M11,0,174,North Ostrobothnia
+03,2024M12,0,191,North Ostrobothnia
+03,2025M01,0,202,North Ostrobothnia
+03,2025M02,0,191,North Ostrobothnia
+03,2025M03,0,196,North Ostrobothnia
+03,2025M04,6,197,North Ostrobothnia
+03,2025M05,8,201,North Ostrobothnia
+03,2025M06,0,208,North Ostrobothnia
+03,2025M07,0,213,North Ostrobothnia
+03,2025M08,0,228,North Ostrobothnia
+03,2025M09,0,224,North Ostrobothnia
+03,2025M10,0,219,North Ostrobothnia
+03,2025M11,0,228,North Ostrobothnia
+03,2025M12,0,227,North Ostrobothnia
+03,2026M01,0,238,North Ostrobothnia
+03,2026M02,7,233,North Ostrobothnia
+03,2026M03,6,236,North Ostrobothnia
+03,2026M04,0,239,North Ostrobothnia
+03,2026M05,0,247,North Ostrobothnia
+03,2026M06,0,238,North Ostrobothnia
+03,2026M07,0,244,North Ostrobothnia
+03,2026M08,0,257,North Ostrobothnia
+03,2026M09,0,249,North Ostrobothnia
+03,2026M10,0,235,North Ostrobothnia
+03,2024M11,0,44,North Savo
+03,2024M12,0,52,North Savo
+03,2025M01,0,51,North Savo
+03,2025M02,0,50,North Savo
+03,2025M03,0,51,North Savo
+03,2025M04,0,51,North Savo
+03,2025M05,0,56,North Savo
+03,2025M06,0,65,North Savo
+03,2025M07,0,63,North Savo
+03,2025M08,0,63,North Savo
+03,2025M09,0,56,North Savo
+03,2025M10,0,52,North Savo
+03,2025M11,0,60,North Savo
+03,2025M12,5,71,North Savo
+03,2026M01,15,72,North Savo
+03,2026M02,18,71,North Savo
+03,2026M03,5,70,North Savo
+03,2026M04,0,71,North Savo
+03,2026M05,0,74,North Savo
+03,2026M06,0,74,North Savo
+03,2026M07,0,75,North Savo
+03,2026M08,0,71,North Savo
+03,2026M09,0,67,North Savo
+03,2026M10,0,68,North Savo
+03,2024M11,0,59,Ostrobothnia
+03,2024M12,0,58,Ostrobothnia
+03,2025M01,0,59,Ostrobothnia
+03,2025M02,5,55,Ostrobothnia
+03,2025M03,0,60,Ostrobothnia
+03,2025M04,0,56,Ostrobothnia
+03,2025M05,0,60,Ostrobothnia
+03,2025M06,0,65,Ostrobothnia
+03,2025M07,0,61,Ostrobothnia
+03,2025M08,0,73,Ostrobothnia
+03,2025M09,0,59,Ostrobothnia
+03,2025M10,0,59,Ostrobothnia
+03,2025M11,0,60,Ostrobothnia
+03,2025M12,0,74,Ostrobothnia
+03,2026M01,0,73,Ostrobothnia
+03,2026M02,0,62,Ostrobothnia
+03,2026M03,0,71,Ostrobothnia
+03,2026M04,0,64,Ostrobothnia
+03,2026M05,0,62,Ostrobothnia
+03,2026M06,0,67,Ostrobothnia
+03,2026M07,0,65,Ostrobothnia
+03,2026M08,0,64,Ostrobothnia
+03,2026M09,0,75,Ostrobothnia
+03,2026M10,0,75,Ostrobothnia
+03,2024M11,8,363,Pirkanmaa
+03,2024M12,5,381,Pirkanmaa
+03,2025M01,5,400,Pirkanmaa
+03,2025M02,9,399,Pirkanmaa
+03,2025M03,6,402,Pirkanmaa
+03,2025M04,0,396,Pirkanmaa
+03,2025M05,0,429,Pirkanmaa
+03,2025M06,0,434,Pirkanmaa
+03,2025M07,0,427,Pirkanmaa
+03,2025M08,13,456,Pirkanmaa
+03,2025M09,5,444,Pirkanmaa
+03,2025M10,0,436,Pirkanmaa
+03,2025M11,0,429,Pirkanmaa
+03,2025M12,0,451,Pirkanmaa
+03,2026M01,0,451,Pirkanmaa
+03,2026M02,11,446,Pirkanmaa
+03,2026M03,5,453,Pirkanmaa
+03,2026M04,0,432,Pirkanmaa
+03,2026M05,0,446,Pirkanmaa
+03,2026M06,5,441,Pirkanmaa
+03,2026M07,6,441,Pirkanmaa
+03,2026M08,0,476,Pirkanmaa
+03,2026M09,5,462,Pirkanmaa
+03,2026M10,12,470,Pirkanmaa
+03,2024M11,0,54,Päijät-Häme
+03,2024M12,0,59,Päijät-Häme
+03,2025M01,0,50,Päijät-Häme
+03,2025M02,0,47,Päijät-Häme
+03,2025M03,0,51,Päijät-Häme
+03,2025M04,0,53,Päijät-Häme
+03,2025M05,0,68,Päijät-Häme
+03,2025M06,0,57,Päijät-Häme
+03,2025M07,0,59,Päijät-Häme
+03,2025M08,0,62,Päijät-Häme
+03,2025M09,0,60,Päijät-Häme
+03,2025M10,0,57,Päijät-Häme
+03,2025M11,0,55,Päijät-Häme
+03,2025M12,0,65,Päijät-Häme
+03,2026M01,0,75,Päijät-Häme
+03,2026M02,0,69,Päijät-Häme
+03,2026M03,0,69,Päijät-Häme
+03,2026M04,0,73,Päijät-Häme
+03,2026M05,0,64,Päijät-Häme
+03,2026M06,0,67,Päijät-Häme
+03,2026M07,0,69,Päijät-Häme
+03,2026M08,0,69,Päijät-Häme
+03,2026M09,0,61,Päijät-Häme
+03,2026M10,0,61,Päijät-Häme
+03,2024M11,0,54,Satakunta
+03,2024M12,0,59,Satakunta
+03,2025M01,0,72,Satakunta
+03,2025M02,0,65,Satakunta
+03,2025M03,0,68,Satakunta
+03,2025M04,0,62,Satakunta
+03,2025M05,0,61,Satakunta
+03,2025M06,0,62,Satakunta
+03,2025M07,0,54,Satakunta
+03,2025M08,0,62,Satakunta
+03,2025M09,0,61,Satakunta
+03,2025M10,6,61,Satakunta
+03,2025M11,6,61,Satakunta
+03,2025M12,5,68,Satakunta
+03,2026M01,0,71,Satakunta
+03,2026M02,0,71,Satakunta
+03,2026M03,0,75,Satakunta
+03,2026M04,0,66,Satakunta
+03,2026M05,0,60,Satakunta
+03,2026M06,0,54,Satakunta
+03,2026M07,0,58,Satakunta
+03,2026M08,0,70,Satakunta
+03,2026M09,0,67,Satakunta
+03,2026M10,6,61,Satakunta
+03,2024M11,0,38,South Karelia
+03,2024M12,0,37,South Karelia
+03,2025M01,0,33,South Karelia
+03,2025M02,0,33,South Karelia
+03,2025M03,0,37,South Karelia
+03,2025M04,0,27,South Karelia
+03,2025M05,0,35,South Karelia
+03,2025M06,0,33,South Karelia
+03,2025M07,0,35,South Karelia
+03,2025M08,0,43,South Karelia
+03,2025M09,0,42,South Karelia
+03,2025M10,0,30,South Karelia
+03,2025M11,0,31,South Karelia
+03,2025M12,0,42,South Karelia
+03,2026M01,0,50,South Karelia
+03,2026M02,0,43,South Karelia
+03,2026M03,0,47,South Karelia
+03,2026M04,0,43,South Karelia
+03,2026M05,0,50,South Karelia
+03,2026M06,0,51,South Karelia
+03,2026M07,0,45,South Karelia
+03,2026M08,0,48,South Karelia
+03,2026M09,0,49,South Karelia
+03,2026M10,0,47,South Karelia
+03,2024M11,0,58,South Ostrobothnia
+03,2024M12,0,62,South Ostrobothnia
+03,2025M01,0,63,South Ostrobothnia
+03,2025M02,0,61,South Ostrobothnia
+03,2025M03,0,59,South Ostrobothnia
+03,2025M04,0,62,South Ostrobothnia
+03,2025M05,6,58,South Ostrobothnia
+03,2025M06,0,56,South Ostrobothnia
+03,2025M07,0,56,South Ostrobothnia
+03,2025M08,0,51,South Ostrobothnia
+03,2025M09,0,49,South Ostrobothnia
+03,2025M10,0,49,South Ostrobothnia
+03,2025M11,0,50,South Ostrobothnia
+03,2025M12,0,54,South Ostrobothnia
+03,2026M01,0,55,South Ostrobothnia
+03,2026M02,6,52,South Ostrobothnia
+03,2026M03,5,53,South Ostrobothnia
+03,2026M04,0,54,South Ostrobothnia
+03,2026M05,0,56,South Ostrobothnia
+03,2026M06,0,62,South Ostrobothnia
+03,2026M07,0,73,South Ostrobothnia
+03,2026M08,0,67,South Ostrobothnia
+03,2026M09,0,61,South Ostrobothnia
+03,2026M10,0,62,South Ostrobothnia
+03,2024M11,0,41,South Savo
+03,2024M12,0,49,South Savo
+03,2025M01,0,55,South Savo
+03,2025M02,6,50,South Savo
+03,2025M03,0,50,South Savo
+03,2025M04,0,50,South Savo
+03,2025M05,0,51,South Savo
+03,2025M06,0,46,South Savo
+03,2025M07,0,44,South Savo
+03,2025M08,0,47,South Savo
+03,2025M09,0,48,South Savo
+03,2025M10,0,45,South Savo
+03,2025M11,0,44,South Savo
+03,2025M12,0,44,South Savo
+03,2026M01,0,45,South Savo
+03,2026M02,6,47,South Savo
+03,2026M03,0,46,South Savo
+03,2026M04,0,46,South Savo
+03,2026M05,0,55,South Savo
+03,2026M06,0,46,South Savo
+03,2026M07,0,44,South Savo
+03,2026M08,0,47,South Savo
+03,2026M09,0,52,South Savo
+03,2026M10,0,51,South Savo
+03,2024M11,0,357,Southwest Finland
+03,2024M12,0,376,Southwest Finland
+03,2025M01,0,385,Southwest Finland
+03,2025M02,0,387,Southwest Finland
+03,2025M03,7,387,Southwest Finland
+03,2025M04,7,375,Southwest Finland
+03,2025M05,5,387,Southwest Finland
+03,2025M06,5,399,Southwest Finland
+03,2025M07,0,395,Southwest Finland
+03,2025M08,6,435,Southwest Finland
+03,2025M09,0,428,Southwest Finland
+03,2025M10,6,426,Southwest Finland
+03,2025M11,7,424,Southwest Finland
+03,2025M12,6,424,Southwest Finland
+03,2026M01,6,437,Southwest Finland
+03,2026M02,0,428,Southwest Finland
+03,2026M03,0,427,Southwest Finland
+03,2026M04,7,425,Southwest Finland
+03,2026M05,5,456,Southwest Finland
+03,2026M06,0,446,Southwest Finland
+03,2026M07,0,430,Southwest Finland
+03,2026M08,0,454,Southwest Finland
+03,2026M09,0,437,Southwest Finland
+03,2026M10,0,426,Southwest Finland
+03,2024M11,15,1150,Uusimaa
+03,2024M12,8,1235,Uusimaa
+03,2025M01,34,1316,Uusimaa
+03,2025M02,36,1302,Uusimaa
+03,2025M03,17,1296,Uusimaa
+03,2025M04,0,1264,Uusimaa
+03,2025M05,24,1299,Uusimaa
+03,2025M06,5,1332,Uusimaa
+03,2025M07,0,1290,Uusimaa
+03,2025M08,20,1398,Uusimaa
+03,2025M09,17,1373,Uusimaa
+03,2025M10,18,1345,Uusimaa
+03,2025M11,7,1361,Uusimaa
+03,2025M12,8,1420,Uusimaa
+03,2026M01,35,1469,Uusimaa
+03,2026M02,33,1438,Uusimaa
+03,2026M03,15,1429,Uusimaa
+03,2026M04,31,1433,Uusimaa
+03,2026M05,20,1439,Uusimaa
+03,2026M06,12,1472,Uusimaa
+03,2026M07,7,1458,Uusimaa
+03,2026M08,5,1556,Uusimaa
+03,2026M09,8,1504,Uusimaa
+03,2026M10,10,1485,Uusimaa
+03,2024M11,0,0,Åland
+03,2024M12,0,0,Åland
+03,2025M01,0,0,Åland
+03,2025M02,0,0,Åland
+03,2025M03,0,5,Åland
+03,2025M04,0,5,Åland
+03,2025M05,0,0,Åland
+03,2025M06,0,5,Åland
+03,2025M07,0,5,Åland
+03,2025M08,0,7,Åland
+03,2025M09,0,6,Åland
+03,2025M10,0,10,Åland
+03,2025M11,0,11,Åland
+03,2025M12,0,8,Åland
+03,2026M01,0,14,Åland
+03,2026M02,0,10,Åland
+03,2026M03,0,9,Åland
+03,2026M04,0,11,Åland
+03,2026M05,0,11,Åland
+03,2026M06,0,11,Åland
+03,2026M07,0,10,Åland
+03,2026M08,0,10,Åland
+03,2026M09,0,12,Åland
+03,2026M10,0,14,Åland
+04,2024M11,55,1551,Central Finland
+04,2024M12,40,1739,Central Finland
+04,2025M01,50,1657,Central Finland
+04,2025M02,52,1563,Central Finland
+04,2025M03,54,1580,Central Finland
+04,2025M04,61,1523,Central Finland
+04,2025M05,47,1607,Central Finland
+04,2025M06,63,1620,Central Finland
+04,2025M07,47,1569,Central Finland
+04,2025M08,24,1677,Central Finland
+04,2025M09,25,1672,Central Finland
+04,2025M10,19,1749,Central Finland
+04,2025M11,18,1740,Central Finland
+04,2025M12,11,1775,Central Finland
+04,2026M01,18,1792,Central Finland
+04,2026M02,39,1757,Central Finland
+04,2026M03,43,1796,Central Finland
+04,2026M04,29,1770,Central Finland
+04,2026M05,14,1781,Central Finland
+04,2026M06,11,1810,Central Finland
+04,2026M07,7,1781,Central Finland
+04,2026M08,37,1886,Central Finland
+04,2026M09,16,1843,Central Finland
+04,2026M10,22,1772,Central Finland
+04,2024M11,70,196,Central Ostrobothnia
+04,2024M12,42,227,Central Ostrobothnia
+04,2025M01,54,243,Central Ostrobothnia
+04,2025M02,19,225,Central Ostrobothnia
+04,2025M03,45,243,Central Ostrobothnia
+04,2025M04,39,240,Central Ostrobothnia
+04,2025M05,10,257,Central Ostrobothnia
+04,2025M06,10,260,Central Ostrobothnia
+04,2025M07,0,238,Central Ostrobothnia
+04,2025M08,0,241,Central Ostrobothnia
+04,2025M09,0,217,Central Ostrobothnia
+04,2025M10,0,209,Central Ostrobothnia
+04,2025M11,0,213,Central Ostrobothnia
+04,2025M12,9,223,Central Ostrobothnia
+04,2026M01,9,234,Central Ostrobothnia
+04,2026M02,0,246,Central Ostrobothnia
+04,2026M03,0,254,Central Ostrobothnia
+04,2026M04,0,232,Central Ostrobothnia
+04,2026M05,67,247,Central Ostrobothnia
+04,2026M06,61,226,Central Ostrobothnia
+04,2026M07,0,218,Central Ostrobothnia
+04,2026M08,0,234,Central Ostrobothnia
+04,2026M09,0,212,Central Ostrobothnia
+04,2026M10,0,197,Central Ostrobothnia
+04,2024M11,0,235,Kainuu
+04,2024M12,0,257,Kainuu
+04,2025M01,0,232,Kainuu
+04,2025M02,0,223,Kainuu
+04,2025M03,0,232,Kainuu
+04,2025M04,0,213,Kainuu
+04,2025M05,13,244,Kainuu
+04,2025M06,5,226,Kainuu
+04,2025M07,0,210,Kainuu
+04,2025M08,0,238,Kainuu
+04,2025M09,0,235,Kainuu
+04,2025M10,0,231,Kainuu
+04,2025M11,0,226,Kainuu
+04,2025M12,0,232,Kainuu
+04,2026M01,0,245,Kainuu
+04,2026M02,0,229,Kainuu
+04,2026M03,17,241,Kainuu
+04,2026M04,6,232,Kainuu
+04,2026M05,0,251,Kainuu
+04,2026M06,0,254,Kainuu
+04,2026M07,0,248,Kainuu
+04,2026M08,0,250,Kainuu
+04,2026M09,0,247,Kainuu
+04,2026M10,0,241,Kainuu
+04,2024M11,21,821,Kanta-Häme
+04,2024M12,7,853,Kanta-Häme
+04,2025M01,31,902,Kanta-Häme
+04,2025M02,24,879,Kanta-Häme
+04,2025M03,55,868,Kanta-Häme
+04,2025M04,48,850,Kanta-Häme
+04,2025M05,43,869,Kanta-Häme
+04,2025M06,15,820,Kanta-Häme
+04,2025M07,5,792,Kanta-Häme
+04,2025M08,0,841,Kanta-Häme
+04,2025M09,0,858,Kanta-Häme
+04,2025M10,5,864,Kanta-Häme
+04,2025M11,10,905,Kanta-Häme
+04,2025M12,5,930,Kanta-Häme
+04,2026M01,10,953,Kanta-Häme
+04,2026M02,6,939,Kanta-Häme
+04,2026M03,19,923,Kanta-Häme
+04,2026M04,30,857,Kanta-Häme
+04,2026M05,23,870,Kanta-Häme
+04,2026M06,8,870,Kanta-Häme
+04,2026M07,0,832,Kanta-Häme
+04,2026M08,29,912,Kanta-Häme
+04,2026M09,43,866,Kanta-Häme
+04,2026M10,59,874,Kanta-Häme
+04,2024M11,16,743,Kymenlaakso
+04,2024M12,12,817,Kymenlaakso
+04,2025M01,13,835,Kymenlaakso
+04,2025M02,17,784,Kymenlaakso
+04,2025M03,30,807,Kymenlaakso
+04,2025M04,20,765,Kymenlaakso
+04,2025M05,34,782,Kymenlaakso
+04,2025M06,24,776,Kymenlaakso
+04,2025M07,16,735,Kymenlaakso
+04,2025M08,17,795,Kymenlaakso
+04,2025M09,0,754,Kymenlaakso
+04,2025M10,0,773,Kymenlaakso
+04,2025M11,0,819,Kymenlaakso
+04,2025M12,0,856,Kymenlaakso
+04,2026M01,0,879,Kymenlaakso
+04,2026M02,0,812,Kymenlaakso
+04,2026M03,11,841,Kymenlaakso
+04,2026M04,5,813,Kymenlaakso
+04,2026M05,6,844,Kymenlaakso
+04,2026M06,0,798,Kymenlaakso
+04,2026M07,13,761,Kymenlaakso
+04,2026M08,7,811,Kymenlaakso
+04,2026M09,0,796,Kymenlaakso
+04,2026M10,0,781,Kymenlaakso
+04,2024M11,401,557,Lapland
+04,2024M12,201,574,Lapland
+04,2025M01,145,583,Lapland
+04,2025M02,140,561,Lapland
+04,2025M03,78,590,Lapland
+04,2025M04,59,613,Lapland
+04,2025M05,82,621,Lapland
+04,2025M06,54,627,Lapland
+04,2025M07,35,608,Lapland
+04,2025M08,64,637,Lapland
+04,2025M09,56,583,Lapland
+04,2025M10,49,633,Lapland
+04,2025M11,58,614,Lapland
+04,2025M12,15,626,Lapland
+04,2026M01,23,629,Lapland
+04,2026M02,35,623,Lapland
+04,2026M03,55,642,Lapland
+04,2026M04,63,654,Lapland
+04,2026M05,48,705,Lapland
+04,2026M06,55,696,Lapland
+04,2026M07,42,672,Lapland
+04,2026M08,74,700,Lapland
+04,2026M09,35,637,Lapland
+04,2026M10,57,630,Lapland
+04,2024M11,19,683,North Karelia
+04,2024M12,12,784,North Karelia
+04,2025M01,72,780,North Karelia
+04,2025M02,61,767,North Karelia
+04,2025M03,40,768,North Karelia
+04,2025M04,62,728,North Karelia
+04,2025M05,63,743,North Karelia
+04,2025M06,74,726,North Karelia
+04,2025M07,68,723,North Karelia
+04,2025M08,8,757,North Karelia
+04,2025M09,0,779,North Karelia
+04,2025M10,0,778,North Karelia
+04,2025M11,10,783,North Karelia
+04,2025M12,13,805,North Karelia
+04,2026M01,40,823,North Karelia
+04,2026M02,18,804,North Karelia
+04,2026M03,23,807,North Karelia
+04,2026M04,113,762,North Karelia
+04,2026M05,50,780,North Karelia
+04,2026M06,5,781,North Karelia
+04,2026M07,0,758,North Karelia
+04,2026M08,0,784,North Karelia
+04,2026M09,0,712,North Karelia
+04,2026M10,0,716,North Karelia
+04,2024M11,111,1894,North Ostrobothnia
+04,2024M12,98,2019,North Ostrobothnia
+04,2025M01,190,2120,North Ostrobothnia
+04,2025M02,157,2056,North Ostrobothnia
+04,2025M03,134,2073,North Ostrobothnia
+04,2025M04,128,2001,North Ostrobothnia
+04,2025M05,119,2074,North Ostrobothnia
+04,2025M06,73,2101,North Ostrobothnia
+04,2025M07,30,2053,North Ostrobothnia
+04,2025M08,23,2164,North Ostrobothnia
+04,2025M09,25,2083,North Ostrobothnia
+04,2025M10,47,2162,North Ostrobothnia
+04,2025M11,173,2159,North Ostrobothnia
+04,2025M12,151,2217,North Ostrobothnia
+04,2026M01,96,2281,North Ostrobothnia
+04,2026M02,61,2235,North Ostrobothnia
+04,2026M03,67,2261,North Ostrobothnia
+04,2026M04,101,2177,North Ostrobothnia
+04,2026M05,87,2166,North Ostrobothnia
+04,2026M06,36,2154,North Ostrobothnia
+04,2026M07,7,2073,North Ostrobothnia
+04,2026M08,50,2188,North Ostrobothnia
+04,2026M09,66,2081,North Ostrobothnia
+04,2026M10,54,2089,North Ostrobothnia
+04,2024M11,29,1094,North Savo
+04,2024M12,22,1182,North Savo
+04,2025M01,52,1176,North Savo
+04,2025M02,172,1134,North Savo
+04,2025M03,176,1189,North Savo
+04,2025M04,61,1135,North Savo
+04,2025M05,69,1151,North Savo
+04,2025M06,22,1201,North Savo
+04,2025M07,16,1205,North Savo
+04,2025M08,35,1201,North Savo
+04,2025M09,18,1216,North Savo
+04,2025M10,42,1237,North Savo
+04,2025M11,42,1250,North Savo
+04,2025M12,38,1358,North Savo
+04,2026M01,49,1418,North Savo
+04,2026M02,178,1311,North Savo
+04,2026M03,170,1297,North Savo
+04,2026M04,37,1209,North Savo
+04,2026M05,16,1198,North Savo
+04,2026M06,20,1157,North Savo
+04,2026M07,20,1146,North Savo
+04,2026M08,20,1227,North Savo
+04,2026M09,0,1213,North Savo
+04,2026M10,0,1178,North Savo
+04,2024M11,48,705,Ostrobothnia
+04,2024M12,41,738,Ostrobothnia
+04,2025M01,74,731,Ostrobothnia
+04,2025M02,36,712,Ostrobothnia
+04,2025M03,26,703,Ostrobothnia
+04,2025M04,10,688,Ostrobothnia
+04,2025M05,20,734,Ostrobothnia
+04,2025M06,9,745,Ostrobothnia
+04,2025M07,0,640,Ostrobothnia
+04,2025M08,24,703,Ostrobothnia
+04,2025M09,30,695,Ostrobothnia
+04,2025M10,6,718,Ostrobothnia
+04,2025M11,11,827,Ostrobothnia
+04,2025M12,21,865,Ostrobothnia
+04,2026M01,35,829,Ostrobothnia
+04,2026M02,33,673,Ostrobothnia
+04,2026M03,34,691,Ostrobothnia
+04,2026M04,21,704,Ostrobothnia
+04,2026M05,21,700,Ostrobothnia
+04,2026M06,20,683,Ostrobothnia
+04,2026M07,14,670,Ostrobothnia
+04,2026M08,24,729,Ostrobothnia
+04,2026M09,11,687,Ostrobothnia
+04,2026M10,12,690,Ostrobothnia
+04,2024M11,103,3550,Pirkanmaa
+04,2024M12,87,3834,Pirkanmaa
+04,2025M01,233,3810,Pirkanmaa
+04,2025M02,295,3749,Pirkanmaa
+04,2025M03,349,3755,Pirkanmaa
+04,2025M04,315,3716,Pirkanmaa
+04,2025M05,383,3650,Pirkanmaa
+04,2025M06,328,3706,Pirkanmaa
+04,2025M07,318,3648,Pirkanmaa
+04,2025M08,292,3826,Pirkanmaa
+04,2025M09,226,3802,Pirkanmaa
+04,2025M10,233,3803,Pirkanmaa
+04,2025M11,195,3838,Pirkanmaa
+04,2025M12,189,3880,Pirkanmaa
+04,2026M01,277,3982,Pirkanmaa
+04,2026M02,320,3890,Pirkanmaa
+04,2026M03,307,3914,Pirkanmaa
+04,2026M04,278,3831,Pirkanmaa
+04,2026M05,257,3854,Pirkanmaa
+04,2026M06,314,3992,Pirkanmaa
+04,2026M07,246,3994,Pirkanmaa
+04,2026M08,240,3996,Pirkanmaa
+04,2026M09,129,3780,Pirkanmaa
+04,2026M10,200,3746,Pirkanmaa
+04,2024M11,74,1332,Päijät-Häme
+04,2024M12,53,1438,Päijät-Häme
+04,2025M01,73,1433,Päijät-Häme
+04,2025M02,51,1396,Päijät-Häme
+04,2025M03,69,1381,Päijät-Häme
+04,2025M04,64,1329,Päijät-Häme
+04,2025M05,57,1324,Päijät-Häme
+04,2025M06,41,1335,Päijät-Häme
+04,2025M07,13,1295,Päijät-Häme
+04,2025M08,7,1357,Päijät-Häme
+04,2025M09,23,1320,Päijät-Häme
+04,2025M10,23,1350,Päijät-Häme
+04,2025M11,6,1364,Päijät-Häme
+04,2025M12,8,1400,Päijät-Häme
+04,2026M01,25,1415,Päijät-Häme
+04,2026M02,16,1350,Päijät-Häme
+04,2026M03,25,1343,Päijät-Häme
+04,2026M04,44,1274,Päijät-Häme
+04,2026M05,27,1332,Päijät-Häme
+04,2026M06,16,1337,Päijät-Häme
+04,2026M07,0,1334,Päijät-Häme
+04,2026M08,9,1427,Päijät-Häme
+04,2026M09,8,1381,Päijät-Häme
+04,2026M10,31,1361,Päijät-Häme
+04,2024M11,20,1037,Satakunta
+04,2024M12,10,977,Satakunta
+04,2025M01,66,868,Satakunta
+04,2025M02,96,834,Satakunta
+04,2025M03,98,863,Satakunta
+04,2025M04,140,828,Satakunta
+04,2025M05,107,828,Satakunta
+04,2025M06,74,841,Satakunta
+04,2025M07,91,812,Satakunta
+04,2025M08,50,878,Satakunta
+04,2025M09,70,860,Satakunta
+04,2025M10,67,889,Satakunta
+04,2025M11,47,855,Satakunta
+04,2025M12,35,888,Satakunta
+04,2026M01,87,914,Satakunta
+04,2026M02,98,892,Satakunta
+04,2026M03,64,897,Satakunta
+04,2026M04,86,872,Satakunta
+04,2026M05,89,885,Satakunta
+04,2026M06,121,886,Satakunta
+04,2026M07,60,868,Satakunta
+04,2026M08,123,925,Satakunta
+04,2026M09,39,903,Satakunta
+04,2026M10,82,933,Satakunta
+04,2024M11,15,583,South Karelia
+04,2024M12,0,658,South Karelia
+04,2025M01,8,653,South Karelia
+04,2025M02,11,605,South Karelia
+04,2025M03,17,620,South Karelia
+04,2025M04,14,607,South Karelia
+04,2025M05,0,660,South Karelia
+04,2025M06,5,619,South Karelia
+04,2025M07,0,603,South Karelia
+04,2025M08,0,670,South Karelia
+04,2025M09,0,663,South Karelia
+04,2025M10,0,659,South Karelia
+04,2025M11,0,671,South Karelia
+04,2025M12,0,708,South Karelia
+04,2026M01,24,741,South Karelia
+04,2026M02,18,686,South Karelia
+04,2026M03,7,706,South Karelia
+04,2026M04,0,674,South Karelia
+04,2026M05,0,771,South Karelia
+04,2026M06,0,698,South Karelia
+04,2026M07,0,670,South Karelia
+04,2026M08,5,703,South Karelia
+04,2026M09,0,737,South Karelia
+04,2026M10,0,717,South Karelia
+04,2024M11,61,595,South Ostrobothnia
+04,2024M12,54,652,South Ostrobothnia
+04,2025M01,145,653,South Ostrobothnia
+04,2025M02,142,631,South Ostrobothnia
+04,2025M03,117,662,South Ostrobothnia
+04,2025M04,156,630,South Ostrobothnia
+04,2025M05,150,652,South Ostrobothnia
+04,2025M06,81,624,South Ostrobothnia
+04,2025M07,96,601,South Ostrobothnia
+04,2025M08,50,627,South Ostrobothnia
+04,2025M09,53,649,South Ostrobothnia
+04,2025M10,63,680,South Ostrobothnia
+04,2025M11,35,676,South Ostrobothnia
+04,2025M12,28,718,South Ostrobothnia
+04,2026M01,73,742,South Ostrobothnia
+04,2026M02,86,712,South Ostrobothnia
+04,2026M03,74,727,South Ostrobothnia
+04,2026M04,58,690,South Ostrobothnia
+04,2026M05,61,682,South Ostrobothnia
+04,2026M06,119,678,South Ostrobothnia
+04,2026M07,61,661,South Ostrobothnia
+04,2026M08,114,713,South Ostrobothnia
+04,2026M09,24,698,South Ostrobothnia
+04,2026M10,71,702,South Ostrobothnia
+04,2024M11,18,507,South Savo
+04,2024M12,12,551,South Savo
+04,2025M01,16,520,South Savo
+04,2025M02,13,497,South Savo
+04,2025M03,25,522,South Savo
+04,2025M04,9,499,South Savo
+04,2025M05,0,494,South Savo
+04,2025M06,7,505,South Savo
+04,2025M07,5,466,South Savo
+04,2025M08,0,500,South Savo
+04,2025M09,0,492,South Savo
+04,2025M10,0,516,South Savo
+04,2025M11,10,508,South Savo
+04,2025M12,0,535,South Savo
+04,2026M01,0,571,South Savo
+04,2026M02,12,540,South Savo
+04,2026M03,10,555,South Savo
+04,2026M04,5,516,South Savo
+04,2026M05,5,493,South Savo
+04,2026M06,6,494,South Savo
+04,2026M07,6,484,South Savo
+04,2026M08,0,510,South Savo
+04,2026M09,5,482,South Savo
+04,2026M10,0,480,South Savo
+04,2024M11,120,2657,Southwest Finland
+04,2024M12,67,2983,Southwest Finland
+04,2025M01,135,3053,Southwest Finland
+04,2025M02,114,2946,Southwest Finland
+04,2025M03,115,2994,Southwest Finland
+04,2025M04,93,2953,Southwest Finland
+04,2025M05,109,3010,Southwest Finland
+04,2025M06,78,3047,Southwest Finland
+04,2025M07,27,2957,Southwest Finland
+04,2025M08,43,3151,Southwest Finland
+04,2025M09,59,3102,Southwest Finland
+04,2025M10,55,3121,Southwest Finland
+04,2025M11,69,3110,Southwest Finland
+04,2025M12,93,3244,Southwest Finland
+04,2026M01,101,3324,Southwest Finland
+04,2026M02,144,3234,Southwest Finland
+04,2026M03,100,3248,Southwest Finland
+04,2026M04,101,3113,Southwest Finland
+04,2026M05,72,3159,Southwest Finland
+04,2026M06,80,3194,Southwest Finland
+04,2026M07,40,3109,Southwest Finland
+04,2026M08,78,3275,Southwest Finland
+04,2026M09,89,3262,Southwest Finland
+04,2026M10,114,3256,Southwest Finland
+04,2024M11,673,14525,Uusimaa
+04,2024M12,472,15476,Uusimaa
+04,2025M01,809,16136,Uusimaa
+04,2025M02,855,16178,Uusimaa
+04,2025M03,649,16442,Uusimaa
+04,2025M04,651,16199,Uusimaa
+04,2025M05,705,16623,Uusimaa
+04,2025M06,439,17039,Uusimaa
+04,2025M07,271,16729,Uusimaa
+04,2025M08,372,17670,Uusimaa
+04,2025M09,458,17401,Uusimaa
+04,2025M10,541,17848,Uusimaa
+04,2025M11,584,17934,Uusimaa
+04,2025M12,520,18203,Uusimaa
+04,2026M01,552,18790,Uusimaa
+04,2026M02,531,18608,Uusimaa
+04,2026M03,565,18711,Uusimaa
+04,2026M04,746,18260,Uusimaa
+04,2026M05,759,18540,Uusimaa
+04,2026M06,609,18604,Uusimaa
+04,2026M07,514,18378,Uusimaa
+04,2026M08,628,19300,Uusimaa
+04,2026M09,654,18804,Uusimaa
+04,2026M10,643,18743,Uusimaa
+04,2024M11,0,43,Åland
+04,2024M12,0,48,Åland
+04,2025M01,20,55,Åland
+04,2025M02,25,56,Åland
+04,2025M03,23,54,Åland
+04,2025M04,6,43,Åland
+04,2025M05,6,41,Åland
+04,2025M06,0,48,Åland
+04,2025M07,0,43,Åland
+04,2025M08,0,53,Åland
+04,2025M09,5,52,Åland
+04,2025M10,0,58,Åland
+04,2025M11,0,47,Åland
+04,2025M12,0,48,Åland
+04,2026M01,0,44,Åland
+04,2026M02,11,38,Åland
+04,2026M03,5,41,Åland
+04,2026M04,0,48,Åland
+04,2026M05,0,47,Åland
+04,2026M06,0,47,Åland
+04,2026M07,0,46,Åland
+04,2026M08,12,49,Åland
+04,2026M09,8,57,Åland
+04,2026M10,6,59,Åland
+05,2024M11,0,299,Central Finland
+05,2024M12,0,301,Central Finland
+05,2025M01,0,287,Central Finland
+05,2025M02,0,278,Central Finland
+05,2025M03,0,300,Central Finland
+05,2025M04,0,278,Central Finland
+05,2025M05,0,289,Central Finland
+05,2025M06,0,294,Central Finland
+05,2025M07,0,294,Central Finland
+05,2025M08,0,308,Central Finland
+05,2025M09,0,309,Central Finland
+05,2025M10,0,320,Central Finland
+05,2025M11,0,336,Central Finland
+05,2025M12,0,347,Central Finland
+05,2026M01,0,331,Central Finland
+05,2026M02,0,340,Central Finland
+05,2026M03,0,417,Central Finland
+05,2026M04,0,381,Central Finland
+05,2026M05,0,371,Central Finland
+05,2026M06,0,315,Central Finland
+05,2026M07,0,311,Central Finland
+05,2026M08,0,348,Central Finland
+05,2026M09,0,322,Central Finland
+05,2026M10,0,331,Central Finland
+05,2024M11,0,30,Central Ostrobothnia
+05,2024M12,0,38,Central Ostrobothnia
+05,2025M01,0,37,Central Ostrobothnia
+05,2025M02,0,40,Central Ostrobothnia
+05,2025M03,0,46,Central Ostrobothnia
+05,2025M04,0,40,Central Ostrobothnia
+05,2025M05,0,38,Central Ostrobothnia
+05,2025M06,0,34,Central Ostrobothnia
+05,2025M07,0,34,Central Ostrobothnia
+05,2025M08,0,44,Central Ostrobothnia
+05,2025M09,0,52,Central Ostrobothnia
+05,2025M10,0,52,Central Ostrobothnia
+05,2025M11,0,57,Central Ostrobothnia
+05,2025M12,0,60,Central Ostrobothnia
+05,2026M01,0,64,Central Ostrobothnia
+05,2026M02,0,62,Central Ostrobothnia
+05,2026M03,0,64,Central Ostrobothnia
+05,2026M04,0,56,Central Ostrobothnia
+05,2026M05,0,62,Central Ostrobothnia
+05,2026M06,0,55,Central Ostrobothnia
+05,2026M07,0,57,Central Ostrobothnia
+05,2026M08,0,61,Central Ostrobothnia
+05,2026M09,0,63,Central Ostrobothnia
+05,2026M10,0,63,Central Ostrobothnia
+05,2024M11,0,17,Kainuu
+05,2024M12,0,26,Kainuu
+05,2025M01,0,25,Kainuu
+05,2025M02,13,23,Kainuu
+05,2025M03,12,23,Kainuu
+05,2025M04,13,24,Kainuu
+05,2025M05,0,22,Kainuu
+05,2025M06,0,29,Kainuu
+05,2025M07,0,28,Kainuu
+05,2025M08,0,40,Kainuu
+05,2025M09,0,36,Kainuu
+05,2025M10,0,37,Kainuu
+05,2025M11,0,50,Kainuu
+05,2025M12,0,41,Kainuu
+05,2026M01,10,34,Kainuu
+05,2026M02,10,28,Kainuu
+05,2026M03,10,26,Kainuu
+05,2026M04,0,35,Kainuu
+05,2026M05,0,45,Kainuu
+05,2026M06,0,33,Kainuu
+05,2026M07,0,27,Kainuu
+05,2026M08,0,27,Kainuu
+05,2026M09,0,31,Kainuu
+05,2026M10,0,29,Kainuu
+05,2024M11,0,86,Kanta-Häme
+05,2024M12,0,90,Kanta-Häme
+05,2025M01,0,84,Kanta-Häme
+05,2025M02,0,81,Kanta-Häme
+05,2025M03,0,79,Kanta-Häme
+05,2025M04,0,70,Kanta-Häme
+05,2025M05,0,76,Kanta-Häme
+05,2025M06,0,74,Kanta-Häme
+05,2025M07,0,70,Kanta-Häme
+05,2025M08,0,68,Kanta-Häme
+05,2025M09,5,72,Kanta-Häme
+05,2025M10,0,77,Kanta-Häme
+05,2025M11,0,79,Kanta-Häme
+05,2025M12,7,81,Kanta-Häme
+05,2026M01,8,91,Kanta-Häme
+05,2026M02,5,97,Kanta-Häme
+05,2026M03,0,93,Kanta-Häme
+05,2026M04,0,87,Kanta-Häme
+05,2026M05,0,80,Kanta-Häme
+05,2026M06,0,73,Kanta-Häme
+05,2026M07,0,81,Kanta-Häme
+05,2026M08,0,89,Kanta-Häme
+05,2026M09,0,88,Kanta-Häme
+05,2026M10,0,87,Kanta-Häme
+05,2024M11,0,95,Kymenlaakso
+05,2024M12,0,97,Kymenlaakso
+05,2025M01,9,99,Kymenlaakso
+05,2025M02,18,91,Kymenlaakso
+05,2025M03,6,82,Kymenlaakso
+05,2025M04,0,90,Kymenlaakso
+05,2025M05,0,94,Kymenlaakso
+05,2025M06,0,81,Kymenlaakso
+05,2025M07,0,69,Kymenlaakso
+05,2025M08,0,67,Kymenlaakso
+05,2025M09,0,67,Kymenlaakso
+05,2025M10,0,83,Kymenlaakso
+05,2025M11,0,88,Kymenlaakso
+05,2025M12,0,96,Kymenlaakso
+05,2026M01,0,90,Kymenlaakso
+05,2026M02,0,87,Kymenlaakso
+05,2026M03,0,104,Kymenlaakso
+05,2026M04,0,97,Kymenlaakso
+05,2026M05,0,92,Kymenlaakso
+05,2026M06,0,80,Kymenlaakso
+05,2026M07,0,83,Kymenlaakso
+05,2026M08,0,96,Kymenlaakso
+05,2026M09,0,89,Kymenlaakso
+05,2026M10,0,78,Kymenlaakso
+05,2024M11,9,128,Lapland
+05,2024M12,0,127,Lapland
+05,2025M01,18,130,Lapland
+05,2025M02,17,126,Lapland
+05,2025M03,8,123,Lapland
+05,2025M04,0,125,Lapland
+05,2025M05,0,134,Lapland
+05,2025M06,5,128,Lapland
+05,2025M07,0,119,Lapland
+05,2025M08,0,139,Lapland
+05,2025M09,0,133,Lapland
+05,2025M10,0,145,Lapland
+05,2025M11,0,159,Lapland
+05,2025M12,0,158,Lapland
+05,2026M01,27,182,Lapland
+05,2026M02,33,169,Lapland
+05,2026M03,16,162,Lapland
+05,2026M04,6,174,Lapland
+05,2026M05,0,168,Lapland
+05,2026M06,0,150,Lapland
+05,2026M07,0,138,Lapland
+05,2026M08,0,144,Lapland
+05,2026M09,0,140,Lapland
+05,2026M10,0,171,Lapland
+05,2024M11,0,150,North Karelia
+05,2024M12,0,158,North Karelia
+05,2025M01,0,158,North Karelia
+05,2025M02,5,156,North Karelia
+05,2025M03,0,146,North Karelia
+05,2025M04,0,150,North Karelia
+05,2025M05,0,150,North Karelia
+05,2025M06,0,160,North Karelia
+05,2025M07,0,158,North Karelia
+05,2025M08,0,162,North Karelia
+05,2025M09,0,169,North Karelia
+05,2025M10,0,163,North Karelia
+05,2025M11,0,183,North Karelia
+05,2025M12,0,198,North Karelia
+05,2026M01,0,213,North Karelia
+05,2026M02,0,205,North Karelia
+05,2026M03,0,202,North Karelia
+05,2026M04,0,190,North Karelia
+05,2026M05,0,173,North Karelia
+05,2026M06,0,170,North Karelia
+05,2026M07,0,171,North Karelia
+05,2026M08,0,184,North Karelia
+05,2026M09,0,169,North Karelia
+05,2026M10,0,181,North Karelia
+05,2024M11,0,412,North Ostrobothnia
+05,2024M12,0,440,North Ostrobothnia
+05,2025M01,5,442,North Ostrobothnia
+05,2025M02,9,434,North Ostrobothnia
+05,2025M03,0,431,North Ostrobothnia
+05,2025M04,0,419,North Ostrobothnia
+05,2025M05,8,445,North Ostrobothnia
+05,2025M06,7,451,North Ostrobothnia
+05,2025M07,0,443,North Ostrobothnia
+05,2025M08,0,469,North Ostrobothnia
+05,2025M09,0,500,North Ostrobothnia
+05,2025M10,0,502,North Ostrobothnia
+05,2025M11,0,518,North Ostrobothnia
+05,2025M12,0,541,North Ostrobothnia
+05,2026M01,6,532,North Ostrobothnia
+05,2026M02,8,503,North Ostrobothnia
+05,2026M03,7,478,North Ostrobothnia
+05,2026M04,0,477,North Ostrobothnia
+05,2026M05,0,493,North Ostrobothnia
+05,2026M06,0,469,North Ostrobothnia
+05,2026M07,0,462,North Ostrobothnia
+05,2026M08,0,485,North Ostrobothnia
+05,2026M09,0,479,North Ostrobothnia
+05,2026M10,0,470,North Ostrobothnia
+05,2024M11,0,207,North Savo
+05,2024M12,7,207,North Savo
+05,2025M01,14,198,North Savo
+05,2025M02,24,192,North Savo
+05,2025M03,17,199,North Savo
+05,2025M04,0,192,North Savo
+05,2025M05,0,189,North Savo
+05,2025M06,0,202,North Savo
+05,2025M07,0,192,North Savo
+05,2025M08,0,216,North Savo
+05,2025M09,0,201,North Savo
+05,2025M10,0,222,North Savo
+05,2025M11,0,221,North Savo
+05,2025M12,9,252,North Savo
+05,2026M01,9,270,North Savo
+05,2026M02,9,273,North Savo
+05,2026M03,0,291,North Savo
+05,2026M04,0,260,North Savo
+05,2026M05,0,260,North Savo
+05,2026M06,0,244,North Savo
+05,2026M07,0,236,North Savo
+05,2026M08,0,247,North Savo
+05,2026M09,0,228,North Savo
+05,2026M10,0,234,North Savo
+05,2024M11,0,70,Ostrobothnia
+05,2024M12,5,66,Ostrobothnia
+05,2025M01,5,68,Ostrobothnia
+05,2025M02,0,63,Ostrobothnia
+05,2025M03,0,62,Ostrobothnia
+05,2025M04,0,53,Ostrobothnia
+05,2025M05,0,59,Ostrobothnia
+05,2025M06,0,62,Ostrobothnia
+05,2025M07,0,54,Ostrobothnia
+05,2025M08,0,63,Ostrobothnia
+05,2025M09,0,49,Ostrobothnia
+05,2025M10,0,55,Ostrobothnia
+05,2025M11,0,69,Ostrobothnia
+05,2025M12,0,70,Ostrobothnia
+05,2026M01,0,60,Ostrobothnia
+05,2026M02,0,49,Ostrobothnia
+05,2026M03,0,50,Ostrobothnia
+05,2026M04,0,46,Ostrobothnia
+05,2026M05,0,40,Ostrobothnia
+05,2026M06,0,41,Ostrobothnia
+05,2026M07,0,39,Ostrobothnia
+05,2026M08,0,56,Ostrobothnia
+05,2026M09,0,43,Ostrobothnia
+05,2026M10,0,43,Ostrobothnia
+05,2024M11,0,405,Pirkanmaa
+05,2024M12,8,398,Pirkanmaa
+05,2025M01,12,388,Pirkanmaa
+05,2025M02,11,383,Pirkanmaa
+05,2025M03,11,370,Pirkanmaa
+05,2025M04,0,369,Pirkanmaa
+05,2025M05,5,371,Pirkanmaa
+05,2025M06,0,376,Pirkanmaa
+05,2025M07,0,377,Pirkanmaa
+05,2025M08,0,401,Pirkanmaa
+05,2025M09,0,400,Pirkanmaa
+05,2025M10,0,398,Pirkanmaa
+05,2025M11,0,417,Pirkanmaa
+05,2025M12,0,392,Pirkanmaa
+05,2026M01,0,411,Pirkanmaa
+05,2026M02,0,419,Pirkanmaa
+05,2026M03,0,416,Pirkanmaa
+05,2026M04,0,388,Pirkanmaa
+05,2026M05,0,403,Pirkanmaa
+05,2026M06,0,399,Pirkanmaa
+05,2026M07,0,384,Pirkanmaa
+05,2026M08,0,398,Pirkanmaa
+05,2026M09,0,384,Pirkanmaa
+05,2026M10,0,400,Pirkanmaa
+05,2024M11,0,130,Päijät-Häme
+05,2024M12,0,145,Päijät-Häme
+05,2025M01,5,139,Päijät-Häme
+05,2025M02,6,141,Päijät-Häme
+05,2025M03,6,140,Päijät-Häme
+05,2025M04,0,134,Päijät-Häme
+05,2025M05,0,131,Päijät-Häme
+05,2025M06,0,119,Päijät-Häme
+05,2025M07,0,121,Päijät-Häme
+05,2025M08,0,130,Päijät-Häme
+05,2025M09,0,111,Päijät-Häme
+05,2025M10,0,116,Päijät-Häme
+05,2025M11,0,123,Päijät-Häme
+05,2025M12,0,130,Päijät-Häme
+05,2026M01,10,139,Päijät-Häme
+05,2026M02,13,126,Päijät-Häme
+05,2026M03,12,132,Päijät-Häme
+05,2026M04,0,130,Päijät-Häme
+05,2026M05,0,128,Päijät-Häme
+05,2026M06,0,116,Päijät-Häme
+05,2026M07,0,118,Päijät-Häme
+05,2026M08,0,120,Päijät-Häme
+05,2026M09,0,113,Päijät-Häme
+05,2026M10,0,105,Päijät-Häme
+05,2024M11,0,135,Satakunta
+05,2024M12,6,122,Satakunta
+05,2025M01,11,128,Satakunta
+05,2025M02,12,110,Satakunta
+05,2025M03,0,112,Satakunta
+05,2025M04,0,108,Satakunta
+05,2025M05,0,114,Satakunta
+05,2025M06,0,232,Satakunta
+05,2025M07,0,191,Satakunta
+05,2025M08,0,161,Satakunta
+05,2025M09,0,159,Satakunta
+05,2025M10,0,155,Satakunta
+05,2025M11,0,169,Satakunta
+05,2025M12,12,161,Satakunta
+05,2026M01,18,126,Satakunta
+05,2026M02,10,126,Satakunta
+05,2026M03,0,121,Satakunta
+05,2026M04,0,119,Satakunta
+05,2026M05,0,124,Satakunta
+05,2026M06,0,111,Satakunta
+05,2026M07,0,110,Satakunta
+05,2026M08,0,131,Satakunta
+05,2026M09,0,150,Satakunta
+05,2026M10,0,137,Satakunta
+05,2024M11,0,142,South Karelia
+05,2024M12,14,148,South Karelia
+05,2025M01,15,123,South Karelia
+05,2025M02,17,113,South Karelia
+05,2025M03,0,116,South Karelia
+05,2025M04,0,108,South Karelia
+05,2025M05,0,114,South Karelia
+05,2025M06,0,127,South Karelia
+05,2025M07,0,111,South Karelia
+05,2025M08,0,122,South Karelia
+05,2025M09,0,164,South Karelia
+05,2025M10,0,188,South Karelia
+05,2025M11,0,137,South Karelia
+05,2025M12,0,127,South Karelia
+05,2026M01,0,125,South Karelia
+05,2026M02,0,137,South Karelia
+05,2026M03,0,150,South Karelia
+05,2026M04,0,134,South Karelia
+05,2026M05,0,132,South Karelia
+05,2026M06,0,114,South Karelia
+05,2026M07,0,109,South Karelia
+05,2026M08,0,124,South Karelia
+05,2026M09,0,129,South Karelia
+05,2026M10,0,144,South Karelia
+05,2024M11,0,85,South Ostrobothnia
+05,2024M12,0,78,South Ostrobothnia
+05,2025M01,0,81,South Ostrobothnia
+05,2025M02,0,85,South Ostrobothnia
+05,2025M03,0,80,South Ostrobothnia
+05,2025M04,0,69,South Ostrobothnia
+05,2025M05,0,65,South Ostrobothnia
+05,2025M06,0,71,South Ostrobothnia
+05,2025M07,0,68,South Ostrobothnia
+05,2025M08,0,73,South Ostrobothnia
+05,2025M09,0,74,South Ostrobothnia
+05,2025M10,0,68,South Ostrobothnia
+05,2025M11,0,55,South Ostrobothnia
+05,2025M12,0,67,South Ostrobothnia
+05,2026M01,0,79,South Ostrobothnia
+05,2026M02,0,66,South Ostrobothnia
+05,2026M03,0,71,South Ostrobothnia
+05,2026M04,0,68,South Ostrobothnia
+05,2026M05,0,60,South Ostrobothnia
+05,2026M06,0,47,South Ostrobothnia
+05,2026M07,0,50,South Ostrobothnia
+05,2026M08,0,54,South Ostrobothnia
+05,2026M09,0,54,South Ostrobothnia
+05,2026M10,0,53,South Ostrobothnia
+05,2024M11,0,50,South Savo
+05,2024M12,0,66,South Savo
+05,2025M01,0,58,South Savo
+05,2025M02,0,57,South Savo
+05,2025M03,0,59,South Savo
+05,2025M04,0,56,South Savo
+05,2025M05,0,49,South Savo
+05,2025M06,0,53,South Savo
+05,2025M07,0,52,South Savo
+05,2025M08,0,63,South Savo
+05,2025M09,0,59,South Savo
+05,2025M10,0,61,South Savo
+05,2025M11,0,71,South Savo
+05,2025M12,0,79,South Savo
+05,2026M01,0,83,South Savo
+05,2026M02,0,82,South Savo
+05,2026M03,0,83,South Savo
+05,2026M04,0,72,South Savo
+05,2026M05,0,72,South Savo
+05,2026M06,0,69,South Savo
+05,2026M07,0,60,South Savo
+05,2026M08,0,68,South Savo
+05,2026M09,0,72,South Savo
+05,2026M10,0,73,South Savo
+05,2024M11,0,449,Southwest Finland
+05,2024M12,0,492,Southwest Finland
+05,2025M01,7,493,Southwest Finland
+05,2025M02,12,494,Southwest Finland
+05,2025M03,7,479,Southwest Finland
+05,2025M04,0,488,Southwest Finland
+05,2025M05,0,498,Southwest Finland
+05,2025M06,0,528,Southwest Finland
+05,2025M07,0,523,Southwest Finland
+05,2025M08,0,569,Southwest Finland
+05,2025M09,0,547,Southwest Finland
+05,2025M10,0,538,Southwest Finland
+05,2025M11,0,529,Southwest Finland
+05,2025M12,0,567,Southwest Finland
+05,2026M01,7,576,Southwest Finland
+05,2026M02,7,555,Southwest Finland
+05,2026M03,0,562,Southwest Finland
+05,2026M04,0,533,Southwest Finland
+05,2026M05,0,549,Southwest Finland
+05,2026M06,5,537,Southwest Finland
+05,2026M07,0,513,Southwest Finland
+05,2026M08,0,547,Southwest Finland
+05,2026M09,0,539,Southwest Finland
+05,2026M10,0,543,Southwest Finland
+05,2024M11,7,1510,Uusimaa
+05,2024M12,12,1511,Uusimaa
+05,2025M01,71,1615,Uusimaa
+05,2025M02,78,1574,Uusimaa
+05,2025M03,46,1584,Uusimaa
+05,2025M04,30,1582,Uusimaa
+05,2025M05,48,1612,Uusimaa
+05,2025M06,38,1644,Uusimaa
+05,2025M07,18,1649,Uusimaa
+05,2025M08,29,1745,Uusimaa
+05,2025M09,26,1725,Uusimaa
+05,2025M10,58,1727,Uusimaa
+05,2025M11,27,1716,Uusimaa
+05,2025M12,12,1768,Uusimaa
+05,2026M01,75,1847,Uusimaa
+05,2026M02,48,1814,Uusimaa
+05,2026M03,28,1856,Uusimaa
+05,2026M04,29,1791,Uusimaa
+05,2026M05,24,1800,Uusimaa
+05,2026M06,12,1781,Uusimaa
+05,2026M07,10,1771,Uusimaa
+05,2026M08,13,1919,Uusimaa
+05,2026M09,11,1840,Uusimaa
+05,2026M10,5,1835,Uusimaa
+05,2024M11,0,0,Åland
+05,2024M12,0,0,Åland
+05,2025M01,0,0,Åland
+05,2025M02,0,0,Åland
+05,2025M03,0,0,Åland
+05,2025M04,0,0,Åland
+05,2025M05,0,0,Åland
+05,2025M06,0,0,Åland
+05,2025M07,0,0,Åland
+05,2025M08,0,0,Åland
+05,2025M09,0,0,Åland
+05,2025M10,0,0,Åland
+05,2025M11,0,0,Åland
+05,2025M12,0,0,Åland
+05,2026M01,0,0,Åland
+05,2026M02,0,0,Åland
+05,2026M03,0,0,Åland
+05,2026M04,0,0,Åland
+05,2026M05,0,0,Åland
+05,2026M06,0,0,Åland
+05,2026M07,0,0,Åland
+05,2026M08,0,0,Åland
+05,2026M09,0,0,Åland
+05,2026M10,0,0,Åland
+06,2024M11,24,769,Central Finland
+06,2024M12,14,829,Central Finland
+06,2025M01,0,815,Central Finland
+06,2025M02,39,827,Central Finland
+06,2025M03,49,864,Central Finland
+06,2025M04,18,869,Central Finland
+06,2025M05,14,922,Central Finland
+06,2025M06,6,944,Central Finland
+06,2025M07,0,931,Central Finland
+06,2025M08,0,962,Central Finland
+06,2025M09,0,946,Central Finland
+06,2025M10,0,973,Central Finland
+06,2025M11,7,956,Central Finland
+06,2025M12,0,969,Central Finland
+06,2026M01,0,963,Central Finland
+06,2026M02,0,964,Central Finland
+06,2026M03,0,978,Central Finland
+06,2026M04,5,971,Central Finland
+06,2026M05,0,1025,Central Finland
+06,2026M06,0,1038,Central Finland
+06,2026M07,0,1039,Central Finland
+06,2026M08,0,1120,Central Finland
+06,2026M09,0,1068,Central Finland
+06,2026M10,0,1048,Central Finland
+06,2024M11,0,106,Central Ostrobothnia
+06,2024M12,0,108,Central Ostrobothnia
+06,2025M01,0,115,Central Ostrobothnia
+06,2025M02,0,105,Central Ostrobothnia
+06,2025M03,0,119,Central Ostrobothnia
+06,2025M04,0,117,Central Ostrobothnia
+06,2025M05,0,115,Central Ostrobothnia
+06,2025M06,0,129,Central Ostrobothnia
+06,2025M07,0,123,Central Ostrobothnia
+06,2025M08,0,122,Central Ostrobothnia
+06,2025M09,0,125,Central Ostrobothnia
+06,2025M10,0,125,Central Ostrobothnia
+06,2025M11,0,132,Central Ostrobothnia
+06,2025M12,0,139,Central Ostrobothnia
+06,2026M01,0,140,Central Ostrobothnia
+06,2026M02,0,140,Central Ostrobothnia
+06,2026M03,0,141,Central Ostrobothnia
+06,2026M04,0,150,Central Ostrobothnia
+06,2026M05,0,142,Central Ostrobothnia
+06,2026M06,0,149,Central Ostrobothnia
+06,2026M07,0,143,Central Ostrobothnia
+06,2026M08,0,160,Central Ostrobothnia
+06,2026M09,0,141,Central Ostrobothnia
+06,2026M10,0,143,Central Ostrobothnia
+06,2024M11,0,120,Kainuu
+06,2024M12,0,118,Kainuu
+06,2025M01,0,127,Kainuu
+06,2025M02,0,136,Kainuu
+06,2025M03,0,137,Kainuu
+06,2025M04,0,130,Kainuu
+06,2025M05,0,144,Kainuu
+06,2025M06,0,142,Kainuu
+06,2025M07,0,136,Kainuu
+06,2025M08,0,153,Kainuu
+06,2025M09,0,136,Kainuu
+06,2025M10,0,136,Kainuu
+06,2025M11,0,140,Kainuu
+06,2025M12,0,143,Kainuu
+06,2026M01,0,132,Kainuu
+06,2026M02,0,125,Kainuu
+06,2026M03,0,133,Kainuu
+06,2026M04,0,143,Kainuu
+06,2026M05,0,152,Kainuu
+06,2026M06,0,159,Kainuu
+06,2026M07,0,143,Kainuu
+06,2026M08,0,161,Kainuu
+06,2026M09,0,141,Kainuu
+06,2026M10,0,139,Kainuu
+06,2024M11,0,324,Kanta-Häme
+06,2024M12,0,352,Kanta-Häme
+06,2025M01,0,386,Kanta-Häme
+06,2025M02,0,370,Kanta-Häme
+06,2025M03,0,380,Kanta-Häme
+06,2025M04,0,387,Kanta-Häme
+06,2025M05,0,382,Kanta-Häme
+06,2025M06,0,395,Kanta-Häme
+06,2025M07,0,401,Kanta-Häme
+06,2025M08,0,405,Kanta-Häme
+06,2025M09,0,399,Kanta-Häme
+06,2025M10,5,387,Kanta-Häme
+06,2025M11,0,391,Kanta-Häme
+06,2025M12,0,419,Kanta-Häme
+06,2026M01,0,427,Kanta-Häme
+06,2026M02,0,418,Kanta-Häme
+06,2026M03,5,418,Kanta-Häme
+06,2026M04,5,400,Kanta-Häme
+06,2026M05,0,435,Kanta-Häme
+06,2026M06,10,435,Kanta-Häme
+06,2026M07,10,424,Kanta-Häme
+06,2026M08,0,433,Kanta-Häme
+06,2026M09,0,407,Kanta-Häme
+06,2026M10,0,411,Kanta-Häme
+06,2024M11,7,277,Kymenlaakso
+06,2024M12,0,298,Kymenlaakso
+06,2025M01,0,296,Kymenlaakso
+06,2025M02,5,281,Kymenlaakso
+06,2025M03,0,301,Kymenlaakso
+06,2025M04,0,295,Kymenlaakso
+06,2025M05,0,329,Kymenlaakso
+06,2025M06,0,324,Kymenlaakso
+06,2025M07,0,320,Kymenlaakso
+06,2025M08,0,336,Kymenlaakso
+06,2025M09,0,324,Kymenlaakso
+06,2025M10,0,315,Kymenlaakso
+06,2025M11,0,322,Kymenlaakso
+06,2025M12,0,341,Kymenlaakso
+06,2026M01,0,347,Kymenlaakso
+06,2026M02,0,336,Kymenlaakso
+06,2026M03,0,342,Kymenlaakso
+06,2026M04,0,334,Kymenlaakso
+06,2026M05,0,342,Kymenlaakso
+06,2026M06,0,344,Kymenlaakso
+06,2026M07,0,350,Kymenlaakso
+06,2026M08,0,366,Kymenlaakso
+06,2026M09,0,353,Kymenlaakso
+06,2026M10,0,338,Kymenlaakso
+06,2024M11,0,224,Lapland
+06,2024M12,0,224,Lapland
+06,2025M01,0,225,Lapland
+06,2025M02,0,232,Lapland
+06,2025M03,0,240,Lapland
+06,2025M04,0,241,Lapland
+06,2025M05,0,250,Lapland
+06,2025M06,0,260,Lapland
+06,2025M07,0,258,Lapland
+06,2025M08,0,265,Lapland
+06,2025M09,0,267,Lapland
+06,2025M10,0,272,Lapland
+06,2025M11,0,273,Lapland
+06,2025M12,0,296,Lapland
+06,2026M01,0,303,Lapland
+06,2026M02,0,284,Lapland
+06,2026M03,0,291,Lapland
+06,2026M04,0,306,Lapland
+06,2026M05,0,324,Lapland
+06,2026M06,0,342,Lapland
+06,2026M07,0,311,Lapland
+06,2026M08,0,336,Lapland
+06,2026M09,0,305,Lapland
+06,2026M10,0,291,Lapland
+06,2024M11,0,383,North Karelia
+06,2024M12,0,405,North Karelia
+06,2025M01,0,399,North Karelia
+06,2025M02,0,387,North Karelia
+06,2025M03,0,393,North Karelia
+06,2025M04,6,387,North Karelia
+06,2025M05,6,405,North Karelia
+06,2025M06,0,416,North Karelia
+06,2025M07,0,399,North Karelia
+06,2025M08,0,426,North Karelia
+06,2025M09,0,405,North Karelia
+06,2025M10,0,422,North Karelia
+06,2025M11,0,415,North Karelia
+06,2025M12,0,424,North Karelia
+06,2026M01,0,442,North Karelia
+06,2026M02,0,434,North Karelia
+06,2026M03,11,428,North Karelia
+06,2026M04,12,440,North Karelia
+06,2026M05,0,444,North Karelia
+06,2026M06,0,478,North Karelia
+06,2026M07,0,464,North Karelia
+06,2026M08,0,470,North Karelia
+06,2026M09,0,444,North Karelia
+06,2026M10,0,453,North Karelia
+06,2024M11,0,1119,North Ostrobothnia
+06,2024M12,0,1169,North Ostrobothnia
+06,2025M01,0,1227,North Ostrobothnia
+06,2025M02,15,1234,North Ostrobothnia
+06,2025M03,0,1245,North Ostrobothnia
+06,2025M04,0,1271,North Ostrobothnia
+06,2025M05,0,1306,North Ostrobothnia
+06,2025M06,6,1396,North Ostrobothnia
+06,2025M07,5,1346,North Ostrobothnia
+06,2025M08,0,1421,North Ostrobothnia
+06,2025M09,0,1388,North Ostrobothnia
+06,2025M10,0,1387,North Ostrobothnia
+06,2025M11,0,1423,North Ostrobothnia
+06,2025M12,0,1465,North Ostrobothnia
+06,2026M01,6,1519,North Ostrobothnia
+06,2026M02,5,1545,North Ostrobothnia
+06,2026M03,0,1558,North Ostrobothnia
+06,2026M04,0,1556,North Ostrobothnia
+06,2026M05,0,1636,North Ostrobothnia
+06,2026M06,0,1769,North Ostrobothnia
+06,2026M07,0,1705,North Ostrobothnia
+06,2026M08,0,1781,North Ostrobothnia
+06,2026M09,0,1707,North Ostrobothnia
+06,2026M10,0,1675,North Ostrobothnia
+06,2024M11,0,429,North Savo
+06,2024M12,0,445,North Savo
+06,2025M01,0,455,North Savo
+06,2025M02,12,436,North Savo
+06,2025M03,13,440,North Savo
+06,2025M04,11,446,North Savo
+06,2025M05,11,485,North Savo
+06,2025M06,12,501,North Savo
+06,2025M07,0,491,North Savo
+06,2025M08,5,508,North Savo
+06,2025M09,0,512,North Savo
+06,2025M10,0,523,North Savo
+06,2025M11,0,524,North Savo
+06,2025M12,7,563,North Savo
+06,2026M01,9,546,North Savo
+06,2026M02,15,518,North Savo
+06,2026M03,17,523,North Savo
+06,2026M04,11,522,North Savo
+06,2026M05,16,566,North Savo
+06,2026M06,0,581,North Savo
+06,2026M07,0,570,North Savo
+06,2026M08,0,579,North Savo
+06,2026M09,0,562,North Savo
+06,2026M10,0,587,North Savo
+06,2024M11,0,254,Ostrobothnia
+06,2024M12,0,279,Ostrobothnia
+06,2025M01,0,278,Ostrobothnia
+06,2025M02,5,268,Ostrobothnia
+06,2025M03,5,279,Ostrobothnia
+06,2025M04,0,279,Ostrobothnia
+06,2025M05,0,312,Ostrobothnia
+06,2025M06,0,317,Ostrobothnia
+06,2025M07,0,301,Ostrobothnia
+06,2025M08,0,314,Ostrobothnia
+06,2025M09,0,304,Ostrobothnia
+06,2025M10,0,305,Ostrobothnia
+06,2025M11,0,332,Ostrobothnia
+06,2025M12,0,363,Ostrobothnia
+06,2026M01,0,336,Ostrobothnia
+06,2026M02,0,288,Ostrobothnia
+06,2026M03,0,309,Ostrobothnia
+06,2026M04,0,306,Ostrobothnia
+06,2026M05,0,314,Ostrobothnia
+06,2026M06,0,314,Ostrobothnia
+06,2026M07,0,316,Ostrobothnia
+06,2026M08,0,324,Ostrobothnia
+06,2026M09,0,323,Ostrobothnia
+06,2026M10,0,329,Ostrobothnia
+06,2024M11,46,1633,Pirkanmaa
+06,2024M12,14,1724,Pirkanmaa
+06,2025M01,35,1744,Pirkanmaa
+06,2025M02,32,1748,Pirkanmaa
+06,2025M03,36,1800,Pirkanmaa
+06,2025M04,18,1795,Pirkanmaa
+06,2025M05,6,1861,Pirkanmaa
+06,2025M06,0,1949,Pirkanmaa
+06,2025M07,0,1972,Pirkanmaa
+06,2025M08,12,2066,Pirkanmaa
+06,2025M09,0,1975,Pirkanmaa
+06,2025M10,11,2013,Pirkanmaa
+06,2025M11,16,1977,Pirkanmaa
+06,2025M12,5,1968,Pirkanmaa
+06,2026M01,7,2074,Pirkanmaa
+06,2026M02,13,2021,Pirkanmaa
+06,2026M03,14,2031,Pirkanmaa
+06,2026M04,10,1980,Pirkanmaa
+06,2026M05,34,2090,Pirkanmaa
+06,2026M06,60,2121,Pirkanmaa
+06,2026M07,47,2155,Pirkanmaa
+06,2026M08,33,2191,Pirkanmaa
+06,2026M09,16,2057,Pirkanmaa
+06,2026M10,12,2055,Pirkanmaa
+06,2024M11,0,380,Päijät-Häme
+06,2024M12,0,400,Päijät-Häme
+06,2025M01,7,408,Päijät-Häme
+06,2025M02,0,388,Päijät-Häme
+06,2025M03,0,388,Päijät-Häme
+06,2025M04,0,387,Päijät-Häme
+06,2025M05,0,426,Päijät-Häme
+06,2025M06,0,447,Päijät-Häme
+06,2025M07,0,435,Päijät-Häme
+06,2025M08,0,453,Päijät-Häme
+06,2025M09,0,439,Päijät-Häme
+06,2025M10,0,461,Päijät-Häme
+06,2025M11,0,446,Päijät-Häme
+06,2025M12,0,468,Päijät-Häme
+06,2026M01,0,494,Päijät-Häme
+06,2026M02,0,480,Päijät-Häme
+06,2026M03,0,501,Päijät-Häme
+06,2026M04,0,496,Päijät-Häme
+06,2026M05,0,507,Päijät-Häme
+06,2026M06,0,510,Päijät-Häme
+06,2026M07,0,496,Päijät-Häme
+06,2026M08,0,540,Päijät-Häme
+06,2026M09,0,509,Päijät-Häme
+06,2026M10,0,526,Päijät-Häme
+06,2024M11,0,282,Satakunta
+06,2024M12,0,321,Satakunta
+06,2025M01,0,294,Satakunta
+06,2025M02,0,290,Satakunta
+06,2025M03,0,297,Satakunta
+06,2025M04,0,289,Satakunta
+06,2025M05,0,300,Satakunta
+06,2025M06,0,301,Satakunta
+06,2025M07,0,292,Satakunta
+06,2025M08,0,298,Satakunta
+06,2025M09,0,297,Satakunta
+06,2025M10,0,327,Satakunta
+06,2025M11,0,325,Satakunta
+06,2025M12,0,328,Satakunta
+06,2026M01,7,349,Satakunta
+06,2026M02,5,359,Satakunta
+06,2026M03,0,360,Satakunta
+06,2026M04,0,367,Satakunta
+06,2026M05,0,374,Satakunta
+06,2026M06,0,377,Satakunta
+06,2026M07,0,364,Satakunta
+06,2026M08,0,397,Satakunta
+06,2026M09,0,370,Satakunta
+06,2026M10,0,356,Satakunta
+06,2024M11,0,207,South Karelia
+06,2024M12,0,203,South Karelia
+06,2025M01,0,197,South Karelia
+06,2025M02,0,195,South Karelia
+06,2025M03,0,209,South Karelia
+06,2025M04,0,220,South Karelia
+06,2025M05,0,252,South Karelia
+06,2025M06,0,246,South Karelia
+06,2025M07,0,241,South Karelia
+06,2025M08,0,253,South Karelia
+06,2025M09,0,244,South Karelia
+06,2025M10,0,244,South Karelia
+06,2025M11,0,261,South Karelia
+06,2025M12,0,258,South Karelia
+06,2026M01,0,249,South Karelia
+06,2026M02,0,250,South Karelia
+06,2026M03,0,250,South Karelia
+06,2026M04,0,258,South Karelia
+06,2026M05,0,272,South Karelia
+06,2026M06,5,254,South Karelia
+06,2026M07,0,255,South Karelia
+06,2026M08,0,266,South Karelia
+06,2026M09,0,248,South Karelia
+06,2026M10,0,249,South Karelia
+06,2024M11,0,217,South Ostrobothnia
+06,2024M12,0,231,South Ostrobothnia
+06,2025M01,0,236,South Ostrobothnia
+06,2025M02,0,237,South Ostrobothnia
+06,2025M03,0,239,South Ostrobothnia
+06,2025M04,0,246,South Ostrobothnia
+06,2025M05,0,256,South Ostrobothnia
+06,2025M06,0,244,South Ostrobothnia
+06,2025M07,0,235,South Ostrobothnia
+06,2025M08,0,243,South Ostrobothnia
+06,2025M09,0,244,South Ostrobothnia
+06,2025M10,0,242,South Ostrobothnia
+06,2025M11,0,236,South Ostrobothnia
+06,2025M12,0,251,South Ostrobothnia
+06,2026M01,0,242,South Ostrobothnia
+06,2026M02,0,249,South Ostrobothnia
+06,2026M03,0,257,South Ostrobothnia
+06,2026M04,0,266,South Ostrobothnia
+06,2026M05,6,267,South Ostrobothnia
+06,2026M06,5,272,South Ostrobothnia
+06,2026M07,0,270,South Ostrobothnia
+06,2026M08,0,295,South Ostrobothnia
+06,2026M09,0,275,South Ostrobothnia
+06,2026M10,0,261,South Ostrobothnia
+06,2024M11,0,213,South Savo
+06,2024M12,0,233,South Savo
+06,2025M01,0,237,South Savo
+06,2025M02,0,221,South Savo
+06,2025M03,0,231,South Savo
+06,2025M04,0,214,South Savo
+06,2025M05,0,229,South Savo
+06,2025M06,0,233,South Savo
+06,2025M07,6,219,South Savo
+06,2025M08,0,229,South Savo
+06,2025M09,0,216,South Savo
+06,2025M10,0,229,South Savo
+06,2025M11,0,235,South Savo
+06,2025M12,0,263,South Savo
+06,2026M01,0,267,South Savo
+06,2026M02,0,270,South Savo
+06,2026M03,0,257,South Savo
+06,2026M04,0,244,South Savo
+06,2026M05,0,267,South Savo
+06,2026M06,0,259,South Savo
+06,2026M07,0,259,South Savo
+06,2026M08,0,267,South Savo
+06,2026M09,0,255,South Savo
+06,2026M10,0,264,South Savo
+06,2024M11,8,1060,Southwest Finland
+06,2024M12,6,1174,Southwest Finland
+06,2025M01,0,1172,Southwest Finland
+06,2025M02,15,1199,Southwest Finland
+06,2025M03,15,1247,Southwest Finland
+06,2025M04,6,1205,Southwest Finland
+06,2025M05,6,1242,Southwest Finland
+06,2025M06,0,1255,Southwest Finland
+06,2025M07,0,1231,Southwest Finland
+06,2025M08,0,1280,Southwest Finland
+06,2025M09,0,1288,Southwest Finland
+06,2025M10,0,1263,Southwest Finland
+06,2025M11,5,1261,Southwest Finland
+06,2025M12,0,1324,Southwest Finland
+06,2026M01,0,1340,Southwest Finland
+06,2026M02,0,1311,Southwest Finland
+06,2026M03,0,1337,Southwest Finland
+06,2026M04,0,1295,Southwest Finland
+06,2026M05,0,1366,Southwest Finland
+06,2026M06,0,1427,Southwest Finland
+06,2026M07,0,1378,Southwest Finland
+06,2026M08,5,1487,Southwest Finland
+06,2026M09,7,1417,Southwest Finland
+06,2026M10,6,1453,Southwest Finland
+06,2024M11,80,5621,Uusimaa
+06,2024M12,84,5884,Uusimaa
+06,2025M01,160,6211,Uusimaa
+06,2025M02,155,6218,Uusimaa
+06,2025M03,117,6412,Uusimaa
+06,2025M04,110,6362,Uusimaa
+06,2025M05,123,6537,Uusimaa
+06,2025M06,84,6700,Uusimaa
+06,2025M07,48,6679,Uusimaa
+06,2025M08,67,6933,Uusimaa
+06,2025M09,84,6896,Uusimaa
+06,2025M10,81,6988,Uusimaa
+06,2025M11,84,7068,Uusimaa
+06,2025M12,80,7142,Uusimaa
+06,2026M01,99,7560,Uusimaa
+06,2026M02,87,7443,Uusimaa
+06,2026M03,153,7567,Uusimaa
+06,2026M04,188,7522,Uusimaa
+06,2026M05,224,7729,Uusimaa
+06,2026M06,177,7991,Uusimaa
+06,2026M07,47,7796,Uusimaa
+06,2026M08,88,8155,Uusimaa
+06,2026M09,94,7972,Uusimaa
+06,2026M10,120,7848,Uusimaa
+06,2024M11,0,20,Åland
+06,2024M12,0,19,Åland
+06,2025M01,0,25,Åland
+06,2025M02,0,31,Åland
+06,2025M03,0,21,Åland
+06,2025M04,0,17,Åland
+06,2025M05,0,21,Åland
+06,2025M06,0,19,Åland
+06,2025M07,0,24,Åland
+06,2025M08,0,27,Åland
+06,2025M09,0,31,Åland
+06,2025M10,5,35,Åland
+06,2025M11,0,26,Åland
+06,2025M12,0,23,Åland
+06,2026M01,0,25,Åland
+06,2026M02,0,25,Åland
+06,2026M03,0,25,Åland
+06,2026M04,0,24,Åland
+06,2026M05,0,27,Åland
+06,2026M06,0,25,Åland
+06,2026M07,0,26,Åland
+06,2026M08,0,35,Åland
+06,2026M09,0,37,Åland
+06,2026M10,0,36,Åland
+07,2024M11,31,1481,Central Finland
+07,2024M12,27,1776,Central Finland
+07,2025M01,47,1572,Central Finland
+07,2025M02,52,1464,Central Finland
+07,2025M03,32,1563,Central Finland
+07,2025M04,17,1475,Central Finland
+07,2025M05,22,1508,Central Finland
+07,2025M06,5,1443,Central Finland
+07,2025M07,5,1412,Central Finland
+07,2025M08,7,1479,Central Finland
+07,2025M09,16,1531,Central Finland
+07,2025M10,14,1563,Central Finland
+07,2025M11,6,1558,Central Finland
+07,2025M12,0,1628,Central Finland
+07,2026M01,5,1679,Central Finland
+07,2026M02,5,1634,Central Finland
+07,2026M03,5,1697,Central Finland
+07,2026M04,5,1623,Central Finland
+07,2026M05,12,1639,Central Finland
+07,2026M06,36,1753,Central Finland
+07,2026M07,6,1700,Central Finland
+07,2026M08,5,1831,Central Finland
+07,2026M09,14,1726,Central Finland
+07,2026M10,8,1687,Central Finland
+07,2024M11,5,272,Central Ostrobothnia
+07,2024M12,155,290,Central Ostrobothnia
+07,2025M01,208,301,Central Ostrobothnia
+07,2025M02,206,284,Central Ostrobothnia
+07,2025M03,168,288,Central Ostrobothnia
+07,2025M04,0,306,Central Ostrobothnia
+07,2025M05,23,314,Central Ostrobothnia
+07,2025M06,12,286,Central Ostrobothnia
+07,2025M07,0,275,Central Ostrobothnia
+07,2025M08,0,297,Central Ostrobothnia
+07,2025M09,0,328,Central Ostrobothnia
+07,2025M10,0,339,Central Ostrobothnia
+07,2025M11,0,345,Central Ostrobothnia
+07,2025M12,10,375,Central Ostrobothnia
+07,2026M01,161,423,Central Ostrobothnia
+07,2026M02,172,393,Central Ostrobothnia
+07,2026M03,14,399,Central Ostrobothnia
+07,2026M04,0,391,Central Ostrobothnia
+07,2026M05,20,379,Central Ostrobothnia
+07,2026M06,20,369,Central Ostrobothnia
+07,2026M07,8,363,Central Ostrobothnia
+07,2026M08,6,395,Central Ostrobothnia
+07,2026M09,0,391,Central Ostrobothnia
+07,2026M10,0,414,Central Ostrobothnia
+07,2024M11,0,282,Kainuu
+07,2024M12,0,314,Kainuu
+07,2025M01,10,312,Kainuu
+07,2025M02,32,292,Kainuu
+07,2025M03,44,295,Kainuu
+07,2025M04,36,260,Kainuu
+07,2025M05,12,272,Kainuu
+07,2025M06,11,254,Kainuu
+07,2025M07,6,237,Kainuu
+07,2025M08,11,266,Kainuu
+07,2025M09,27,270,Kainuu
+07,2025M10,0,302,Kainuu
+07,2025M11,0,292,Kainuu
+07,2025M12,0,302,Kainuu
+07,2026M01,124,342,Kainuu
+07,2026M02,118,324,Kainuu
+07,2026M03,115,320,Kainuu
+07,2026M04,6,319,Kainuu
+07,2026M05,11,317,Kainuu
+07,2026M06,5,305,Kainuu
+07,2026M07,0,278,Kainuu
+07,2026M08,5,308,Kainuu
+07,2026M09,0,302,Kainuu
+07,2026M10,6,318,Kainuu
+07,2024M11,5,684,Kanta-Häme
+07,2024M12,43,769,Kanta-Häme
+07,2025M01,47,771,Kanta-Häme
+07,2025M02,57,743,Kanta-Häme
+07,2025M03,42,774,Kanta-Häme
+07,2025M04,13,716,Kanta-Häme
+07,2025M05,0,712,Kanta-Häme
+07,2025M06,10,689,Kanta-Häme
+07,2025M07,0,657,Kanta-Häme
+07,2025M08,0,695,Kanta-Häme
+07,2025M09,0,669,Kanta-Häme
+07,2025M10,5,693,Kanta-Häme
+07,2025M11,32,685,Kanta-Häme
+07,2025M12,125,716,Kanta-Häme
+07,2026M01,125,770,Kanta-Häme
+07,2026M02,125,728,Kanta-Häme
+07,2026M03,12,744,Kanta-Häme
+07,2026M04,19,688,Kanta-Häme
+07,2026M05,12,688,Kanta-Häme
+07,2026M06,12,670,Kanta-Häme
+07,2026M07,9,642,Kanta-Häme
+07,2026M08,12,697,Kanta-Häme
+07,2026M09,0,679,Kanta-Häme
+07,2026M10,0,706,Kanta-Häme
+07,2024M11,0,884,Kymenlaakso
+07,2024M12,6,1021,Kymenlaakso
+07,2025M01,17,1073,Kymenlaakso
+07,2025M02,25,1012,Kymenlaakso
+07,2025M03,24,1034,Kymenlaakso
+07,2025M04,13,1004,Kymenlaakso
+07,2025M05,36,1079,Kymenlaakso
+07,2025M06,18,985,Kymenlaakso
+07,2025M07,71,889,Kymenlaakso
+07,2025M08,105,972,Kymenlaakso
+07,2025M09,22,1009,Kymenlaakso
+07,2025M10,20,1083,Kymenlaakso
+07,2025M11,13,1084,Kymenlaakso
+07,2025M12,10,1198,Kymenlaakso
+07,2026M01,18,1105,Kymenlaakso
+07,2026M02,16,1042,Kymenlaakso
+07,2026M03,21,1060,Kymenlaakso
+07,2026M04,41,1022,Kymenlaakso
+07,2026M05,27,1005,Kymenlaakso
+07,2026M06,13,907,Kymenlaakso
+07,2026M07,13,893,Kymenlaakso
+07,2026M08,29,939,Kymenlaakso
+07,2026M09,32,946,Kymenlaakso
+07,2026M10,46,953,Kymenlaakso
+07,2024M11,74,772,Lapland
+07,2024M12,52,782,Lapland
+07,2025M01,576,834,Lapland
+07,2025M02,564,814,Lapland
+07,2025M03,533,813,Lapland
+07,2025M04,30,769,Lapland
+07,2025M05,36,760,Lapland
+07,2025M06,18,772,Lapland
+07,2025M07,11,695,Lapland
+07,2025M08,17,739,Lapland
+07,2025M09,9,706,Lapland
+07,2025M10,25,749,Lapland
+07,2025M11,14,797,Lapland
+07,2025M12,7,852,Lapland
+07,2026M01,392,869,Lapland
+07,2026M02,417,861,Lapland
+07,2026M03,36,862,Lapland
+07,2026M04,13,852,Lapland
+07,2026M05,6,813,Lapland
+07,2026M06,15,775,Lapland
+07,2026M07,13,751,Lapland
+07,2026M08,28,802,Lapland
+07,2026M09,20,789,Lapland
+07,2026M10,12,890,Lapland
+07,2024M11,0,759,North Karelia
+07,2024M12,0,842,North Karelia
+07,2025M01,6,862,North Karelia
+07,2025M02,24,856,North Karelia
+07,2025M03,43,874,North Karelia
+07,2025M04,5,882,North Karelia
+07,2025M05,21,844,North Karelia
+07,2025M06,19,817,North Karelia
+07,2025M07,17,762,North Karelia
+07,2025M08,11,790,North Karelia
+07,2025M09,5,786,North Karelia
+07,2025M10,15,797,North Karelia
+07,2025M11,5,869,North Karelia
+07,2025M12,0,898,North Karelia
+07,2026M01,0,905,North Karelia
+07,2026M02,14,901,North Karelia
+07,2026M03,19,907,North Karelia
+07,2026M04,20,886,North Karelia
+07,2026M05,5,832,North Karelia
+07,2026M06,0,813,North Karelia
+07,2026M07,0,866,North Karelia
+07,2026M08,6,897,North Karelia
+07,2026M09,0,773,North Karelia
+07,2026M10,0,812,North Karelia
+07,2024M11,47,2506,North Ostrobothnia
+07,2024M12,35,2721,North Ostrobothnia
+07,2025M01,110,2874,North Ostrobothnia
+07,2025M02,178,2774,North Ostrobothnia
+07,2025M03,147,2759,North Ostrobothnia
+07,2025M04,127,2653,North Ostrobothnia
+07,2025M05,118,2671,North Ostrobothnia
+07,2025M06,84,2625,North Ostrobothnia
+07,2025M07,51,2478,North Ostrobothnia
+07,2025M08,63,2595,North Ostrobothnia
+07,2025M09,79,2584,North Ostrobothnia
+07,2025M10,23,2680,North Ostrobothnia
+07,2025M11,20,2713,North Ostrobothnia
+07,2025M12,425,2773,North Ostrobothnia
+07,2026M01,476,2901,North Ostrobothnia
+07,2026M02,523,2871,North Ostrobothnia
+07,2026M03,91,2813,North Ostrobothnia
+07,2026M04,55,2674,North Ostrobothnia
+07,2026M05,34,2595,North Ostrobothnia
+07,2026M06,57,2559,North Ostrobothnia
+07,2026M07,41,2479,North Ostrobothnia
+07,2026M08,49,2605,North Ostrobothnia
+07,2026M09,69,2505,North Ostrobothnia
+07,2026M10,95,2607,North Ostrobothnia
+07,2024M11,5,1370,North Savo
+07,2024M12,55,1439,North Savo
+07,2025M01,81,1383,North Savo
+07,2025M02,104,1346,North Savo
+07,2025M03,107,1353,North Savo
+07,2025M04,43,1336,North Savo
+07,2025M05,36,1320,North Savo
+07,2025M06,38,1367,North Savo
+07,2025M07,21,1229,North Savo
+07,2025M08,23,1359,North Savo
+07,2025M09,20,1304,North Savo
+07,2025M10,5,1352,North Savo
+07,2025M11,5,1361,North Savo
+07,2025M12,56,1536,North Savo
+07,2026M01,67,1591,North Savo
+07,2026M02,78,1524,North Savo
+07,2026M03,23,1461,North Savo
+07,2026M04,29,1361,North Savo
+07,2026M05,31,1356,North Savo
+07,2026M06,11,1284,North Savo
+07,2026M07,30,1283,North Savo
+07,2026M08,39,1358,North Savo
+07,2026M09,6,1319,North Savo
+07,2026M10,14,1318,North Savo
+07,2024M11,19,562,Ostrobothnia
+07,2024M12,31,652,Ostrobothnia
+07,2025M01,65,640,Ostrobothnia
+07,2025M02,78,598,Ostrobothnia
+07,2025M03,63,579,Ostrobothnia
+07,2025M04,34,534,Ostrobothnia
+07,2025M05,29,745,Ostrobothnia
+07,2025M06,16,731,Ostrobothnia
+07,2025M07,0,540,Ostrobothnia
+07,2025M08,16,634,Ostrobothnia
+07,2025M09,12,899,Ostrobothnia
+07,2025M10,11,872,Ostrobothnia
+07,2025M11,22,1031,Ostrobothnia
+07,2025M12,32,1163,Ostrobothnia
+07,2026M01,22,959,Ostrobothnia
+07,2026M02,34,650,Ostrobothnia
+07,2026M03,41,638,Ostrobothnia
+07,2026M04,30,587,Ostrobothnia
+07,2026M05,56,565,Ostrobothnia
+07,2026M06,35,552,Ostrobothnia
+07,2026M07,27,534,Ostrobothnia
+07,2026M08,48,595,Ostrobothnia
+07,2026M09,52,561,Ostrobothnia
+07,2026M10,49,896,Ostrobothnia
+07,2024M11,106,3536,Pirkanmaa
+07,2024M12,113,3766,Pirkanmaa
+07,2025M01,222,3733,Pirkanmaa
+07,2025M02,265,3530,Pirkanmaa
+07,2025M03,239,3519,Pirkanmaa
+07,2025M04,201,3366,Pirkanmaa
+07,2025M05,216,3401,Pirkanmaa
+07,2025M06,148,3402,Pirkanmaa
+07,2025M07,86,3308,Pirkanmaa
+07,2025M08,68,3489,Pirkanmaa
+07,2025M09,57,3421,Pirkanmaa
+07,2025M10,68,3444,Pirkanmaa
+07,2025M11,77,3536,Pirkanmaa
+07,2025M12,95,3594,Pirkanmaa
+07,2026M01,152,3801,Pirkanmaa
+07,2026M02,163,3676,Pirkanmaa
+07,2026M03,151,3700,Pirkanmaa
+07,2026M04,112,3486,Pirkanmaa
+07,2026M05,118,3459,Pirkanmaa
+07,2026M06,129,3634,Pirkanmaa
+07,2026M07,123,3671,Pirkanmaa
+07,2026M08,163,3541,Pirkanmaa
+07,2026M09,106,3407,Pirkanmaa
+07,2026M10,133,3436,Pirkanmaa
+07,2024M11,0,1112,Päijät-Häme
+07,2024M12,11,1270,Päijät-Häme
+07,2025M01,12,1234,Päijät-Häme
+07,2025M02,22,1231,Päijät-Häme
+07,2025M03,14,1219,Päijät-Häme
+07,2025M04,0,1118,Päijät-Häme
+07,2025M05,14,1115,Päijät-Häme
+07,2025M06,12,1076,Päijät-Häme
+07,2025M07,5,1049,Päijät-Häme
+07,2025M08,6,1119,Päijät-Häme
+07,2025M09,5,1094,Päijät-Häme
+07,2025M10,15,1180,Päijät-Häme
+07,2025M11,22,1177,Päijät-Häme
+07,2025M12,14,1216,Päijät-Häme
+07,2026M01,20,1317,Päijät-Häme
+07,2026M02,12,1302,Päijät-Häme
+07,2026M03,23,1340,Päijät-Häme
+07,2026M04,8,1260,Päijät-Häme
+07,2026M05,14,1220,Päijät-Häme
+07,2026M06,11,1211,Päijät-Häme
+07,2026M07,16,1181,Päijät-Häme
+07,2026M08,23,1200,Päijät-Häme
+07,2026M09,28,1170,Päijät-Häme
+07,2026M10,44,1182,Päijät-Häme
+07,2024M11,95,1012,Satakunta
+07,2024M12,122,1029,Satakunta
+07,2025M01,219,1016,Satakunta
+07,2025M02,253,975,Satakunta
+07,2025M03,99,980,Satakunta
+07,2025M04,36,999,Satakunta
+07,2025M05,45,1007,Satakunta
+07,2025M06,12,1036,Satakunta
+07,2025M07,0,964,Satakunta
+07,2025M08,5,1036,Satakunta
+07,2025M09,24,1073,Satakunta
+07,2025M10,5,1070,Satakunta
+07,2025M11,25,1059,Satakunta
+07,2025M12,147,1099,Satakunta
+07,2026M01,190,1128,Satakunta
+07,2026M02,165,1106,Satakunta
+07,2026M03,55,1101,Satakunta
+07,2026M04,45,1075,Satakunta
+07,2026M05,22,1012,Satakunta
+07,2026M06,59,998,Satakunta
+07,2026M07,44,959,Satakunta
+07,2026M08,47,1014,Satakunta
+07,2026M09,45,1045,Satakunta
+07,2026M10,47,1042,Satakunta
+07,2024M11,0,796,South Karelia
+07,2024M12,29,796,South Karelia
+07,2025M01,34,744,South Karelia
+07,2025M02,43,705,South Karelia
+07,2025M03,18,706,South Karelia
+07,2025M04,18,732,South Karelia
+07,2025M05,24,729,South Karelia
+07,2025M06,7,721,South Karelia
+07,2025M07,0,820,South Karelia
+07,2025M08,0,925,South Karelia
+07,2025M09,0,970,South Karelia
+07,2025M10,0,993,South Karelia
+07,2025M11,0,943,South Karelia
+07,2025M12,6,917,South Karelia
+07,2026M01,0,909,South Karelia
+07,2026M02,0,857,South Karelia
+07,2026M03,0,898,South Karelia
+07,2026M04,0,894,South Karelia
+07,2026M05,0,867,South Karelia
+07,2026M06,0,805,South Karelia
+07,2026M07,22,796,South Karelia
+07,2026M08,28,902,South Karelia
+07,2026M09,26,923,South Karelia
+07,2026M10,13,824,South Karelia
+07,2024M11,13,515,South Ostrobothnia
+07,2024M12,6,599,South Ostrobothnia
+07,2025M01,17,646,South Ostrobothnia
+07,2025M02,18,651,South Ostrobothnia
+07,2025M03,7,679,South Ostrobothnia
+07,2025M04,5,630,South Ostrobothnia
+07,2025M05,11,606,South Ostrobothnia
+07,2025M06,0,578,South Ostrobothnia
+07,2025M07,0,540,South Ostrobothnia
+07,2025M08,11,569,South Ostrobothnia
+07,2025M09,12,621,South Ostrobothnia
+07,2025M10,6,642,South Ostrobothnia
+07,2025M11,0,619,South Ostrobothnia
+07,2025M12,0,671,South Ostrobothnia
+07,2026M01,0,715,South Ostrobothnia
+07,2026M02,10,663,South Ostrobothnia
+07,2026M03,17,688,South Ostrobothnia
+07,2026M04,11,624,South Ostrobothnia
+07,2026M05,27,591,South Ostrobothnia
+07,2026M06,6,582,South Ostrobothnia
+07,2026M07,0,585,South Ostrobothnia
+07,2026M08,8,603,South Ostrobothnia
+07,2026M09,5,575,South Ostrobothnia
+07,2026M10,33,607,South Ostrobothnia
+07,2024M11,0,407,South Savo
+07,2024M12,0,435,South Savo
+07,2025M01,17,472,South Savo
+07,2025M02,33,454,South Savo
+07,2025M03,24,462,South Savo
+07,2025M04,18,442,South Savo
+07,2025M05,10,403,South Savo
+07,2025M06,10,382,South Savo
+07,2025M07,5,366,South Savo
+07,2025M08,0,393,South Savo
+07,2025M09,0,394,South Savo
+07,2025M10,7,412,South Savo
+07,2025M11,5,467,South Savo
+07,2025M12,0,513,South Savo
+07,2026M01,0,511,South Savo
+07,2026M02,16,489,South Savo
+07,2026M03,6,468,South Savo
+07,2026M04,0,450,South Savo
+07,2026M05,0,464,South Savo
+07,2026M06,0,418,South Savo
+07,2026M07,0,376,South Savo
+07,2026M08,0,411,South Savo
+07,2026M09,12,401,South Savo
+07,2026M10,0,404,South Savo
+07,2024M11,93,2351,Southwest Finland
+07,2024M12,126,2730,Southwest Finland
+07,2025M01,172,2854,Southwest Finland
+07,2025M02,160,2820,Southwest Finland
+07,2025M03,171,2708,Southwest Finland
+07,2025M04,119,2657,Southwest Finland
+07,2025M05,121,2717,Southwest Finland
+07,2025M06,85,2654,Southwest Finland
+07,2025M07,47,2558,Southwest Finland
+07,2025M08,49,2683,Southwest Finland
+07,2025M09,81,2644,Southwest Finland
+07,2025M10,83,2690,Southwest Finland
+07,2025M11,70,2704,Southwest Finland
+07,2025M12,100,2853,Southwest Finland
+07,2026M01,151,2911,Southwest Finland
+07,2026M02,144,2829,Southwest Finland
+07,2026M03,78,2844,Southwest Finland
+07,2026M04,97,2770,Southwest Finland
+07,2026M05,96,2793,Southwest Finland
+07,2026M06,101,2760,Southwest Finland
+07,2026M07,61,2681,Southwest Finland
+07,2026M08,64,2844,Southwest Finland
+07,2026M09,107,2789,Southwest Finland
+07,2026M10,113,2807,Southwest Finland
+07,2024M11,294,8781,Uusimaa
+07,2024M12,331,9261,Uusimaa
+07,2025M01,612,9818,Uusimaa
+07,2025M02,640,9899,Uusimaa
+07,2025M03,509,10072,Uusimaa
+07,2025M04,440,9858,Uusimaa
+07,2025M05,497,9822,Uusimaa
+07,2025M06,347,9866,Uusimaa
+07,2025M07,214,9650,Uusimaa
+07,2025M08,248,10214,Uusimaa
+07,2025M09,262,10185,Uusimaa
+07,2025M10,294,10453,Uusimaa
+07,2025M11,362,10561,Uusimaa
+07,2025M12,345,10669,Uusimaa
+07,2026M01,387,11019,Uusimaa
+07,2026M02,434,10780,Uusimaa
+07,2026M03,405,10853,Uusimaa
+07,2026M04,421,10500,Uusimaa
+07,2026M05,434,10510,Uusimaa
+07,2026M06,406,10550,Uusimaa
+07,2026M07,371,10246,Uusimaa
+07,2026M08,397,10737,Uusimaa
+07,2026M09,447,10429,Uusimaa
+07,2026M10,493,10474,Uusimaa
+07,2024M11,36,20,Åland
+07,2024M12,31,20,Åland
+07,2025M01,42,19,Åland
+07,2025M02,15,17,Åland
+07,2025M03,15,22,Åland
+07,2025M04,16,21,Åland
+07,2025M05,0,24,Åland
+07,2025M06,0,21,Åland
+07,2025M07,0,20,Åland
+07,2025M08,0,25,Åland
+07,2025M09,0,20,Åland
+07,2025M10,0,18,Åland
+07,2025M11,0,22,Åland
+07,2025M12,0,16,Åland
+07,2026M01,0,20,Åland
+07,2026M02,0,25,Åland
+07,2026M03,0,21,Åland
+07,2026M04,0,28,Åland
+07,2026M05,0,16,Åland
+07,2026M06,0,17,Åland
+07,2026M07,0,16,Åland
+07,2026M08,0,29,Åland
+07,2026M09,0,26,Åland
+07,2026M10,0,27,Åland
+08,2024M11,0,578,Central Finland
+08,2024M12,0,603,Central Finland
+08,2025M01,5,605,Central Finland
+08,2025M02,18,601,Central Finland
+08,2025M03,27,596,Central Finland
+08,2025M04,22,581,Central Finland
+08,2025M05,16,531,Central Finland
+08,2025M06,0,467,Central Finland
+08,2025M07,0,454,Central Finland
+08,2025M08,0,450,Central Finland
+08,2025M09,0,423,Central Finland
+08,2025M10,0,445,Central Finland
+08,2025M11,0,485,Central Finland
+08,2025M12,0,486,Central Finland
+08,2026M01,8,494,Central Finland
+08,2026M02,9,487,Central Finland
+08,2026M03,8,486,Central Finland
+08,2026M04,8,481,Central Finland
+08,2026M05,0,435,Central Finland
+08,2026M06,0,393,Central Finland
+08,2026M07,0,374,Central Finland
+08,2026M08,0,386,Central Finland
+08,2026M09,0,358,Central Finland
+08,2026M10,0,367,Central Finland
+08,2024M11,0,171,Central Ostrobothnia
+08,2024M12,0,176,Central Ostrobothnia
+08,2025M01,22,169,Central Ostrobothnia
+08,2025M02,25,164,Central Ostrobothnia
+08,2025M03,13,165,Central Ostrobothnia
+08,2025M04,5,163,Central Ostrobothnia
+08,2025M05,0,155,Central Ostrobothnia
+08,2025M06,0,136,Central Ostrobothnia
+08,2025M07,0,128,Central Ostrobothnia
+08,2025M08,0,138,Central Ostrobothnia
+08,2025M09,0,136,Central Ostrobothnia
+08,2025M10,0,136,Central Ostrobothnia
+08,2025M11,0,141,Central Ostrobothnia
+08,2025M12,0,142,Central Ostrobothnia
+08,2026M01,0,138,Central Ostrobothnia
+08,2026M02,0,137,Central Ostrobothnia
+08,2026M03,0,136,Central Ostrobothnia
+08,2026M04,0,135,Central Ostrobothnia
+08,2026M05,0,126,Central Ostrobothnia
+08,2026M06,0,106,Central Ostrobothnia
+08,2026M07,0,103,Central Ostrobothnia
+08,2026M08,0,107,Central Ostrobothnia
+08,2026M09,0,107,Central Ostrobothnia
+08,2026M10,0,111,Central Ostrobothnia
+08,2024M11,0,249,Kainuu
+08,2024M12,0,245,Kainuu
+08,2025M01,83,247,Kainuu
+08,2025M02,89,241,Kainuu
+08,2025M03,13,238,Kainuu
+08,2025M04,10,235,Kainuu
+08,2025M05,0,201,Kainuu
+08,2025M06,0,166,Kainuu
+08,2025M07,0,153,Kainuu
+08,2025M08,0,145,Kainuu
+08,2025M09,0,148,Kainuu
+08,2025M10,0,160,Kainuu
+08,2025M11,0,173,Kainuu
+08,2025M12,0,179,Kainuu
+08,2026M01,11,172,Kainuu
+08,2026M02,8,165,Kainuu
+08,2026M03,0,155,Kainuu
+08,2026M04,0,170,Kainuu
+08,2026M05,0,148,Kainuu
+08,2026M06,0,117,Kainuu
+08,2026M07,0,111,Kainuu
+08,2026M08,0,111,Kainuu
+08,2026M09,0,109,Kainuu
+08,2026M10,0,123,Kainuu
+08,2024M11,0,381,Kanta-Häme
+08,2024M12,0,392,Kanta-Häme
+08,2025M01,72,407,Kanta-Häme
+08,2025M02,106,388,Kanta-Häme
+08,2025M03,46,388,Kanta-Häme
+08,2025M04,50,358,Kanta-Häme
+08,2025M05,6,310,Kanta-Häme
+08,2025M06,0,290,Kanta-Häme
+08,2025M07,0,275,Kanta-Häme
+08,2025M08,0,272,Kanta-Häme
+08,2025M09,0,262,Kanta-Häme
+08,2025M10,0,261,Kanta-Häme
+08,2025M11,0,299,Kanta-Häme
+08,2025M12,0,310,Kanta-Häme
+08,2026M01,14,313,Kanta-Häme
+08,2026M02,37,301,Kanta-Häme
+08,2026M03,23,296,Kanta-Häme
+08,2026M04,7,269,Kanta-Häme
+08,2026M05,0,243,Kanta-Häme
+08,2026M06,0,214,Kanta-Häme
+08,2026M07,0,207,Kanta-Häme
+08,2026M08,0,223,Kanta-Häme
+08,2026M09,0,208,Kanta-Häme
+08,2026M10,0,222,Kanta-Häme
+08,2024M11,0,297,Kymenlaakso
+08,2024M12,0,306,Kymenlaakso
+08,2025M01,89,308,Kymenlaakso
+08,2025M02,101,289,Kymenlaakso
+08,2025M03,81,282,Kymenlaakso
+08,2025M04,5,278,Kymenlaakso
+08,2025M05,6,228,Kymenlaakso
+08,2025M06,0,214,Kymenlaakso
+08,2025M07,0,204,Kymenlaakso
+08,2025M08,0,211,Kymenlaakso
+08,2025M09,0,194,Kymenlaakso
+08,2025M10,0,199,Kymenlaakso
+08,2025M11,0,216,Kymenlaakso
+08,2025M12,0,228,Kymenlaakso
+08,2026M01,61,232,Kymenlaakso
+08,2026M02,65,228,Kymenlaakso
+08,2026M03,69,229,Kymenlaakso
+08,2026M04,0,227,Kymenlaakso
+08,2026M05,0,211,Kymenlaakso
+08,2026M06,0,178,Kymenlaakso
+08,2026M07,0,169,Kymenlaakso
+08,2026M08,0,180,Kymenlaakso
+08,2026M09,0,176,Kymenlaakso
+08,2026M10,0,175,Kymenlaakso
+08,2024M11,0,462,Lapland
+08,2024M12,5,480,Lapland
+08,2025M01,103,471,Lapland
+08,2025M02,170,455,Lapland
+08,2025M03,81,443,Lapland
+08,2025M04,59,440,Lapland
+08,2025M05,9,416,Lapland
+08,2025M06,0,382,Lapland
+08,2025M07,0,346,Lapland
+08,2025M08,0,344,Lapland
+08,2025M09,0,338,Lapland
+08,2025M10,0,341,Lapland
+08,2025M11,0,354,Lapland
+08,2025M12,0,344,Lapland
+08,2026M01,0,339,Lapland
+08,2026M02,22,328,Lapland
+08,2026M03,22,342,Lapland
+08,2026M04,0,334,Lapland
+08,2026M05,0,332,Lapland
+08,2026M06,0,256,Lapland
+08,2026M07,0,246,Lapland
+08,2026M08,0,253,Lapland
+08,2026M09,0,260,Lapland
+08,2026M10,0,265,Lapland
+08,2024M11,0,517,North Karelia
+08,2024M12,0,547,North Karelia
+08,2025M01,69,533,North Karelia
+08,2025M02,103,533,North Karelia
+08,2025M03,91,532,North Karelia
+08,2025M04,21,525,North Karelia
+08,2025M05,25,502,North Karelia
+08,2025M06,6,454,North Karelia
+08,2025M07,0,427,North Karelia
+08,2025M08,0,444,North Karelia
+08,2025M09,0,417,North Karelia
+08,2025M10,0,421,North Karelia
+08,2025M11,0,433,North Karelia
+08,2025M12,0,428,North Karelia
+08,2026M01,63,439,North Karelia
+08,2026M02,75,437,North Karelia
+08,2026M03,68,432,North Karelia
+08,2026M04,0,441,North Karelia
+08,2026M05,0,396,North Karelia
+08,2026M06,0,366,North Karelia
+08,2026M07,0,365,North Karelia
+08,2026M08,0,380,North Karelia
+08,2026M09,0,370,North Karelia
+08,2026M10,0,378,North Karelia
+08,2024M11,100,806,North Ostrobothnia
+08,2024M12,22,803,North Ostrobothnia
+08,2025M01,124,810,North Ostrobothnia
+08,2025M02,174,794,North Ostrobothnia
+08,2025M03,197,770,North Ostrobothnia
+08,2025M04,199,760,North Ostrobothnia
+08,2025M05,117,718,North Ostrobothnia
+08,2025M06,50,644,North Ostrobothnia
+08,2025M07,25,604,North Ostrobothnia
+08,2025M08,16,624,North Ostrobothnia
+08,2025M09,20,603,North Ostrobothnia
+08,2025M10,15,648,North Ostrobothnia
+08,2025M11,41,660,North Ostrobothnia
+08,2025M12,58,659,North Ostrobothnia
+08,2026M01,98,674,North Ostrobothnia
+08,2026M02,134,680,North Ostrobothnia
+08,2026M03,88,672,North Ostrobothnia
+08,2026M04,67,649,North Ostrobothnia
+08,2026M05,32,588,North Ostrobothnia
+08,2026M06,17,533,North Ostrobothnia
+08,2026M07,10,505,North Ostrobothnia
+08,2026M08,0,523,North Ostrobothnia
+08,2026M09,0,523,North Ostrobothnia
+08,2026M10,0,540,North Ostrobothnia
+08,2024M11,6,651,North Savo
+08,2024M12,13,690,North Savo
+08,2025M01,65,671,North Savo
+08,2025M02,116,659,North Savo
+08,2025M03,107,640,North Savo
+08,2025M04,55,642,North Savo
+08,2025M05,38,584,North Savo
+08,2025M06,9,514,North Savo
+08,2025M07,5,491,North Savo
+08,2025M08,0,505,North Savo
+08,2025M09,5,505,North Savo
+08,2025M10,0,504,North Savo
+08,2025M11,5,537,North Savo
+08,2025M12,0,552,North Savo
+08,2026M01,38,563,North Savo
+08,2026M02,88,551,North Savo
+08,2026M03,66,546,North Savo
+08,2026M04,12,530,North Savo
+08,2026M05,9,491,North Savo
+08,2026M06,5,442,North Savo
+08,2026M07,0,423,North Savo
+08,2026M08,0,429,North Savo
+08,2026M09,0,411,North Savo
+08,2026M10,0,433,North Savo
+08,2024M11,0,497,Ostrobothnia
+08,2024M12,6,505,Ostrobothnia
+08,2025M01,179,507,Ostrobothnia
+08,2025M02,229,473,Ostrobothnia
+08,2025M03,142,463,Ostrobothnia
+08,2025M04,49,458,Ostrobothnia
+08,2025M05,49,444,Ostrobothnia
+08,2025M06,0,410,Ostrobothnia
+08,2025M07,0,388,Ostrobothnia
+08,2025M08,0,407,Ostrobothnia
+08,2025M09,0,380,Ostrobothnia
+08,2025M10,0,382,Ostrobothnia
+08,2025M11,0,398,Ostrobothnia
+08,2025M12,0,374,Ostrobothnia
+08,2026M01,86,389,Ostrobothnia
+08,2026M02,81,374,Ostrobothnia
+08,2026M03,0,357,Ostrobothnia
+08,2026M04,0,340,Ostrobothnia
+08,2026M05,0,345,Ostrobothnia
+08,2026M06,0,307,Ostrobothnia
+08,2026M07,0,294,Ostrobothnia
+08,2026M08,6,307,Ostrobothnia
+08,2026M09,0,295,Ostrobothnia
+08,2026M10,0,287,Ostrobothnia
+08,2024M11,15,849,Pirkanmaa
+08,2024M12,15,851,Pirkanmaa
+08,2025M01,234,852,Pirkanmaa
+08,2025M02,262,832,Pirkanmaa
+08,2025M03,133,828,Pirkanmaa
+08,2025M04,62,810,Pirkanmaa
+08,2025M05,54,707,Pirkanmaa
+08,2025M06,25,657,Pirkanmaa
+08,2025M07,10,622,Pirkanmaa
+08,2025M08,5,621,Pirkanmaa
+08,2025M09,0,616,Pirkanmaa
+08,2025M10,5,651,Pirkanmaa
+08,2025M11,6,674,Pirkanmaa
+08,2025M12,7,668,Pirkanmaa
+08,2026M01,131,689,Pirkanmaa
+08,2026M02,169,675,Pirkanmaa
+08,2026M03,75,669,Pirkanmaa
+08,2026M04,26,637,Pirkanmaa
+08,2026M05,28,581,Pirkanmaa
+08,2026M06,12,532,Pirkanmaa
+08,2026M07,0,511,Pirkanmaa
+08,2026M08,0,510,Pirkanmaa
+08,2026M09,0,503,Pirkanmaa
+08,2026M10,0,538,Pirkanmaa
+08,2024M11,0,370,Päijät-Häme
+08,2024M12,105,380,Päijät-Häme
+08,2025M01,201,393,Päijät-Häme
+08,2025M02,211,385,Päijät-Häme
+08,2025M03,79,387,Päijät-Häme
+08,2025M04,24,376,Päijät-Häme
+08,2025M05,0,321,Päijät-Häme
+08,2025M06,8,281,Päijät-Häme
+08,2025M07,0,270,Päijät-Häme
+08,2025M08,0,262,Päijät-Häme
+08,2025M09,0,248,Päijät-Häme
+08,2025M10,0,260,Päijät-Häme
+08,2025M11,0,267,Päijät-Häme
+08,2025M12,0,278,Päijät-Häme
+08,2026M01,0,290,Päijät-Häme
+08,2026M02,20,293,Päijät-Häme
+08,2026M03,19,286,Päijät-Häme
+08,2026M04,0,287,Päijät-Häme
+08,2026M05,0,249,Päijät-Häme
+08,2026M06,0,238,Päijät-Häme
+08,2026M07,0,217,Päijät-Häme
+08,2026M08,0,225,Päijät-Häme
+08,2026M09,0,223,Päijät-Häme
+08,2026M10,0,242,Päijät-Häme
+08,2024M11,6,417,Satakunta
+08,2024M12,0,414,Satakunta
+08,2025M01,114,410,Satakunta
+08,2025M02,166,394,Satakunta
+08,2025M03,122,399,Satakunta
+08,2025M04,60,375,Satakunta
+08,2025M05,47,326,Satakunta
+08,2025M06,41,301,Satakunta
+08,2025M07,41,285,Satakunta
+08,2025M08,0,298,Satakunta
+08,2025M09,0,285,Satakunta
+08,2025M10,0,328,Satakunta
+08,2025M11,6,337,Satakunta
+08,2025M12,5,329,Satakunta
+08,2026M01,56,338,Satakunta
+08,2026M02,74,325,Satakunta
+08,2026M03,23,320,Satakunta
+08,2026M04,0,319,Satakunta
+08,2026M05,0,282,Satakunta
+08,2026M06,10,251,Satakunta
+08,2026M07,10,252,Satakunta
+08,2026M08,0,260,Satakunta
+08,2026M09,0,250,Satakunta
+08,2026M10,0,277,Satakunta
+08,2024M11,0,254,South Karelia
+08,2024M12,0,282,South Karelia
+08,2025M01,42,285,South Karelia
+08,2025M02,79,279,South Karelia
+08,2025M03,73,273,South Karelia
+08,2025M04,67,265,South Karelia
+08,2025M05,29,198,South Karelia
+08,2025M06,7,158,South Karelia
+08,2025M07,0,157,South Karelia
+08,2025M08,0,161,South Karelia
+08,2025M09,0,168,South Karelia
+08,2025M10,0,167,South Karelia
+08,2025M11,0,190,South Karelia
+08,2025M12,0,190,South Karelia
+08,2026M01,72,195,South Karelia
+08,2026M02,127,198,South Karelia
+08,2026M03,48,196,South Karelia
+08,2026M04,5,184,South Karelia
+08,2026M05,0,163,South Karelia
+08,2026M06,0,132,South Karelia
+08,2026M07,0,119,South Karelia
+08,2026M08,0,118,South Karelia
+08,2026M09,0,114,South Karelia
+08,2026M10,0,89,South Karelia
+08,2024M11,0,464,South Ostrobothnia
+08,2024M12,7,487,South Ostrobothnia
+08,2025M01,98,490,South Ostrobothnia
+08,2025M02,275,477,South Ostrobothnia
+08,2025M03,267,456,South Ostrobothnia
+08,2025M04,53,440,South Ostrobothnia
+08,2025M05,39,372,South Ostrobothnia
+08,2025M06,0,349,South Ostrobothnia
+08,2025M07,0,335,South Ostrobothnia
+08,2025M08,0,347,South Ostrobothnia
+08,2025M09,5,336,South Ostrobothnia
+08,2025M10,7,363,South Ostrobothnia
+08,2025M11,6,381,South Ostrobothnia
+08,2025M12,6,361,South Ostrobothnia
+08,2026M01,53,380,South Ostrobothnia
+08,2026M02,139,359,South Ostrobothnia
+08,2026M03,157,362,South Ostrobothnia
+08,2026M04,0,353,South Ostrobothnia
+08,2026M05,5,321,South Ostrobothnia
+08,2026M06,6,293,South Ostrobothnia
+08,2026M07,0,281,South Ostrobothnia
+08,2026M08,0,301,South Ostrobothnia
+08,2026M09,5,275,South Ostrobothnia
+08,2026M10,0,311,South Ostrobothnia
+08,2024M11,17,324,South Savo
+08,2024M12,25,338,South Savo
+08,2025M01,141,340,South Savo
+08,2025M02,161,339,South Savo
+08,2025M03,150,339,South Savo
+08,2025M04,39,330,South Savo
+08,2025M05,13,277,South Savo
+08,2025M06,6,231,South Savo
+08,2025M07,5,224,South Savo
+08,2025M08,5,234,South Savo
+08,2025M09,7,221,South Savo
+08,2025M10,5,247,South Savo
+08,2025M11,5,254,South Savo
+08,2025M12,25,282,South Savo
+08,2026M01,59,285,South Savo
+08,2026M02,59,283,South Savo
+08,2026M03,41,279,South Savo
+08,2026M04,5,271,South Savo
+08,2026M05,5,224,South Savo
+08,2026M06,5,208,South Savo
+08,2026M07,5,202,South Savo
+08,2026M08,0,202,South Savo
+08,2026M09,0,205,South Savo
+08,2026M10,0,232,South Savo
+08,2024M11,20,926,Southwest Finland
+08,2024M12,16,959,Southwest Finland
+08,2025M01,153,955,Southwest Finland
+08,2025M02,236,932,Southwest Finland
+08,2025M03,198,931,Southwest Finland
+08,2025M04,69,863,Southwest Finland
+08,2025M05,37,789,Southwest Finland
+08,2025M06,11,723,Southwest Finland
+08,2025M07,9,714,Southwest Finland
+08,2025M08,5,732,Southwest Finland
+08,2025M09,5,709,Southwest Finland
+08,2025M10,0,715,Southwest Finland
+08,2025M11,5,748,Southwest Finland
+08,2025M12,14,767,Southwest Finland
+08,2026M01,100,748,Southwest Finland
+08,2026M02,160,736,Southwest Finland
+08,2026M03,100,718,Southwest Finland
+08,2026M04,26,695,Southwest Finland
+08,2026M05,16,631,Southwest Finland
+08,2026M06,14,593,Southwest Finland
+08,2026M07,31,578,Southwest Finland
+08,2026M08,10,610,Southwest Finland
+08,2026M09,15,580,Southwest Finland
+08,2026M10,10,622,Southwest Finland
+08,2024M11,28,1773,Uusimaa
+08,2024M12,525,1859,Uusimaa
+08,2025M01,1241,1879,Uusimaa
+08,2025M02,1168,1824,Uusimaa
+08,2025M03,822,1839,Uusimaa
+08,2025M04,230,1721,Uusimaa
+08,2025M05,184,1476,Uusimaa
+08,2025M06,101,1393,Uusimaa
+08,2025M07,48,1336,Uusimaa
+08,2025M08,41,1363,Uusimaa
+08,2025M09,25,1340,Uusimaa
+08,2025M10,19,1370,Uusimaa
+08,2025M11,8,1485,Uusimaa
+08,2025M12,23,1492,Uusimaa
+08,2026M01,238,1513,Uusimaa
+08,2026M02,323,1475,Uusimaa
+08,2026M03,232,1463,Uusimaa
+08,2026M04,70,1394,Uusimaa
+08,2026M05,72,1217,Uusimaa
+08,2026M06,53,1161,Uusimaa
+08,2026M07,33,1151,Uusimaa
+08,2026M08,6,1200,Uusimaa
+08,2026M09,7,1147,Uusimaa
+08,2026M10,7,1192,Uusimaa
+08,2024M11,0,27,Åland
+08,2024M12,0,20,Åland
+08,2025M01,21,22,Åland
+08,2025M02,26,24,Åland
+08,2025M03,14,27,Åland
+08,2025M04,5,30,Åland
+08,2025M05,0,28,Åland
+08,2025M06,0,31,Åland
+08,2025M07,0,22,Åland
+08,2025M08,0,27,Åland
+08,2025M09,0,23,Åland
+08,2025M10,0,24,Åland
+08,2025M11,0,25,Åland
+08,2025M12,0,26,Åland
+08,2026M01,0,26,Åland
+08,2026M02,0,28,Åland
+08,2026M03,0,25,Åland
+08,2026M04,0,28,Åland
+08,2026M05,0,27,Åland
+08,2026M06,0,28,Åland
+08,2026M07,0,24,Åland
+08,2026M08,0,25,Åland
+08,2026M09,0,26,Åland
+08,2026M10,0,27,Åland
+09,2024M11,502,2166,Central Finland
+09,2024M12,563,2343,Central Finland
+09,2025M01,1364,2464,Central Finland
+09,2025M02,1433,2347,Central Finland
+09,2025M03,1461,2352,Central Finland
+09,2025M04,1161,2301,Central Finland
+09,2025M05,1083,2517,Central Finland
+09,2025M06,598,2642,Central Finland
+09,2025M07,480,2589,Central Finland
+09,2025M08,357,2812,Central Finland
+09,2025M09,356,2706,Central Finland
+09,2025M10,317,3548,Central Finland
+09,2025M11,253,3625,Central Finland
+09,2025M12,243,3541,Central Finland
+09,2026M01,583,3276,Central Finland
+09,2026M02,670,3260,Central Finland
+09,2026M03,677,3224,Central Finland
+09,2026M04,723,3199,Central Finland
+09,2026M05,346,3306,Central Finland
+09,2026M06,288,3113,Central Finland
+09,2026M07,275,3044,Central Finland
+09,2026M08,202,3368,Central Finland
+09,2026M09,151,3081,Central Finland
+09,2026M10,166,3109,Central Finland
+09,2024M11,95,582,Central Ostrobothnia
+09,2024M12,104,594,Central Ostrobothnia
+09,2025M01,215,653,Central Ostrobothnia
+09,2025M02,193,609,Central Ostrobothnia
+09,2025M03,220,631,Central Ostrobothnia
+09,2025M04,222,605,Central Ostrobothnia
+09,2025M05,83,672,Central Ostrobothnia
+09,2025M06,75,794,Central Ostrobothnia
+09,2025M07,56,733,Central Ostrobothnia
+09,2025M08,58,861,Central Ostrobothnia
+09,2025M09,49,683,Central Ostrobothnia
+09,2025M10,51,715,Central Ostrobothnia
+09,2025M11,50,716,Central Ostrobothnia
+09,2025M12,68,737,Central Ostrobothnia
+09,2026M01,129,832,Central Ostrobothnia
+09,2026M02,121,784,Central Ostrobothnia
+09,2026M03,142,799,Central Ostrobothnia
+09,2026M04,89,727,Central Ostrobothnia
+09,2026M05,95,807,Central Ostrobothnia
+09,2026M06,85,837,Central Ostrobothnia
+09,2026M07,50,800,Central Ostrobothnia
+09,2026M08,27,950,Central Ostrobothnia
+09,2026M09,18,796,Central Ostrobothnia
+09,2026M10,44,771,Central Ostrobothnia
+09,2024M11,172,487,Kainuu
+09,2024M12,108,486,Kainuu
+09,2025M01,181,513,Kainuu
+09,2025M02,228,473,Kainuu
+09,2025M03,181,476,Kainuu
+09,2025M04,184,461,Kainuu
+09,2025M05,269,454,Kainuu
+09,2025M06,181,476,Kainuu
+09,2025M07,137,482,Kainuu
+09,2025M08,148,523,Kainuu
+09,2025M09,144,494,Kainuu
+09,2025M10,96,496,Kainuu
+09,2025M11,112,511,Kainuu
+09,2025M12,98,579,Kainuu
+09,2026M01,69,611,Kainuu
+09,2026M02,186,555,Kainuu
+09,2026M03,181,562,Kainuu
+09,2026M04,237,528,Kainuu
+09,2026M05,170,543,Kainuu
+09,2026M06,141,531,Kainuu
+09,2026M07,180,526,Kainuu
+09,2026M08,98,574,Kainuu
+09,2026M09,45,540,Kainuu
+09,2026M10,33,541,Kainuu
+09,2024M11,165,1114,Kanta-Häme
+09,2024M12,259,1168,Kanta-Häme
+09,2025M01,554,1223,Kanta-Häme
+09,2025M02,562,1202,Kanta-Häme
+09,2025M03,513,1239,Kanta-Häme
+09,2025M04,530,1175,Kanta-Häme
+09,2025M05,419,1223,Kanta-Häme
+09,2025M06,259,1326,Kanta-Häme
+09,2025M07,161,1344,Kanta-Häme
+09,2025M08,168,1409,Kanta-Häme
+09,2025M09,205,1331,Kanta-Häme
+09,2025M10,158,1356,Kanta-Häme
+09,2025M11,137,1359,Kanta-Häme
+09,2025M12,168,1375,Kanta-Häme
+09,2026M01,243,1469,Kanta-Häme
+09,2026M02,321,1440,Kanta-Häme
+09,2026M03,421,1452,Kanta-Häme
+09,2026M04,379,1436,Kanta-Häme
+09,2026M05,275,1506,Kanta-Häme
+09,2026M06,176,1540,Kanta-Häme
+09,2026M07,143,1515,Kanta-Häme
+09,2026M08,158,1679,Kanta-Häme
+09,2026M09,156,1484,Kanta-Häme
+09,2026M10,118,1514,Kanta-Häme
+09,2024M11,207,1062,Kymenlaakso
+09,2024M12,380,1100,Kymenlaakso
+09,2025M01,514,1177,Kymenlaakso
+09,2025M02,691,1220,Kymenlaakso
+09,2025M03,488,1268,Kymenlaakso
+09,2025M04,249,1247,Kymenlaakso
+09,2025M05,261,1271,Kymenlaakso
+09,2025M06,162,1337,Kymenlaakso
+09,2025M07,156,1363,Kymenlaakso
+09,2025M08,127,1434,Kymenlaakso
+09,2025M09,133,1385,Kymenlaakso
+09,2025M10,124,1434,Kymenlaakso
+09,2025M11,106,1470,Kymenlaakso
+09,2025M12,88,1529,Kymenlaakso
+09,2026M01,163,1630,Kymenlaakso
+09,2026M02,361,1586,Kymenlaakso
+09,2026M03,313,1621,Kymenlaakso
+09,2026M04,139,1574,Kymenlaakso
+09,2026M05,140,1625,Kymenlaakso
+09,2026M06,111,1639,Kymenlaakso
+09,2026M07,100,1625,Kymenlaakso
+09,2026M08,91,1804,Kymenlaakso
+09,2026M09,88,1788,Kymenlaakso
+09,2026M10,74,1887,Kymenlaakso
+09,2024M11,939,1188,Lapland
+09,2024M12,961,1167,Lapland
+09,2025M01,1209,1233,Lapland
+09,2025M02,1219,1228,Lapland
+09,2025M03,1278,1190,Lapland
+09,2025M04,1142,1162,Lapland
+09,2025M05,1060,1220,Lapland
+09,2025M06,653,1352,Lapland
+09,2025M07,409,1314,Lapland
+09,2025M08,332,1379,Lapland
+09,2025M09,291,1233,Lapland
+09,2025M10,217,1267,Lapland
+09,2025M11,208,1305,Lapland
+09,2025M12,206,1379,Lapland
+09,2026M01,317,1561,Lapland
+09,2026M02,592,1453,Lapland
+09,2026M03,656,1494,Lapland
+09,2026M04,642,1472,Lapland
+09,2026M05,445,1465,Lapland
+09,2026M06,345,1520,Lapland
+09,2026M07,259,1496,Lapland
+09,2026M08,288,1591,Lapland
+09,2026M09,253,1415,Lapland
+09,2026M10,237,1431,Lapland
+09,2024M11,266,1530,North Karelia
+09,2024M12,247,1560,North Karelia
+09,2025M01,336,1653,North Karelia
+09,2025M02,355,1616,North Karelia
+09,2025M03,220,1582,North Karelia
+09,2025M04,273,1536,North Karelia
+09,2025M05,377,1634,North Karelia
+09,2025M06,203,1746,North Karelia
+09,2025M07,110,1670,North Karelia
+09,2025M08,138,1782,North Karelia
+09,2025M09,129,1591,North Karelia
+09,2025M10,85,1614,North Karelia
+09,2025M11,77,1680,North Karelia
+09,2025M12,143,1726,North Karelia
+09,2026M01,236,1804,North Karelia
+09,2026M02,272,1729,North Karelia
+09,2026M03,220,1750,North Karelia
+09,2026M04,192,1716,North Karelia
+09,2026M05,209,1761,North Karelia
+09,2026M06,157,1829,North Karelia
+09,2026M07,105,1829,North Karelia
+09,2026M08,132,1974,North Karelia
+09,2026M09,78,1734,North Karelia
+09,2026M10,69,1731,North Karelia
+09,2024M11,673,3829,North Ostrobothnia
+09,2024M12,690,3920,North Ostrobothnia
+09,2025M01,1107,4225,North Ostrobothnia
+09,2025M02,1096,4033,North Ostrobothnia
+09,2025M03,998,4045,North Ostrobothnia
+09,2025M04,880,3894,North Ostrobothnia
+09,2025M05,928,4184,North Ostrobothnia
+09,2025M06,527,4694,North Ostrobothnia
+09,2025M07,329,4532,North Ostrobothnia
+09,2025M08,421,4693,North Ostrobothnia
+09,2025M09,333,4323,North Ostrobothnia
+09,2025M10,409,4258,North Ostrobothnia
+09,2025M11,462,4306,North Ostrobothnia
+09,2025M12,463,4540,North Ostrobothnia
+09,2026M01,553,4763,North Ostrobothnia
+09,2026M02,871,4525,North Ostrobothnia
+09,2026M03,806,4540,North Ostrobothnia
+09,2026M04,764,4357,North Ostrobothnia
+09,2026M05,498,4572,North Ostrobothnia
+09,2026M06,282,4828,North Ostrobothnia
+09,2026M07,192,4759,North Ostrobothnia
+09,2026M08,208,5259,North Ostrobothnia
+09,2026M09,214,4677,North Ostrobothnia
+09,2026M10,213,4635,North Ostrobothnia
+09,2024M11,628,1970,North Savo
+09,2024M12,932,2032,North Savo
+09,2025M01,1259,2161,North Savo
+09,2025M02,1290,2088,North Savo
+09,2025M03,1200,2090,North Savo
+09,2025M04,702,2044,North Savo
+09,2025M05,606,2139,North Savo
+09,2025M06,388,2267,North Savo
+09,2025M07,236,2228,North Savo
+09,2025M08,180,2414,North Savo
+09,2025M09,295,2226,North Savo
+09,2025M10,255,2319,North Savo
+09,2025M11,382,2366,North Savo
+09,2025M12,370,2478,North Savo
+09,2026M01,539,2652,North Savo
+09,2026M02,613,2566,North Savo
+09,2026M03,479,2593,North Savo
+09,2026M04,453,2440,North Savo
+09,2026M05,384,2507,North Savo
+09,2026M06,207,2556,North Savo
+09,2026M07,158,2570,North Savo
+09,2026M08,178,2769,North Savo
+09,2026M09,191,2545,North Savo
+09,2026M10,188,2553,North Savo
+09,2024M11,146,1228,Ostrobothnia
+09,2024M12,144,1183,Ostrobothnia
+09,2025M01,392,1233,Ostrobothnia
+09,2025M02,376,1234,Ostrobothnia
+09,2025M03,379,1219,Ostrobothnia
+09,2025M04,275,1198,Ostrobothnia
+09,2025M05,159,1285,Ostrobothnia
+09,2025M06,91,1390,Ostrobothnia
+09,2025M07,79,1344,Ostrobothnia
+09,2025M08,105,1486,Ostrobothnia
+09,2025M09,268,1326,Ostrobothnia
+09,2025M10,185,1327,Ostrobothnia
+09,2025M11,95,1338,Ostrobothnia
+09,2025M12,168,1384,Ostrobothnia
+09,2026M01,299,1461,Ostrobothnia
+09,2026M02,320,1399,Ostrobothnia
+09,2026M03,346,1430,Ostrobothnia
+09,2026M04,241,1367,Ostrobothnia
+09,2026M05,178,1452,Ostrobothnia
+09,2026M06,156,1453,Ostrobothnia
+09,2026M07,140,1483,Ostrobothnia
+09,2026M08,189,1619,Ostrobothnia
+09,2026M09,173,1362,Ostrobothnia
+09,2026M10,168,1336,Ostrobothnia
+09,2024M11,631,4316,Pirkanmaa
+09,2024M12,688,4429,Pirkanmaa
+09,2025M01,2667,4812,Pirkanmaa
+09,2025M02,2817,4664,Pirkanmaa
+09,2025M03,1459,4650,Pirkanmaa
+09,2025M04,1004,4582,Pirkanmaa
+09,2025M05,1070,4887,Pirkanmaa
+09,2025M06,472,5339,Pirkanmaa
+09,2025M07,266,5145,Pirkanmaa
+09,2025M08,397,5574,Pirkanmaa
+09,2025M09,333,5160,Pirkanmaa
+09,2025M10,352,5185,Pirkanmaa
+09,2025M11,296,5264,Pirkanmaa
+09,2025M12,315,5451,Pirkanmaa
+09,2026M01,1690,5701,Pirkanmaa
+09,2026M02,1845,5517,Pirkanmaa
+09,2026M03,1061,5518,Pirkanmaa
+09,2026M04,615,5345,Pirkanmaa
+09,2026M05,612,5576,Pirkanmaa
+09,2026M06,442,5763,Pirkanmaa
+09,2026M07,366,5632,Pirkanmaa
+09,2026M08,442,6027,Pirkanmaa
+09,2026M09,415,5431,Pirkanmaa
+09,2026M10,400,5432,Pirkanmaa
+09,2024M11,230,1423,Päijät-Häme
+09,2024M12,208,1486,Päijät-Häme
+09,2025M01,337,1549,Päijät-Häme
+09,2025M02,371,1524,Päijät-Häme
+09,2025M03,395,1527,Päijät-Häme
+09,2025M04,341,1493,Päijät-Häme
+09,2025M05,408,1590,Päijät-Häme
+09,2025M06,278,1716,Päijät-Häme
+09,2025M07,186,1698,Päijät-Häme
+09,2025M08,183,1875,Päijät-Häme
+09,2025M09,203,1735,Päijät-Häme
+09,2025M10,237,1783,Päijät-Häme
+09,2025M11,237,1835,Päijät-Häme
+09,2025M12,176,1903,Päijät-Häme
+09,2026M01,277,2055,Päijät-Häme
+09,2026M02,419,1993,Päijät-Häme
+09,2026M03,400,2004,Päijät-Häme
+09,2026M04,205,1931,Päijät-Häme
+09,2026M05,187,2001,Päijät-Häme
+09,2026M06,186,2141,Päijät-Häme
+09,2026M07,169,2145,Päijät-Häme
+09,2026M08,164,2331,Päijät-Häme
+09,2026M09,127,2096,Päijät-Häme
+09,2026M10,158,2165,Päijät-Häme
+09,2024M11,160,1594,Satakunta
+09,2024M12,106,1600,Satakunta
+09,2025M01,217,1664,Satakunta
+09,2025M02,267,1634,Satakunta
+09,2025M03,342,1608,Satakunta
+09,2025M04,316,1622,Satakunta
+09,2025M05,301,1692,Satakunta
+09,2025M06,207,1813,Satakunta
+09,2025M07,123,1769,Satakunta
+09,2025M08,208,1879,Satakunta
+09,2025M09,194,1711,Satakunta
+09,2025M10,140,1747,Satakunta
+09,2025M11,124,1763,Satakunta
+09,2025M12,174,1837,Satakunta
+09,2026M01,252,1927,Satakunta
+09,2026M02,290,1846,Satakunta
+09,2026M03,313,1867,Satakunta
+09,2026M04,315,1759,Satakunta
+09,2026M05,214,1850,Satakunta
+09,2026M06,160,1874,Satakunta
+09,2026M07,109,1830,Satakunta
+09,2026M08,122,2053,Satakunta
+09,2026M09,120,1872,Satakunta
+09,2026M10,158,1910,Satakunta
+09,2024M11,126,900,South Karelia
+09,2024M12,122,890,South Karelia
+09,2025M01,137,941,South Karelia
+09,2025M02,175,925,South Karelia
+09,2025M03,133,952,South Karelia
+09,2025M04,110,937,South Karelia
+09,2025M05,174,1020,South Karelia
+09,2025M06,137,1132,South Karelia
+09,2025M07,132,1097,South Karelia
+09,2025M08,123,1173,South Karelia
+09,2025M09,135,1127,South Karelia
+09,2025M10,92,1182,South Karelia
+09,2025M11,56,1182,South Karelia
+09,2025M12,58,1389,South Karelia
+09,2026M01,80,1563,South Karelia
+09,2026M02,109,1549,South Karelia
+09,2026M03,76,1537,South Karelia
+09,2026M04,55,1411,South Karelia
+09,2026M05,85,1454,South Karelia
+09,2026M06,74,1451,South Karelia
+09,2026M07,59,1367,South Karelia
+09,2026M08,51,1495,South Karelia
+09,2026M09,35,1357,South Karelia
+09,2026M10,35,1480,South Karelia
+09,2024M11,282,1123,South Ostrobothnia
+09,2024M12,240,1105,South Ostrobothnia
+09,2025M01,325,1229,South Ostrobothnia
+09,2025M02,340,1230,South Ostrobothnia
+09,2025M03,383,1219,South Ostrobothnia
+09,2025M04,366,1196,South Ostrobothnia
+09,2025M05,429,1246,South Ostrobothnia
+09,2025M06,310,1319,South Ostrobothnia
+09,2025M07,182,1261,South Ostrobothnia
+09,2025M08,173,1428,South Ostrobothnia
+09,2025M09,184,1352,South Ostrobothnia
+09,2025M10,195,1353,South Ostrobothnia
+09,2025M11,209,1361,South Ostrobothnia
+09,2025M12,173,1449,South Ostrobothnia
+09,2026M01,225,1561,South Ostrobothnia
+09,2026M02,237,1463,South Ostrobothnia
+09,2026M03,265,1533,South Ostrobothnia
+09,2026M04,283,1476,South Ostrobothnia
+09,2026M05,289,1485,South Ostrobothnia
+09,2026M06,227,1463,South Ostrobothnia
+09,2026M07,141,1425,South Ostrobothnia
+09,2026M08,185,1631,South Ostrobothnia
+09,2026M09,213,1587,South Ostrobothnia
+09,2026M10,150,1619,South Ostrobothnia
+09,2024M11,280,930,South Savo
+09,2024M12,376,975,South Savo
+09,2025M01,796,1022,South Savo
+09,2025M02,790,976,South Savo
+09,2025M03,687,974,South Savo
+09,2025M04,443,954,South Savo
+09,2025M05,603,963,South Savo
+09,2025M06,474,1015,South Savo
+09,2025M07,377,998,South Savo
+09,2025M08,322,1089,South Savo
+09,2025M09,286,1046,South Savo
+09,2025M10,238,1098,South Savo
+09,2025M11,250,1126,South Savo
+09,2025M12,254,1215,South Savo
+09,2026M01,443,1302,South Savo
+09,2026M02,543,1249,South Savo
+09,2026M03,448,1281,South Savo
+09,2026M04,374,1215,South Savo
+09,2026M05,378,1238,South Savo
+09,2026M06,350,1221,South Savo
+09,2026M07,341,1170,South Savo
+09,2026M08,191,1271,South Savo
+09,2026M09,103,1182,South Savo
+09,2026M10,86,1206,South Savo
+09,2024M11,697,3457,Southwest Finland
+09,2024M12,819,3558,Southwest Finland
+09,2025M01,1082,3727,Southwest Finland
+09,2025M02,1095,3704,Southwest Finland
+09,2025M03,1204,3828,Southwest Finland
+09,2025M04,999,3767,Southwest Finland
+09,2025M05,971,3963,Southwest Finland
+09,2025M06,601,4233,Southwest Finland
+09,2025M07,418,4147,Southwest Finland
+09,2025M08,522,4503,Southwest Finland
+09,2025M09,620,4125,Southwest Finland
+09,2025M10,598,4146,Southwest Finland
+09,2025M11,565,4183,Southwest Finland
+09,2025M12,619,4306,Southwest Finland
+09,2026M01,1137,4531,Southwest Finland
+09,2026M02,1140,4262,Southwest Finland
+09,2026M03,1032,4245,Southwest Finland
+09,2026M04,874,4118,Southwest Finland
+09,2026M05,827,4322,Southwest Finland
+09,2026M06,726,4496,Southwest Finland
+09,2026M07,497,4400,Southwest Finland
+09,2026M08,583,4842,Southwest Finland
+09,2026M09,660,4341,Southwest Finland
+09,2026M10,646,4304,Southwest Finland
+09,2024M11,2497,11953,Uusimaa
+09,2024M12,2343,12114,Uusimaa
+09,2025M01,4736,12793,Uusimaa
+09,2025M02,6436,12701,Uusimaa
+09,2025M03,5063,12687,Uusimaa
+09,2025M04,3825,12537,Uusimaa
+09,2025M05,3496,13482,Uusimaa
+09,2025M06,2017,14551,Uusimaa
+09,2025M07,1443,14357,Uusimaa
+09,2025M08,1850,15256,Uusimaa
+09,2025M09,1875,14422,Uusimaa
+09,2025M10,1669,14438,Uusimaa
+09,2025M11,1761,14893,Uusimaa
+09,2025M12,1629,15271,Uusimaa
+09,2026M01,3474,15999,Uusimaa
+09,2026M02,4724,15765,Uusimaa
+09,2026M03,3868,15864,Uusimaa
+09,2026M04,2649,15445,Uusimaa
+09,2026M05,2673,16431,Uusimaa
+09,2026M06,2105,17307,Uusimaa
+09,2026M07,1746,17128,Uusimaa
+09,2026M08,1869,18764,Uusimaa
+09,2026M09,1941,16945,Uusimaa
+09,2026M10,1928,17370,Uusimaa
+09,2024M11,89,119,Åland
+09,2024M12,92,105,Åland
+09,2025M01,157,116,Åland
+09,2025M02,110,115,Åland
+09,2025M03,145,123,Åland
+09,2025M04,99,110,Åland
+09,2025M05,89,111,Åland
+09,2025M06,33,126,Åland
+09,2025M07,46,118,Åland
+09,2025M08,76,125,Åland
+09,2025M09,43,125,Åland
+09,2025M10,41,141,Åland
+09,2025M11,24,140,Åland
+09,2025M12,23,141,Åland
+09,2026M01,64,144,Åland
+09,2026M02,52,133,Åland
+09,2026M03,65,129,Åland
+09,2026M04,76,138,Åland
+09,2026M05,48,145,Åland
+09,2026M06,45,134,Åland
+09,2026M07,56,126,Åland
+09,2026M08,67,138,Åland
+09,2026M09,37,138,Åland
+09,2026M10,68,131,Åland
+10,2024M11,128,1865,Central Finland
+10,2024M12,81,1998,Central Finland
+10,2025M01,230,1979,Central Finland
+10,2025M02,334,1874,Central Finland
+10,2025M03,303,1891,Central Finland
+10,2025M04,262,1902,Central Finland
+10,2025M05,246,1985,Central Finland
+10,2025M06,139,1981,Central Finland
+10,2025M07,133,1923,Central Finland
+10,2025M08,116,2042,Central Finland
+10,2025M09,120,1943,Central Finland
+10,2025M10,126,1973,Central Finland
+10,2025M11,101,1965,Central Finland
+10,2025M12,71,2104,Central Finland
+10,2026M01,153,2123,Central Finland
+10,2026M02,212,2020,Central Finland
+10,2026M03,236,2063,Central Finland
+10,2026M04,212,2051,Central Finland
+10,2026M05,126,2156,Central Finland
+10,2026M06,100,2106,Central Finland
+10,2026M07,90,2037,Central Finland
+10,2026M08,87,2158,Central Finland
+10,2026M09,68,2074,Central Finland
+10,2026M10,75,2071,Central Finland
+10,2024M11,55,323,Central Ostrobothnia
+10,2024M12,38,319,Central Ostrobothnia
+10,2025M01,129,334,Central Ostrobothnia
+10,2025M02,126,317,Central Ostrobothnia
+10,2025M03,175,322,Central Ostrobothnia
+10,2025M04,232,316,Central Ostrobothnia
+10,2025M05,162,331,Central Ostrobothnia
+10,2025M06,185,333,Central Ostrobothnia
+10,2025M07,114,313,Central Ostrobothnia
+10,2025M08,26,328,Central Ostrobothnia
+10,2025M09,23,329,Central Ostrobothnia
+10,2025M10,8,340,Central Ostrobothnia
+10,2025M11,0,326,Central Ostrobothnia
+10,2025M12,0,345,Central Ostrobothnia
+10,2026M01,15,358,Central Ostrobothnia
+10,2026M02,99,353,Central Ostrobothnia
+10,2026M03,120,351,Central Ostrobothnia
+10,2026M04,118,331,Central Ostrobothnia
+10,2026M05,76,343,Central Ostrobothnia
+10,2026M06,26,349,Central Ostrobothnia
+10,2026M07,11,329,Central Ostrobothnia
+10,2026M08,14,363,Central Ostrobothnia
+10,2026M09,13,335,Central Ostrobothnia
+10,2026M10,15,335,Central Ostrobothnia
+10,2024M11,68,401,Kainuu
+10,2024M12,39,428,Kainuu
+10,2025M01,68,430,Kainuu
+10,2025M02,80,409,Kainuu
+10,2025M03,84,401,Kainuu
+10,2025M04,65,394,Kainuu
+10,2025M05,51,405,Kainuu
+10,2025M06,41,405,Kainuu
+10,2025M07,49,380,Kainuu
+10,2025M08,59,405,Kainuu
+10,2025M09,57,391,Kainuu
+10,2025M10,60,397,Kainuu
+10,2025M11,55,388,Kainuu
+10,2025M12,38,405,Kainuu
+10,2026M01,58,411,Kainuu
+10,2026M02,81,376,Kainuu
+10,2026M03,55,372,Kainuu
+10,2026M04,46,403,Kainuu
+10,2026M05,46,404,Kainuu
+10,2026M06,36,387,Kainuu
+10,2026M07,27,374,Kainuu
+10,2026M08,30,403,Kainuu
+10,2026M09,88,382,Kainuu
+10,2026M10,106,386,Kainuu
+10,2024M11,110,949,Kanta-Häme
+10,2024M12,107,1005,Kanta-Häme
+10,2025M01,187,1024,Kanta-Häme
+10,2025M02,255,1000,Kanta-Häme
+10,2025M03,249,1005,Kanta-Häme
+10,2025M04,206,1009,Kanta-Häme
+10,2025M05,178,1032,Kanta-Häme
+10,2025M06,166,1017,Kanta-Häme
+10,2025M07,111,980,Kanta-Häme
+10,2025M08,105,1009,Kanta-Häme
+10,2025M09,120,1000,Kanta-Häme
+10,2025M10,96,985,Kanta-Häme
+10,2025M11,125,962,Kanta-Häme
+10,2025M12,106,1034,Kanta-Häme
+10,2026M01,156,1085,Kanta-Häme
+10,2026M02,175,1039,Kanta-Häme
+10,2026M03,134,1037,Kanta-Häme
+10,2026M04,136,1021,Kanta-Häme
+10,2026M05,149,1054,Kanta-Häme
+10,2026M06,84,1031,Kanta-Häme
+10,2026M07,104,997,Kanta-Häme
+10,2026M08,83,1080,Kanta-Häme
+10,2026M09,60,1021,Kanta-Häme
+10,2026M10,81,1046,Kanta-Häme
+10,2024M11,122,1070,Kymenlaakso
+10,2024M12,115,1160,Kymenlaakso
+10,2025M01,613,1149,Kymenlaakso
+10,2025M02,585,1115,Kymenlaakso
+10,2025M03,214,1110,Kymenlaakso
+10,2025M04,182,1098,Kymenlaakso
+10,2025M05,130,1130,Kymenlaakso
+10,2025M06,89,1088,Kymenlaakso
+10,2025M07,101,1047,Kymenlaakso
+10,2025M08,105,1116,Kymenlaakso
+10,2025M09,87,1068,Kymenlaakso
+10,2025M10,77,1132,Kymenlaakso
+10,2025M11,59,1111,Kymenlaakso
+10,2025M12,57,1133,Kymenlaakso
+10,2026M01,161,1178,Kymenlaakso
+10,2026M02,172,1148,Kymenlaakso
+10,2026M03,183,1174,Kymenlaakso
+10,2026M04,113,1182,Kymenlaakso
+10,2026M05,105,1191,Kymenlaakso
+10,2026M06,57,1132,Kymenlaakso
+10,2026M07,75,1091,Kymenlaakso
+10,2026M08,56,1152,Kymenlaakso
+10,2026M09,62,1128,Kymenlaakso
+10,2026M10,50,1179,Kymenlaakso
+10,2024M11,840,1356,Lapland
+10,2024M12,605,1226,Lapland
+10,2025M01,657,1246,Lapland
+10,2025M02,646,1222,Lapland
+10,2025M03,673,1279,Lapland
+10,2025M04,746,1545,Lapland
+10,2025M05,1370,1652,Lapland
+10,2025M06,1385,1609,Lapland
+10,2025M07,1659,1435,Lapland
+10,2025M08,2145,1460,Lapland
+10,2025M09,1876,1507,Lapland
+10,2025M10,1395,1516,Lapland
+10,2025M11,826,1462,Lapland
+10,2025M12,805,1263,Lapland
+10,2026M01,614,1229,Lapland
+10,2026M02,553,1206,Lapland
+10,2026M03,511,1331,Lapland
+10,2026M04,664,1637,Lapland
+10,2026M05,1066,1704,Lapland
+10,2026M06,1357,1599,Lapland
+10,2026M07,1561,1474,Lapland
+10,2026M08,1324,1569,Lapland
+10,2026M09,1185,1535,Lapland
+10,2026M10,839,1545,Lapland
+10,2024M11,61,1173,North Karelia
+10,2024M12,433,1260,North Karelia
+10,2025M01,682,1281,North Karelia
+10,2025M02,742,1239,North Karelia
+10,2025M03,672,1243,North Karelia
+10,2025M04,90,1227,North Karelia
+10,2025M05,81,1245,North Karelia
+10,2025M06,66,1261,North Karelia
+10,2025M07,44,1208,North Karelia
+10,2025M08,25,1263,North Karelia
+10,2025M09,39,1234,North Karelia
+10,2025M10,72,1225,North Karelia
+10,2025M11,71,1216,North Karelia
+10,2025M12,44,1272,North Karelia
+10,2026M01,58,1302,North Karelia
+10,2026M02,272,1250,North Karelia
+10,2026M03,299,1257,North Karelia
+10,2026M04,79,1254,North Karelia
+10,2026M05,29,1261,North Karelia
+10,2026M06,23,1244,North Karelia
+10,2026M07,14,1217,North Karelia
+10,2026M08,37,1263,North Karelia
+10,2026M09,25,1215,North Karelia
+10,2026M10,56,1222,North Karelia
+10,2024M11,379,2446,North Ostrobothnia
+10,2024M12,373,2632,North Ostrobothnia
+10,2025M01,736,2645,North Ostrobothnia
+10,2025M02,776,2525,North Ostrobothnia
+10,2025M03,710,2605,North Ostrobothnia
+10,2025M04,663,2593,North Ostrobothnia
+10,2025M05,539,2692,North Ostrobothnia
+10,2025M06,278,2737,North Ostrobothnia
+10,2025M07,313,2647,North Ostrobothnia
+10,2025M08,418,2712,North Ostrobothnia
+10,2025M09,540,2623,North Ostrobothnia
+10,2025M10,457,2680,North Ostrobothnia
+10,2025M11,342,2622,North Ostrobothnia
+10,2025M12,247,2757,North Ostrobothnia
+10,2026M01,430,2778,North Ostrobothnia
+10,2026M02,533,2617,North Ostrobothnia
+10,2026M03,358,2668,North Ostrobothnia
+10,2026M04,300,2656,North Ostrobothnia
+10,2026M05,304,2692,North Ostrobothnia
+10,2026M06,243,2673,North Ostrobothnia
+10,2026M07,374,2619,North Ostrobothnia
+10,2026M08,339,2684,North Ostrobothnia
+10,2026M09,341,2471,North Ostrobothnia
+10,2026M10,311,2590,North Ostrobothnia
+10,2024M11,212,1400,North Savo
+10,2024M12,213,1463,North Savo
+10,2025M01,519,1488,North Savo
+10,2025M02,632,1438,North Savo
+10,2025M03,559,1455,North Savo
+10,2025M04,403,1444,North Savo
+10,2025M05,318,1463,North Savo
+10,2025M06,155,1499,North Savo
+10,2025M07,117,1455,North Savo
+10,2025M08,150,1486,North Savo
+10,2025M09,199,1467,North Savo
+10,2025M10,254,1490,North Savo
+10,2025M11,296,1509,North Savo
+10,2025M12,276,1577,North Savo
+10,2026M01,391,1577,North Savo
+10,2026M02,426,1543,North Savo
+10,2026M03,400,1562,North Savo
+10,2026M04,252,1529,North Savo
+10,2026M05,183,1571,North Savo
+10,2026M06,126,1505,North Savo
+10,2026M07,119,1451,North Savo
+10,2026M08,110,1502,North Savo
+10,2026M09,98,1445,North Savo
+10,2026M10,167,1462,North Savo
+10,2024M11,76,825,Ostrobothnia
+10,2024M12,74,835,Ostrobothnia
+10,2025M01,174,846,Ostrobothnia
+10,2025M02,222,807,Ostrobothnia
+10,2025M03,228,801,Ostrobothnia
+10,2025M04,105,797,Ostrobothnia
+10,2025M05,63,823,Ostrobothnia
+10,2025M06,50,825,Ostrobothnia
+10,2025M07,31,806,Ostrobothnia
+10,2025M08,38,854,Ostrobothnia
+10,2025M09,35,809,Ostrobothnia
+10,2025M10,60,805,Ostrobothnia
+10,2025M11,63,789,Ostrobothnia
+10,2025M12,36,844,Ostrobothnia
+10,2026M01,72,858,Ostrobothnia
+10,2026M02,84,799,Ostrobothnia
+10,2026M03,103,810,Ostrobothnia
+10,2026M04,77,800,Ostrobothnia
+10,2026M05,58,825,Ostrobothnia
+10,2026M06,44,798,Ostrobothnia
+10,2026M07,63,797,Ostrobothnia
+10,2026M08,57,848,Ostrobothnia
+10,2026M09,40,796,Ostrobothnia
+10,2026M10,63,802,Ostrobothnia
+10,2024M11,421,3730,Pirkanmaa
+10,2024M12,359,3900,Pirkanmaa
+10,2025M01,1034,3998,Pirkanmaa
+10,2025M02,1202,3906,Pirkanmaa
+10,2025M03,1079,3941,Pirkanmaa
+10,2025M04,776,3942,Pirkanmaa
+10,2025M05,620,4014,Pirkanmaa
+10,2025M06,397,4052,Pirkanmaa
+10,2025M07,313,3928,Pirkanmaa
+10,2025M08,428,4051,Pirkanmaa
+10,2025M09,388,3992,Pirkanmaa
+10,2025M10,425,4050,Pirkanmaa
+10,2025M11,412,4007,Pirkanmaa
+10,2025M12,321,4151,Pirkanmaa
+10,2026M01,450,4184,Pirkanmaa
+10,2026M02,714,4019,Pirkanmaa
+10,2026M03,680,4115,Pirkanmaa
+10,2026M04,478,4053,Pirkanmaa
+10,2026M05,445,4171,Pirkanmaa
+10,2026M06,488,4139,Pirkanmaa
+10,2026M07,452,4083,Pirkanmaa
+10,2026M08,400,4189,Pirkanmaa
+10,2026M09,347,4021,Pirkanmaa
+10,2026M10,338,4108,Pirkanmaa
+10,2024M11,114,1338,Päijät-Häme
+10,2024M12,97,1421,Päijät-Häme
+10,2025M01,139,1445,Päijät-Häme
+10,2025M02,137,1402,Päijät-Häme
+10,2025M03,153,1402,Päijät-Häme
+10,2025M04,185,1398,Päijät-Häme
+10,2025M05,157,1430,Päijät-Häme
+10,2025M06,77,1455,Päijät-Häme
+10,2025M07,65,1400,Päijät-Häme
+10,2025M08,76,1466,Päijät-Häme
+10,2025M09,66,1452,Päijät-Häme
+10,2025M10,88,1465,Päijät-Häme
+10,2025M11,86,1458,Päijät-Häme
+10,2025M12,69,1505,Päijät-Häme
+10,2026M01,114,1560,Päijät-Häme
+10,2026M02,149,1514,Päijät-Häme
+10,2026M03,127,1537,Päijät-Häme
+10,2026M04,82,1521,Päijät-Häme
+10,2026M05,93,1538,Päijät-Häme
+10,2026M06,94,1574,Päijät-Häme
+10,2026M07,53,1551,Päijät-Häme
+10,2026M08,61,1655,Päijät-Häme
+10,2026M09,46,1578,Päijät-Häme
+10,2026M10,47,1624,Päijät-Häme
+10,2024M11,278,1278,Satakunta
+10,2024M12,289,1400,Satakunta
+10,2025M01,462,1469,Satakunta
+10,2025M02,469,1404,Satakunta
+10,2025M03,433,1448,Satakunta
+10,2025M04,281,1386,Satakunta
+10,2025M05,237,1412,Satakunta
+10,2025M06,181,1470,Satakunta
+10,2025M07,56,1388,Satakunta
+10,2025M08,67,1448,Satakunta
+10,2025M09,75,1409,Satakunta
+10,2025M10,61,1444,Satakunta
+10,2025M11,42,1437,Satakunta
+10,2025M12,64,1494,Satakunta
+10,2026M01,149,1510,Satakunta
+10,2026M02,205,1527,Satakunta
+10,2026M03,226,1576,Satakunta
+10,2026M04,168,1534,Satakunta
+10,2026M05,133,1540,Satakunta
+10,2026M06,96,1503,Satakunta
+10,2026M07,80,1418,Satakunta
+10,2026M08,116,1511,Satakunta
+10,2026M09,75,1455,Satakunta
+10,2026M10,78,1450,Satakunta
+10,2024M11,124,844,South Karelia
+10,2024M12,145,870,South Karelia
+10,2025M01,277,898,South Karelia
+10,2025M02,223,881,South Karelia
+10,2025M03,158,902,South Karelia
+10,2025M04,98,930,South Karelia
+10,2025M05,77,957,South Karelia
+10,2025M06,50,939,South Karelia
+10,2025M07,56,891,South Karelia
+10,2025M08,47,945,South Karelia
+10,2025M09,78,949,South Karelia
+10,2025M10,67,976,South Karelia
+10,2025M11,258,986,South Karelia
+10,2025M12,251,1029,South Karelia
+10,2026M01,206,1045,South Karelia
+10,2026M02,340,1017,South Karelia
+10,2026M03,131,1037,South Karelia
+10,2026M04,116,1037,South Karelia
+10,2026M05,47,1055,South Karelia
+10,2026M06,19,997,South Karelia
+10,2026M07,15,944,South Karelia
+10,2026M08,25,987,South Karelia
+10,2026M09,17,1026,South Karelia
+10,2026M10,87,1053,South Karelia
+10,2024M11,387,758,South Ostrobothnia
+10,2024M12,470,816,South Ostrobothnia
+10,2025M01,459,847,South Ostrobothnia
+10,2025M02,558,809,South Ostrobothnia
+10,2025M03,438,839,South Ostrobothnia
+10,2025M04,349,827,South Ostrobothnia
+10,2025M05,372,830,South Ostrobothnia
+10,2025M06,177,835,South Ostrobothnia
+10,2025M07,49,807,South Ostrobothnia
+10,2025M08,69,877,South Ostrobothnia
+10,2025M09,55,862,South Ostrobothnia
+10,2025M10,60,895,South Ostrobothnia
+10,2025M11,45,892,South Ostrobothnia
+10,2025M12,47,891,South Ostrobothnia
+10,2026M01,131,960,South Ostrobothnia
+10,2026M02,186,920,South Ostrobothnia
+10,2026M03,131,933,South Ostrobothnia
+10,2026M04,109,915,South Ostrobothnia
+10,2026M05,100,941,South Ostrobothnia
+10,2026M06,60,917,South Ostrobothnia
+10,2026M07,65,902,South Ostrobothnia
+10,2026M08,64,985,South Ostrobothnia
+10,2026M09,30,918,South Ostrobothnia
+10,2026M10,36,927,South Ostrobothnia
+10,2024M11,127,809,South Savo
+10,2024M12,166,852,South Savo
+10,2025M01,427,863,South Savo
+10,2025M02,525,842,South Savo
+10,2025M03,413,850,South Savo
+10,2025M04,315,837,South Savo
+10,2025M05,218,835,South Savo
+10,2025M06,83,817,South Savo
+10,2025M07,49,740,South Savo
+10,2025M08,56,789,South Savo
+10,2025M09,49,772,South Savo
+10,2025M10,43,799,South Savo
+10,2025M11,41,805,South Savo
+10,2025M12,185,801,South Savo
+10,2026M01,366,840,South Savo
+10,2026M02,355,807,South Savo
+10,2026M03,317,827,South Savo
+10,2026M04,162,840,South Savo
+10,2026M05,117,851,South Savo
+10,2026M06,49,797,South Savo
+10,2026M07,23,748,South Savo
+10,2026M08,30,794,South Savo
+10,2026M09,59,763,South Savo
+10,2026M10,48,760,South Savo
+10,2024M11,405,3020,Southwest Finland
+10,2024M12,490,3210,Southwest Finland
+10,2025M01,944,3314,Southwest Finland
+10,2025M02,1063,3256,Southwest Finland
+10,2025M03,882,3314,Southwest Finland
+10,2025M04,778,3257,Southwest Finland
+10,2025M05,686,3335,Southwest Finland
+10,2025M06,379,3370,Southwest Finland
+10,2025M07,304,3231,Southwest Finland
+10,2025M08,346,3404,Southwest Finland
+10,2025M09,272,3348,Southwest Finland
+10,2025M10,256,3434,Southwest Finland
+10,2025M11,283,3336,Southwest Finland
+10,2025M12,434,3458,Southwest Finland
+10,2026M01,842,3504,Southwest Finland
+10,2026M02,1093,3442,Southwest Finland
+10,2026M03,626,3415,Southwest Finland
+10,2026M04,418,3418,Southwest Finland
+10,2026M05,333,3433,Southwest Finland
+10,2026M06,253,3415,Southwest Finland
+10,2026M07,228,3340,Southwest Finland
+10,2026M08,215,3552,Southwest Finland
+10,2026M09,239,3425,Southwest Finland
+10,2026M10,221,3423,Southwest Finland
+10,2024M11,1155,11348,Uusimaa
+10,2024M12,1121,11993,Uusimaa
+10,2025M01,2217,12432,Uusimaa
+10,2025M02,2643,12287,Uusimaa
+10,2025M03,2558,12495,Uusimaa
+10,2025M04,1939,12348,Uusimaa
+10,2025M05,1646,12453,Uusimaa
+10,2025M06,996,12593,Uusimaa
+10,2025M07,929,12381,Uusimaa
+10,2025M08,1196,12948,Uusimaa
+10,2025M09,1190,12673,Uusimaa
+10,2025M10,1022,12693,Uusimaa
+10,2025M11,1349,12654,Uusimaa
+10,2025M12,1661,13034,Uusimaa
+10,2026M01,1887,13345,Uusimaa
+10,2026M02,2438,13012,Uusimaa
+10,2026M03,2643,13207,Uusimaa
+10,2026M04,1587,13028,Uusimaa
+10,2026M05,1481,13160,Uusimaa
+10,2026M06,1205,13187,Uusimaa
+10,2026M07,2204,13054,Uusimaa
+10,2026M08,2586,13669,Uusimaa
+10,2026M09,1652,13081,Uusimaa
+10,2026M10,1187,13131,Uusimaa
+10,2024M11,46,140,Åland
+10,2024M12,79,144,Åland
+10,2025M01,178,155,Åland
+10,2025M02,218,148,Åland
+10,2025M03,203,136,Åland
+10,2025M04,116,129,Åland
+10,2025M05,95,121,Åland
+10,2025M06,17,124,Åland
+10,2025M07,0,100,Åland
+10,2025M08,0,107,Åland
+10,2025M09,0,111,Åland
+10,2025M10,9,115,Åland
+10,2025M11,0,123,Åland
+10,2025M12,15,125,Åland
+10,2026M01,54,129,Åland
+10,2026M02,77,127,Åland
+10,2026M03,75,126,Åland
+10,2026M04,49,121,Åland
+10,2026M05,57,117,Åland
+10,2026M06,45,113,Åland
+10,2026M07,0,96,Åland
+10,2026M08,0,108,Åland
+10,2026M09,0,108,Åland
+10,2026M10,0,114,Åland

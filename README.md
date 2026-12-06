@@ -4,7 +4,7 @@
 
 An automatically updated analysis of job vacancies and jobseekers in Finland by region and occupation, from 2009 to the present, built with **Python, GitHub Actions and Power BI**.
 
-**Live web dashboard:** https://rislam21.github.io/Finland-Job-Market/
+**Live web dashboard:** https://rislam21.github.io/Finland-Job-Market/ – in English and Finnish, with a **career compass** (choose a field of education and see open jobs, competition, pay, graduate employment and where the jobs are). Links can be shared with a region, field and language, e.g. [`?region=Pirkanmaa&field=06&lang=fi#compass`](https://rislam21.github.io/Finland-Job-Market/?region=Pirkanmaa&field=06&lang=fi#compass).
 
 **Pipeline:** StatFin PxWeb API → Python (pandas) → data quality checks → 12-month forecast + monitoring → GitHub Actions (monthly) → CSV in this repo → Power BI (scheduled refresh) and a public web dashboard (GitHub Pages)
 
@@ -91,7 +91,7 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 | `data/foreign_graduates.csv` | New students, students and degrees by citizenship (all, Finnish, foreign), degree level and field, 2020– (table 13sn) |
 | `data/foreign_graduates_by_country.csv` | The same by country of citizenship (all fields) |
 | `data/shortage_vs_pay.csv` | Latest vacancies and jobseekers per occupation joined with median pay |
-| `data/web/` | Small summary files for the web dashboard |
+| `data/web/` | Small summary files for the web dashboard, incl. the career compass (education field ↔ occupation mapping, field trends, pay) |
 
 ## How the automation works
 `.github/workflows/update-data.yml` runs on the 2nd, 10th and 20th of every month, and whenever the pipeline code changes:
