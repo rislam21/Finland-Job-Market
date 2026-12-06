@@ -54,6 +54,19 @@
   .scroll { max-height:300px; overflow:auto; }
   #compassGrad { overflow-x:auto; }
   @media (max-width:520px) { table { font-size:12.5px; } th, td { padding:5px 5px; } header h1 { font-size:23px; } section { padding:14px 12px 10px; } }
+  .about-me { display:flex; gap:18px; align-items:flex-start; flex-wrap:wrap; }
+  .avatar { position:relative; width:112px; height:112px; border-radius:50%; flex:0 0 112px; background:var(--navy); color:#fff; font-size:38px; font-weight:650; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .avatar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .about-me .who { flex:1 1 260px; }
+  .about-me h3 { font-size:20px; margin:0; }
+  .about-me .role { color:var(--muted); margin:0 0 8px; font-size:14.5px; }
+  .btns { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+  .btns a { text-decoration:none; font-size:14.5px; padding:7px 13px; border-radius:8px; border:1px solid var(--blue); color:var(--blue); background:#fff; }
+  .btns a.primary { background:var(--blue); color:#fff; }
+  .about-text { font-size:14.5px; }
+  .about-text ol, .about-text ul { padding-left:20px; margin:6px 0; }
+  .about-text li { margin-bottom:5px; }
+  #sources td, #sources th { text-align:left; vertical-align:top; }
   .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
@@ -65,7 +78,8 @@
   <h1 data-i18n="title">Finland Job Market Dashboard</h1>
   <p><span data-i18n="subtitle">Vacancies, jobseekers, graduates, salaries and a 12-month forecast · updates automatically every month</span> · <span id="updated"></span></p>
   <p style="margin-top:6px"><span data-i18n="by">By</span> <a href="https://github.com/rislam21">Rabiul Islam</a> ·
-     <a href="https://github.com/rislam21/Finland-Job-Market" data-i18n="code">Code, data and methods on GitHub</a></p>
+     <a href="https://github.com/rislam21/Finland-Job-Market" data-i18n="code">Code, data and methods on GitHub</a> ·
+     <a href="#about" data-i18n="contact_me">About me and contact</a></p>
 </div></header>
 
 <div class="bar"><div class="barwrap">
@@ -88,6 +102,7 @@
     <a href="#pay" data-i18n="nav_pay">Pay</a>
     <a href="#regions" data-i18n="nav_regions">Regions</a>
     <a href="#southwest" data-i18n="nav_southwest">Southwest Finland</a>
+    <a href="#about" data-i18n="nav_about">About &amp; contact</a>
   </nav>
 </div></div>
 
@@ -237,12 +252,43 @@
       <div class="scroll" style="max-height:460px"><table id="muniTable"></table></div>
     </div>
   </section>
+
+  <section id="about">
+    <h2 data-i18n="about_h">About this project and me</h2>
+    <p class="lead" data-i18n="about_lead">Who built this, how it works and where the data comes from.</p>
+    <div class="about-me">
+      <div class="avatar"><img src="docs/images/profile.jpg" alt="Rabiul Islam" onerror="this.remove()"><span>RI</span></div>
+      <div class="who">
+        <h3>Rabiul Islam</h3>
+        <p class="role" data-i18n="me_role">Data &amp; AI Engineer · MSc student in Data Analytics, University of Turku · Turku, Finland</p>
+        <div class="about-text" data-i18n-html="me_bio"></div>
+        <div class="btns">
+          <a class="primary" href="mailto:mdrabi@utu.fi?subject=Finland%20Job%20Market%20Dashboard">✉️ <span data-i18n="btn_email">Email me</span></a>
+          <a href="https://www.linkedin.com/in/rabiul-islam24" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/rislam21" target="_blank" rel="noopener">GitHub</a>
+          <a href="docs/Rabiul_Islam_CV.pdf" target="_blank" rel="noopener">📄 <span data-i18n="btn_cv">CV (PDF)</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:20px">
+      <div class="about-text">
+        <h3 data-i18n="why_h">Why I built this</h3>
+        <div data-i18n-html="why_text"></div>
+        <h3 style="margin-top:14px" data-i18n="methods_h">Methods</h3>
+        <div data-i18n-html="methods_text"></div>
+      </div>
+      <div class="about-text">
+        <h3 data-i18n="sources_h">Data sources</h3>
+        <div style="overflow-x:auto"><table id="sources"></table></div>
+        <h3 style="margin-top:14px" data-i18n="limits_h">Limitations</h3>
+        <div data-i18n-html="limits_text"></div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
-  <p data-i18n-html="foot_data"></p>
-  <p data-i18n-html="foot_rates"></p>
-  <p data-i18n-html="foot_how"></p>
+  <p data-i18n-html="foot_short"></p>
 </footer>
 <div id="toast"></div>
 
@@ -260,6 +306,20 @@ const FIELDS = { 6:["ICT", "ICT (tieto- ja viestintätekniikka)"], 9:["Health an
   8:["Agriculture, forestry, fisheries and veterinary", "Maa- ja metsätalousalat"], 10:["Services", "Palvelualat"] };
 const T = {
  en: {
+  nav_about:"About & contact", contact_me:"About me and contact",
+  about_h:"About this project and me", about_lead:"Who built this, how it works and where the data comes from.",
+  me_role:"Data & AI Engineer · MSc student in Data Analytics, University of Turku · Turku, Finland",
+  me_bio:"<p>I build data products end to end: collecting and cleaning data, automating pipelines, modelling and turning the results into something people can use. Before my studies I worked four years at Valmet Automotive. My B.Eng. thesis used deep learning (YOLO) to detect paint defects in shipbuilding.</p><p><b>I'm looking for roles in data engineering, data analytics or applied AI in Finland</b> (full-time, part-time or trainee). If this dashboard is useful to you or you'd like to talk, I'd be happy to hear from you.</p>",
+  btn_email:"Email me", btn_cv:"CV (PDF)",
+  why_h:"Why I built this",
+  why_text:"<p>Finland's job market data is open but spread over many tables and two agencies. I wanted one place that answers practical questions: where are the jobs, how hard is the competition in my field, what does it pay and what happens to graduates? I also wanted to show a real, running data pipeline rather than a one-off notebook.</p>",
+  methods_h:"Methods",
+  methods_text:"<ol><li><b>Automated pipeline.</b> Python scripts call the StatFin PxWeb API (json-stat2), split large queries into chunks, tidy the data and save CSV files. GitHub Actions runs everything once a month and when the code changes.</li><li><b>Data quality gate.</b> 51 automatic checks (for example, regions add up to the whole country, no missing months, graduate outcomes add up). If a check fails, nothing is published.</li><li><b>Forecast.</b> Four models on a log scale: a seasonal-naive baseline, damped Holt-Winters, a global Ridge model with lag features and an ensemble. They are compared in a rolling backtest with 44 starting points (2014–2025); the 80% range comes from the real backtest errors. Every live forecast is saved so its accuracy can be checked later.</li><li><b>Career compass.</b> Fields of education (ISCED) are linked to occupation groups (ISCO) by hand, for example ICT → ISCO 25 and 35. Pay is the earner-weighted median monthly pay of those occupations.</li><li><b>Website.</b> A static GitHub Pages site (Chart.js, PapaParse) that reads the CSV files directly; there is no server. The same data feeds a Power BI dashboard with weekly refresh.</li></ol>",
+  sources_h:"Data sources", src_source:"Source", src_what:"What", src_freq:"Updated",
+  sources_rows:[["KEHA Centre · StatFin 12tu","Open vacancies and jobseekers by region and occupation","Monthly"],["KEHA Centre · StatFin 12r5","Jobseeker groups by region and municipality (long-term, under 25, over 50, foreign nationals, laid off)","Monthly"],["Statistics Finland · 15au","Earnings by occupation","Yearly"],["Statistics Finland · 159t, 11rg","Foreign population and their main activity","Yearly"],["Statistics Finland · 12dc, 13sn","Degrees awarded by field, level, region and citizenship","Yearly"],["Statistics Finland · 111l","What graduates do 1 and 3 years after graduating","Yearly"],["Statistics Finland · classifications API","Municipality → region mapping","Yearly"]],
+  limits_h:"Limitations",
+  limits_text:"<ul><li>Vacancies include only jobs reported to the public employment services, not every job in Finland. Many ICT and expert jobs are posted elsewhere, so competition in those fields looks higher than it really is.</li><li>The unemployment rate here is the KEHA register rate, which is higher than the Labour Force Survey (ILO) rate from Statistics Finland. Both are official; they measure different things.</li><li>The field–occupation link in the career compass is an approximation.</li><li>Graduate and pay data come once a year and lag by one to two years.</li></ul>",
+  foot_short:"Data: KEHA Centre and Statistics Finland (StatFin), CC BY 4.0. Built by <a href=\"#about\">Rabiul Islam</a> · <a href=\"https://github.com/rislam21/Finland-Job-Market\">Code on GitHub</a> · <a href=\"mailto:mdrabi@utu.fi\">mdrabi@utu.fi</a>",
   title:"Finland Job Market Dashboard", subtitle:"Vacancies, jobseekers, graduates, salaries and a 12-month forecast · updates automatically every month",
   by:"By", code:"Code, data and methods on GitHub", region:"Region", copy:"🔗 Copy link", copied:"Link copied", loading:"Loading data…",
   nav_overview:"Overview", nav_compass:"Career compass", nav_forecast:"Forecast", nav_jobs:"Jobs", nav_unemployed:"Unemployed",
@@ -320,11 +380,22 @@ const T = {
   flex_l:"Flexible location, % of vacancies",
   sw_h:"Southwest Finland municipalities", sw_lead:"Unemployment rate in the 27 municipalities of Varsinais-Suomi, {m}.", sw_rate:"Unemployment rate %",
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
-  foot_data:"<b>Data:</b> KEHA Centre, Employment Service Statistics (StatFin tables 12tu and 12r5); Statistics Finland population structure (159t, 11rg), students and qualifications (12dc, 13sn), transition to work (111l) and earnings statistics (15au), via the StatFin PxWeb API. Vacancies cover only jobs reported to the public employment services.",
-  foot_rates:"<b>Two unemployment rates:</b> this page uses the KEHA Centre's register (registered unemployed jobseekers as a share of the workforce). Statistics Finland's Labour Force Survey is a sample survey using the international ILO definition and usually gives a lower rate (10.0% in October 2026 vs 11.9% here). Both are official; they measure different things.",
-  foot_how:"<b>How it works:</b> a GitHub Actions pipeline downloads the data every month, runs data quality checks, re-trains the forecast models (seasonal-naive baseline, Holt-Winters, a global Ridge model and an ensemble, chosen by a 44-origin backtest) and saves the results to the repository. This page reads those files directly. <a href=\"https://github.com/rislam21/Finland-Job-Market\">Code and documentation</a>."
  },
  fi: {
+  nav_about:"Tietoa & yhteystiedot", contact_me:"Tietoa minusta ja yhteystiedot",
+  about_h:"Tietoa projektista ja minusta", about_lead:"Kuka tämän teki, miten se toimii ja mistä data tulee.",
+  me_role:"Data- ja tekoälyinsinööri · maisteriopiskelija (Data Analytics), Turun yliopisto · Turku",
+  me_bio:"<p>Rakennan datatuotteita alusta loppuun: keruu ja puhdistus, automaattiset putket, mallinnus ja tulosten muuttaminen käyttökelpoisiksi. Ennen opintojani työskentelin neljä vuotta Valmet Automotivella. AMK-opinnäytetyössäni tunnistin syväoppimisella (YOLO) maalivirheitä laivanrakennuksessa.</p><p><b>Etsin työtä data engineering-, data-analytiikka- tai tekoälytehtävistä Suomessa</b> (koko- tai osa-aikaisena tai harjoittelijana). Jos tästä on sinulle hyötyä tai haluat jutella, otathan yhteyttä.</p>",
+  btn_email:"Lähetä sähköpostia", btn_cv:"CV (PDF)",
+  why_h:"Miksi tein tämän",
+  why_text:"<p>Suomen työmarkkinadata on avointa, mutta se on hajallaan monissa taulukoissa ja kahdella virastolla. Halusin yhden paikan, joka vastaa käytännön kysymyksiin: missä työpaikat ovat, kuinka kovaa kilpailu omalla alalla on, mitä se maksaa ja mitä valmistuneille tapahtuu? Halusin myös näyttää oikean, toimivan dataputken enkä vain yksittäistä notebookia.</p>",
+  methods_h:"Menetelmät",
+  methods_text:"<ol><li><b>Automaattinen putki.</b> Python-skriptit hakevat tiedot StatFin PxWeb -rajapinnasta (json-stat2), pilkkovat suuret kyselyt osiin, siistivät datan ja tallentavat CSV-tiedostot. GitHub Actions ajaa kaiken kerran kuussa ja aina kun koodi muuttuu.</li><li><b>Laadunvarmistus.</b> 51 automaattista tarkistusta (esim. alueet summautuvat koko maahan, kuukausia ei puutu, valmistuneiden tilanteet summautuvat). Jos tarkistus epäonnistuu, mitään ei julkaista.</li><li><b>Ennuste.</b> Neljä mallia log-asteikolla: kausinaiivi vertailumalli, vaimennettu Holt-Winters, globaali Ridge-malli viiveillä ja yhdistelmä. Niitä verrataan liukuvalla testillä 44 lähtökohdasta (2014–2025); 80 %:n vaihteluväli perustuu todellisiin testivirheisiin. Jokainen ennuste tallennetaan, jotta sen osuvuus voidaan tarkistaa myöhemmin.</li><li><b>Urakompassi.</b> Koulutusalat (ISCED) on yhdistetty käsin ammattiryhmiin (ISCO), esim. ICT → ISCO 25 ja 35. Palkka on ammattien palkansaajamäärillä painotettu kuukausipalkan mediaani.</li><li><b>Verkkosivu.</b> Staattinen GitHub Pages -sivu (Chart.js, PapaParse), joka lukee CSV-tiedostot suoraan; palvelinta ei ole. Sama data syöttää Power BI -raporttia, joka päivittyy viikoittain.</li></ol>",
+  sources_h:"Tietolähteet", src_source:"Lähde", src_what:"Sisältö", src_freq:"Päivitys",
+  sources_rows:[["KEHA-keskus · StatFin 12tu","Avoimet työpaikat ja työnhakijat alueittain ja ammateittain","Kuukausittain"],["KEHA-keskus · StatFin 12r5","Työnhakijaryhmät alueittain ja kunnittain (pitkäaikaistyöttömät, alle 25, yli 50, ulkomaalaiset, lomautetut)","Kuukausittain"],["Tilastokeskus · 15au","Palkat ammateittain","Vuosittain"],["Tilastokeskus · 159t, 11rg","Ulkomaalaisväestö ja pääasiallinen toiminta","Vuosittain"],["Tilastokeskus · 12dc, 13sn","Suoritetut tutkinnot aloittain, asteittain, alueittain ja kansalaisuuksittain","Vuosittain"],["Tilastokeskus · 111l","Valmistuneiden tilanne 1 ja 3 vuotta valmistumisesta","Vuosittain"],["Tilastokeskus · luokitusrajapinta","Kunta → maakunta","Vuosittain"]],
+  limits_h:"Rajoitukset",
+  limits_text:"<ul><li>Avoimet paikat sisältävät vain julkisiin työvoimapalveluihin ilmoitetut paikat, eivät kaikkia Suomen työpaikkoja. Monet ICT- ja asiantuntijapaikat ilmoitetaan muualla, joten kilpailu näillä aloilla näyttää todellista kovemmalta.</li><li>Tämän sivun työttömyysaste on KEHA-keskuksen rekisteriaste, joka on suurempi kuin Tilastokeskuksen työvoimatutkimuksen (ILO) aste. Molemmat ovat virallisia; ne mittaavat eri asioita.</li><li>Urakompassin alojen ja ammattien yhteys on likimääräinen.</li><li>Valmistuneiden ja palkkojen tiedot päivittyvät kerran vuodessa ja ovat 1–2 vuotta jäljessä.</li></ul>",
+  foot_short:"Data: KEHA-keskus ja Tilastokeskus (StatFin), CC BY 4.0. Tekijä <a href=\"#about\">Rabiul Islam</a> · <a href=\"https://github.com/rislam21/Finland-Job-Market\">Koodi GitHubissa</a> · <a href=\"mailto:mdrabi@utu.fi\">mdrabi@utu.fi</a>",
   title:"Suomen työmarkkinat – kojelauta", subtitle:"Avoimet työpaikat, työnhakijat, valmistuneet, palkat ja 12 kuukauden ennuste · päivittyy automaattisesti kuukausittain",
   by:"Tekijä", code:"Koodi, data ja menetelmät GitHubissa", region:"Alue", copy:"🔗 Kopioi linkki", copied:"Linkki kopioitu", loading:"Ladataan tietoja…",
   nav_overview:"Yleiskatsaus", nav_compass:"Urakompassi", nav_forecast:"Ennuste", nav_jobs:"Työpaikat", nav_unemployed:"Työttömät",
@@ -385,9 +456,6 @@ const T = {
   flex_l:"Joustava sijainti, % avoimista",
   sw_h:"Varsinais-Suomen kunnat", sw_lead:"Työttömyysaste Varsinais-Suomen 27 kunnassa, {m}.", sw_rate:"Työttömyysaste %",
   sw_th:["Kunta", "Aste", "Työttömiä", "vs vuosi sitten", "Pitkäaikais.", "Avoimia"],
-  foot_data:"<b>Data:</b> KEHA-keskus, työnvälitystilasto (StatFin-taulukot 12tu ja 12r5); Tilastokeskus: väestörakenne (159t, 11rg), opiskelijat ja tutkinnot (12dc, 13sn), koulutuksesta työelämään (111l) ja palkkarakenne (15au), StatFin PxWeb -rajapinnan kautta. Avoimet paikat kattavat vain julkisiin työvoimapalveluihin ilmoitetut paikat.",
-  foot_rates:"<b>Kaksi työttömyysastetta:</b> tämä sivu käyttää KEHA-keskuksen rekisteriä (työttömät työnhakijat suhteessa työvoimaan). Tilastokeskuksen työvoimatutkimus on otostutkimus kansainvälisellä ILO-määritelmällä ja antaa yleensä pienemmän luvun (10,0 % lokakuussa 2026, täällä 11,9 %). Molemmat ovat virallisia; ne mittaavat eri asioita.",
-  foot_how:"<b>Miten tämä toimii:</b> GitHub Actions -putki lataa tiedot kuukausittain, tarkistaa datan laadun, kouluttaa ennustemallit uudelleen (kausinaiivi vertailumalli, Holt-Winters, globaali Ridge-malli ja yhdistelmä, valittu 44 testijakson perusteella) ja tallentaa tulokset. Tämä sivu lukee tiedostot suoraan. <a href=\"https://github.com/rislam21/Finland-Job-Market\">Koodi ja dokumentaatio</a>."
  }
 };
 let LANG = "en";
@@ -444,6 +512,9 @@ function applyStatic() {
   document.title = t("title") + " · Rabiul Islam";
   document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
   document.querySelectorAll("[data-i18n-html]").forEach(el => el.innerHTML = t(el.dataset.i18nHtml));
+  const src = $("sources");
+  if (src) src.innerHTML = `<tr><th>${t("src_source")}</th><th>${t("src_what")}</th><th>${t("src_freq")}</th></tr>` +
+    t("sources_rows").map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
   $("lang-en").classList.toggle("on", LANG === "en"); $("lang-fi").classList.toggle("on", LANG === "fi");
 }
 
