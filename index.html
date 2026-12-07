@@ -92,6 +92,26 @@
   .seg { display:inline-flex; gap:4px; flex-wrap:wrap; margin:4px 0 8px; }
   .seg button { font-size:13.5px; padding:4px 10px; border-radius:20px; }
   .seg button.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+  .qflow { display:flex; flex-direction:column; align-items:center; gap:0; margin:8px 0 4px; }
+  .qstep { border:1px solid var(--line); border-radius:10px; padding:10px 14px; background:#fff; text-align:center; min-width:min(320px,100%); }
+  .qstep b { display:block; font-size:15px; } .qstep span { font-size:13px; color:var(--muted); }
+  .qarrow { width:2px; height:22px; background:#b9c0c9; position:relative; margin:2px 0 6px; }
+  .qarrow:after { content:""; position:absolute; bottom:-6px; left:-4px; border:5px solid transparent; border-top:6px solid #b9c0c9; }
+  .qgate { border:1.5px dashed #9aa6b4; border-radius:14px; padding:12px; width:100%; }
+  .qgate h4 { margin:0 0 8px; font-size:15px; }
+  .qgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  @media (max-width:620px) { .qgrid { grid-template-columns:1fr; } }
+  .qgroup { border-radius:10px; background:#eeedfe; border:1px solid #cecbf6; padding:8px 10px; color:#3c3489; }
+  .qgroup b { font-size:14.5px; } .qgroup .n { float:right; font-size:13px; font-weight:600; }
+  .qgroup div { font-size:12.5px; color:#534ab7; margin-top:2px; }
+  .qgroup.fail { background:#fcebeb; border-color:#f09595; color:#791f1f; }
+  .qend { display:grid; grid-template-columns:1fr 1fr; gap:12px; width:100%; }
+  .qend .qstep { min-width:0; }
+  .qok { background:#e1f5ee; border-color:#9fe1cb; } .qok b { color:#085041; }
+  .qno { background:#faece7; border-color:#f5c4b3; } .qno b { color:#712b13; }
+  .qstatus { font-size:14.5px; margin:10px 0 4px; }
+  details.qlist summary { cursor:pointer; color:var(--blue); font-size:14px; }
+  details.qlist td { text-align:left; vertical-align:top; } details.qlist td:first-child { width:24px; }
   .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
@@ -322,6 +342,22 @@
         <div data-i18n-html="limits_text"></div>
       </div>
     </div>
+    <h3 id="quality" style="margin-top:20px" data-i18n="q_h">Data quality checks</h3>
+    <p class="note" style="margin-top:0" data-i18n="q_lead">Every month the new data must pass all checks before anything is published. This is the result of the latest run.</p>
+    <div class="qflow">
+      <div class="qstep"><b data-i18n="q_dl">Download monthly data</b><span data-i18n="q_dl_s">StatFin API · GitHub Actions</span></div>
+      <div class="qarrow"></div>
+      <div class="qgate"><h4 id="qGateTitle"></h4><div class="qgrid" id="qGrid"></div></div>
+      <div class="qarrow"></div>
+      <div class="qstep"><b data-i18n="q_all">All checks passed?</b></div>
+      <div class="qarrow"></div>
+      <div class="qend">
+        <div class="qstep qok"><b data-i18n="q_yes">Yes → publish</b><span data-i18n="q_yes_s">Website and Power BI update</span></div>
+        <div class="qstep qno"><b data-i18n="q_no">No → stop</b><span data-i18n="q_no_s">Old data stays, email alert</span></div>
+      </div>
+    </div>
+    <p class="qstatus" id="qStatus"></p>
+    <details class="qlist"><summary data-i18n="q_show">Show all checks</summary><div style="overflow-x:auto"><table id="qTable"></table></div></details>
     <h3 id="download" style="margin-top:20px" data-i18n="files_h">Download the full data</h3>
     <p class="note" style="margin-top:0" data-i18n-html="files_lead"></p>
     <div class="scroll" style="max-height:none;overflow-x:auto"><table id="files"></table></div>
@@ -367,6 +403,16 @@ const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by regi
   ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  q_h:"Data quality checks", q_lead:"Every month the new data must pass all checks before anything is published. This is the result of the latest run.",
+  q_dl:"Download monthly data", q_dl_s:"StatFin API · GitHub Actions", q_gate:"Quality gate: {n} checks (validate.py)", q_all:"All checks passed?",
+  q_yes:"Yes → publish", q_yes_s:"Website and Power BI update", q_no:"No → stop", q_no_s:"Old data stays, email alert",
+  q_status:"Latest run: <b>{p} of {n} checks passed</b> ({d} UTC).", q_show:"Show all checks",
+  qg_Structure:"Structure", qd_Structure:"Files exist, columns and codes are right",
+  qg_Completeness:"Completeness", qd_Completeness:"No missing months, regions or municipalities",
+  qg_Valid_ranges:"Valid ranges", qd_Valid_ranges:"No negatives, shares 0–100\u00a0%",
+  qg_Consistency:"Consistency", qd_Consistency:"Parts add up to the total",
+  qg_Freshness:"Freshness", qd_Freshness:"Newest month, all files in step",
+  qg_Forecast_sanity:"Forecast sanity", qd_Forecast_sanity:"Range in order, starts after the data",
   wc_title:"What changed: {m} · {r}", wc_lead:"Written automatically from the newest data every month. Follows the region you choose.",
   wc_vac_down:"<b>Open vacancies fell {p} %</b> from a year ago, to {n}.", wc_vac_up:"<b>Open vacancies rose {p} %</b> from a year ago, to {n}.",
   wc_low_record:"That is the lowest {m} figure since the series began (2009).", wc_low_since:"That is the lowest {m} figure since {y}.",
@@ -394,7 +440,7 @@ const T = {
   why_h:"Why I built this",
   why_text:"<p>Finland's job market data is open but spread over many tables and two agencies. I wanted one place that answers practical questions: where are the jobs, how hard is the competition in my field, what does it pay and what happens to graduates? I also wanted to show a real, running data pipeline rather than a one-off notebook.</p>",
   methods_h:"Methods",
-  methods_text:"<ol><li><b>Automated pipeline.</b> Python scripts call the StatFin PxWeb API (json-stat2), split large queries into chunks, tidy the data and save CSV files. GitHub Actions runs everything once a month and when the code changes.</li><li><b>Data quality gate.</b> 51 automatic checks (for example, regions add up to the whole country, no missing months, graduate outcomes add up). If a check fails, nothing is published.</li><li><b>Forecast.</b> Four models on a log scale: a seasonal-naive baseline, damped Holt-Winters, a global Ridge model with lag features and an ensemble. They are compared in a rolling backtest with 44 starting points (2014–2025); the 80% range comes from the real backtest errors. Every live forecast is saved so its accuracy can be checked later.</li><li><b>Career compass.</b> Fields of education (ISCED) are linked to occupation groups (ISCO) by hand, for example ICT → ISCO 25 and 35. Pay is the earner-weighted median monthly pay of those occupations.</li><li><b>Website.</b> A static GitHub Pages site (Chart.js, PapaParse) that reads the CSV files directly; there is no server. The same data feeds a Power BI dashboard with weekly refresh.</li></ol>",
+  methods_text:"<ol><li><b>Automated pipeline.</b> Python scripts call the StatFin PxWeb API (json-stat2), split large queries into chunks, tidy the data and save CSV files. GitHub Actions runs everything once a month and when the code changes.</li><li><b>Data quality gate.</b> 51 automatic checks (for example, regions add up to the whole country, no missing months, graduate outcomes add up). If a check fails, nothing is published (<a href=\"#quality\">see the checks</a>).</li><li><b>Forecast.</b> Four models on a log scale: a seasonal-naive baseline, damped Holt-Winters, a global Ridge model with lag features and an ensemble. They are compared in a rolling backtest with 44 starting points (2014–2025); the 80% range comes from the real backtest errors. Every live forecast is saved so its accuracy can be checked later.</li><li><b>Career compass.</b> Fields of education (ISCED) are linked to occupation groups (ISCO) by hand, for example ICT → ISCO 25 and 35. Pay is the earner-weighted median monthly pay of those occupations.</li><li><b>Website.</b> A static GitHub Pages site (Chart.js, PapaParse) that reads the CSV files directly; there is no server. The same data feeds a Power BI dashboard with weekly refresh.</li></ol>",
   sources_h:"Data sources", src_source:"Source", src_what:"What", src_freq:"Updated",
   sources_rows:[["KEHA Centre · StatFin 12tu","Open vacancies and jobseekers by region and occupation","Monthly"],["KEHA Centre · StatFin 12r5","Jobseeker groups by region and municipality (long-term, under 25, over 50, foreign nationals, laid off)","Monthly"],["Statistics Finland · 15au","Earnings by occupation","Yearly"],["Statistics Finland · 159t, 11rg","Foreign population and their main activity","Yearly"],["Statistics Finland · 12dc, 13sn","Degrees awarded by field, level, region and citizenship","Yearly"],["Statistics Finland · 111l","What graduates do 1 and 3 years after graduating","Yearly"],["Statistics Finland · classifications API","Municipality → region mapping","Yearly"]],
   limits_h:"Limitations",
@@ -462,6 +508,16 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  q_h:"Datan laadun tarkistukset", q_lead:"Uuden datan on läpäistävä kaikki tarkistukset joka kuukausi ennen kuin mitään julkaistaan. Tämä on viimeisimmän ajon tulos.",
+  q_dl:"Kuukausidatan lataus", q_dl_s:"StatFin-rajapinta · GitHub Actions", q_gate:"Laatuportti: {n} tarkistusta (validate.py)", q_all:"Menivätkö kaikki läpi?",
+  q_yes:"Kyllä → julkaistaan", q_yes_s:"Sivu ja Power BI päivittyvät", q_no:"Ei → pysähtyy", q_no_s:"Vanha data säilyy, sähköpostihälytys",
+  q_status:"Viimeisin ajo: <b>{p}/{n} tarkistusta läpäisty</b> ({d} UTC).", q_show:"Näytä kaikki tarkistukset",
+  qg_Structure:"Rakenne", qd_Structure:"Tiedostot olemassa, sarakkeet ja koodit oikein",
+  qg_Completeness:"Kattavuus", qd_Completeness:"Ei puuttuvia kuukausia, alueita tai kuntia",
+  qg_Valid_ranges:"Sallitut arvot", qd_Valid_ranges:"Ei negatiivisia, osuudet 0–100\u00a0%",
+  qg_Consistency:"Johdonmukaisuus", qd_Consistency:"Osat summautuvat kokonaisuuteen",
+  qg_Freshness:"Ajantasaisuus", qd_Freshness:"Uusin kuukausi, tiedostot samassa tahdissa",
+  qg_Forecast_sanity:"Ennusteen järkevyys", qd_Forecast_sanity:"Väli järjestyksessä, alkaa datan jälkeen",
   wc_title:"Mikä muuttui: {m} · {r}", wc_lead:"Kirjoitettu automaattisesti uusimmasta datasta joka kuukausi. Seuraa valitsemaasi aluetta.",
   wc_vac_down:"<b>Avoimet työpaikat vähenivät {p} %</b> vuodentakaisesta, {n} paikkaan.", wc_vac_up:"<b>Avoimet työpaikat lisääntyivät {p} %</b> vuodentakaisesta, {n} paikkaan.",
   wc_low_record:"Pienin {m}n luku koko tilastojakson aikana (2009–).", wc_low_since:"Pienin {m}n luku sitten vuoden {y}.",
@@ -489,7 +545,7 @@ const T = {
   why_h:"Miksi tein tämän",
   why_text:"<p>Suomen työmarkkinadata on avointa, mutta se on hajallaan monissa taulukoissa ja kahdella virastolla. Halusin yhden paikan, joka vastaa käytännön kysymyksiin: missä työpaikat ovat, kuinka kovaa kilpailu omalla alalla on, mitä se maksaa ja mitä valmistuneille tapahtuu? Halusin myös näyttää oikean, toimivan dataputken enkä vain yksittäistä notebookia.</p>",
   methods_h:"Menetelmät",
-  methods_text:"<ol><li><b>Automaattinen putki.</b> Python-skriptit hakevat tiedot StatFin PxWeb -rajapinnasta (json-stat2), pilkkovat suuret kyselyt osiin, siistivät datan ja tallentavat CSV-tiedostot. GitHub Actions ajaa kaiken kerran kuussa ja aina kun koodi muuttuu.</li><li><b>Laadunvarmistus.</b> 51 automaattista tarkistusta (esim. alueet summautuvat koko maahan, kuukausia ei puutu, valmistuneiden tilanteet summautuvat). Jos tarkistus epäonnistuu, mitään ei julkaista.</li><li><b>Ennuste.</b> Neljä mallia log-asteikolla: kausinaiivi vertailumalli, vaimennettu Holt-Winters, globaali Ridge-malli viiveillä ja yhdistelmä. Niitä verrataan liukuvalla testillä 44 lähtökohdasta (2014–2025); 80 %:n vaihteluväli perustuu todellisiin testivirheisiin. Jokainen ennuste tallennetaan, jotta sen osuvuus voidaan tarkistaa myöhemmin.</li><li><b>Urakompassi.</b> Koulutusalat (ISCED) on yhdistetty käsin ammattiryhmiin (ISCO), esim. ICT → ISCO 25 ja 35. Palkka on ammattien palkansaajamäärillä painotettu kuukausipalkan mediaani.</li><li><b>Verkkosivu.</b> Staattinen GitHub Pages -sivu (Chart.js, PapaParse), joka lukee CSV-tiedostot suoraan; palvelinta ei ole. Sama data syöttää Power BI -raporttia, joka päivittyy viikoittain.</li></ol>",
+  methods_text:"<ol><li><b>Automaattinen putki.</b> Python-skriptit hakevat tiedot StatFin PxWeb -rajapinnasta (json-stat2), pilkkovat suuret kyselyt osiin, siistivät datan ja tallentavat CSV-tiedostot. GitHub Actions ajaa kaiken kerran kuussa ja aina kun koodi muuttuu.</li><li><b>Laadunvarmistus.</b> 51 automaattista tarkistusta (esim. alueet summautuvat koko maahan, kuukausia ei puutu, valmistuneiden tilanteet summautuvat). Jos tarkistus epäonnistuu, mitään ei julkaista (<a href=\"#quality\">katso tarkistukset</a>).</li><li><b>Ennuste.</b> Neljä mallia log-asteikolla: kausinaiivi vertailumalli, vaimennettu Holt-Winters, globaali Ridge-malli viiveillä ja yhdistelmä. Niitä verrataan liukuvalla testillä 44 lähtökohdasta (2014–2025); 80 %:n vaihteluväli perustuu todellisiin testivirheisiin. Jokainen ennuste tallennetaan, jotta sen osuvuus voidaan tarkistaa myöhemmin.</li><li><b>Urakompassi.</b> Koulutusalat (ISCED) on yhdistetty käsin ammattiryhmiin (ISCO), esim. ICT → ISCO 25 ja 35. Palkka on ammattien palkansaajamäärillä painotettu kuukausipalkan mediaani.</li><li><b>Verkkosivu.</b> Staattinen GitHub Pages -sivu (Chart.js, PapaParse), joka lukee CSV-tiedostot suoraan; palvelinta ei ole. Sama data syöttää Power BI -raporttia, joka päivittyy viikoittain.</li></ol>",
   sources_h:"Tietolähteet", src_source:"Lähde", src_what:"Sisältö", src_freq:"Päivitys",
   sources_rows:[["KEHA-keskus · StatFin 12tu","Avoimet työpaikat ja työnhakijat alueittain ja ammateittain","Kuukausittain"],["KEHA-keskus · StatFin 12r5","Työnhakijaryhmät alueittain ja kunnittain (pitkäaikaistyöttömät, alle 25, yli 50, ulkomaalaiset, lomautetut)","Kuukausittain"],["Tilastokeskus · 15au","Palkat ammateittain","Vuosittain"],["Tilastokeskus · 159t, 11rg","Ulkomaalaisväestö ja pääasiallinen toiminta","Vuosittain"],["Tilastokeskus · 12dc, 13sn","Suoritetut tutkinnot aloittain, asteittain, alueittain ja kansalaisuuksittain","Vuosittain"],["Tilastokeskus · 111l","Valmistuneiden tilanne 1 ja 3 vuotta valmistumisesta","Vuosittain"],["Tilastokeskus · luokitusrajapinta","Kunta → maakunta","Vuosittain"]],
   limits_h:"Rajoitukset",
@@ -669,7 +725,7 @@ async function init() {
     "vacancies_location_type.csv", "last_updated.csv", "forecast_models.csv",
     "foreign_population_by_area.csv", "foreign_unemployment_by_region.csv",
     "web/graduate_outcomes_summary.csv", "web/degrees_summary.csv", "foreign_graduates.csv", "foreign_graduates_by_country.csv",
-    "web/field_monthly.csv", "web/summary.csv", "web/forecast_vs_actual.csv", "web/field_occupations.csv", "web/field_pay.csv", "graduates_by_field.csv"];
+    "web/field_monthly.csv", "web/summary.csv", "web/forecast_vs_actual.csv", "web/quality_report.csv", "web/field_occupations.csv", "web/field_pay.csv", "graduates_by_field.csv"];
   const res = await Promise.all(files.map(load));
   files.forEach((f, i) => D[f.replace("web/", "").replace(".csv", "")] = res[i]);
   if (!D.vacancies_region_monthly) { $("kpis").textContent = "Could not load data."; return; }
@@ -697,7 +753,7 @@ async function init() {
 }
 
 function renderAll() {
-  applyStatic();
+  applyStatic(); quality();
   $("region").innerHTML = D.regions.map(r => `<option value="${r}">${rn(r)}</option>`).join("");
   $("region").value = state.region;
   $("field").innerHTML = Object.keys(FIELDS).map(Number).sort((a, b) => fieldName(a).localeCompare(fieldName(b), LANG))
@@ -920,6 +976,20 @@ function forecastVsActual() {
   const firstPend = pend.length ? pend.map(r => String(r.date).slice(0, 7)).sort()[0] : null;
   $("fvaNote").textContent = t("fva_note", { n: done.length, i: num(inside, 0), w: worst, wp: worst ? num(Math.max(...mape), 0) : "–" }) + " " +
     (nLive ? t("fva_live_n", { n: nLive }) : firstPend ? t("fva_live_wait", { m: monthName(firstPend) }) : "");
+}
+
+// ------------------------------------------------------------------ data quality report
+const QGROUPS = ["Structure", "Completeness", "Valid ranges", "Consistency", "Freshness", "Forecast sanity"];
+function quality() {
+  const q = D.quality_report || [];
+  if (!q.length) return;
+  const ok = v => v === true || String(v).toLowerCase() === "true";
+  const nPass = q.filter(r => ok(r.passed)).length;
+  $("qGateTitle").textContent = t("q_gate", { n: q.length });
+  $("qGrid").innerHTML = QGROUPS.map(g => { const rs = q.filter(r => r.group === g), p = rs.filter(r => ok(r.passed)).length;
+    return `<div class="qgroup${p < rs.length ? " fail" : ""}"><b>${t("qg_" + g.replace(/ /g, "_"))}</b><span class="n">${p < rs.length ? "✗" : "✓"} ${p}/${rs.length}</span><div>${t("qd_" + g.replace(/ /g, "_"))}</div></div>`; }).join("");
+  $("qStatus").innerHTML = (nPass === q.length ? "✅ " : "⚠️ ") + t("q_status", { p: nPass, n: q.length, d: q[0].run_utc });
+  $("qTable").innerHTML = q.map(r => `<tr><td>${ok(r.passed) ? "✓" : "✗"}</td><td>${t("qg_" + String(r.group).replace(/ /g, "_"))}</td><td>${r.check}${has(r.detail) ? ` <span class="note">(${r.detail})</span>` : ""}</td></tr>`).join("");
 }
 
 // ------------------------------------------------------------------ jobs and groups
