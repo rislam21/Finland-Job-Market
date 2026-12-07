@@ -6,7 +6,7 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 
 **Live web dashboard:** https://rislam21.github.io/Finland-Job-Market/ – in English and Finnish, with a **career compass** (choose a field of education and see open jobs, competition, pay, graduate employment and where the jobs are). Links can be shared with a region, field and language, e.g. [`?region=Pirkanmaa&field=06&lang=fi#compass`](https://rislam21.github.io/Finland-Job-Market/?region=Pirkanmaa&field=06&lang=fi#compass). The [About section](https://rislam21.github.io/Finland-Job-Market/#about) explains the methods, data sources and limitations. A **"What changed"** summary at the top is written automatically from each month's new data, the forecast section shows **past forecasts against what really happened**, and every chart has a **⬇ CSV** button, and all data files can be [downloaded in full](https://rislam21.github.io/Finland-Job-Market/#download).
 
-**Contact:** Rabiul Islam · [mdrabi@utu.fi](mailto:mdrabi@utu.fi) · [LinkedIn](https://www.linkedin.com/in/rabiul-islam24) · [CV (PDF)](docs/Rabiul_Islam_CV.pdf)
+**Contact:** Rabiul Islam · [mdrabi@utu.fi](mailto:mdrabi@utu.fi) · [LinkedIn](https://www.linkedin.com/in/rabiul-islam24)
 
 **Pipeline:** StatFin PxWeb API → Python (pandas) → data quality checks → 12-month forecast + monitoring → GitHub Actions (monthly) → CSV in this repo → Power BI (scheduled refresh) and a public web dashboard (GitHub Pages)
 
