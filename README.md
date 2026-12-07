@@ -4,7 +4,7 @@
 
 An automatically updated analysis of job vacancies and jobseekers in Finland by region and occupation, from 2009 to the present, built with **Python, GitHub Actions and Power BI**.
 
-**Live web dashboard:** https://rislam21.github.io/Finland-Job-Market/ – in English and Finnish, with a **career compass** (choose a field of education and see open jobs, competition, pay, graduate employment and where the jobs are). Links can be shared with a region, field and language, e.g. [`?region=Pirkanmaa&field=06&lang=fi#compass`](https://rislam21.github.io/Finland-Job-Market/?region=Pirkanmaa&field=06&lang=fi#compass). The [About section](https://rislam21.github.io/Finland-Job-Market/#about) explains the methods, data sources and limitations. Every chart has a **⬇ CSV** button, and all data files can be [downloaded in full](https://rislam21.github.io/Finland-Job-Market/#download).
+**Live web dashboard:** https://rislam21.github.io/Finland-Job-Market/ – in English and Finnish, with a **career compass** (choose a field of education and see open jobs, competition, pay, graduate employment and where the jobs are). Links can be shared with a region, field and language, e.g. [`?region=Pirkanmaa&field=06&lang=fi#compass`](https://rislam21.github.io/Finland-Job-Market/?region=Pirkanmaa&field=06&lang=fi#compass). The [About section](https://rislam21.github.io/Finland-Job-Market/#about) explains the methods, data sources and limitations. A **"What changed"** summary at the top is written automatically from each month's new data, the forecast section shows **past forecasts against what really happened**, and every chart has a **⬇ CSV** button, and all data files can be [downloaded in full](https://rislam21.github.io/Finland-Job-Market/#download).
 
 **Contact:** Rabiul Islam · [mdrabi@utu.fi](mailto:mdrabi@utu.fi) · [LinkedIn](https://www.linkedin.com/in/rabiul-islam24) · [CV (PDF)](docs/Rabiul_Islam_CV.pdf)
 
@@ -102,8 +102,9 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 2. `extra_data.py` downloads jobseeker groups, municipalities, foreign population, graduates and salaries (if this source fails, the rest still updates).
 3. `forecast.py` re-runs the backtest, writes the forecast and updates the monitoring files.
 4. `validate.py` runs 51 data quality checks (continuous months, no negative values, regions add up, forecast ranges in order, salary percentiles in order, 27 Southwest Finland municipalities, graduate outcomes add up to all graduates…). **If any check fails, the run stops and the old data stays.**
-5. `web_data.py` writes small summary files for the web dashboard.
-6. The CSVs are committed only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
+5. `web_data.py` writes small summary files for the web dashboard, including the facts for the monthly "What changed" summary and the forecast-vs-actual comparison.
+6. `social_card.py` redraws the link-preview image (`docs/images/social-card.png`) with the newest numbers, so shared links on LinkedIn always show current figures.
+7. The CSVs are committed only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
 
 ## Run locally
 ```bash
@@ -137,6 +138,7 @@ scripts/extra_data.py               jobseeker groups, municipalities, foreign po
 scripts/forecast.py                 models, backtest, 12-month forecast and monitoring
 scripts/validate.py                 data quality checks (stop the pipeline if data looks wrong)
 scripts/web_data.py                 summary files for the web dashboard
+scripts/social_card.py              link-preview image for social media
 index.html                          public web dashboard (GitHub Pages, Chart.js)
 notebooks/forecasting.ipynb         forecasting analysis, explained step by step
 data/                               CSV files read by Power BI (updated automatically)
