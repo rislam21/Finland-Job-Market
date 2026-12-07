@@ -159,7 +159,26 @@ if (DATA / "salaries_by_occupation.csv").exists():
           f"{len(bad)} of {len(full)} rows out of order")
 
 # ------------------------------------------------------------------ report
+def group(name):
+    n = name.lower()
+    if any(k in n for k in ["recent", "same latest month", "starts the month after"]):
+        return "Freshness"
+    if n.startswith(("forecast:", "history:")):
+        return "Forecast sanity"
+    if any(k in n for k in ["required columns", "4 digits", "is not empty", "exists"]):
+        return "Structure"
+    if any(k in n for k in ["add up", "<=", " = "]) and "between" not in n:
+        return "Consistency"
+    if any(k in n for k in ["negative", "between", "positive"]):
+        return "Valid ranges"
+    return "Completeness"
+
+
 failed = [r for r in results if not r[1]]
+report = pd.DataFrame([(group(n), n, ok, d) for n, ok, d in results], columns=["group", "check", "passed", "detail"])
+report["run_utc"] = pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%d %H:%M")
+(DATA / "web").mkdir(exist_ok=True)
+report.to_csv(DATA / "web" / "quality_report.csv", index=False)
 for name, ok, detail in results:
     print(f"{'PASS' if ok else 'FAIL'}  {name}" + (f"  ({detail})" if detail else ""))
 print(f"\n{len(results) - len(failed)} passed, {len(failed)} failed")

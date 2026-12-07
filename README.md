@@ -106,6 +106,25 @@ Every DAX measure uses the newest month in the data, so the dashboard moves forw
 6. `social_card.py` redraws the link-preview image (`docs/images/social-card.png`) with the newest numbers, so shared links on LinkedIn always show current figures.
 7. The CSVs are committed only if something changed. You can also run it manually from the **Actions** tab with **Run workflow**.
 
+### Data quality gate
+```mermaid
+flowchart TD
+    A[Download monthly data<br/>StatFin API · GitHub Actions] --> G
+    subgraph G[Quality gate: validate.py, 51 checks]
+        S[Structure<br/>files, columns, codes]
+        C[Completeness<br/>no missing months or regions]
+        R[Valid ranges<br/>no negatives, shares 0-100 %]
+        K[Consistency<br/>parts add up to the total]
+        F[Freshness<br/>newest month, files in step]
+        P[Forecast sanity<br/>range in order]
+    end
+    G --> D{All checks passed?}
+    D -- Yes --> Y[Publish: commit CSVs,<br/>website and Power BI update]
+    D -- No --> N[Stop: old data stays,<br/>GitHub emails an alert]
+```
+The result of every run is saved to `data/web/quality_report.csv` and shown on the website ([Data quality checks](https://rislam21.github.io/Finland-Job-Market/#quality)).
+
+
 ## Run locally
 ```bash
 pip install -r requirements.txt
