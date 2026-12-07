@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Finland Job Market Dashboard · Rabiul Islam</title>
 <meta name="description" content="Auto-updating dashboard of Finnish job vacancies, jobseekers, graduates, salaries and a 12-month forecast, with a career compass. Built from KEHA Centre and Statistics Finland open data.">
+<link rel="canonical" href="https://rislam21.github.io/Finland-Job-Market/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rislam21.github.io/Finland-Job-Market/">
+<meta property="og:title" content="Finland Job Market Dashboard">
+<meta property="og:description" content="Open vacancies, jobseekers, graduates, pay and a 12-month forecast for every region in Finland, with a career compass. Updates automatically every month.">
+<meta property="og:image" content="https://rislam21.github.io/Finland-Job-Market/docs/images/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Finland Job Market Dashboard: latest open vacancies, jobseekers per vacancy and unemployment rate, with a chart of vacancies since 2009">
+<meta name="author" content="Rabiul Islam">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Finland Job Market Dashboard">
+<meta name="twitter:image" content="https://rislam21.github.io/Finland-Job-Market/docs/images/social-card.png">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 <style>
@@ -72,6 +85,13 @@
   #files td, #files th { text-align:left; vertical-align:top; }
   #files td:first-child { word-break:break-all; min-width:120px; }
   #files td:nth-child(3), #files th:nth-child(3) { white-space:nowrap; text-align:right; }
+  .changed { border-left:5px solid var(--blue); }
+  .changed ul { margin:6px 0 0; padding-left:20px; font-size:15px; }
+  .changed li { margin-bottom:6px; }
+  .changed .tag { font-size:12px; color:var(--muted); }
+  .seg { display:inline-flex; gap:4px; flex-wrap:wrap; margin:4px 0 8px; }
+  .seg button { font-size:13.5px; padding:4px 10px; border-radius:20px; }
+  .seg button.on { background:var(--blue); color:#fff; border-color:var(--blue); }
   .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
@@ -114,6 +134,11 @@
 
 <main>
   <div id="overview">
+    <section class="changed" id="changed">
+      <h2 id="changedTitle"></h2>
+      <p class="lead" style="margin-bottom:0" data-i18n="wc_lead">Written automatically from the newest data every month. Follows the region you choose.</p>
+      <ul id="changedList"></ul>
+    </section>
     <div class="kpis" id="kpis"><div class="kpi" data-i18n="loading">Loading data…</div></div>
     <section>
       <h2 data-i18n="trend_h">Vacancies and jobseekers since 2009</h2>
@@ -153,6 +178,13 @@
     <div class="grid2">
       <div class="chart"><canvas id="forecastChart"></canvas></div>
       <div><div class="chart mid"><canvas id="accuracyChart"></canvas></div><p class="note" id="accuracyNote"></p></div>
+    </div>
+    <h3 style="margin-top:22px" data-i18n="fva_h">How good were past forecasts?</h3>
+    <p class="lead" data-i18n="fva_lead">Each dot is a forecast made earlier, shown against what really happened. Choose how far ahead the forecast was made.</p>
+    <div class="seg" id="fvaH"></div>
+    <div class="grid2">
+      <div class="chart"><canvas id="fvaChart"></canvas></div>
+      <div><div class="chart mid"><canvas id="fvaYearChart"></canvas></div><p class="note" id="fvaNote"></p></div>
     </div>
   </section>
 
@@ -335,6 +367,22 @@ const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by regi
   ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  wc_title:"What changed: {m} · {r}", wc_lead:"Written automatically from the newest data every month. Follows the region you choose.",
+  wc_vac_down:"<b>Open vacancies fell {p} %</b> from a year ago, to {n}.", wc_vac_up:"<b>Open vacancies rose {p} %</b> from a year ago, to {n}.",
+  wc_low_record:"That is the lowest {m} figure since the series began (2009).", wc_low_since:"That is the lowest {m} figure since {y}.",
+  wc_js:"<b>Jobseekers:</b> {n} ({p} % from a year ago).", wc_high_record:"The highest {m} figure since the series began (2009).", wc_high_since:"The highest {m} figure since {y}.",
+  wc_jpv:"<b>Competition:</b> {a} jobseekers per vacancy (a year ago {b}).", wc_rate:"Registered unemployment rate {a} % ({d} percentage points from a year ago).",
+  wc_rank:"{k} highest of {n} regions.",
+  wc_groups:"<b>Long-term unemployed:</b> {n} ({a} %). Unemployed under 25: {b} %, foreign nationals: {c} % from a year ago.",
+  wc_major:"<b>Biggest change by occupation group:</b> {u} {up} %, while {d} {dp} %.",
+  wc_occ:"<b>Single occupations:</b> the largest rise in vacancies was {u} (+{un}), the largest fall {d} (−{dn}).",
+  wc_regions:"<b>Regions:</b> vacancies grew fastest in {b} ({bp} %) and fell most in {w} ({wp} %). Unemployment is highest in {h} ({hr} %) and lowest in {l} ({lr} %).",
+  wc_ai:"<b>Data & AI vacancies:</b> {n}{x}.", wc_ai_yoy:"({p} % from a year ago)",
+  fva_h:"How good were past forecasts?", fva_lead:"Each dot is a forecast made earlier, shown against what really happened. Choose how far ahead the forecast was made.",
+  fva_btn:"{h} m ahead", fva_bt:"Forecast made {h} m earlier (backtest)", fva_live:"Live forecast, waiting for data", fva_live_done:"Live forecast, checked",
+  fva_title:"{r}: forecasts made {h} months ahead vs actual", fva_year_lbl:"Average error %", fva_year_title:"Average error by year ({h} m ahead)", fva_year_x:"Year forecast for",
+  fva_note:"{n} past forecasts checked; {i} % of real values fell inside the 80% range. The biggest misses were in {w} (average error {wp} %).",
+  fva_live_n:"{n} live forecasts have already been checked against real data.", fva_live_wait:"The first live forecasts will be checked when data for {m} arrives, and then every month.",
   nav_download:"Download data", dl_csv:"⬇ CSV", dl_title:"Download the data shown in this chart", dl_source:"Source: KEHA Centre and Statistics Finland (CC BY 4.0) via",
   files_h:"Download the full data", f_file:"File", f_size:"Size",
   files_lead:"The <b>⬇ CSV</b> button under each chart downloads exactly what the chart shows (for the selected region). Below are the complete files, updated every month. You can also <a href=\"https://github.com/rislam21/Finland-Job-Market/archive/refs/heads/main.zip\">download everything as one ZIP</a> (code + data). Free to use under CC BY 4.0; please credit KEHA Centre and Statistics Finland.",
@@ -414,6 +462,22 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  wc_title:"Mikä muuttui: {m} · {r}", wc_lead:"Kirjoitettu automaattisesti uusimmasta datasta joka kuukausi. Seuraa valitsemaasi aluetta.",
+  wc_vac_down:"<b>Avoimet työpaikat vähenivät {p} %</b> vuodentakaisesta, {n} paikkaan.", wc_vac_up:"<b>Avoimet työpaikat lisääntyivät {p} %</b> vuodentakaisesta, {n} paikkaan.",
+  wc_low_record:"Pienin {m}n luku koko tilastojakson aikana (2009–).", wc_low_since:"Pienin {m}n luku sitten vuoden {y}.",
+  wc_js:"<b>Työnhakijat:</b> {n} ({p} % vuodentakaisesta).", wc_high_record:"Suurin {m}n luku koko tilastojakson aikana (2009–).", wc_high_since:"Suurin {m}n luku sitten vuoden {y}.",
+  wc_jpv:"<b>Kilpailu:</b> {a} työnhakijaa avointa paikkaa kohden (vuosi sitten {b}).", wc_rate:"Rekisteröity työttömyysaste {a} % ({d} prosenttiyksikköä vuodentakaisesta).",
+  wc_rank:"{k} korkein {n} maakunnasta.",
+  wc_groups:"<b>Pitkäaikaistyöttömät:</b> {n} ({a} %). Alle 25-vuotiaat työttömät: {b} %, ulkomaalaiset: {c} % vuodentakaisesta.",
+  wc_major:"<b>Suurin muutos ammattiryhmittäin:</b> {u} {up} %, kun taas {d} {dp} %.",
+  wc_occ:"<b>Yksittäiset ammatit:</b> avoimet paikat lisääntyivät eniten ammatissa {u} (+{un}) ja vähenivät eniten ammatissa {d} (−{dn}).",
+  wc_regions:"<b>Alueet:</b> avoimet paikat kasvoivat nopeimmin alueella {b} ({bp} %) ja vähenivät eniten alueella {w} ({wp} %). Työttömyys on korkein alueella {h} ({hr} %) ja matalin alueella {l} ({lr} %).",
+  wc_ai:"<b>Data- ja tekoälypaikat:</b> {n}{x}.", wc_ai_yoy:"({p} % vuodentakaisesta)",
+  fva_h:"Kuinka hyviä aiemmat ennusteet olivat?", fva_lead:"Jokainen piste on aiemmin tehty ennuste verrattuna siihen, mitä todella tapahtui. Valitse, kuinka pitkälle eteenpäin ennuste tehtiin.",
+  fva_btn:"{h} kk eteenpäin", fva_bt:"Ennuste tehty {h} kk aiemmin (testi)", fva_live:"Live-ennuste, odottaa dataa", fva_live_done:"Live-ennuste, tarkistettu",
+  fva_title:"{r}: {h} kk eteenpäin tehdyt ennusteet vs toteutunut", fva_year_lbl:"Keskivirhe %", fva_year_title:"Keskivirhe vuosittain ({h} kk eteenpäin)", fva_year_x:"Ennustettu vuosi",
+  fva_note:"{n} aiempaa ennustetta tarkistettu; {i} % toteutuneista arvoista osui 80 %:n vaihteluvälille. Suurimmat virheet olivat vuonna {w} (keskivirhe {wp} %).",
+  fva_live_n:"{n} live-ennustetta on jo tarkistettu oikeaa dataa vasten.", fva_live_wait:"Ensimmäiset live-ennusteet tarkistetaan, kun tiedot kuukaudelta {m} julkaistaan, ja sen jälkeen kuukausittain.",
   nav_download:"Lataa data", dl_csv:"⬇ CSV", dl_title:"Lataa tämän kaavion tiedot", dl_source:"Lähde: KEHA-keskus ja Tilastokeskus (CC BY 4.0), sivu",
   files_h:"Lataa koko aineisto", f_file:"Tiedosto", f_size:"Koko",
   files_lead:"Kunkin kaavion alla oleva <b>⬇ CSV</b>-painike lataa juuri kaaviossa näkyvät tiedot (valitulta alueelta). Alla ovat täydelliset tiedostot, jotka päivittyvät kuukausittain. Voit myös <a href=\"https://github.com/rislam21/Finland-Job-Market/archive/refs/heads/main.zip\">ladata kaiken yhtenä ZIP-tiedostona</a> (koodi + data). Vapaasti käytettävissä CC BY 4.0 -lisenssillä; mainitse lähteeksi KEHA-keskus ja Tilastokeskus.",
@@ -524,7 +588,7 @@ function addDownload(id) {
   b.onclick = () => downloadChart(id);
   box.after(b);
 }
-const csvCell = v => { if (v == null || (typeof v === "number" && isNaN(v))) return ""; const s = typeof v === "number" && !Number.isInteger(v) ? String(+v.toFixed(3)) : String(v); return /[",\n;]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+const csvCell = v => { if (Array.isArray(v)) v = v.join("–"); if (v == null || (typeof v === "number" && isNaN(v))) return ""; const s = typeof v === "number" && !Number.isInteger(v) ? String(+v.toFixed(3)) : String(v); return /[",\n;]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
 function chartRows(c) {
   const sets = c.data.datasets.filter(d => d.data && d.data.length);
   const name = (d, i) => d.label || (sets.length > 1 ? "series_" + (i + 1) : "value");
@@ -605,7 +669,7 @@ async function init() {
     "vacancies_location_type.csv", "last_updated.csv", "forecast_models.csv",
     "foreign_population_by_area.csv", "foreign_unemployment_by_region.csv",
     "web/graduate_outcomes_summary.csv", "web/degrees_summary.csv", "foreign_graduates.csv", "foreign_graduates_by_country.csv",
-    "web/field_monthly.csv", "web/field_occupations.csv", "web/field_pay.csv", "graduates_by_field.csv"];
+    "web/field_monthly.csv", "web/summary.csv", "web/forecast_vs_actual.csv", "web/field_occupations.csv", "web/field_pay.csv", "graduates_by_field.csv"];
   const res = await Promise.all(files.map(load));
   files.forEach((f, i) => D[f.replace("web/", "").replace(".csv", "")] = res[i]);
   if (!D.vacancies_region_monthly) { $("kpis").textContent = "Could not load data."; return; }
@@ -644,7 +708,7 @@ function renderAll() {
   kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic(); foreignGraduates();
   regional();
 }
-function regional() { compass(); forecastSection(); jobs(); groups(); foreignRegional(state.region); graduates(); }
+function regional() { whatChanged(); compass(); forecastSection(); forecastVsActual(); jobs(); groups(); foreignRegional(state.region); graduates(); }
 
 // ------------------------------------------------------------------ overview
 function kpis() {
@@ -768,6 +832,94 @@ function forecastSection() {
   const cover = bt.length ? bt.reduce((s, r) => s + r.inside_80 * r.n, 0) / bt.reduce((s, r) => s + r.n, 0) : NaN;
   $("accuracyNote").textContent = t("acc_note", { a: bt[0] ? num(bt[0].mape) : "–", b: bt[11] ? num(bt[11].mape) : "–", c: num(cover, 0) }) +
     (n ? t("acc_live_n", { n }) : t("acc_live_0"));
+}
+
+// ------------------------------------------------------------------ what changed this month
+const MAJOR_FI = { "Armed forces":"Sotilaat", "Managers":"Johtajat", "Professionals":"Erityisasiantuntijat",
+  "Technicians & associate professionals":"Asiantuntijat", "Clerical support workers":"Toimisto- ja asiakaspalvelutyöntekijät",
+  "Service & sales workers":"Palvelu- ja myyntityöntekijät", "Agricultural & forestry workers":"Maa- ja metsätaloustyöntekijät",
+  "Craft & trades workers":"Rakennus-, korjaus- ja valmistustyöntekijät", "Plant & machine operators":"Prosessi- ja kuljetustyöntekijät",
+  "Elementary occupations":"Muut työntekijät" };
+const mg = g => LANG === "fi" ? (MAJOR_FI[g] || g) : g;
+const occName = o => String(o).replace(/^\d{4} /, "");
+const monthName = code => { const d = new Date(+String(code).slice(0, 4), +String(code).slice(5, 7) - 1, 1);
+  return d.toLocaleDateString(LANG === "fi" ? "fi-FI" : "en-GB", { month: "long", year: "numeric" }); };
+const has = v => v != null && v !== "" && !(typeof v === "number" && isNaN(v));
+const signed = (v, d = 1) => (v > 0 ? "+" : v < 0 ? "−" : "±") + dec(Math.abs(+v).toFixed(d));
+const ordinal = n => LANG === "fi" ? n + "." : n + ({ 1: "st", 2: "nd", 3: "rd" }[(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
+
+function whatChanged() {
+  const r = (D.summary || []).find(x => x.RegionName === state.region);
+  if (!r) { $("changed").classList.add("hidden"); return; }
+  $("changed").classList.remove("hidden");
+  const y = +String(r.month_code).slice(0, 4), mon = monthName(r.month_code).split(" ")[0];
+  $("changedTitle").textContent = t("wc_title", { m: monthName(r.month_code), r: rn(state.region) });
+  const L = [];
+  let s = t(r.vac_yoy < 0 ? "wc_vac_down" : "wc_vac_up", { n: fmt(r.vacancies), p: dec(Math.abs(r.vac_yoy).toFixed(1)) });
+  if (r.vac_low_since === "record") s += " " + t("wc_low_record", { m: mon });
+  else if (has(r.vac_low_since) && +r.vac_low_since <= y - 2) s += " " + t("wc_low_since", { m: mon, y: r.vac_low_since });
+  L.push(s);
+  s = t("wc_js", { n: fmt(r.jobseekers), p: signed(r.js_yoy) });
+  if (r.js_high_since === "record") s += " " + t("wc_high_record", { m: mon });
+  else if (has(r.js_high_since) && +r.js_high_since <= y - 2) s += " " + t("wc_high_since", { m: mon, y: r.js_high_since });
+  L.push(s);
+  if (has(r.jpv)) L.push(t("wc_jpv", { a: num(r.jpv), b: num(r.jpv_ya) }) + (has(r.rate) ? " " + t("wc_rate", { a: num(r.rate), d: signed(r.rate - r.rate_ya) }) +
+    (has(r.rate_rank) ? " " + t("wc_rank", { k: ordinal(r.rate_rank), n: r.n_regions }) : "") : ""));
+  if (has(r.longterm)) L.push(t("wc_groups", { n: fmt(r.longterm), a: signed(r.longterm_yoy), b: signed(r.under25_yoy), c: signed(r.foreign_yoy) }));
+  if (has(r.group_up)) L.push(t("wc_major", { u: mg(r.group_up), up: signed(r.group_up_pct, 0), d: mg(r.group_down), dp: signed(r.group_down_pct, 0) }));
+  if (has(r.occ_up) && r.occ_up_n > 0) L.push(t("wc_occ", { u: occName(r.occ_up), un: fmt(r.occ_up_n), d: occName(r.occ_down), dn: fmt(Math.abs(r.occ_down_n)) }));
+  if (has(r.best_region)) L.push(t("wc_regions", { b: rn(r.best_region), bp: signed(r.best_region_pct, 0), w: rn(r.worst_region), wp: signed(r.worst_region_pct, 0),
+    h: rn(r.high_rate_region), hr: num(r.high_rate), l: rn(r.low_rate_region), lr: num(r.low_rate) }));
+  if (has(r.dataai) && (r.dataai > 0 || state.region === "Whole country")) L.push(t("wc_ai", { n: fmt(r.dataai), x: has(r.dataai_yoy) ? " " + t("wc_ai_yoy", { p: signed(r.dataai_yoy, 0) }) : "" }));
+  $("changedList").innerHTML = L.map(x => `<li>${x}</li>`).join("");
+}
+
+// ------------------------------------------------------------------ forecast vs actual
+state.fvaH = 3;
+function forecastVsActual() {
+  const H = [1, 3, 6, 12];
+  $("fvaH").innerHTML = H.map(h => `<button type="button" data-h="${h}" class="${h === state.fvaH ? "on" : ""}">${t("fva_btn", { h })}</button>`).join("");
+  $("fvaH").querySelectorAll("button").forEach(b => b.onclick = () => { state.fvaH = +b.dataset.h; forecastVsActual(); });
+  const all = (D.forecast_vs_actual || []).filter(r => r.RegionName === state.region && r.horizon === state.fvaH);
+  const act = D.vacancies_region_monthly.filter(r => regionName(r.region, r.region_code) === state.region)
+    .map(r => ({ d: ym(r.month_code), v: r.vacancies })).filter(r => r.d >= "2014-06");
+  const last = all.reduce((m, r) => String(r.date).slice(0, 7) > m ? String(r.date).slice(0, 7) : m, act.length ? act[act.length - 1].d : "");
+  const labels = act.map(r => r.d);
+  for (let d = labels[labels.length - 1]; d < last;) { const [yy, mm] = d.split("-").map(Number); d = mm === 12 ? `${yy + 1}-01` : `${yy}-${String(mm + 1).padStart(2, "0")}`; labels.push(d); }
+  const idx = Object.fromEntries(labels.map((d, i) => [d, i]));
+  const blank = () => labels.map(() => null);
+  const fc = blank(), rng = blank(), live = blank(), liveDone = blank(), actual = blank();
+  act.forEach(r => actual[idx[r.d]] = r.v);
+  all.forEach(r => { const i = idx[String(r.date).slice(0, 7)]; if (i == null) return;
+    if (r.source === "live") { if (has(r.actual)) liveDone[i] = r.forecast; else live[i] = r.forecast; } else fc[i] = r.forecast;
+    rng[i] = [r.lower_80, r.upper_80]; });
+  draw("fvaChart", { type: "bar", data: { labels, datasets: [
+      { type: "line", label: t("actual"), data: actual, borderColor: C.blue, borderWidth: 1.8, pointRadius: 0, order: 1 },
+      { type: "line", label: t("fva_bt", { h: state.fvaH }), data: fc, borderColor: C.orange, backgroundColor: C.orange, showLine: false, pointRadius: 3.5, order: 0 },
+      { type: "line", label: t("fva_live_done"), data: liveDone, borderColor: C.red, backgroundColor: C.red, showLine: false, pointRadius: 5, pointStyle: "rectRot", order: 0 },
+      { type: "line", label: t("fva_live"), data: live, borderColor: C.orange, backgroundColor: "#fff", borderWidth: 2, showLine: false, pointRadius: 4.5, order: 0 },
+      { type: "bar", label: t("range80"), data: rng, backgroundColor: C.orange2, barPercentage: 1, categoryPercentage: 1, order: 2 }]},
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+      plugins: { title: { display: true, text: t("fva_title", { r: rn(state.region), h: state.fvaH }) },
+        legend: { labels: { filter: i => { const d = [fc, liveDone, live][i.datasetIndex - 1]; return !d || d.some(v => v != null); } } },
+        tooltip: { callbacks: { label: c => c.raw == null ? null : c.dataset.label + ": " + (Array.isArray(c.raw) ? fmt(c.raw[0]) + "–" + fmt(c.raw[1]) : fmt(c.raw)) } } },
+      scales: { x: { ticks: { maxTicksLimit: 8 } }, y: { beginAtZero: true } } } });
+
+  const done = all.filter(r => has(r.actual));
+  const byYear = {};
+  done.forEach(r => { const yy = String(r.date).slice(0, 4); (byYear[yy] = byYear[yy] || []).push(Math.abs(r.forecast - r.actual) / r.actual * 100); });
+  const years = Object.keys(byYear).sort(), mape = years.map(yy => byYear[yy].reduce((a, b) => a + b, 0) / byYear[yy].length);
+  draw("fvaYearChart", { type: "bar", data: { labels: years, datasets: [{ label: t("fva_year_lbl"), data: mape.map(v => +v.toFixed(1)),
+      backgroundColor: mape.map(v => v > 25 ? C.red : v > 12 ? C.amber : C.blue2) }]},
+    options: { maintainAspectRatio: false, plugins: { legend: { display: false }, title: { display: true, text: t("fva_year_title", { h: state.fvaH }) } },
+      scales: { x: { title: { display: true, text: t("fva_year_x") } }, y: { beginAtZero: true, title: { display: true, text: "%" } } } } });
+  const inside = done.length ? done.filter(r => r.actual >= r.lower_80 && r.actual <= r.upper_80).length / done.length * 100 : NaN;
+  const worst = years.length ? years[mape.indexOf(Math.max(...mape))] : null;
+  const nLive = done.filter(r => r.source === "live").length,
+        pend = (D.forecast_vs_actual || []).filter(r => r.RegionName === state.region && r.source === "live" && !has(r.actual));
+  const firstPend = pend.length ? pend.map(r => String(r.date).slice(0, 7)).sort()[0] : null;
+  $("fvaNote").textContent = t("fva_note", { n: done.length, i: num(inside, 0), w: worst, wp: worst ? num(Math.max(...mape), 0) : "–" }) + " " +
+    (nLive ? t("fva_live_n", { n: nLive }) : firstPend ? t("fva_live_wait", { m: monthName(firstPend) }) : "");
 }
 
 // ------------------------------------------------------------------ jobs and groups
