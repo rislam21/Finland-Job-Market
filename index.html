@@ -25,11 +25,35 @@
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 110px; }
   body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
-  header { background:var(--navy); color:#fff; padding:24px 20px 16px; }
+  header.hero { position:relative; overflow:hidden; color:#fff; padding:28px 20px 26px;
+    background:radial-gradient(1100px 420px at 88% -10%, #1f5a92 0%, rgba(31,90,146,0) 60%), radial-gradient(700px 300px at 0% 120%, #143f68 0%, rgba(20,63,104,0) 70%), var(--navy); }
   header .wrap, main, .barwrap { max-width:1180px; margin:0 auto; }
-  header h1 { margin:0 0 4px; font-size:28px; font-weight:650; }
-  header p { margin:0; color:#c9d7e6; font-size:15px; }
-  header a { color:#fff; }
+  .hero .wrap { position:relative; z-index:1; }
+  .hero-spark { position:absolute; left:0; right:0; bottom:0; width:100%; height:62%; z-index:0; pointer-events:none; }
+  .hero-top { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; margin-bottom:14px; }
+  .live { display:inline-flex; align-items:center; gap:7px; font-size:12.5px; font-weight:600; letter-spacing:.02em; padding:4px 11px 4px 9px; border-radius:20px; background:rgba(93,202,165,.14); color:#9fe1cb; border:1px solid rgba(93,202,165,.35); }
+  .live i { width:8px; height:8px; border-radius:50%; background:#5dcaa5; box-shadow:0 0 0 0 rgba(93,202,165,.7); animation:pulse 2s infinite; }
+  @keyframes pulse { 0% { box-shadow:0 0 0 0 rgba(93,202,165,.6); } 70% { box-shadow:0 0 0 8px rgba(93,202,165,0); } 100% { box-shadow:0 0 0 0 rgba(93,202,165,0); } }
+  @media (prefers-reduced-motion:reduce) { .live i { animation:none; } }
+  .fresh { font-size:13px; color:#a9c0d8; }
+  .hero h1 { margin:0; font-size:clamp(28px, 4.6vw, 46px); line-height:1.08; font-weight:750; letter-spacing:-.02em; }
+  .hero h1 .accent { color:#85b7eb; }
+  .hero-sub { margin:10px 0 0; max-width:720px; color:#c9d7e6; font-size:clamp(15px, 1.7vw, 17.5px); line-height:1.5; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+  .chips span { font-size:13px; color:#dbe7f3; padding:5px 11px; border-radius:20px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); }
+  .chips b { color:#fff; }
+  .hero-foot { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; margin-top:22px; padding-top:18px; border-top:1px solid rgba(255,255,255,.12); }
+  .author { display:flex; align-items:center; gap:11px; color:#fff; text-decoration:none; }
+  .author .av { position:relative; width:44px; height:44px; border-radius:50%; background:#185FA5; border:2px solid rgba(255,255,255,.35); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:16px; overflow:hidden; flex:0 0 44px; }
+  .author .av img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .author b { display:block; font-size:15.5px; } .author small { display:block; font-size:13px; color:#a9c0d8; }
+  .hero-btns { display:flex; flex-wrap:wrap; gap:8px; }
+  .hbtn { display:inline-flex; align-items:center; gap:7px; text-decoration:none; font-size:14.5px; font-weight:600; color:#fff; padding:9px 15px; border-radius:9px; border:1px solid rgba(255,255,255,.28); background:rgba(255,255,255,.06); transition:background .15s, transform .15s; }
+  .hbtn:hover { background:rgba(255,255,255,.14); transform:translateY(-1px); }
+  .hbtn.primary { background:#fff; color:var(--navy); border-color:#fff; }
+  .hbtn.primary:hover { background:#e6f1fb; }
+  .hbtn svg { width:16px; height:16px; fill:currentColor; }
+  @media (max-width:520px) { .hero-spark { height:38%; opacity:.7; } header.hero { padding:22px 16px 20px; } .hero-foot { flex-direction:column; align-items:flex-start; } .hero-btns { width:100%; } .hbtn { flex:1 1 auto; justify-content:center; padding:9px 10px; font-size:14px; } }
   .bar { position:sticky; top:0; z-index:10; background:#fff; border-bottom:1px solid var(--line); box-shadow:0 1px 4px rgba(0,0,0,.04); }
   .barwrap { padding:8px 16px; }
   .controls { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
@@ -66,7 +90,7 @@
   .compass .kpi { background:#f7fafd; }
   .scroll { max-height:300px; overflow:auto; }
   #compassGrad { overflow-x:auto; }
-  @media (max-width:520px) { table { font-size:12.5px; } th, td { padding:5px 5px; } header h1 { font-size:23px; } section { padding:14px 12px 10px; } }
+  @media (max-width:520px) { table { font-size:12.5px; } th, td { padding:5px 5px; } section { padding:14px 12px 10px; } }
   .about-me { display:flex; gap:18px; align-items:flex-start; flex-wrap:wrap; }
   .avatar { position:relative; width:112px; height:112px; border-radius:50%; flex:0 0 112px; background:var(--navy); color:#fff; font-size:38px; font-weight:650; display:flex; align-items:center; justify-content:center; overflow:hidden; }
   .avatar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
@@ -119,13 +143,27 @@
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <h1 data-i18n="title">Finland Job Market Dashboard</h1>
-  <p><span data-i18n="subtitle">Vacancies, jobseekers, graduates, salaries and a 12-month forecast · updates automatically every month</span> · <span id="updated"></span></p>
-  <p style="margin-top:6px"><span data-i18n="by">By</span> <a href="https://github.com/rislam21">Rabiul Islam</a> ·
-     <a href="https://github.com/rislam21/Finland-Job-Market" data-i18n="code">Code, data and methods on GitHub</a> ·
-     <a href="#about" data-i18n="contact_me">About me and contact</a></p>
-</div></header>
+<header class="hero">
+  <svg class="hero-spark" id="heroSpark" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="live"><i></i><span data-i18n="live">Live · updates every month</span></span>
+      <span class="fresh" id="updated"></span>
+    </div>
+    <h1><span data-i18n="title_a">Finland Job Market</span> <span class="accent" data-i18n="title_b">Dashboard</span></h1>
+    <p class="hero-sub" data-i18n="hero_sub">Open vacancies, jobseekers, graduates, salaries and a 12-month forecast for every region in Finland, from official open data.</p>
+    <div class="chips" id="heroChips"></div>
+    <div class="hero-foot">
+      <a class="author" href="#about"><span class="av"><img src="docs/images/profile.jpg" alt="" onerror="this.remove()">RI</span>
+        <span><b>Rabiul Islam</b><small data-i18n="me_short">Data &amp; AI Engineer · Turku, Finland</small></span></a>
+      <div class="hero-btns">
+        <a class="hbtn primary" href="#about" data-i18n="contact_btn">About &amp; contact</a>
+        <a class="hbtn" href="https://github.com/rislam21/Finland-Job-Market" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-i18n="code_btn">Code on GitHub</span></a>
+        <a class="hbtn" href="#download">⬇ <span data-i18n="data_btn">Download data</span></a>
+      </div>
+    </div>
+  </div>
+</header>
 
 <div class="bar"><div class="barwrap">
   <div class="controls">
@@ -402,6 +440,10 @@ const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by regi
   ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  live:"Live · updates every month", title_a:"Finland Job Market", title_b:"Dashboard",
+  hero_sub:"Open vacancies, jobseekers, graduates, salaries and a 12-month forecast for every region in Finland, from official open data.",
+  me_short:"Data & AI Engineer · Turku, Finland", contact_btn:"About & contact", code_btn:"Code on GitHub", data_btn:"Download data",
+  chip_regions:"<b>19</b> regions + whole country", chip_munis:"<b>All</b> municipalities", chip_since:"Data since <b>{y}</b>", chip_checks:"<b>{n}</b> quality checks", chip_lang:"English · Suomi",
   q_h:"Data quality checks", q_lead:"Every month the new data must pass all checks before anything is published. This is the result of the latest run.",
   q_dl:"Download monthly data", q_dl_s:"StatFin API · GitHub Actions", q_gate:"Quality gate: {n} checks (validate.py)", q_all:"All checks passed?",
   q_yes:"Yes → publish", q_yes_s:"Website and Power BI update", q_no:"No → stop", q_no_s:"Old data stays, email alert",
@@ -449,7 +491,7 @@ const T = {
   by:"By", code:"Code, data and methods on GitHub", region:"Region", copy:"🔗 Copy link", copied:"Link copied", loading:"Loading data…",
   nav_overview:"Overview", nav_compass:"Career compass", nav_forecast:"Forecast", nav_jobs:"Jobs", nav_unemployed:"Unemployed",
   nav_foreign:"Foreign nationals", nav_graduates:"Graduates", nav_pay:"Pay", nav_regions:"Regions", nav_southwest:"Southwest Finland",
-  updated:"latest data {m}, refreshed {d} UTC",
+  updated:"Latest data: {m} · refreshed {d}",
   trend_h:"Vacancies and jobseekers since 2009", trend_lead:"Whole country, during each month. The 2021–22 hiring boom has fully reversed.",
   vacancies:"Vacancies", jobseekers:"Jobseekers", jobseekers_r:"Jobseekers (right axis)",
   k_vac:"Vacancies, {m}", k_yago:"vs a year ago", k_js:"Jobseekers", k_jpv:"Jobseekers per vacancy", k_ago:"a year ago {v}",
@@ -507,6 +549,10 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  live:"Live · päivittyy kuukausittain", title_a:"Suomen työmarkkinat", title_b:"– koontinäyttö",
+  hero_sub:"Avoimet työpaikat, työnhakijat, valmistuneet, palkat ja 12 kuukauden ennuste jokaiselle Suomen maakunnalle virallisesta avoimesta datasta.",
+  me_short:"Data- ja tekoälyinsinööri · Turku", contact_btn:"Tietoa & yhteystiedot", code_btn:"Koodi GitHubissa", data_btn:"Lataa data",
+  chip_regions:"<b>19</b> maakuntaa + koko maa", chip_munis:"<b>Kaikki</b> kunnat", chip_since:"Dataa vuodesta <b>{y}</b>", chip_checks:"<b>{n}</b> laatutarkistusta", chip_lang:"Suomi · English",
   q_h:"Datan laadun tarkistukset", q_lead:"Uuden datan on läpäistävä kaikki tarkistukset joka kuukausi ennen kuin mitään julkaistaan. Tämä on viimeisimmän ajon tulos.",
   q_dl:"Kuukausidatan lataus", q_dl_s:"StatFin-rajapinta · GitHub Actions", q_gate:"Laatuportti: {n} tarkistusta (validate.py)", q_all:"Menivätkö kaikki läpi?",
   q_yes:"Kyllä → julkaistaan", q_yes_s:"Sivu ja Power BI päivittyvät", q_no:"Ei → pysähtyy", q_no_s:"Vanha data säilyy, sähköpostihälytys",
@@ -550,11 +596,11 @@ const T = {
   limits_h:"Rajoitukset",
   limits_text:"<ul><li>Avoimet paikat sisältävät vain julkisiin työvoimapalveluihin ilmoitetut paikat, eivät kaikkia Suomen työpaikkoja. Monet ICT- ja asiantuntijapaikat ilmoitetaan muualla, joten kilpailu näillä aloilla näyttää todellista kovemmalta.</li><li>Tämän sivun työttömyysaste on KEHA-keskuksen rekisteriaste, joka on suurempi kuin Tilastokeskuksen työvoimatutkimuksen (ILO) aste. Molemmat ovat virallisia; ne mittaavat eri asioita.</li><li>Urakompassin alojen ja ammattien yhteys on likimääräinen.</li><li>Valmistuneiden ja palkkojen tiedot päivittyvät kerran vuodessa ja ovat 1–2 vuotta jäljessä.</li></ul>",
   foot_short:"Data: KEHA-keskus ja Tilastokeskus (StatFin), CC BY 4.0. Tekijä <a href=\"#about\">Rabiul Islam</a> · <a href=\"https://github.com/rislam21/Finland-Job-Market\">Koodi GitHubissa</a> · <a href=\"mailto:mdrabi@utu.fi\">mdrabi@utu.fi</a>",
-  title:"Suomen työmarkkinat – kojelauta", subtitle:"Avoimet työpaikat, työnhakijat, valmistuneet, palkat ja 12 kuukauden ennuste · päivittyy automaattisesti kuukausittain",
+  title:"Suomen työmarkkinat – koontinäyttö", subtitle:"Avoimet työpaikat, työnhakijat, valmistuneet, palkat ja 12 kuukauden ennuste · päivittyy automaattisesti kuukausittain",
   by:"Tekijä", code:"Koodi, data ja menetelmät GitHubissa", region:"Alue", copy:"🔗 Kopioi linkki", copied:"Linkki kopioitu", loading:"Ladataan tietoja…",
   nav_overview:"Yleiskatsaus", nav_compass:"Urakompassi", nav_forecast:"Ennuste", nav_jobs:"Työpaikat", nav_unemployed:"Työttömät",
   nav_foreign:"Ulkomaalaiset", nav_graduates:"Valmistuneet", nav_pay:"Palkat", nav_regions:"Alueet", nav_southwest:"Varsinais-Suomi",
-  updated:"uusin tieto {m}, päivitetty {d} UTC",
+  updated:"Uusin tieto: {m} · päivitetty {d}",
   trend_h:"Avoimet työpaikat ja työnhakijat vuodesta 2009", trend_lead:"Koko maa, kuukauden aikana. Vuosien 2021–22 rekrytointibuumi on purkautunut kokonaan.",
   vacancies:"Avoimet työpaikat", jobseekers:"Työnhakijat", jobseekers_r:"Työnhakijat (oikea akseli)",
   k_vac:"Avoimet työpaikat, {m}", k_yago:"vuoden takaisesta", k_js:"Työnhakijat", k_jpv:"Työnhakijoita per avoin paikka", k_ago:"vuosi sitten {v}",
@@ -759,7 +805,9 @@ function renderAll() {
     .map(k => `<option value="${k}">${fieldName(k)}</option>`).join("");
   $("field").value = state.field;
   const lu = D.last_updated && D.last_updated[0];
-  $("updated").textContent = lu ? t("updated", { m: ym(lu.latest_month), d: lu.updated_utc }) : "";
+  $("updated").textContent = lu ? t("updated", { m: monthName(ym(lu.latest_month)),
+    d: new Date(String(lu.updated_utc).replace(" ", "T") + "Z").toLocaleDateString(LANG === "fi" ? "fi-FI" : "en-GB", { day: "numeric", month: "short", year: "numeric" }) }) : "";
+  heroExtras();
   kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic(); foreignGraduates();
   regional();
 }
@@ -989,6 +1037,21 @@ function quality() {
     return `<div class="qgroup${p < rs.length ? " fail" : ""}"><b>${t("qg_" + g.replace(/ /g, "_"))}</b><span class="n">${p < rs.length ? "✗" : "✓"} ${p}/${rs.length}</span><div>${t("qd_" + g.replace(/ /g, "_"))}</div></div>`; }).join("");
   $("qStatus").innerHTML = (nPass === q.length ? "✅ " : "⚠️ ") + t("q_status", { p: nPass, n: q.length, d: q[0].run_utc });
   $("qTable").innerHTML = q.map(r => `<tr><td>${ok(r.passed) ? "✓" : "✗"}</td><td>${t("qg_" + String(r.group).replace(/ /g, "_"))}</td><td>${r.check}${has(r.detail) ? ` <span class="note">(${r.detail})</span>` : ""}</td></tr>`).join("");
+}
+
+// ------------------------------------------------------------------ hero
+function heroExtras() {
+  const w = D.vacancies_region_monthly.filter(r => r.region_code === "SSS").sort((a, b) => a.month_code.localeCompare(b.month_code));
+  const mm = D.municipalities_monthly || [], lastM = mm.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
+  const nMuni = new Set(mm.filter(r => r.month_code === lastM).map(r => r.municipality_code || r.municipality)).size;
+  const nChecks = (D.quality_report || []).length;
+  $("heroChips").innerHTML = [t("chip_regions"), nMuni ? t("chip_munis") : "", t("chip_since", { y: String(w[0].month_code).slice(0, 4) }),
+    nChecks ? t("chip_checks", { n: nChecks }) : "", t("chip_lang")].filter(Boolean).map(c => `<span>${c}</span>`).join("");
+  const v = w.map(r => r.vacancies), max = Math.max(...v);
+  const pts = v.map((y, i) => [(i / (v.length - 1)) * 1000, 200 - (y / max) * 170]);
+  const line = pts.map((p, i) => (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  $("heroSpark").innerHTML = `<path d="${line} L1000 200 L0 200 Z" fill="rgba(133,183,235,.10)"/>
+    <path d="${line}" fill="none" stroke="rgba(133,183,235,.38)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>`;
 }
 
 // ------------------------------------------------------------------ jobs and groups
