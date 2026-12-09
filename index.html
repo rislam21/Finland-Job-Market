@@ -136,6 +136,7 @@
   .qstatus { font-size:14.5px; margin:10px 0 4px; }
   details.qlist summary { cursor:pointer; color:var(--blue); font-size:14px; }
   details.qlist td { text-align:left; vertical-align:top; } details.qlist td:first-child { width:24px; }
+  #foreignTable td:not(:first-child) { white-space:nowrap; }
   .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
@@ -281,8 +282,9 @@
           <label for="muniSearch" data-i18n="municipality">Municipality</label>
           <input id="muniSearch" placeholder="Kotka" style="flex:1">
         </div>
+        <div class="seg" id="ftMode"></div>
         <div class="scroll"><table id="foreignTable"></table></div>
-        <p class="note" data-i18n="ft_note"></p>
+        <p class="note" id="ftNote"></p>
       </div>
     </div>
   </section>
@@ -440,6 +442,13 @@ const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by regi
   ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  ftm_foreign:"Foreign citizens", ftm_finnish:"Finnish citizens", ftm_compare:"Compare",
+  ft_h_foreign:["Municipality", "Foreign citizens {y}", "% of pop.", "vs {p}", "Unemployed foreign*"],
+  ft_h_finnish:["Municipality", "Finnish citizens {y}", "% of pop.", "vs {p}", "Unemployed Finnish*"],
+  ft_h_compare:["Municipality", "Foreign citizens {y}", "Finnish citizens {y}", "Unemployed foreign*", "Unemployed Finnish*", "Foreign share of unemployed"],
+  ft_note_foreign:"* Unemployed foreign nationals at the end of {m} (KEHA register). Top 25 by number of foreign citizens; type a name to find any municipality.",
+  ft_note_finnish:"Finnish citizens = population − foreign citizens (people with dual citizenship count as Finnish). * Unemployed Finnish citizens = all unemployed − unemployed foreign nationals, end of {m}. Top 25 by number of Finnish citizens.",
+  ft_note_compare:"Population on 31 Dec of the year shown; unemployed at the end of {m} (KEHA register). These are counts, not unemployment rates: population includes children and retired people. Top 25 by population.",
   live:"Live · updates every month", title_a:"Finland Job Market", title_b:"Dashboard",
   hero_sub:"Open vacancies, jobseekers, graduates, salaries and a 12-month forecast for every region in Finland, from official open data.",
   me_short:"Data & AI Engineer · Turku, Finland", contact_btn:"About & contact", code_btn:"Code on GitHub", data_btn:"Download data",
@@ -549,6 +558,13 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  ftm_foreign:"Ulkomaan kansalaiset", ftm_finnish:"Suomen kansalaiset", ftm_compare:"Vertaa",
+  ft_h_foreign:["Kunta", "Ulkomaan kans. {y}", "% väest.", "vs {p}", "Työttömiä ulk.*"],
+  ft_h_finnish:["Kunta", "Suomen kans. {y}", "% väest.", "vs {p}", "Työttömiä suom.*"],
+  ft_h_compare:["Kunta", "Ulkomaan kans. {y}", "Suomen kans. {y}", "Työttömiä ulk.*", "Työttömiä suom.*", "Ulkomaalaisten osuus työttömistä"],
+  ft_note_foreign:"* Työttömät ulkomaan kansalaiset kuukauden {m} lopussa (KEHA-rekisteri). 25 kuntaa, joissa eniten ulkomaan kansalaisia; kirjoita nimi löytääksesi minkä tahansa kunnan.",
+  ft_note_finnish:"Suomen kansalaiset = väestö − ulkomaan kansalaiset (kaksoiskansalaiset lasketaan suomalaisiksi). * Työttömät Suomen kansalaiset = kaikki työttömät − työttömät ulkomaan kansalaiset, kuukauden {m} lopussa. 25 kuntaa, joissa eniten Suomen kansalaisia.",
+  ft_note_compare:"Väestö vuoden lopussa; työttömät kuukauden {m} lopussa (KEHA-rekisteri). Luvut ovat lukumääriä, eivät työttömyysasteita: väestöön kuuluvat myös lapset ja eläkeläiset. 25 suurinta kuntaa.",
   live:"Live · päivittyy kuukausittain", title_a:"Suomen työmarkkinat", title_b:"– koontinäyttö",
   hero_sub:"Avoimet työpaikat, työnhakijat, valmistuneet, palkat ja 12 kuukauden ennuste jokaiselle Suomen maakunnalle virallisesta avoimesta datasta.",
   me_short:"Data- ja tekoälyinsinööri · Turku", contact_btn:"Tietoa & yhteystiedot", code_btn:"Koodi GitHubissa", data_btn:"Lataa data",
@@ -1108,20 +1124,35 @@ function foreignRegional(region) {
       { type: "line", label: t("f_pct"), data: series(w, "foreign_citizens_pct"), borderColor: C.blue, borderWidth: 2, pointRadius: 2, yAxisID: "y1" }]},
     options: { maintainAspectRatio: false, scales: { y: { beginAtZero: true }, y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "%" } } } } });
 }
+state.ftMode = "foreign";
 function foreignTable(q) {
   const fp = D.foreign_population_by_area; if (!fp) return;
+  const modes = ["foreign", "finnish", "compare"];
+  $("ftMode").innerHTML = modes.map(m => `<button type="button" data-m="${m}" class="${m === state.ftMode ? "on" : ""}">${t("ftm_" + m)}</button>`).join("");
+  $("ftMode").querySelectorAll("button").forEach(b => b.onclick = () => { state.ftMode = b.dataset.m; foreignTable($("muniSearch").value); });
   const y = Math.max(...fp.map(x => x.year));
   const prev = Object.fromEntries(fp.filter(x => x.year === y - 3 && x.level === "Municipality").map(x => [x.area_code, x]));
   const mm = D.municipalities_monthly || [], lm = mm.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
   const mu = Object.fromEntries(mm.filter(x => x.month_code === lm).map(x => ["KU" + String(x.municipality_code).padStart(3, "0"), x]));
+  const fin = x => x.population != null && x.foreign_citizens != null ? x.population - x.foreign_citizens : NaN;
+  const finU = m => m && m.unemployed != null && m.unemployed_foreign != null ? m.unemployed - m.unemployed_foreign : NaN;
+  const nz = v => isNaN(v) ? "–" : fmt(v);
+  const mode = state.ftMode;
   let rows = fp.filter(x => x.year === y && x.level === "Municipality");
   if (q) rows = rows.filter(x => String(x.area).toLowerCase().includes(q.toLowerCase()));
-  rows = rows.sort((a, b) => b.foreign_citizens - a.foreign_citizens).slice(0, q ? 50 : 25);
-  const h = t("ft_h");
-  $("foreignTable").innerHTML = `<tr><th>${h[0]}</th><th>${h[1].replace("{y}", y)}</th><th>${h[2]}</th><th>${h[3].replace("{y}", y - 3)}</th><th>${h[4]}</th></tr>` +
-    rows.map(x => { const p = prev[x.area_code], c = p && p.foreign_citizens ? (x.foreign_citizens / p.foreign_citizens - 1) * 100 : NaN, m = mu[x.area_code];
-      return `<tr><td>${x.area}</td><td>${fmt(x.foreign_citizens)}</td><td>${num(x.foreign_citizens_pct)} %</td><td>${pct(c, 0)}</td><td>${m ? fmt(m.unemployed_foreign) : "–"}</td></tr>`; }).join("") +
-    (rows.length ? "" : `<tr><td colspan=5>${t("ft_none")}</td></tr>`);
+  const key = mode === "foreign" ? x => x.foreign_citizens : mode === "finnish" ? fin : x => x.population;
+  rows = rows.sort((a, b) => (key(b) || 0) - (key(a) || 0)).slice(0, q ? 50 : 25);
+  const h = t("ft_h_" + mode).map(c => c.replace("{y}", y).replace("{p}", y - 3));
+  $("foreignTable").innerHTML = `<tr>${h.map(c => `<th>${c}</th>`).join("")}</tr>` +
+    rows.map(x => { const p = prev[x.area_code], m = mu[x.area_code];
+      if (mode === "foreign") { const c = p && p.foreign_citizens ? (x.foreign_citizens / p.foreign_citizens - 1) * 100 : NaN;
+        return `<tr><td>${x.area}</td><td>${fmt(x.foreign_citizens)}</td><td>${num(x.foreign_citizens_pct)} %</td><td>${pct(c, 0)}</td><td>${m ? nz(m.unemployed_foreign) : "–"}</td></tr>`; }
+      if (mode === "finnish") { const f = fin(x), fp0 = p ? fin(p) : NaN, c = fp0 ? (f / fp0 - 1) * 100 : NaN;
+        return `<tr><td>${x.area}</td><td>${nz(f)}</td><td>${num(f / x.population * 100)} %</td><td>${pct(c, 1)}</td><td>${nz(finU(m))}</td></tr>`; }
+      const fu = m ? m.unemployed_foreign : NaN, tu = m ? m.unemployed : NaN;
+      return `<tr><td>${x.area}</td><td>${fmt(x.foreign_citizens)}</td><td>${nz(fin(x))}</td><td>${nz(fu)}</td><td>${nz(finU(m))}</td><td>${tu ? num(fu / tu * 100, 0) + " %" : "–"}</td></tr>`; }).join("") +
+    (rows.length ? "" : `<tr><td colspan=6>${t("ft_none")}</td></tr>`);
+  $("ftNote").textContent = t("ft_note_" + mode, { m: lm ? monthName(ym(lm)) : "" });
 }
 
 // ------------------------------------------------------------------ graduates
