@@ -292,6 +292,11 @@
   <section id="foreign">
     <h2 data-i18n="foreign_h">Foreign nationals</h2>
     <p class="lead" id="foreignLead"></p>
+    <h3 id="fmTitle"></h3>
+    <div class="kpis" id="foreignKpis"></div>
+    <div class="chart"><canvas id="foreignMonthChart"></canvas></div>
+    <p class="note" data-i18n="fm_note"></p>
+    <h3 style="margin-top:18px" data-i18n="fy_h">Yearly figures (latest year)</h3>
     <div class="grid2">
       <div>
         <h3><span data-i18n="fr_h"></span>, <span id="fuYear"></span></h3>
@@ -465,6 +470,8 @@ const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by regi
   ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  fm_title:"Unemployed foreign nationals each month · {r}, {m}", fm_for:"Unemployed foreign nationals", fm_fin:"Unemployed Finnish citizens", fm_share:"Foreign share of all unemployed",
+  fm_note:"KEHA register, end of each month, since 2009. Follows the region and month you choose. Finnish citizens = all unemployed − foreign nationals.", fy_h:"Yearly figures (latest year)",
   month:"Month", latest_btn:"↺ Latest", sel_month:"Selected month", nav_history:"Monthly history",
   month_short:"Viewing {m}.", month_note:"Forecasts, pay, graduates and population always show the latest data ({l} or the latest year).",
   muni_range:"(Municipality data covers the last 36 months, so the newest month is shown.)",
@@ -589,6 +596,8 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  fm_title:"Työttömät ulkomaan kansalaiset kuukausittain · {r}, {m}", fm_for:"Työttömät ulkomaan kansalaiset", fm_fin:"Työttömät Suomen kansalaiset", fm_share:"Ulkomaalaisten osuus työttömistä",
+  fm_note:"KEHA-rekisteri, kunkin kuukauden lopussa, vuodesta 2009. Seuraa valitsemaasi aluetta ja kuukautta. Suomen kansalaiset = kaikki työttömät − ulkomaan kansalaiset.", fy_h:"Vuositiedot (uusin vuosi)",
   month:"Kuukausi", latest_btn:"↺ Uusin", sel_month:"Valittu kuukausi", nav_history:"Kuukausihistoria",
   month_short:"Näytetään {m}.", month_note:"Ennusteet, palkat, valmistuneet ja väestö näyttävät aina uusimman tiedon ({l} tai uusin vuosi).",
   muni_range:"(Kuntatiedot kattavat viimeiset 36 kuukautta, joten näytetään uusin kuukausi.)",
@@ -880,7 +889,7 @@ function renderAll() {
   kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic(); foreignGraduates();
   regional();
 }
-function regional() { whatChanged(); compass(); forecastSection(); forecastVsActual(); jobs(); groups(); monthHistory(); foreignRegional(state.region); graduates(); }
+function regional() { whatChanged(); compass(); forecastSection(); forecastVsActual(); jobs(); groups(); monthHistory(); foreignMonthly(); foreignRegional(state.region); graduates(); }
 
 // ------------------------------------------------------------------ month selection
 const ago12 = m => (+String(m).slice(0, 4) - 1) + String(m).slice(4);
@@ -900,7 +909,7 @@ async function setMonth(m) {
   state.month = m; writeURL(); monthBar();
   await ensureOcc(m);
   kpis(); trend(); regionChart(); munis(); foreignTable($("muniSearch").value);
-  whatChanged(); compass(); jobs(); groups(); monthHistory();
+  whatChanged(); compass(); jobs(); groups(); monthHistory(); foreignMonthly();
 }
 
 // ------------------------------------------------------------------ monthly history table
@@ -1239,6 +1248,25 @@ function foreignRegional(region) {
       { label: t("f_foreign"), data: series(w, "foreign_citizens"), backgroundColor: C.amber, yAxisID: "y" },
       { type: "line", label: t("f_pct"), data: series(w, "foreign_citizens_pct"), borderColor: C.blue, borderWidth: 2, pointRadius: 2, yAxisID: "y1" }]},
     options: { maintainAspectRatio: false, scales: { y: { beginAtZero: true }, y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "%" } } } } });
+}
+function foreignMonthly() {
+  const j = (D.jobseekers_by_area || []).filter(r => r.RegionName === state.region && r.unemployed_foreign != null).sort((a, b) => a.month_code.localeCompare(b.month_code));
+  if (!j.length) return;
+  const l = j.find(r => r.month_code === state.month) || j[j.length - 1], a = j.find(r => r.month_code === ago12(l.month_code));
+  const fin = r => r.unemployed - r.unemployed_foreign, sh = r => r.unemployed_foreign / r.unemployed * 100;
+  $("fmTitle").textContent = t("fm_title", { r: rn(state.region), m: monthName(ym(l.month_code)) });
+  $("foreignKpis").innerHTML = [
+    [t("fm_for"), fmt(l.unemployed_foreign), a ? pct((l.unemployed_foreign / a.unemployed_foreign - 1) * 100) + " " + t("k_yago") : ""],
+    [t("fm_fin"), fmt(fin(l)), a ? pct((fin(l) / fin(a) - 1) * 100) + " " + t("k_yago") : ""],
+    [t("fm_share"), num(sh(l)) + " %", a ? t("k_ago", { v: num(sh(a)) + " %" }) : ""]
+  ].map(k => `<div class="kpi"><div class="label">${k[0]}</div><div class="value">${k[1]}</div><div class="sub">${k[2]}</div></div>`).join("");
+  draw("foreignMonthChart", { type: "line", data: { labels: j.map(r => ym(r.month_code)), datasets: [
+      { label: t("fm_for"), data: series(j, "unemployed_foreign"), borderColor: C.amber, borderWidth: 2, pointRadius: 0, yAxisID: "y" },
+      { label: t("fm_share"), data: j.map(r => +sh(r).toFixed(1)), borderColor: C.blue, borderWidth: 1.5, borderDash: [5, 4], pointRadius: 0, yAxisID: "y1" }]
+      .concat(state.month !== D.latest ? [{ label: t("sel_month"), data: j.map(r => r.month_code === state.month ? r.unemployed_foreign : null), borderColor: C.orange, backgroundColor: C.orange, showLine: false, pointRadius: 6, yAxisID: "y" }] : [])},
+    options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+      scales: { x: { ticks: { maxTicksLimit: 10 } }, y: { beginAtZero: true, title: { display: true, text: t("fm_for") } },
+                y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: "%" } } } } });
 }
 state.ftMode = "foreign";
 function foreignTable(q) {
