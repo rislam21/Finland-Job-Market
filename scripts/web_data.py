@@ -90,14 +90,19 @@ def _since(series, month, higher=True):
     return int(hit.index.max()[:4]) if len(hit) else "record"
 
 
-def what_changed(occ):
-    """Facts for the 'What changed this month' summary, one row per region."""
+def what_changed(occ, n_months=36):
+    """Facts for the 'What changed' summary: one row per region and month, for the last n_months."""
     vm = pd.read_csv(DATA / "vacancies_region_monthly.csv")
     vm["RegionName"] = [region_name(r, c) for r, c in zip(vm["region"], vm["region_code"])]
     js = pd.read_csv(DATA / "jobseekers_by_area.csv") if (DATA / "jobseekers_by_area.csv").exists() else None
-    latest = vm["month_code"].max()
+    months = sorted(vm["month_code"].unique())
+    out = pd.concat([_what_changed_month(occ, vm, js, m, months[months.index(m) - 1]) for m in months[-n_months:]], ignore_index=True)
+    out.to_csv(WEB / "summary.csv", index=False)
+    return out
+
+
+def _what_changed_month(occ, vm, js, latest, prev):
     yago = f"{int(latest[:4]) - 1}{latest[4:]}"
-    prev = sorted(vm["month_code"].unique())[-2]
 
     occ_w = occ.groupby(["month_code", "major_group", "occupation"])[["vacancies"]].sum().reset_index().assign(RegionName="Whole country")
     occ_all = pd.concat([occ_w, occ[["RegionName", "month_code", "major_group", "occupation", "vacancies"]]], ignore_index=True)
@@ -149,7 +154,6 @@ def what_changed(occ):
         out.loc[w, "low_rate"] = rr["rate"].min()
         out["rate_rank"] = out["rate"].where(out["RegionName"] != "Whole country").rank(ascending=False, method="min")
         out["n_regions"] = len(rr)
-    out.to_csv(WEB / "summary.csv", index=False)
     return out
 
 
@@ -184,6 +188,22 @@ def main():
     for c in ["vacancies", "jobseekers"]:
         ol[c] = ol[c].round().astype("Int64")
     ol.to_csv(WEB / "occupations_latest.csv", index=False)
+
+    # one small file per month, loaded by the website only when someone picks that month
+    om = WEB / "occupations"
+    om.mkdir(exist_ok=True)
+    keep = set()
+    for m, g in occ.groupby("month_code"):
+        w = g.groupby(cols)[["vacancies", "jobseekers"]].sum(min_count=1).reset_index().assign(RegionName="Whole country")
+        o = pd.concat([w, g[["RegionName"] + cols + ["vacancies", "jobseekers"]]], ignore_index=True)
+        o = o[(o["vacancies"].fillna(0) > 0) | (o["jobseekers"].fillna(0) > 0)].assign(month_code=m)
+        for c in ["vacancies", "jobseekers"]:
+            o[c] = o[c].round().astype("Int64")
+        o.to_csv(om / f"{m}.csv", index=False)
+        keep.add(f"{m}.csv")
+    for f in om.glob("*.csv"):
+        if f.name not in keep:
+            f.unlink()
 
     career_compass(occ)
 
