@@ -137,6 +137,12 @@
   details.qlist summary { cursor:pointer; color:var(--blue); font-size:14px; }
   details.qlist td { text-align:left; vertical-align:top; } details.qlist td:first-child { width:24px; }
   #foreignTable td:not(:first-child) { white-space:nowrap; }
+  @media (max-width:520px) { .mn-more { display:none; } }
+  .monthnote { font-size:13px; background:#fff6e5; border:1px solid #fac775; color:#633806; border-radius:8px; padding:5px 10px; margin:6px 0 2px; }
+  #histTable tr.sel td { background:#e6f1fb; font-weight:600; }
+  #histTable tbody tr { cursor:pointer; } #histTable tbody tr:hover td { background:#f2f7fc; }
+  #histTable td, #histTable th { white-space:nowrap; text-align:right; } #histTable td:first-child, #histTable th:first-child { text-align:left; }
+  #histTable th { position:sticky; top:0; background:#fff; z-index:1; }
   .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
@@ -170,17 +176,22 @@
   <div class="controls">
     <label for="region" data-i18n="region">Region</label>
     <select id="region"></select>
+    <label for="month" data-i18n="month">Month</label>
+    <select id="month"></select>
+    <button id="monthLatest" type="button" class="hidden" data-i18n="latest_btn">↺ Latest</button>
     <span class="lang" role="group" aria-label="Language">
       <button id="lang-en" type="button">EN</button><button id="lang-fi" type="button">FI</button>
     </span>
     <button id="copyLink" type="button" data-i18n="copy">🔗 Copy link</button>
   </div>
+  <div id="monthNote" class="monthnote hidden"></div>
   <nav id="nav">
     <a href="#overview" data-i18n="nav_overview">Overview</a>
     <a href="#compass" data-i18n="nav_compass">Career compass</a>
     <a href="#forecast" data-i18n="nav_forecast">Forecast</a>
     <a href="#jobs" data-i18n="nav_jobs">Jobs</a>
     <a href="#unemployed" data-i18n="nav_unemployed">Unemployed</a>
+    <a href="#history" data-i18n="nav_history">Monthly history</a>
     <a href="#foreign" data-i18n="nav_foreign">Foreign nationals</a>
     <a href="#graduates" data-i18n="nav_graduates">Graduates</a>
     <a href="#pay" data-i18n="nav_pay">Pay</a>
@@ -264,6 +275,18 @@
     <h2 data-i18n="groups_h">Who are the unemployed?</h2>
     <p class="lead" id="groupsLead"></p>
     <div class="chart"><canvas id="groupsChart"></canvas></div>
+  </section>
+
+  <section id="history">
+    <h2 data-i18n="hist_h">Monthly history</h2>
+    <p class="lead" id="histLead"></p>
+    <div class="controls" style="margin-bottom:8px">
+      <label for="histYear" data-i18n="hist_year">Year</label>
+      <select id="histYear"></select>
+      <button type="button" class="dl" id="histDl" style="margin:0 0 0 auto;display:inline-block"></button>
+    </div>
+    <div class="scroll" style="max-height:460px"><table id="histTable"></table></div>
+    <p class="note" data-i18n="hist_note"></p>
   </section>
 
   <section id="foreign">
@@ -442,6 +465,14 @@ const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by regi
   ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  month:"Month", latest_btn:"↺ Latest", sel_month:"Selected month", nav_history:"Monthly history",
+  month_short:"Viewing {m}.", month_note:"Forecasts, pay, graduates and population always show the latest data ({l} or the latest year).",
+  muni_range:"(Municipality data covers the last 36 months, so the newest month is shown.)",
+  occ_none:"Occupation data is available from {m} onwards.", wc_none:"The automatic summary is available for the last 36 months. Pick a newer month, or see the monthly history table.",
+  hist_h:"Monthly history", hist_lead:"{r}, every month from {a} to {b}. Click a row to view that month across the whole page.", hist_year:"Year", hist_all:"All years",
+  hist_dl:"Download the full monthly history of this region",
+  hist_th:["Month", "Vacancies", "vs year ago", "Jobseekers", "Per vacancy", "Unemployment rate", "Unemployed", "Long-term", "Under 25", "Foreign", "Laid off"],
+  hist_note:"Vacancies and jobseekers: all open vacancies and jobseekers during the month. Unemployment figures: at the end of the month (KEHA register). Swipe sideways on a phone to see all columns.",
   ftm_foreign:"Foreign citizens", ftm_finnish:"Finnish citizens", ftm_compare:"Compare",
   ft_h_foreign:["Municipality", "Foreign citizens {y}", "% of pop.", "vs {p}", "Unemployed foreign*"],
   ft_h_finnish:["Municipality", "Finnish citizens {y}", "% of pop.", "vs {p}", "Unemployed Finnish*"],
@@ -558,6 +589,14 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  month:"Kuukausi", latest_btn:"↺ Uusin", sel_month:"Valittu kuukausi", nav_history:"Kuukausihistoria",
+  month_short:"Näytetään {m}.", month_note:"Ennusteet, palkat, valmistuneet ja väestö näyttävät aina uusimman tiedon ({l} tai uusin vuosi).",
+  muni_range:"(Kuntatiedot kattavat viimeiset 36 kuukautta, joten näytetään uusin kuukausi.)",
+  occ_none:"Ammattitiedot ovat saatavilla kuukaudesta {m} alkaen.", wc_none:"Automaattinen yhteenveto on saatavilla viimeiseltä 36 kuukaudelta. Valitse uudempi kuukausi tai katso kuukausihistoria.",
+  hist_h:"Kuukausihistoria", hist_lead:"{r}, jokainen kuukausi {a} – {b}. Napsauta riviä nähdäksesi sen kuukauden koko sivulla.", hist_year:"Vuosi", hist_all:"Kaikki vuodet",
+  hist_dl:"Lataa alueen koko kuukausihistoria",
+  hist_th:["Kuukausi", "Avoimet paikat", "vs vuosi sitten", "Työnhakijat", "Per paikka", "Työttömyysaste", "Työttömät", "Pitkäaikais.", "Alle 25", "Ulkomaal.", "Lomautetut"],
+  hist_note:"Avoimet paikat ja työnhakijat: kaikki kuukauden aikana. Työttömyysluvut: kuukauden lopussa (KEHA-rekisteri). Pyyhkäise puhelimella sivuttain nähdäksesi kaikki sarakkeet.",
   ftm_foreign:"Ulkomaan kansalaiset", ftm_finnish:"Suomen kansalaiset", ftm_compare:"Vertaa",
   ft_h_foreign:["Kunta", "Ulkomaan kans. {y}", "% väest.", "vs {p}", "Työttömiä ulk.*"],
   ft_h_finnish:["Kunta", "Suomen kans. {y}", "% väest.", "vs {p}", "Työttömiä suom.*"],
@@ -746,18 +785,20 @@ function load(name) {
 const regionName = (region, code) => code === "SSS" ? "Whole country" : String(region).split(" ").slice(1).join(" ");
 
 // ------------------------------------------------------------------ state, URL, language
-const state = { region: "Whole country", field: 6 };
+const state = { region: "Whole country", field: 6, month: null, monthReq: null };
 function readURL() {
   const p = new URLSearchParams(location.search);
   if (p.get("lang") === "fi" || p.get("lang") === "en") LANG = p.get("lang");
   else if ((navigator.language || "").toLowerCase().startsWith("fi")) LANG = "fi";
   if (p.get("region")) state.region = p.get("region");
   if (p.get("field") && FIELDS[Number(p.get("field"))]) state.field = Number(p.get("field"));
+  if (/^\d{4}-\d{2}$/.test(p.get("month") || "")) state.monthReq = p.get("month").replace("-", "M");
 }
 function writeURL() {
   const p = new URLSearchParams();
   if (state.region !== "Whole country") p.set("region", state.region);
   if (state.field !== 6) p.set("field", String(state.field).padStart(2, "0"));
+  if (state.month && D.latest && state.month !== D.latest) p.set("month", ym(state.month));
   p.set("lang", LANG);
   history.replaceState(null, "", location.pathname + "?" + p.toString() + location.hash);
 }
@@ -793,6 +834,16 @@ async function init() {
   D.vacancies_region_monthly.forEach(r => r.RegionName = regionName(r.region, r.region_code));
   D.regions = sortRegions([...new Set(D.forecast.map(r => r.RegionName))]);
   if (!D.regions.includes(state.region)) state.region = "Whole country";
+  D.months = [...new Set(D.vacancies_region_monthly.filter(r => r.region_code === "SSS").map(r => r.month_code))].sort();
+  D.latest = D.months[D.months.length - 1];
+  D.occFirst = (D.data_ai_monthly || []).reduce((a, r) => !a || r.month_code < a ? r.month_code : a, "") || D.latest;
+  D.occCache = {};
+  state.month = D.months.includes(state.monthReq) ? state.monthReq : D.latest;
+  await ensureOcc(state.month);
+  $("month").addEventListener("change", e => setMonth(e.target.value));
+  $("monthLatest").addEventListener("click", () => setMonth(D.latest));
+  $("histYear").addEventListener("change", monthHistory);
+  $("histDl").addEventListener("click", downloadHistory);
 
   $("region").addEventListener("change", e => { state.region = e.target.value; writeURL(); regional(); });
   $("field").addEventListener("change", e => { state.field = Number(e.target.value); writeURL(); compass(); });
@@ -820,6 +871,8 @@ function renderAll() {
   $("field").innerHTML = Object.keys(FIELDS).map(Number).sort((a, b) => fieldName(a).localeCompare(fieldName(b), LANG))
     .map(k => `<option value="${k}">${fieldName(k)}</option>`).join("");
   $("field").value = state.field;
+  $("month").innerHTML = [...D.months].reverse().map(m => `<option value="${m}">${monthName(ym(m))}</option>`).join("");
+  monthBar();
   const lu = D.last_updated && D.last_updated[0];
   $("updated").textContent = lu ? t("updated", { m: monthName(ym(lu.latest_month)),
     d: new Date(String(lu.updated_utc).replace(" ", "T") + "Z").toLocaleDateString(LANG === "fi" ? "fi-FI" : "en-GB", { day: "numeric", month: "short", year: "numeric" }) }) : "";
@@ -827,24 +880,83 @@ function renderAll() {
   kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic(); foreignGraduates();
   regional();
 }
-function regional() { whatChanged(); compass(); forecastSection(); forecastVsActual(); jobs(); groups(); foreignRegional(state.region); graduates(); }
+function regional() { whatChanged(); compass(); forecastSection(); forecastVsActual(); jobs(); groups(); monthHistory(); foreignRegional(state.region); graduates(); }
+
+// ------------------------------------------------------------------ month selection
+const ago12 = m => (+String(m).slice(0, 4) - 1) + String(m).slice(4);
+function occFor(m) { return m === D.latest ? D.occupations_latest : (D.occCache[m] || null); }
+async function ensureOcc(m) {
+  if (m === D.latest || m in D.occCache) return;
+  D.occCache[m] = m >= D.occFirst ? await load("web/occupations/" + m + ".csv") : null;
+}
+function monthBar() {
+  $("month").value = state.month;
+  const old = state.month !== D.latest;
+  $("monthLatest").classList.toggle("hidden", !old);
+  $("monthNote").classList.toggle("hidden", !old);
+  if (old) $("monthNote").innerHTML = `<b>${t("month_short", { m: monthName(ym(state.month)) })}</b> <span class="mn-more">${t("month_note", { l: monthName(ym(D.latest)) })}</span>`;
+}
+async function setMonth(m) {
+  state.month = m; writeURL(); monthBar();
+  await ensureOcc(m);
+  kpis(); trend(); regionChart(); munis(); foreignTable($("muniSearch").value);
+  whatChanged(); compass(); jobs(); groups(); monthHistory();
+}
+
+// ------------------------------------------------------------------ monthly history table
+function historyRows() {
+  const v = D.vacancies_region_monthly.filter(r => r.RegionName === state.region);
+  const j = Object.fromEntries((D.jobseekers_by_area || []).filter(r => r.RegionName === state.region).map(r => [r.month_code, r]));
+  return v.sort((a, b) => b.month_code.localeCompare(a.month_code)).map(r => { const x = j[r.month_code] || {};
+    return { m: r.month_code, vac: r.vacancies, js: r.jobseekers, jpv: r.vacancies ? r.jobseekers / r.vacancies : NaN,
+      rate: x.unemployment_rate, un: x.unemployed, lt: x.long_term_unemployed, u25: x.unemployed_under_25, fo: x.unemployed_foreign, lo: x.laid_off }; });
+}
+function monthHistory() {
+  const rows = historyRows();
+  const years = [...new Set(rows.map(r => r.m.slice(0, 4)))];
+  const cur = $("histYear").value;
+  $("histYear").innerHTML = `<option value="all">${t("hist_all")}</option>` + years.map(y => `<option>${y}</option>`).join("");
+  $("histYear").value = years.includes(cur) || cur === "all" ? cur : "all";
+  const yv = $("histYear").value, show = yv === "all" ? rows : rows.filter(r => r.m.startsWith(yv));
+  $("histLead").textContent = t("hist_lead", { r: rn(state.region), a: monthName(ym(rows[rows.length - 1].m)), b: monthName(ym(rows[0].m)) });
+  $("histDl").textContent = t("dl_csv"); $("histDl").title = t("hist_dl");
+  const h = t("hist_th");
+  const prevYear = Object.fromEntries(rows.map(r => [r.m, r]));
+  $("histTable").innerHTML = `<thead><tr>${h.map(c => `<th>${c}</th>`).join("")}</tr></thead><tbody>` +
+    show.map(r => { const a = prevYear[ago12(r.m)], c = a && a.vac ? (r.vac / a.vac - 1) * 100 : NaN;
+      return `<tr data-m="${r.m}" class="${r.m === state.month ? "sel" : ""}"><td>${monthName(ym(r.m))}</td><td>${fmt(r.vac)}</td><td class="${c < 0 ? "down" : "up"}">${pct(c, 0)}</td><td>${fmt(r.js)}</td><td>${num(r.jpv)}</td><td>${r.rate != null ? num(r.rate) + " %" : "–"}</td><td>${fmt(r.un)}</td><td>${fmt(r.lt)}</td><td>${fmt(r.u25)}</td><td>${fmt(r.fo)}</td><td>${fmt(r.lo)}</td></tr>`; }).join("") + "</tbody>";
+  $("histTable").querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => setMonth(tr.dataset.m));
+  const sel = $("histTable").querySelector("tr.sel"), box = $("histTable").parentElement;
+  if (sel) box.scrollTop = sel.offsetTop - 60; else box.scrollTop = 0;
+}
+function downloadHistory() {
+  const rows = historyRows();
+  const head = ["month", "vacancies", "jobseekers", "jobseekers_per_vacancy", "unemployment_rate_pct", "unemployed", "long_term_unemployed", "unemployed_under_25", "unemployed_foreign", "laid_off"];
+  const meta = [["# " + t("hist_h") + " · " + rn(state.region)], ["# " + t("dl_source") + " " + location.href]];
+  const body = rows.map(r => [ym(r.m), r.vac, r.js, isNaN(r.jpv) ? "" : +r.jpv.toFixed(2), r.rate, r.un, r.lt, r.u25, r.fo, r.lo]);
+  const csv = "\ufeff" + meta.concat([head], body).map(r => r.map(csvCell).join(",")).join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+  a.download = "monthly_history_" + String(state.region).toLowerCase().replace(/[^a-z0-9äöå]+/g, "-") + ".csv";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
 
 // ------------------------------------------------------------------ overview
 function kpis() {
   const w = D.vacancies_region_monthly.filter(r => r.region_code === "SSS").sort((a, b) => a.month_code.localeCompare(b.month_code));
-  const last = w[w.length - 1], ago = w[w.length - 13];
-  const ch = (last.vacancies / ago.vacancies - 1) * 100;
+  const last = w.find(r => r.month_code === state.month) || w[w.length - 1], ago = w.find(r => r.month_code === ago12(last.month_code));
+  const ch = ago ? (last.vacancies / ago.vacancies - 1) * 100 : NaN;
   let h = `<div class="kpi"><div class="label">${t("k_vac", { m: ym(last.month_code) })}</div><div class="value">${fmt(last.vacancies)}</div>
       <div class="sub ${ch < 0 ? "down" : "up"}">${pct(ch)} ${t("k_yago")}</div></div>
     <div class="kpi"><div class="label">${t("k_js")}</div><div class="value">${fmt(last.jobseekers)}</div>
-      <div class="sub">${pct((last.jobseekers / ago.jobseekers - 1) * 100)} ${t("k_yago")}</div></div>
+      <div class="sub">${pct(ago ? (last.jobseekers / ago.jobseekers - 1) * 100 : NaN)} ${t("k_yago")}</div></div>
     <div class="kpi"><div class="label">${t("k_jpv")}</div><div class="value">${num(last.jobseekers / last.vacancies)}</div>
-      <div class="sub">${t("k_ago", { v: num(ago.jobseekers / ago.vacancies) })}</div></div>`;
+      <div class="sub">${t("k_ago", { v: ago ? num(ago.jobseekers / ago.vacancies) : "–" })}</div></div>`;
   if (D.jobseekers_by_area) {
     const j = D.jobseekers_by_area.filter(r => r.area_code === "SSS").sort((a, b) => a.month_code.localeCompare(b.month_code));
-    const l = j[j.length - 1], p = j[j.length - 13];
-    h += `<div class="kpi"><div class="label">${t("k_rate", { m: ym(l.month_code) })}</div><div class="value">${num(l.unemployment_rate)} %</div>
-      <div class="sub">${t("k_rate_sub", { v: num(p.unemployment_rate) })}</div></div>`;
+    const l = j.find(r => r.month_code === state.month), p = l && j.find(r => r.month_code === ago12(l.month_code));
+    if (l) h += `<div class="kpi"><div class="label">${t("k_rate", { m: ym(l.month_code) })}</div><div class="value">${num(l.unemployment_rate)} %</div>
+      <div class="sub">${t("k_rate_sub", { v: p ? num(p.unemployment_rate) : "–" })}</div></div>`;
   }
   const f = D.forecast.filter(r => r.RegionName === "Whole country" && r.type === "Forecast");
   const peak = f.reduce((a, b) => b.forecast > a.forecast ? b : a);
@@ -856,7 +968,8 @@ function trend() {
   const w = D.vacancies_region_monthly.filter(r => r.region_code === "SSS").sort((a, b) => a.month_code.localeCompare(b.month_code));
   draw("trendChart", { type: "line", data: { labels: w.map(r => ym(r.month_code)), datasets: [
       { label: t("vacancies"), data: series(w, "vacancies"), borderColor: C.blue, borderWidth: 2, pointRadius: 0, yAxisID: "y" },
-      { label: t("jobseekers_r"), data: series(w, "jobseekers"), borderColor: C.grey, borderWidth: 1.5, pointRadius: 0, yAxisID: "y1" }]},
+      { label: t("jobseekers_r"), data: series(w, "jobseekers"), borderColor: C.grey, borderWidth: 1.5, pointRadius: 0, yAxisID: "y1" }]
+      .concat(state.month !== D.latest ? [{ label: t("sel_month"), data: w.map(r => r.month_code === state.month ? r.vacancies : null), borderColor: C.orange, backgroundColor: C.orange, showLine: false, pointRadius: 6, yAxisID: "y" }] : [])},
     options: { maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
       scales: { x: { ticks: { maxTicksLimit: 10 } }, y: { beginAtZero: true, title: { display: true, text: t("vacancies") } },
                 y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false }, title: { display: true, text: t("jobseekers") } } } } });
@@ -866,7 +979,7 @@ function trend() {
 function compass() {
   const region = state.region, fc = state.field;
   $("compassRegion").textContent = rn(region);
-  const fm = (D.field_monthly || []).filter(r => Number(r.field_code) === fc && r.RegionName === region).sort((a, b) => a.month_code.localeCompare(b.month_code));
+  const fm = (D.field_monthly || []).filter(r => Number(r.field_code) === fc && r.RegionName === region && r.month_code <= state.month).sort((a, b) => a.month_code.localeCompare(b.month_code));
   const k = [];
   let few = false;
   if (fm.length) {
@@ -900,11 +1013,12 @@ function compass() {
       scales: { x: { ticks: { maxTicksLimit: 8 } }, y: { beginAtZero: true }, y1: { position: "right", beginAtZero: true, grid: { drawOnChartArea: false } } } } });
 
   const fo = new Set((D.field_occupations || []).filter(r => Number(r.field_code) === fc).map(r => String(r.occupation_code).padStart(4, "0")));
-  const occ = (D.occupations_latest || []).filter(r => fo.has(String(r.occupation_code).padStart(4, "0")));
+  const occAll = occFor(state.month);
+  const occ = (occAll || []).filter(r => fo.has(String(r.occupation_code).padStart(4, "0")));
   const top = occ.filter(r => r.RegionName === region && r.vacancies > 0).sort((a, b) => b.vacancies - a.vacancies).slice(0, 10);
   $("compassOcc").innerHTML = `<tr><th>${t("c_occ")}</th><th>${t("c_open_s")}</th><th>${t("c_per")}</th></tr>` +
     (top.length ? top.map(r => `<tr><td>${String(r.occupation).replace(/^\d{4} /, "")}</td><td>${fmt(r.vacancies)}</td><td>${r.jobseekers ? num(r.jobseekers / r.vacancies) : "–"}</td></tr>`).join("")
-     : `<tr><td colspan="3">–</td></tr>`);
+     : `<tr><td colspan="3">${occAll ? "–" : t("occ_none", { m: monthName(ym(D.occFirst)) })}</td></tr>`);
   const byReg = {};
   occ.filter(r => r.RegionName !== "Whole country").forEach(r => { const b = byReg[r.RegionName] = byReg[r.RegionName] || { v: 0, j: 0 }; b.v += r.vacancies || 0; b.j += r.jobseekers || 0; });
   const regs = Object.entries(byReg).filter(e => e[1].v > 0).sort((a, b) => b[1].v - a[1].v);
@@ -968,8 +1082,9 @@ const signed = (v, d = 1) => (v > 0 ? "+" : v < 0 ? "−" : "±") + dec(Math.abs
 const ordinal = n => LANG === "fi" ? n + "." : n + ({ 1: "st", 2: "nd", 3: "rd" }[(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || "th");
 
 function whatChanged() {
-  const r = (D.summary || []).find(x => x.RegionName === state.region);
-  if (!r) { $("changed").classList.add("hidden"); return; }
+  const r = (D.summary || []).find(x => x.RegionName === state.region && x.month_code === state.month);
+  if (!r) { $("changedTitle").textContent = t("wc_title", { m: monthName(ym(state.month)), r: rn(state.region) });
+    $("changedList").innerHTML = `<li>${t("wc_none")}</li>`; return; }
   $("changed").classList.remove("hidden");
   const y = +String(r.month_code).slice(0, 4), mon = monthName(r.month_code).split(" ")[0];
   $("changedTitle").textContent = t("wc_title", { m: monthName(r.month_code), r: rn(state.region) });
@@ -1073,8 +1188,9 @@ function heroExtras() {
 // ------------------------------------------------------------------ jobs and groups
 function jobs() {
   const region = state.region;
-  const occ = (D.occupations_latest || []).filter(r => r.RegionName === region && r.vacancies > 0).sort((x, y) => y.vacancies - x.vacancies).slice(0, 15);
-  $("occLead").textContent = t("occ_lead", { r: rn(region), m: occ[0] ? ym(occ[0].month_code) : "" });
+  const occAll = occFor(state.month);
+  const occ = (occAll || []).filter(r => r.RegionName === region && r.vacancies > 0).sort((x, y) => y.vacancies - x.vacancies).slice(0, 15);
+  $("occLead").textContent = occAll ? t("occ_lead", { r: rn(region), m: ym(state.month) }) : t("occ_none", { m: monthName(ym(D.occFirst)) });
   draw("occChart", { type: "bar", data: { labels: occ.map(r => String(r.occupation).replace(/^\d{4} /, "")), datasets: [
       { label: t("vacancies"), data: series(occ, "vacancies"), backgroundColor: occ.map(r => String(r.is_data_ai).toLowerCase() === "true" ? C.orange : C.blue) }]},
     options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
@@ -1090,7 +1206,7 @@ function groups() {
   const j = D.jobseekers_by_area.filter(r => r.RegionName === region && r.month_code >= "2015M01").sort((x, y) => x.month_code.localeCompare(y.month_code));
   const g = [["long_term_unemployed", "g_long", C.red], ["unemployed_under_25", "g_25", C.teal], ["unemployed_over_50", "g_50", C.purple],
              ["unemployed_foreign", "g_for", C.amber], ["laid_off", "g_laid", C.grey]];
-  const l = j[j.length - 1];
+  const l = j.find(r => r.month_code === state.month) || j[j.length - 1];
   $("groupsLead").textContent = l ? t("groups_lead", { r: rn(region), u: num(l.unemployment_rate), m: ym(l.month_code), n: fmt(l.unemployed), l: fmt(l.long_term_unemployed) }) : "";
   draw("groupsChart", { type: "line", data: { labels: j.map(r => ym(r.month_code)), datasets:
       g.filter(x => j.length && x[0] in j[0]).map(x => ({ label: t(x[1]), data: series(j, x[0]), borderColor: x[2], borderWidth: 2, pointRadius: 0 })) },
@@ -1132,7 +1248,7 @@ function foreignTable(q) {
   $("ftMode").querySelectorAll("button").forEach(b => b.onclick = () => { state.ftMode = b.dataset.m; foreignTable($("muniSearch").value); });
   const y = Math.max(...fp.map(x => x.year));
   const prev = Object.fromEntries(fp.filter(x => x.year === y - 3 && x.level === "Municipality").map(x => [x.area_code, x]));
-  const mm = D.municipalities_monthly || [], lm = mm.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
+  const mm = D.municipalities_monthly || [], lm = mm.some(r => r.month_code === state.month) ? state.month : mm.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
   const mu = Object.fromEntries(mm.filter(x => x.month_code === lm).map(x => ["KU" + String(x.municipality_code).padStart(3, "0"), x]));
   const fin = x => x.population != null && x.foreign_citizens != null ? x.population - x.foreign_citizens : NaN;
   const finU = m => m && m.unemployed != null && m.unemployed_foreign != null ? m.unemployed - m.unemployed_foreign : NaN;
@@ -1230,7 +1346,7 @@ function pay() {
   $("payNote").textContent = t("pay_note", { a: fmt(med(s.filter(r => r.jobseekers / r.vacancies < 3))), b: fmt(med(s.filter(r => r.jobseekers / r.vacancies >= 3))), y: s[0].pay_year });
 }
 function regionChart() {
-  const m = D.vacancies_region_monthly, latest = m.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
+  const m = D.vacancies_region_monthly, latest = state.month;
   const r = m.filter(x => x.month_code === latest && x.region_code !== "SSS").sort((a, b) => b.vacancies - a.vacancies);
   $("regionLead").textContent = t("reg_lead", { m: ym(latest) });
   draw("regionChart", { type: "bar", data: { labels: r.map(x => rn(x.RegionName)), datasets: [{ label: t("vacancies"), data: series(r, "vacancies"), backgroundColor: C.blue }]},
@@ -1248,10 +1364,11 @@ function flex() {
 function munis() {
   const m = (D.municipalities_monthly || []).filter(r => String(r.in_southwest).toLowerCase() === "true");
   if (!m.length) { $("southwest").classList.add("hidden"); return; }
-  const latest = m.reduce((a, r) => r.month_code > a ? r.month_code : a, ""), yr = (+latest.slice(0, 4) - 1) + latest.slice(4);
+  const newest = m.reduce((a, r) => r.month_code > a ? r.month_code : a, ""), hasM = m.some(r => r.month_code === state.month);
+  const latest = hasM ? state.month : newest, yr = ago12(latest);
   const now = m.filter(r => r.month_code === latest).sort((a, b) => b.unemployment_rate - a.unemployment_rate);
   const prev = Object.fromEntries(m.filter(r => r.month_code === yr).map(r => [r.municipality, r]));
-  $("muniLead").textContent = t("sw_lead", { m: ym(latest) });
+  $("muniLead").textContent = t("sw_lead", { m: ym(latest) }) + (hasM ? "" : " " + t("muni_range"));
   draw("muniChart", { type: "bar", data: { labels: now.map(r => r.municipality), datasets: [
       { label: t("sw_rate"), data: series(now, "unemployment_rate"), backgroundColor: now.map(r => r.municipality === "Turku" ? C.orange : C.blue) }]},
     options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true, title: { display: true, text: "%" } } } } });
