@@ -1,52 +1,52 @@
 group,check,passed,detail,run_utc
-Structure,vacancies_region_monthly.csv is not empty,True,4280 rows,2026-12-09 02:06
-Structure,monthly: required columns,True,,2026-12-09 02:06
-Completeness,monthly: whole country + 19 regions,True,20 areas,2026-12-09 02:06
-Completeness,monthly: months are continuous,True,,2026-12-09 02:06
-Valid ranges,monthly: no negative values,True,,2026-12-09 02:06
-Completeness,monthly: whole country has no gaps,True,,2026-12-09 02:06
-Consistency,monthly: regions add up to at most the whole country,True,max share 0.978,2026-12-09 02:06
-Freshness,monthly: data is recent (latest month within 4 months),True,2026M10,2026-12-09 02:06
-Structure,vacancies_region_occupation.csv is not empty,True,185290 rows,2026-12-09 02:06
-Structure,occupation: codes are 4 digits (leading zeros kept),True,,2026-12-09 02:06
-Valid ranges,occupation: no negative values,True,,2026-12-09 02:06
-Completeness,occupation: 24 months,True,24 months,2026-12-09 02:06
-Freshness,occupation: same latest month as monthly file,True,2026M10 vs 2026M10,2026-12-09 02:06
-Structure,forecast.csv is not empty,True,960 rows,2026-12-09 02:06
-Forecast sanity,forecast: 20 series x 12 months,True,240 rows,2026-12-09 02:06
-Forecast sanity,forecast: lower <= forecast <= upper,True,,2026-12-09 02:06
-Forecast sanity,forecast: all values positive,True,,2026-12-09 02:06
-Freshness,forecast: starts the month after the latest data,True,2026-11,2026-12-09 02:06
-Structure,forecast_history.csv is not empty,True,10800 rows,2026-12-09 02:06
-Forecast sanity,history: no duplicate forecasts,True,,2026-12-09 02:06
-Structure,jobseekers_by_area.csv is not empty,True,4494 rows,2026-12-09 02:06
-Valid ranges,jobseekers_by_area.csv: no negative values,True,,2026-12-09 02:06
-Valid ranges,jobseekers_by_area.csv: unemployment rate between 0 and 100,True,0.0–20.1,2026-12-09 02:06
-Structure,municipalities_monthly.csv is not empty,True,11160 rows,2026-12-09 02:06
-Valid ranges,municipalities_monthly.csv: no negative values,True,,2026-12-09 02:06
-Valid ranges,municipalities_monthly.csv: unemployment rate between 0 and 100,True,0.0–22.9,2026-12-09 02:06
-Completeness,municipalities_monthly.csv: 27 Southwest Finland municipalities,True,27 found,2026-12-09 02:06
-Structure,foreign_population_by_area.csv is not empty,True,5248 rows,2026-12-09 02:06
-Consistency,foreign population: foreign citizens <= population,True,,2026-12-09 02:06
-Valid ranges,foreign population: shares between 0 and 100,True,0.1–30.4,2026-12-09 02:06
-Completeness,"foreign population: whole country, 19 regions and municipalities present",True,,2026-12-09 02:06
-Structure,foreign_unemployment_by_region.csv is not empty,True,320 rows,2026-12-09 02:06
-Valid ranges,foreign unemployment: rate between 0 and 100,True,5.0–26.9,2026-12-09 02:06
-Consistency,foreign unemployment: working-age foreign citizens <= working-age population,True,,2026-12-09 02:06
-Structure,graduates_by_field.csv is not empty,True,3840 rows,2026-12-09 02:06
-Valid ranges,graduates: no negative counts,True,,2026-12-09 02:06
-Consistency,graduates: Southwest Finland <= whole country,True,,2026-12-09 02:06
-Completeness,"graduates: more than 40,000 higher-education degrees a year nationally",True,min 48708,2026-12-09 02:06
-Structure,degrees_by_region.csv is not empty,True,1280 rows,2026-12-09 02:06
-Consistency,degrees by region: regions add up to the whole country (within 2%),True,max gap 0.1%,2026-12-09 02:06
-Completeness,degrees by region: 19 regions,True,19 regions,2026-12-09 02:06
-Structure,graduate_outcomes.csv is not empty,True,16556 rows,2026-12-09 02:06
-Valid ranges,graduate outcomes: shares between 0 and 100,True,,2026-12-09 02:06
-Consistency,graduate outcomes: employed + students + unemployed + others = all graduates,True,max difference 0.0%,2026-12-09 02:06
-Completeness,graduate outcomes: whole country and 19 regions,True,20 areas,2026-12-09 02:06
-Structure,foreign_graduates.csv is not empty,True,1170 rows,2026-12-09 02:06
-Consistency,foreign graduates: Finnish + foreign <= all,True,,2026-12-09 02:06
-Valid ranges,foreign graduates: no negative counts,True,,2026-12-09 02:06
-Structure,salaries_by_occupation.csv is not empty,True,833 rows,2026-12-09 02:06
-Valid ranges,"salaries: median pay between 1,000 and 20,000 EUR",True,2000.0–13020.0,2026-12-09 02:06
-Consistency,salaries: p10 <= median <= p90 (at most 1% exceptions),True,0 of 729 rows out of order,2026-12-09 02:06
+Structure,vacancies_region_monthly.csv is not empty,True,4280 rows,2026-12-10 22:20
+Structure,monthly: required columns,True,,2026-12-10 22:20
+Completeness,monthly: whole country + 19 regions,True,20 areas,2026-12-10 22:20
+Completeness,monthly: months are continuous,True,,2026-12-10 22:20
+Valid ranges,monthly: no negative values,True,,2026-12-10 22:20
+Completeness,monthly: whole country has no gaps,True,,2026-12-10 22:20
+Consistency,monthly: regions add up to at most the whole country,True,max share 0.978,2026-12-10 22:20
+Freshness,monthly: data is recent (latest month within 4 months),True,2026M10,2026-12-10 22:20
+Structure,vacancies_region_occupation.csv is not empty,True,185290 rows,2026-12-10 22:20
+Structure,occupation: codes are 4 digits (leading zeros kept),True,,2026-12-10 22:20
+Valid ranges,occupation: no negative values,True,,2026-12-10 22:20
+Completeness,occupation: 24 months,True,24 months,2026-12-10 22:20
+Freshness,occupation: same latest month as monthly file,True,2026M10 vs 2026M10,2026-12-10 22:20
+Structure,forecast.csv is not empty,True,960 rows,2026-12-10 22:20
+Forecast sanity,forecast: 20 series x 12 months,True,240 rows,2026-12-10 22:20
+Forecast sanity,forecast: lower <= forecast <= upper,True,,2026-12-10 22:20
+Forecast sanity,forecast: all values positive,True,,2026-12-10 22:20
+Freshness,forecast: starts the month after the latest data,True,2026-11,2026-12-10 22:20
+Structure,forecast_history.csv is not empty,True,10800 rows,2026-12-10 22:20
+Forecast sanity,history: no duplicate forecasts,True,,2026-12-10 22:20
+Structure,jobseekers_by_area.csv is not empty,True,4494 rows,2026-12-10 22:20
+Valid ranges,jobseekers_by_area.csv: no negative values,True,,2026-12-10 22:20
+Valid ranges,jobseekers_by_area.csv: unemployment rate between 0 and 100,True,0.0–20.1,2026-12-10 22:20
+Structure,municipalities_monthly.csv is not empty,True,11160 rows,2026-12-10 22:20
+Valid ranges,municipalities_monthly.csv: no negative values,True,,2026-12-10 22:20
+Valid ranges,municipalities_monthly.csv: unemployment rate between 0 and 100,True,0.0–22.9,2026-12-10 22:20
+Completeness,municipalities_monthly.csv: 27 Southwest Finland municipalities,True,27 found,2026-12-10 22:20
+Structure,foreign_population_by_area.csv is not empty,True,5248 rows,2026-12-10 22:20
+Consistency,foreign population: foreign citizens <= population,True,,2026-12-10 22:20
+Valid ranges,foreign population: shares between 0 and 100,True,0.1–30.4,2026-12-10 22:20
+Completeness,"foreign population: whole country, 19 regions and municipalities present",True,,2026-12-10 22:20
+Structure,foreign_unemployment_by_region.csv is not empty,True,320 rows,2026-12-10 22:20
+Valid ranges,foreign unemployment: rate between 0 and 100,True,5.0–26.9,2026-12-10 22:20
+Consistency,foreign unemployment: working-age foreign citizens <= working-age population,True,,2026-12-10 22:20
+Structure,graduates_by_field.csv is not empty,True,3840 rows,2026-12-10 22:20
+Valid ranges,graduates: no negative counts,True,,2026-12-10 22:20
+Consistency,graduates: Southwest Finland <= whole country,True,,2026-12-10 22:20
+Completeness,"graduates: more than 40,000 higher-education degrees a year nationally",True,min 48708,2026-12-10 22:20
+Structure,degrees_by_region.csv is not empty,True,1280 rows,2026-12-10 22:20
+Consistency,degrees by region: regions add up to the whole country (within 2%),True,max gap 0.1%,2026-12-10 22:20
+Completeness,degrees by region: 19 regions,True,19 regions,2026-12-10 22:20
+Structure,graduate_outcomes.csv is not empty,True,16556 rows,2026-12-10 22:20
+Valid ranges,graduate outcomes: shares between 0 and 100,True,,2026-12-10 22:20
+Consistency,graduate outcomes: employed + students + unemployed + others = all graduates,True,max difference 0.0%,2026-12-10 22:20
+Completeness,graduate outcomes: whole country and 19 regions,True,20 areas,2026-12-10 22:20
+Structure,foreign_graduates.csv is not empty,True,1170 rows,2026-12-10 22:20
+Consistency,foreign graduates: Finnish + foreign <= all,True,,2026-12-10 22:20
+Valid ranges,foreign graduates: no negative counts,True,,2026-12-10 22:20
+Structure,salaries_by_occupation.csv is not empty,True,833 rows,2026-12-10 22:20
+Valid ranges,"salaries: median pay between 1,000 and 20,000 EUR",True,2000.0–13020.0,2026-12-10 22:20
+Consistency,salaries: p10 <= median <= p90 (at most 1% exceptions),True,0 of 729 rows out of order,2026-12-10 22:20
