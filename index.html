@@ -23,11 +23,12 @@
 <style>
   :root { --ink:#1f2328; --muted:#5f6670; --line:#e4e6ea; --bg:#f6f7f9; --card:#fff; --blue:#185FA5; --navy:#0c2d4e; }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
   body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
   header.hero { position:relative; overflow:hidden; color:#fff; padding:28px 20px 26px;
     background:radial-gradient(1100px 420px at 88% -10%, #1f5a92 0%, rgba(31,90,146,0) 60%), radial-gradient(700px 300px at 0% 120%, #143f68 0%, rgba(20,63,104,0) 70%), var(--navy); }
   header .wrap, main, .barwrap { max-width:1180px; margin:0 auto; }
+  header.hero { border-radius:16px; margin-bottom:16px; }
   .hero .wrap { position:relative; z-index:1; }
   .hero-spark { position:absolute; left:0; right:0; bottom:0; width:100%; height:62%; z-index:0; pointer-events:none; }
   .hero-top { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; margin-bottom:14px; }
@@ -143,6 +144,54 @@
   #histTable tbody tr { cursor:pointer; } #histTable tbody tr:hover td { background:#f2f7fc; }
   #histTable td, #histTable th { white-space:nowrap; text-align:right; } #histTable td:first-child, #histTable th:first-child { text-align:left; }
   #histTable th { position:sticky; top:0; background:#fff; z-index:1; }
+  .off-view { display:none !important; }
+  .app { display:flex; min-height:100vh; }
+  .side { width:256px; flex:0 0 256px; background:var(--navy); color:#fff; padding:20px 14px; display:flex; flex-direction:column; gap:14px; position:sticky; top:0; height:100vh; overflow-y:auto; z-index:30; }
+  .side .brand { display:flex; align-items:center; gap:10px; padding:0 6px; color:#fff; text-decoration:none; }
+  .side .logo { width:38px; height:38px; border-radius:10px; background:var(--blue); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; flex:0 0 38px; }
+  .side .brand b { display:block; font-size:15.5px; line-height:1.2; } .side .brand small { display:block; font-size:12.5px; color:#a9c0d8; }
+  .side .homebtn { display:flex; align-items:center; gap:10px; background:#fff; color:var(--navy); text-decoration:none; font-weight:650; font-size:15px; padding:11px 14px; border-radius:10px; }
+  .side .homebtn.active { box-shadow:0 0 0 3px rgba(133,183,235,.55); }
+  .side .grp { font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:#8fa9c4; padding:10px 12px 4px; }
+  .side nav { display:flex; flex-direction:column; gap:2px; }
+  .side nav a { display:flex; align-items:center; gap:11px; padding:8px 12px; border-radius:8px; color:#c9d7e6; background:transparent; text-decoration:none; font-size:14.5px; white-space:normal; }
+  .side nav { overflow:visible; padding-top:0; }
+  .side nav a:hover { background:rgba(255,255,255,.08); color:#fff; }
+  .side nav a.active { background:rgba(133,183,235,.2); color:#fff; font-weight:600; }
+  .side svg { width:18px; height:18px; flex:0 0 18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .side .lang { display:flex; gap:6px; margin-top:auto; padding:0 6px; }
+  .side .lang button { flex:1; background:transparent; color:#fff; border:1px solid rgba(255,255,255,.3); }
+  .side .lang button.on { background:#fff; color:var(--navy); border-color:#fff; }
+  .content { flex:1 1 auto; min-width:0; }
+  #menuBtn, #menuHome { display:none; }
+  .backdrop { display:none; }
+  @media (max-width:900px) {
+    .side { position:fixed; left:0; top:0; bottom:0; transform:translateX(-105%); transition:transform .2s; box-shadow:4px 0 24px rgba(0,0,0,.25); }
+    .side.open { transform:none; }
+    .backdrop.open { display:block; position:fixed; inset:0; background:rgba(12,45,78,.45); z-index:25; }
+    #menuBtn, #menuHome { display:inline-flex; align-items:center; gap:6px; }
+    #menuBtn { background:var(--navy); color:#fff; border-color:var(--navy); font-weight:600; }
+  }
+  @media (prefers-reduced-motion:reduce) { .side { transition:none; } }
+  @media (max-width:520px) { #menuHome { flex:0 0 auto !important; padding:6px 12px !important; } .controls > label { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; } .controls select { flex:1 1 40%; min-width:0; } }
+  .tiles { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); grid-template-rows:repeat(7,minmax(64px,auto)); gap:8px; }
+  .tile { border:0; border-radius:12px; padding:6px 4px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; cursor:pointer; transition:transform .12s; min-height:64px; }
+  .tile:hover { transform:translateY(-2px); }
+  .tile span { font-size:12px; font-weight:600; line-height:1.15; text-align:center; } .tile b { font-size:15px; }
+  @media (max-width:520px) { .tile span { font-size:10.5px; } .tile b { font-size:13px; } .tiles { gap:5px; } }
+  @media (prefers-reduced-motion:reduce) { .tile { transition:none; } }
+  .legend { display:flex; align-items:center; gap:6px; margin-top:12px; font-size:12.5px; color:var(--muted); }
+  .legend i { width:22px; height:12px; border-radius:3px; display:inline-block; }
+  .seg button.on, .pill.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .pill { font-size:14px; padding:9px 14px; border-radius:999px; min-height:44px; }
+  .verdict { padding:6px 13px; border-radius:999px; font-weight:700; font-size:14px; }
+  .bigcards { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:14px 0; }
+  .bigcards > div { background:#f3f6fa; border-radius:12px; padding:14px; }
+  .bigcards .l { font-size:13px; color:var(--muted); } .bigcards .v { font-size:28px; font-weight:700; line-height:1.2; } .bigcards .s { font-size:12.5px; color:var(--muted); }
+  .shortcuts { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+  .shortcuts a { display:block; text-decoration:none; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .shortcuts a:hover { border-color:var(--blue); box-shadow:0 2px 10px rgba(24,95,165,.12); }
+  .shortcuts b { display:block; font-size:16px; color:var(--blue); margin-bottom:4px; } .shortcuts span { font-size:14px; color:var(--muted); }
   .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
@@ -150,7 +199,51 @@
 </style>
 </head>
 <body>
-<header class="hero">
+<div class="app">
+<aside class="side" id="side" aria-label="Site menu">
+  <a class="brand" href="#home"><span class="logo">FJ</span><span><b data-i18n="title_a">Finland Job Market</b><small data-i18n="side_sub">Updates every month</small></span></a>
+  <a class="homebtn" href="#home"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span data-i18n="nav_home">Home</span></a>
+  <nav id="nav" aria-label="Sections">
+    <div class="grp" data-i18n="grp_explore">Explore</div>
+    <a href="#overview"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg><span data-i18n="nav_overview">Overview</span></a>
+    <a href="#map"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span data-i18n="nav_map">Regions map</span></a>
+    <a href="#compass"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span data-i18n="nav_compass">Career compass</span></a>
+    <a href="#forecast"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span data-i18n="nav_forecast">Forecast</span></a>
+    <a href="#jobs"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5h8v2"/></svg><span data-i18n="nav_jobs">Jobs</span></a>
+    <a href="#unemployed"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M16 8h5"/></svg><span data-i18n="nav_unemployed">Unemployed</span></a>
+    <a href="#history"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg><span data-i18n="nav_history">Monthly history</span></a>
+    <div class="grp" data-i18n="grp_people">People &amp; places</div>
+    <a href="#foreign"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span data-i18n="nav_foreign">Foreign nationals</span></a>
+    <a href="#graduates"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><span data-i18n="nav_graduates">Graduates</span></a>
+    <a href="#pay"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.5 9h-4a1.5 1.5 0 000 3h3a1.5 1.5 0 010 3h-4M12 7v10"/></svg><span data-i18n="nav_pay">Pay</span></a>
+    <a href="#regions"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-i18n="nav_regions">Region comparison</span></a>
+    <a href="#southwest"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="nav_southwest">Southwest Finland</span></a>
+    <div class="grp" data-i18n="grp_more">More</div>
+    <a href="#download"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><span data-i18n="nav_download">Download data</span></a>
+    <a href="#about"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span data-i18n="nav_about">About &amp; contact</span></a>
+  </nav>
+  <span class="lang" role="group" aria-label="Language"><button id="lang-en" type="button">EN</button><button id="lang-fi" type="button">FI</button></span>
+</aside>
+<div class="backdrop" id="backdrop"></div>
+<div class="content">
+
+<div class="bar"><div class="barwrap">
+  <div class="controls">
+    <button id="menuBtn" type="button" aria-controls="side" aria-expanded="false">☰ <span data-i18n="menu">Menu</span></button>
+    <a id="menuHome" href="#home" class="hbtn" style="color:var(--navy);border-color:#c7cbd1;padding:6px 10px;font-weight:600" aria-label="Home">⌂</a>
+    <label for="region" data-i18n="region">Region</label>
+    <select id="region"></select>
+    <label for="month" data-i18n="month">Month</label>
+    <select id="month"></select>
+    <button id="monthLatest" type="button" class="hidden" data-i18n="latest_btn">↺ Latest</button>
+    <button id="copyLink" type="button" data-i18n="copy">🔗 Copy link</button>
+  </div>
+  <div id="monthNote" class="monthnote hidden"></div>
+</div></div>
+
+<main>
+  <div id="home" data-view="home">
+<header class="hero" id="heroTop">
   <svg class="hero-spark" id="heroSpark" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"></svg>
   <div class="wrap">
     <div class="hero-top">
@@ -171,39 +264,54 @@
     </div>
   </div>
 </header>
-
-<div class="bar"><div class="barwrap">
-  <div class="controls">
-    <label for="region" data-i18n="region">Region</label>
-    <select id="region"></select>
-    <label for="month" data-i18n="month">Month</label>
-    <select id="month"></select>
-    <button id="monthLatest" type="button" class="hidden" data-i18n="latest_btn">↺ Latest</button>
-    <span class="lang" role="group" aria-label="Language">
-      <button id="lang-en" type="button">EN</button><button id="lang-fi" type="button">FI</button>
-    </span>
-    <button id="copyLink" type="button" data-i18n="copy">🔗 Copy link</button>
+    <section id="homeCompass">
+      <h2 data-i18n="hc_h">What can I expect after my degree?</h2>
+      <p class="lead" data-i18n="hc_lead">Pick your field and degree. Real data in plain words, for the region you choose at the top.</p>
+      <div style="font-size:13px;font-weight:600;color:var(--muted);margin:6px 0" data-i18n="hc_step1">1 · Your field</div>
+      <div class="seg" id="hcFields" role="group"></div>
+      <div style="font-size:13px;font-weight:600;color:var(--muted);margin:10px 0 6px" data-i18n="hc_step2">2 · Your degree</div>
+      <div class="seg" id="hcLevels" role="group"></div>
+      <div style="border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:14px">
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between">
+          <h3 id="hcTitle" style="margin:0;font-size:21px"></h3><span class="verdict" id="hcVerdict"></span>
+        </div>
+        <div class="bigcards" id="hcCards"></div>
+        <p id="hcAdvice" style="margin:0 0 12px;font-size:15px"></p>
+        <a href="#compass" class="hbtn primary" style="background:var(--blue);color:#fff;border-color:var(--blue)" data-i18n="hc_more">See occupations and regions for this field</a>
+      </div>
+      <p class="note" data-i18n="hc_note">Open jobs include only vacancies reported to public employment services, so fields like ICT look tougher than they really are.</p>
+    </section>
+    <section>
+      <h2 data-i18n="sc_h">Explore more</h2>
+      <div class="shortcuts">
+        <a href="#map"><b data-i18n="sc_map">Regions map</b><span data-i18n="sc_map_s">Click a region to see jobs, competition and unemployment.</span></a>
+        <a href="#overview"><b data-i18n="sc_over">Overview</b><span data-i18n="sc_over_s">What changed this month, key numbers and the long-term trend.</span></a>
+        <a href="#forecast"><b data-i18n="sc_fc">Forecast</b><span data-i18n="sc_fc_s">Where vacancies are heading in the next 12 months.</span></a>
+        <a href="#foreign"><b data-i18n="sc_for">Foreign nationals</b><span data-i18n="sc_for_s">Unemployment of foreign vs Finnish citizens, month by month.</span></a>
+      </div>
+    </section>
   </div>
-  <div id="monthNote" class="monthnote hidden"></div>
-  <nav id="nav">
-    <a href="#overview" data-i18n="nav_overview">Overview</a>
-    <a href="#compass" data-i18n="nav_compass">Career compass</a>
-    <a href="#forecast" data-i18n="nav_forecast">Forecast</a>
-    <a href="#jobs" data-i18n="nav_jobs">Jobs</a>
-    <a href="#unemployed" data-i18n="nav_unemployed">Unemployed</a>
-    <a href="#history" data-i18n="nav_history">Monthly history</a>
-    <a href="#foreign" data-i18n="nav_foreign">Foreign nationals</a>
-    <a href="#graduates" data-i18n="nav_graduates">Graduates</a>
-    <a href="#pay" data-i18n="nav_pay">Pay</a>
-    <a href="#regions" data-i18n="nav_regions">Regions</a>
-    <a href="#southwest" data-i18n="nav_southwest">Southwest Finland</a>
-    <a href="#download" data-i18n="nav_download">Download data</a>
-    <a href="#about" data-i18n="nav_about">About &amp; contact</a>
-  </nav>
-</div></div>
 
-<main>
-  <div id="overview">
+  <section id="map" data-view="map">
+    <h2 data-i18n="map_h">Where are the jobs in Finland?</h2>
+    <p class="lead" id="mapLead"></p>
+    <div class="seg" id="mapMetrics" role="group"></div>
+    <div class="grid2" style="align-items:start">
+      <div><div class="tiles" id="mapTiles"></div><div class="legend" id="mapLegend"></div></div>
+      <div style="border:1px solid var(--line);border-radius:14px;padding:18px">
+        <div style="font-size:13px;color:var(--muted)" data-i18n="map_sel">Selected region</div>
+        <h3 id="mapName" style="margin:2px 0 4px;font-size:24px"></h3>
+        <div class="bigcards" id="mapCards" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a href="#overview" class="hbtn primary" style="background:var(--blue);color:#fff;border-color:var(--blue)" data-i18n="map_open">Open this region's overview</a>
+          <button type="button" id="mapReset" data-i18n="map_reset">Whole country</button>
+        </div>
+      </div>
+    </div>
+    <p class="note" id="mapNote"></p>
+  </section>
+
+  <div id="overview" data-view="overview">
     <section class="changed" id="changed">
       <h2 id="changedTitle"></h2>
       <p class="lead" style="margin-bottom:0" data-i18n="wc_lead">Written automatically from the newest data every month. Follows the region you choose.</p>
@@ -217,7 +325,7 @@
     </section>
   </div>
 
-  <section id="compass" class="compass">
+  <section id="compass" class="compass" data-view="compass">
     <h2><span data-i18n="compass_h">Career compass</span> <span class="pill" id="compassRegion"></span></h2>
     <p class="lead" data-i18n="compass_lead">Choose a field of education and see its job market: open jobs, competition, pay, graduates and where the jobs are.</p>
     <div class="controls" style="margin-bottom:12px">
@@ -242,7 +350,7 @@
     <p class="note" id="compassNote"></p>
   </section>
 
-  <section id="forecast">
+  <section id="forecast" data-view="forecast">
     <h2><span data-i18n="fc_h">12-month forecast</span> <span class="pill" id="modelPill"></span></h2>
     <p class="lead" data-i18n="fc_lead">Last 3 years of actual data, the forecast, and an 80% range based on how wrong the model has been in the past.</p>
     <div class="grid2">
@@ -258,7 +366,7 @@
     </div>
   </section>
 
-  <section id="jobs">
+  <section id="jobs" data-view="jobs">
     <h2 data-i18n="jobs_h">Which jobs are open?</h2>
     <p class="lead" id="occLead"></p>
     <div class="grid2">
@@ -271,13 +379,13 @@
     </div>
   </section>
 
-  <section id="unemployed">
+  <section id="unemployed" data-view="unemployed">
     <h2 data-i18n="groups_h">Who are the unemployed?</h2>
     <p class="lead" id="groupsLead"></p>
     <div class="chart"><canvas id="groupsChart"></canvas></div>
   </section>
 
-  <section id="history">
+  <section id="history" data-view="history">
     <h2 data-i18n="hist_h">Monthly history</h2>
     <p class="lead" id="histLead"></p>
     <div class="controls" style="margin-bottom:8px">
@@ -289,7 +397,7 @@
     <p class="note" data-i18n="hist_note"></p>
   </section>
 
-  <section id="foreign">
+  <section id="foreign" data-view="foreign">
     <h2 data-i18n="foreign_h">Foreign nationals</h2>
     <p class="lead" id="foreignLead"></p>
     <h3 id="fmTitle"></h3>
@@ -317,7 +425,7 @@
     </div>
   </section>
 
-  <section id="graduates">
+  <section id="graduates" data-view="graduates">
     <h2 data-i18n="grad_h">Graduates: new workers entering the market</h2>
     <p class="lead" id="gradLead"></p>
     <div class="controls" style="margin-bottom:10px">
@@ -348,7 +456,7 @@
     <p class="note" data-i18n="grad_note"></p>
   </section>
 
-  <section id="pay">
+  <section id="pay" data-view="pay">
     <h2 data-i18n="pay_h">Do shortage jobs pay more?</h2>
     <p class="lead" data-i18n="pay_lead"></p>
     <div class="grid2">
@@ -357,7 +465,7 @@
     </div>
   </section>
 
-  <section id="regions">
+  <section id="regions" data-view="regions">
     <h2 data-i18n="reg_h">Vacancies by region</h2>
     <p class="lead" id="regionLead"></p>
     <div class="grid2">
@@ -370,7 +478,7 @@
     </div>
   </section>
 
-  <section id="southwest">
+  <section id="southwest" data-view="southwest">
     <h2 data-i18n="sw_h">Southwest Finland municipalities</h2>
     <p class="lead" id="muniLead"></p>
     <div class="grid2">
@@ -379,7 +487,7 @@
     </div>
   </section>
 
-  <section id="about">
+  <section id="about" data-view="about">
     <h2 data-i18n="about_h">About this project and me</h2>
     <p class="lead" data-i18n="about_lead">Who built this, how it works and where the data comes from.</p>
     <div class="about-me">
@@ -434,6 +542,7 @@
 <footer>
   <p data-i18n-html="foot_short"></p>
 </footer>
+</div></div>
 <div id="toast"></div>
 
 <script>
@@ -470,6 +579,26 @@ const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by regi
   ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  nav_home:"Home", nav_map:"Regions map", side_sub:"Updates every month", grp_explore:"Explore", grp_people:"People & places", grp_more:"More", menu:"Menu",
+  hc_h:"What can I expect after my degree?", hc_lead:"Pick your field and degree. Real data in plain words, for the region you choose at the top.",
+  hc_step1:"1 · Your field", hc_step2:"2 · Your degree", hc_lvl_62:"UAS degree", hc_lvl_72:"Master's degree",
+  hc_v0:"Good chances", hc_v1:"Average competition", hc_v2:"Tough competition", hc_v3:"Very tough competition",
+  hc_c1:"Open jobs", hc_c1s:"{m}, public listings", hc_c2:"Jobseekers per job", hc_c2s:"Finland average {a}", hc_c3:"Typical pay", hc_c3s:"median per month, {y}",
+  hc_c4:"Working 1 year later", hc_c4s:"{u} % unemployed · {y} graduates, {r}", hc_c4n:"too few graduates to show",
+  hc_a0:"Employers are actively hiring in this field. Finnish language skills help you get the best jobs.",
+  hc_a1:"Roughly average chances. Look beyond the biggest cities: some regions have far fewer jobseekers per job.",
+  hc_a2:"Competition is above average. A summer job or traineeship during your studies makes a big difference. Apply early, in January to March.",
+  hc_a3:"Very few jobs in this field are listed publicly, and many people are looking. Build experience early with internships, summer jobs and projects, and learn some Finnish.",
+  hc_more:"See occupations and regions for this field", hc_note:"Open jobs include only vacancies reported to public employment services, so fields like ICT look tougher than they really are.",
+  sc_h:"Explore more", sc_map:"Regions map", sc_map_s:"Click a region to see jobs, competition and unemployment.", sc_over:"Overview", sc_over_s:"What changed this month, key numbers and the long-term trend.",
+  sc_fc:"Forecast", sc_fc_s:"Where vacancies are heading in the next 12 months.", sc_for:"Foreign nationals", sc_for_s:"Unemployment of foreign vs Finnish citizens, month by month.",
+  map_h:"Where are the jobs in Finland?", map_lead:"{m}. Click a region to choose it for the whole site. Switch what the colours show.", map_sel:"Selected region",
+  map_open:"Open this region's overview", map_reset:"Whole country", map_click:"Click a region on the map", map_rank_jpv:"{n}. toughest of 19", map_rank_rate:"{n}. highest of 19",
+  map_share:"Share of all vacancies", map_share_s:"of all open vacancies in Finland", map_note:"Follows the month chosen at the top. Unemployment rate: KEHA register.",
+  map_old:"The map covers the last 36 months, so the newest month is shown.",
+  mm_rate:"Unemployment rate", mm_jpv:"Jobseekers per vacancy", mm_vacancies:"Open vacancies", mm_vac_yoy:"Change in vacancies",
+  mm_low_rate:"Low", mm_high_rate:"High", mm_low_jpv:"Easier", mm_high_jpv:"Tougher", mm_low_vacancies:"Fewer", mm_high_vacancies:"More", mm_low_vac_yoy:"Falling", mm_high_vac_yoy:"Rising",
+ nav_regions:"Region comparison",
   fm_title:"Unemployed foreign nationals each month · {r}, {m}", fm_for:"Unemployed foreign nationals", fm_fin:"Unemployed Finnish citizens", fm_share:"Foreign share of all unemployed",
   fm_note:"KEHA register, end of each month, since 2009. Follows the region and month you choose. Finnish citizens = all unemployed − foreign nationals.", fy_h:"Yearly figures (latest year)",
   month:"Month", latest_btn:"↺ Latest", sel_month:"Selected month", nav_history:"Monthly history",
@@ -537,7 +666,7 @@ const T = {
   title:"Finland Job Market Dashboard", subtitle:"Vacancies, jobseekers, graduates, salaries and a 12-month forecast · updates automatically every month",
   by:"By", code:"Code, data and methods on GitHub", region:"Region", copy:"🔗 Copy link", copied:"Link copied", loading:"Loading data…",
   nav_overview:"Overview", nav_compass:"Career compass", nav_forecast:"Forecast", nav_jobs:"Jobs", nav_unemployed:"Unemployed",
-  nav_foreign:"Foreign nationals", nav_graduates:"Graduates", nav_pay:"Pay", nav_regions:"Regions", nav_southwest:"Southwest Finland",
+  nav_foreign:"Foreign nationals", nav_graduates:"Graduates", nav_pay:"Pay", nav_southwest:"Southwest Finland",
   updated:"Latest data: {m} · refreshed {d}",
   trend_h:"Vacancies and jobseekers since 2009", trend_lead:"Whole country, during each month. The 2021–22 hiring boom has fully reversed.",
   vacancies:"Vacancies", jobseekers:"Jobseekers", jobseekers_r:"Jobseekers (right axis)",
@@ -596,6 +725,26 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  nav_home:"Etusivu", nav_map:"Aluekartta", side_sub:"Päivittyy kuukausittain", grp_explore:"Tutki", grp_people:"Ihmiset ja alueet", grp_more:"Lisää", menu:"Valikko",
+  hc_h:"Mitä voin odottaa tutkinnon jälkeen?", hc_lead:"Valitse alasi ja tutkintosi. Oikeaa dataa selkokielellä, ylhäältä valitsemallesi alueelle.",
+  hc_step1:"1 · Alasi", hc_step2:"2 · Tutkintosi", hc_lvl_62:"AMK-tutkinto", hc_lvl_72:"Ylempi korkeakoulututkinto",
+  hc_v0:"Hyvät mahdollisuudet", hc_v1:"Keskimääräinen kilpailu", hc_v2:"Kova kilpailu", hc_v3:"Erittäin kova kilpailu",
+  hc_c1:"Avoimet työpaikat", hc_c1s:"{m}, julkiset ilmoitukset", hc_c2:"Työnhakijoita per paikka", hc_c2s:"Suomen keskiarvo {a}", hc_c3:"Tyypillinen palkka", hc_c3s:"mediaani kuukaudessa, {y}",
+  hc_c4:"Töissä vuoden päästä", hc_c4s:"{u} % työttömänä · {y} valmistuneet, {r}", hc_c4n:"liian vähän valmistuneita",
+  hc_a0:"Työnantajat rekrytoivat aktiivisesti tällä alalla. Suomen kielen taito auttaa saamaan parhaat paikat.",
+  hc_a1:"Keskimääräiset mahdollisuudet. Katso myös suurimpien kaupunkien ulkopuolelle: joillakin alueilla on paljon vähemmän hakijoita per paikka.",
+  hc_a2:"Kilpailu on keskimääräistä kovempaa. Kesätyö tai harjoittelu opintojen aikana auttaa paljon. Hae ajoissa, tammi–maaliskuussa.",
+  hc_a3:"Tämän alan paikkoja ilmoitetaan julkisesti hyvin vähän, ja hakijoita on paljon. Kerrytä kokemusta ajoissa harjoittelujen, kesätöiden ja projektien avulla, ja opettele suomea.",
+  hc_more:"Katso alan ammatit ja alueet", hc_note:"Avoimiin paikkoihin sisältyvät vain julkisiin työvoimapalveluihin ilmoitetut paikat, joten esimerkiksi ICT näyttää todellista vaikeammalta.",
+  sc_h:"Tutki lisää", sc_map:"Aluekartta", sc_map_s:"Napsauta aluetta nähdäksesi työpaikat, kilpailun ja työttömyyden.", sc_over:"Yleiskatsaus", sc_over_s:"Mikä muuttui tässä kuussa, tärkeimmät luvut ja pitkä trendi.",
+  sc_fc:"Ennuste", sc_fc_s:"Mihin avoimet paikat ovat menossa seuraavat 12 kuukautta.", sc_for:"Ulkomaalaiset", sc_for_s:"Ulkomaan ja Suomen kansalaisten työttömyys kuukausittain.",
+  map_h:"Missä työpaikat ovat?", map_lead:"{m}. Napsauta aluetta valitaksesi sen koko sivulle. Vaihda, mitä värit näyttävät.", map_sel:"Valittu alue",
+  map_open:"Avaa alueen yleiskatsaus", map_reset:"Koko maa", map_click:"Napsauta aluetta kartalla", map_rank_jpv:"{n}. vaikein 19:stä", map_rank_rate:"{n}. korkein 19:stä",
+  map_share:"Osuus kaikista paikoista", map_share_s:"kaikista Suomen avoimista paikoista", map_note:"Seuraa ylhäältä valittua kuukautta. Työttömyysaste: KEHA-rekisteri.",
+  map_old:"Kartta kattaa viimeiset 36 kuukautta, joten näytetään uusin kuukausi.",
+  mm_rate:"Työttömyysaste", mm_jpv:"Työnhakijoita per paikka", mm_vacancies:"Avoimet paikat", mm_vac_yoy:"Paikkojen muutos",
+  mm_low_rate:"Matala", mm_high_rate:"Korkea", mm_low_jpv:"Helpompi", mm_high_jpv:"Vaikeampi", mm_low_vacancies:"Vähemmän", mm_high_vacancies:"Enemmän", mm_low_vac_yoy:"Laskee", mm_high_vac_yoy:"Nousee",
+ nav_regions:"Alueiden vertailu",
   fm_title:"Työttömät ulkomaan kansalaiset kuukausittain · {r}, {m}", fm_for:"Työttömät ulkomaan kansalaiset", fm_fin:"Työttömät Suomen kansalaiset", fm_share:"Ulkomaalaisten osuus työttömistä",
   fm_note:"KEHA-rekisteri, kunkin kuukauden lopussa, vuodesta 2009. Seuraa valitsemaasi aluetta ja kuukautta. Suomen kansalaiset = kaikki työttömät − ulkomaan kansalaiset.", fy_h:"Vuositiedot (uusin vuosi)",
   month:"Kuukausi", latest_btn:"↺ Uusin", sel_month:"Valittu kuukausi", nav_history:"Kuukausihistoria",
@@ -663,7 +812,7 @@ const T = {
   title:"Suomen työmarkkinat – koontinäyttö", subtitle:"Avoimet työpaikat, työnhakijat, valmistuneet, palkat ja 12 kuukauden ennuste · päivittyy automaattisesti kuukausittain",
   by:"Tekijä", code:"Koodi, data ja menetelmät GitHubissa", region:"Alue", copy:"🔗 Kopioi linkki", copied:"Linkki kopioitu", loading:"Ladataan tietoja…",
   nav_overview:"Yleiskatsaus", nav_compass:"Urakompassi", nav_forecast:"Ennuste", nav_jobs:"Työpaikat", nav_unemployed:"Työttömät",
-  nav_foreign:"Ulkomaalaiset", nav_graduates:"Valmistuneet", nav_pay:"Palkat", nav_regions:"Alueet", nav_southwest:"Varsinais-Suomi",
+  nav_foreign:"Ulkomaalaiset", nav_graduates:"Valmistuneet", nav_pay:"Palkat", nav_southwest:"Varsinais-Suomi",
   updated:"Uusin tieto: {m} · päivitetty {d}",
   trend_h:"Avoimet työpaikat ja työnhakijat vuodesta 2009", trend_lead:"Koko maa, kuukauden aikana. Vuosien 2021–22 rekrytointibuumi on purkautunut kokonaan.",
   vacancies:"Avoimet työpaikat", jobseekers:"Työnhakijat", jobseekers_r:"Työnhakijat (oikea akseli)",
@@ -854,7 +1003,7 @@ async function init() {
   $("histYear").addEventListener("change", monthHistory);
   $("histDl").addEventListener("click", downloadHistory);
 
-  $("region").addEventListener("change", e => { state.region = e.target.value; writeURL(); regional(); });
+  $("region").addEventListener("change", e => setRegion(e.target.value));
   $("field").addEventListener("change", e => { state.field = Number(e.target.value); writeURL(); compass(); });
   $("gradLevel").addEventListener("change", graduates);
   $("muniSearch").addEventListener("input", e => foreignTable(e.target.value));
@@ -864,13 +1013,13 @@ async function init() {
     const done = () => toast(t("copied"));
     if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, done); else done();
   });
-  const links = [...document.querySelectorAll("nav a")];
-  links.forEach(a => a.addEventListener("click", () => setTimeout(() => history.replaceState(null, "", location.pathname + location.search + a.getAttribute("href")), 0)));
-  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id)); }),
-    { rootMargin: "-40% 0px -55% 0px" });
-  links.forEach(a => { const s = document.querySelector(a.getAttribute("href")); if (s) obs.observe(s); });
+  $("menuBtn").addEventListener("click", () => openMenu(!$("side").classList.contains("open")));
+  $("backdrop").addEventListener("click", () => openMenu(false));
+  $("mapReset").addEventListener("click", () => setRegion("Whole country"));
+  window.addEventListener("hashchange", () => showView(location.hash));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") openMenu(false); });
   renderAll();
-  if (location.hash) { const s = document.querySelector(location.hash); if (s) setTimeout(() => s.scrollIntoView(), 80); }
+  showView(location.hash);
 }
 
 function renderAll() {
@@ -889,7 +1038,103 @@ function renderAll() {
   kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic(); foreignGraduates();
   regional();
 }
-function regional() { whatChanged(); compass(); forecastSection(); forecastVsActual(); jobs(); groups(); monthHistory(); foreignMonthly(); foreignRegional(state.region); graduates(); }
+function regional() { homeCompass(); mapView(); whatChanged(); compass(); forecastSection(); forecastVsActual(); jobs(); groups(); monthHistory(); foreignMonthly(); foreignRegional(state.region); graduates(); }
+
+// ------------------------------------------------------------------ views (each menu item opens as its own tab)
+const VIEWS = ["home", "map", "overview", "compass", "forecast", "jobs", "unemployed", "history", "foreign", "graduates", "pay", "regions", "southwest", "about"];
+const VIEW_OF = { download: "about", quality: "about", changed: "overview" };
+function showView(hash) {
+  const id = String(hash || "").replace("#", "");
+  const v = VIEWS.includes(id) ? id : VIEW_OF[id] || (document.getElementById(id) && document.getElementById(id).closest("[data-view]") ? document.getElementById(id).closest("[data-view]").dataset.view : "home");
+  document.querySelectorAll("[data-view]").forEach(el => el.classList.toggle("off-view", el.dataset.view !== v));
+  document.querySelectorAll("#side a").forEach(a => { const h = a.getAttribute("href").slice(1);
+    a.classList.toggle("active", h === id || (h === v && !(id in VIEW_OF && document.querySelector('#side a[href="#' + id + '"]')))); });
+  openMenu(false);
+  if (id && id !== v && document.getElementById(id)) setTimeout(() => document.getElementById(id).scrollIntoView(), 60); else window.scrollTo(0, 0);
+  requestAnimationFrame(() => Object.values(charts).forEach(c => { try { c.resize(); } catch (e) {} }));
+}
+function openMenu(open) {
+  $("side").classList.toggle("open", open); $("backdrop").classList.toggle("open", open);
+  $("menuBtn").setAttribute("aria-expanded", open ? "true" : "false");
+}
+function setRegion(r) {
+  state.region = r; $("region").value = r; writeURL(); regional();
+}
+
+// ------------------------------------------------------------------ home: student compass
+const FIELD_SHORT = { 1:["Education","Kasvatus"], 2:["Arts & humanities","Taiteet"], 3:["Social sciences","Yhteiskunta"], 4:["Business & law","Kauppa ja oikeus"],
+  5:["Natural sciences","Luonnontieteet"], 6:["ICT","ICT"], 7:["Engineering","Tekniikka"], 8:["Agriculture & forestry","Maa- ja metsätalous"], 9:["Health & welfare","Terveys"], 10:["Services","Palvelut"] };
+state.hfield = 6; state.hlevel = 72;
+function homeCompass() {
+  const L = LANG === "fi" ? 1 : 0;
+  $("hcFields").innerHTML = Object.keys(FIELD_SHORT).map(Number).map(k => `<button type="button" class="pill${k === state.hfield ? " on" : ""}" data-k="${k}">${FIELD_SHORT[k][L]}</button>`).join("");
+  $("hcFields").querySelectorAll("button").forEach(b => b.onclick = () => { state.hfield = +b.dataset.k; state.field = state.hfield; writeURL(); homeCompass(); compass(); });
+  $("hcLevels").innerHTML = [62, 72].map(k => `<button type="button" class="pill${k === state.hlevel ? " on" : ""}" data-k="${k}">${t("hc_lvl_" + k)}</button>`).join("");
+  $("hcLevels").querySelectorAll("button").forEach(b => b.onclick = () => { state.hlevel = +b.dataset.k; homeCompass(); });
+  const fc = state.hfield, pick = reg => (D.field_monthly || []).filter(r => Number(r.field_code) === fc && r.RegionName === reg && r.month_code <= state.month)
+    .sort((a, b) => a.month_code.localeCompare(b.month_code)).pop();
+  let reg = state.region, fm = pick(reg);
+  if (!fm || !fm.vacancies) { reg = "Whole country"; fm = pick(reg); }
+  const go = (D.graduate_outcomes_summary || []);
+  const gsel = rg => { const rows = go.filter(r => r.RegionName === rg && r.level_code === state.hlevel && Number(r.field_code) === fc && r.employed_pct != null);
+    return rows.sort((a, b) => b.year - a.year)[0]; };
+  let g = gsel(state.region), greg = state.region; if (!g || g.graduates < 20) { g = gsel("Whole country"); greg = "Whole country"; }
+  const pay = (D.field_pay || []).find(r => Number(r.field_code) === fc);
+  const jpv = fm && fm.vacancies ? fm.jobseekers / fm.vacancies : NaN;
+  const w = (D.vacancies_region_monthly || []).find(r => r.region_code === "SSS" && r.month_code === state.month);
+  const avg = w ? w.jobseekers / w.vacancies : NaN;
+  const lvl = isNaN(jpv) ? 2 : jpv < 9 ? 0 : jpv < 16 ? 1 : jpv < 40 ? 2 : 3;
+  const VS = ["background:#e1f5ee;color:#085041", "background:#faeeda;color:#633806", "background:#fbe3d8;color:#712B13", "background:#fcebeb;color:#791f1f"];
+  $("hcTitle").textContent = FIELD_SHORT[fc][L] + " · " + t("hc_lvl_" + state.hlevel) + " · " + rn(reg);
+  $("hcVerdict").textContent = t("hc_v" + lvl); $("hcVerdict").style.cssText = VS[lvl];
+  $("hcCards").innerHTML = [
+    [t("hc_c1"), fm ? fmt(fm.vacancies) : "–", t("hc_c1s", { m: fm ? monthName(ym(fm.month_code)) : "" })],
+    [t("hc_c2"), isNaN(jpv) ? "–" : jpv >= 100 ? fmt(Math.round(jpv)) : num(jpv), t("hc_c2s", { a: num(avg) })],
+    [t("hc_c3"), pay ? "€" + fmt(pay.median_pay_weighted) : "–", t("hc_c3s", { y: pay ? pay.pay_year : "" })],
+    [t("hc_c4"), g ? num(g.employed_pct, 0) + " %" : "–", g ? t("hc_c4s", { u: g.unemployed_pct != null ? num(g.unemployed_pct, 0) : "–", y: g.year, r: rn(greg) }) : t("hc_c4n")]
+  ].map(c => `<div><div class="l">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
+  $("hcAdvice").textContent = t("hc_a" + lvl);
+}
+
+// ------------------------------------------------------------------ regions map (tile map, click to choose a region)
+const TILE = { "Lapland":[3,0], "North Ostrobothnia":[3,1], "Kainuu":[4,1], "Central Ostrobothnia":[2,2], "North Savo":[4,2], "North Karelia":[5,2],
+  "Ostrobothnia":[1,3], "South Ostrobothnia":[2,3], "Central Finland":[3,3], "South Savo":[4,3], "Satakunta":[1,4], "Pirkanmaa":[2,4], "Päijät-Häme":[3,4],
+  "South Karelia":[5,4], "Southwest Finland":[1,5], "Kanta-Häme":[2,5], "Uusimaa":[3,5], "Kymenlaakso":[4,5], "Åland":[0,6] };
+const TILE_SHORT = { "Central Ostrobothnia":["C. Ostrob.","K-Pohjanm."], "North Ostrobothnia":["N. Ostrob.","P-Pohjanm."], "South Ostrobothnia":["S. Ostrob.","E-Pohjanm."],
+  "Southwest Finland":["Southwest","V-Suomi"], "Central Finland":["Central Fin.","K-Suomi"], "North Karelia":["N. Karelia","P-Karjala"], "South Karelia":["S. Karelia","E-Karjala"],
+  "North Savo":["N. Savo","P-Savo"], "South Savo":["S. Savo","E-Savo"], "Ostrobothnia":["Ostrob.","Pohjanmaa"], "Kymenlaakso":["Kymenl.","Kymenl."], "Päijät-Häme":["Päijät-H.","Päijät-H."], "Kanta-Häme":["Kanta-H.","Kanta-H."] };
+const SHADES = ["#e6f1fb", "#85b7eb", "#378add", "#0c447c"];
+state.mapMetric = "rate";
+function mapView() {
+  const all = D.summary || [];
+  const mon = all.some(r => r.month_code === state.month) ? state.month : all.reduce((a, r) => r.month_code > a ? r.month_code : a, "");
+  const rows = all.filter(r => r.month_code === mon && TILE[r.RegionName]);
+  if (!rows.length) return;
+  const M = { rate: { f: v => num(v) + " %" }, jpv: { f: v => num(v) }, vacancies: { f: v => fmt(v) }, vac_yoy: { f: v => pct(v, 0) } };
+  $("mapMetrics").innerHTML = Object.keys(M).map(k => `<button type="button" class="${k === state.mapMetric ? "on" : ""}" data-k="${k}">${t("mm_" + k)}</button>`).join("");
+  $("mapMetrics").querySelectorAll("button").forEach(b => b.onclick = () => { state.mapMetric = b.dataset.k; mapView(); });
+  const k = state.mapMetric, vals = rows.map(r => r[k]).filter(v => v != null).sort((a, b) => a - b);
+  const q = v => { const i = vals.indexOf(v) / Math.max(1, vals.length - 1); return i < .25 ? 0 : i < .5 ? 1 : i < .75 ? 2 : 3; };
+  const sel = state.region === "Whole country" ? null : state.region, L = LANG === "fi" ? 1 : 0;
+  $("mapTiles").innerHTML = rows.map(r => { const [c, rr] = TILE[r.RegionName], b = q(r[k]);
+    const nm = TILE_SHORT[r.RegionName] ? TILE_SHORT[r.RegionName][L] : rn(r.RegionName);
+    return `<button type="button" class="tile" data-r="${r.RegionName}" aria-label="${rn(r.RegionName)}" aria-pressed="${r.RegionName === sel}" style="grid-column:${c + 1};grid-row:${rr + 1};background:${SHADES[b]};color:${b > 1 ? "#fff" : "#0c447c"};${r.RegionName === sel ? "outline:3px solid #D85A30;outline-offset:2px" : ""}"><span>${nm}</span><b>${M[k].f(r[k])}</b></button>`; }).join("");
+  $("mapTiles").querySelectorAll(".tile").forEach(b => b.onclick = () => setRegion(b.dataset.r));
+  $("mapLegend").innerHTML = `<span>${t("mm_low_" + k)}</span>` + SHADES.map(c => `<i style="background:${c}"></i>`).join("") + `<span>${t("mm_high_" + k)}</span>`;
+  $("mapLead").textContent = t("map_lead", { m: monthName(ym(mon)) });
+  const wc = all.find(x => x.month_code === mon && x.RegionName === "Whole country");
+  const r = rows.find(x => x.RegionName === sel) || wc;
+  const rank = (key, v) => [...rows].sort((a, b) => b[key] - a[key]).findIndex(x => x[key] === v) + 1;
+  $("mapName").textContent = rn(r.RegionName);
+  $("mapCards").innerHTML = [
+    [t("hc_c1"), fmt(r.vacancies), pct(r.vac_yoy) + " " + t("k_yago")],
+    [t("k_jpv"), num(r.jpv), sel ? t("map_rank_jpv", { n: rank("jpv", r.jpv) }) : t("map_click")],
+    [t("mm_rate"), r.rate != null ? num(r.rate) + " %" : "–", sel ? t("map_rank_rate", { n: rank("rate", r.rate) }) : ""],
+    [t("map_share"), sel && wc ? num(r.vacancies / wc.vacancies * 100) + " %" : "100 %", t("map_share_s")]
+  ].map(c => `<div><div class="l">${c[0]}</div><div class="v">${c[1]}</div><div class="s">${c[2]}</div></div>`).join("");
+  $("mapReset").classList.toggle("hidden", !sel);
+  $("mapNote").textContent = mon !== state.month ? t("map_old") : t("map_note");
+}
 
 // ------------------------------------------------------------------ month selection
 const ago12 = m => (+String(m).slice(0, 4) - 1) + String(m).slice(4);
@@ -909,7 +1154,7 @@ async function setMonth(m) {
   state.month = m; writeURL(); monthBar();
   await ensureOcc(m);
   kpis(); trend(); regionChart(); munis(); foreignTable($("muniSearch").value);
-  whatChanged(); compass(); jobs(); groups(); monthHistory(); foreignMonthly();
+  homeCompass(); mapView(); whatChanged(); compass(); jobs(); groups(); monthHistory(); foreignMonthly();
 }
 
 // ------------------------------------------------------------------ monthly history table
