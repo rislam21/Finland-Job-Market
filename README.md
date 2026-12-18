@@ -13,30 +13,6 @@ An automatically updated analysis of job vacancies and jobseekers in Finland by 
 ![Overview page](docs/images/overview.png)
 
 
-## Blog
-
-The website has a blog (`#blog`) with two kinds of posts:
-
-- **Monthly reports**, written automatically from each month's data by `scripts/blog.py` (English and Finnish).
-- **Articles** you write yourself.
-
-**To publish an article:** add a Markdown file to `blog/posts/`, named `<short-name>.en.md` (optionally also `<short-name>.fi.md` in Finnish), starting like this:
-
-```
----
-title: My article title
-date: 2026-12-19
-summary: One or two sentences shown on the blog page.
-tags: Article
----
-
-Your text here. **Bold**, *italic*, [links](https://example.com), lists and ## headings work.
-```
-
-When you commit it, GitHub Actions rebuilds the blog list and the RSS feed (`blog/feed.xml`) automatically.
-
-The **Social & share** page (`#social`) has links to LinkedIn, GitHub, email and the RSS feed, share buttons, and a ready-made post with the latest numbers.
-
 ## Key findings (October 2026 data)
 
 1. **Competition for jobs has almost quadrupled.** The yearly average of open vacancies fell from 191,000 in 2022 to 72,000 in 2025 (−62%). There were 51,944 vacancies in October 2026 (−5.1% year on year) against 578,516 jobseekers: **11.1 jobseekers per vacancy**, compared with 3.0 in 2022.
@@ -149,6 +125,30 @@ flowchart TD
 ```
 The result of every run is saved to `data/web/quality_report.csv` and shown on the website ([Data quality checks](https://rislam21.github.io/Finland-Job-Market/#quality)).
 
+
+## Blog
+
+The website has a blog (`#blog`) with two kinds of posts:
+
+- **Monthly reports**, written automatically from each month's data by `scripts/blog.py` (English and Finnish).
+- **Articles** you write yourself.
+
+**To publish an article:** add a Markdown file to `blog/posts/`, named `<short-name>.en.md` (optionally also `<short-name>.fi.md` in Finnish), starting like this:
+
+```
+---
+title: My article title
+date: 2026-12-19
+summary: One or two sentences shown on the blog page.
+tags: Article
+---
+
+Your text here. **Bold**, *italic*, [links](https://example.com), lists and ## headings work.
+```
+
+When you commit it, GitHub Actions rebuilds the blog list and the RSS feed (`blog/feed.xml`) automatically.
+
+The **Social & share** page (`#social`) has links to LinkedIn, GitHub, email and the RSS feed, share buttons, and a ready-made post with the latest numbers.
 
 ## Run locally
 ```bash
