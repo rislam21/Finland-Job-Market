@@ -20,6 +20,9 @@
 <meta name="twitter:image" content="https://rislam21.github.io/Finland-Job-Market/docs/images/social-card.png">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+<link rel="alternate" type="application/rss+xml" title="Finland Job Market – blog" href="blog/feed.xml">
 <style>
   :root { --ink:#1f2328; --muted:#4d5560; --accent:#C24E26; --accent-tint:#fbe3d8; --accent-ink:#8a3415; --line:#e4e6ea; --bg:#f6f7f9; --card:#fff; --blue:#185FA5; --navy:#0c2d4e; }
   * { box-sizing: border-box; }
@@ -194,6 +197,45 @@
   .shortcuts a { display:block; text-decoration:none; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px; }
   .shortcuts a:hover { border-color:var(--blue); box-shadow:0 2px 10px rgba(24,95,165,.12); }
   .shortcuts b { display:block; font-size:16px; color:var(--blue); margin-bottom:4px; } .shortcuts span { font-size:14px; color:var(--muted); }
+  .blog-tools { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; margin-bottom:14px; }
+  .blog-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:16px; }
+  .post-card { display:flex; flex-direction:column; gap:8px; text-decoration:none; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px; transition:border-color .15s, box-shadow .15s, transform .15s; }
+  .post-card:hover { border-color:var(--accent); box-shadow:0 6px 20px rgba(12,45,78,.08); transform:translateY(-2px); }
+  .post-card.featured { grid-column:1 / -1; background:var(--navy); color:#fff; border-color:var(--navy); padding:26px; }
+  .post-card.featured .meta, .post-card.featured p { color:#c9d7e6; }
+  .post-card.featured h3 { font-size:26px; }
+  .post-card h3 { margin:0; font-size:18px; line-height:1.3; }
+  .post-card p { margin:0; color:var(--muted); font-size:14.5px; }
+  .post-card .meta { display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:12.5px; color:var(--muted); }
+  .tag { display:inline-block; font-size:12px; font-weight:600; padding:3px 9px; border-radius:999px; background:var(--accent-tint); color:var(--accent-ink); }
+  .tag.report { background:#e6f1fb; color:#0c447c; }
+  .post-card.featured .tag { background:var(--accent); color:#fff; }
+  .post-card .more { margin-top:auto; font-weight:600; font-size:14px; color:var(--accent); }
+  .post-card.featured .more { color:#fff; }
+  .article { max-width:740px; margin:0 auto; }
+  .article .back { display:inline-flex; gap:6px; align-items:center; text-decoration:none; font-weight:600; font-size:14.5px; margin-bottom:14px; }
+  .article h1 { font-size:clamp(28px,4vw,40px); line-height:1.12; letter-spacing:-.02em; margin:8px 0 10px; }
+  .prose { font-size:17px; line-height:1.72; color:#26303b; }
+  .prose h2 { font-size:23px; margin:30px 0 8px; line-height:1.3; color:var(--ink); }
+  .prose h3 { font-size:19px; margin:22px 0 6px; }
+  .prose p { margin:0 0 14px; } .prose ul, .prose ol { padding-left:22px; margin:0 0 14px; } .prose li { margin-bottom:6px; }
+  .prose a { color:var(--blue); font-weight:600; } .prose strong { color:var(--ink); }
+  .prose em { color:var(--muted); }
+  .sharebar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:22px 0 0; padding-top:16px; border-top:1px solid var(--line); }
+  .sbtn { display:inline-flex; align-items:center; gap:8px; text-decoration:none; font-size:14.5px; font-weight:600; color:var(--ink); background:#fff; border:1px solid var(--line); padding:9px 14px; border-radius:999px; cursor:pointer; min-height:44px; box-sizing:border-box; font-family:inherit; }
+  .sbtn:hover { border-color:var(--accent); color:var(--accent-ink); }
+  .sbtn i { width:22px; height:22px; border-radius:6px; display:inline-flex; align-items:center; justify-content:center; font-style:normal; font-size:12px; font-weight:800; color:#fff; }
+  .social-hero { background:var(--navy); color:#fff; border-radius:18px; padding:26px 28px; display:flex; flex-wrap:wrap; gap:22px; align-items:center; }
+  .social-hero h2 { margin:0 0 6px; font-size:28px; } .social-hero p { margin:0; color:#c9d7e6; max-width:520px; }
+  .social-hero img { width:min(420px,100%); border-radius:12px; border:1px solid rgba(255,255,255,.2); margin-left:auto; }
+  .profiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+  .profile { display:flex; gap:12px; align-items:center; text-decoration:none; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .profile:hover { border-color:var(--accent); }
+  .profile i { width:44px; height:44px; border-radius:12px; display:flex; align-items:center; justify-content:center; font-style:normal; font-weight:800; color:#fff; font-size:17px; flex:0 0 44px; }
+  .profile b { display:block; font-size:16px; } .profile span { font-size:13.5px; color:var(--muted); }
+  .postbox { width:100%; box-sizing:border-box; min-height:230px; font:inherit; font-size:15px; line-height:1.5; padding:14px; border:1px solid var(--line); border-radius:12px; background:#fafbfc; resize:vertical; }
+  .home-posts { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+  @media (prefers-reduced-motion:reduce) { .post-card { transition:none; } .post-card:hover { transform:none; } }
   .hidden { display:none !important; }
   footer { max-width:1180px; margin:0 auto; padding:0 16px 40px; color:var(--muted); font-size:13.5px; }
   footer a { color:var(--blue); }
@@ -221,6 +263,8 @@
     <a href="#regions"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-i18n="nav_regions">Region comparison</span></a>
     <a href="#southwest"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-i18n="nav_southwest">Southwest Finland</span></a>
     <div class="grp" data-i18n="grp_more">More</div>
+    <a href="#blog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20h4l10-10-4-4L4 16z"/><path d="M13 7l4 4"/></svg><span data-i18n="nav_blog">Blog</span></a>
+    <a href="#social"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span data-i18n="nav_social">Social &amp; share</span></a>
     <a href="#download"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><span data-i18n="nav_download">Download data</span></a>
     <a href="#about"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span data-i18n="nav_about">About &amp; contact</span></a>
   </nav>
@@ -282,6 +326,10 @@
         <a href="#compass" class="cta" data-i18n="hc_more">See occupations and regions for this field</a>
       </div>
       <p class="note" data-i18n="hc_note">Open jobs include only vacancies reported to public employment services, so fields like ICT look tougher than they really are.</p>
+    </section>
+    <section id="homeBlogBox">
+      <div class="blog-tools"><h2 style="margin:0" data-i18n="hb_h">Latest from the blog</h2><a href="#blog" data-i18n="hb_all">All posts →</a></div>
+      <div class="home-posts" id="homeBlog"></div>
     </section>
     <section>
       <h2 data-i18n="sc_h">Explore more</h2>
@@ -489,6 +537,49 @@
     </div>
   </section>
 
+  <section id="blog" data-view="blog">
+    <div id="blogListWrap">
+      <div class="blog-tools">
+        <div><h2 style="margin:0" data-i18n="blog_h">Blog</h2><p class="lead" style="margin:4px 0 0" data-i18n="blog_lead">Monthly reports written automatically from the newest data, and articles about Finland's job market.</p></div>
+        <a class="sbtn" href="blog/feed.xml" target="_blank" rel="noopener"><i style="background:#D85A30;width:auto;padding:0 6px;font-size:10px">RSS</i><span data-i18n="blog_rss">Follow with RSS</span></a>
+      </div>
+      <div class="seg" id="blogFilter" role="group"></div>
+      <div class="blog-grid" id="blogList" style="margin-top:12px"></div>
+    </div>
+    <article class="article hidden" id="blogPost">
+      <a class="back" href="#blog">← <span data-i18n="blog_back">All posts</span></a>
+      <div class="meta" id="postMeta" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13.5px;color:var(--muted)"></div>
+      <h1 id="postTitle"></h1>
+      <p class="note hidden" id="postLangNote" data-i18n="blog_only_en">This article is in English.</p>
+      <div class="prose" id="postBody"></div>
+      <div class="sharebar" id="postShare"></div>
+    </article>
+  </section>
+
+  <section id="social" data-view="social">
+    <div class="social-hero">
+      <div><h2 data-i18n="so_h">Connect &amp; share</h2><p data-i18n="so_lead">Follow the project, get in touch, or share the dashboard with someone who is looking for work or planning to study in Finland.</p></div>
+      <img src="docs/images/social-card.png" alt="" loading="lazy">
+    </div>
+    <h3 style="margin:22px 0 10px" data-i18n="so_follow">Follow and contact</h3>
+    <div class="profiles">
+      <a class="profile" href="https://www.linkedin.com/in/rabiul-islam24" target="_blank" rel="noopener"><i style="background:#0A66C2">in</i><span><b>LinkedIn</b><span data-i18n="so_li">Rabiul Islam · posts and updates</span></span></a>
+      <a class="profile" href="https://github.com/rislam21/Finland-Job-Market" target="_blank" rel="noopener"><i style="background:#1f2328">GH</i><span><b>GitHub</b><span data-i18n="so_gh">Code and data · star or watch the project</span></span></a>
+      <a class="profile" href="mailto:mdrabi@utu.fi?subject=Finland%20Job%20Market%20Dashboard"><i style="background:var(--accent)">@</i><span><b data-i18n="so_mail">Email</b><span>mdrabi@utu.fi</span></span></a>
+      <a class="profile" href="blog/feed.xml" target="_blank" rel="noopener"><i style="background:#D85A30;font-size:13px">RSS</i><span><b data-i18n="so_rss">Blog feed</b><span data-i18n="so_rss_s">A new report every month</span></span></a>
+    </div>
+    <h3 style="margin:24px 0 6px" data-i18n="so_share">Share the dashboard</h3>
+    <p class="lead" data-i18n="so_share_lead">One tap opens the app with a link to the page.</p>
+    <div class="sharebar" id="siteShare" style="border-top:0;padding-top:0;margin-top:0"></div>
+    <h3 style="margin:24px 0 6px" data-i18n="so_post">Ready-made post with this month's numbers</h3>
+    <p class="lead" data-i18n="so_post_lead">Updated automatically every month. Copy it, edit it if you like, and post it.</p>
+    <textarea class="postbox" id="postText" aria-label="Post text"></textarea>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+      <button type="button" class="cta" id="copyPost" data-i18n="so_copy">Copy post</button>
+      <a class="sbtn" id="postLinkedIn" target="_blank" rel="noopener" data-i18n="so_open_li">Open LinkedIn</a>
+    </div>
+  </section>
+
   <section id="about" data-view="about">
     <h2 data-i18n="about_h">About this project and me</h2>
     <p class="lead" data-i18n="about_lead">Who built this, how it works and where the data comes from.</p>
@@ -581,6 +672,18 @@ const FILES = [["vacancies_region_monthly.csv","Vacancies and jobseekers by regi
   ["last_updated.csv","When the data was last refreshed","Viimeisin päivitys","1 kB"]];
 const T = {
  en: {
+  nav_blog:"Blog", nav_social:"Social & share", hb_h:"Latest from the blog", hb_all:"All posts →",
+  blog_h:"Blog", blog_lead:"Monthly reports written automatically from the newest data, and articles about Finland's job market.", blog_rss:"Follow with RSS",
+  blog_back:"All posts", blog_only_en:"This article is in English.", blog_f_all:"All", blog_f_article:"Articles", blog_f_report:"Monthly reports",
+  blog_t_report:"Monthly report", blog_t_article:"Article", blog_min:"{n} min read", blog_read:"Read", blog_none:"No posts yet.", blog_missing:"Post not found.",
+  blog_loading:"Loading…", blog_share:"Share:",
+  so_h:"Connect & share", so_lead:"Follow the project, get in touch, or share the dashboard with someone who is looking for work or planning to study in Finland.",
+  so_follow:"Follow and contact", so_li:"Rabiul Islam · posts and updates", so_gh:"Code and data · star or watch the project", so_mail:"Email", so_rss:"Blog feed", so_rss_s:"A new report every month",
+  so_share:"Share the dashboard", so_share_lead:"One tap opens the app with a link to the page.", so_native:"Share…", so_copylink:"Copy link", so_copied:"Copied",
+  so_share_text:"Finland Job Market Dashboard: jobs, competition, pay and a forecast for every region in Finland",
+  so_post:"Ready-made post with this month's numbers", so_post_lead:"Updated automatically every month. Copy it, edit it if you like, and post it.",
+  so_copy:"Copy post", so_open_li:"Open LinkedIn",
+  so_post_text:"📊 Finland's job market, {m}:\n• Open vacancies: {v} ({p} from a year ago)\n• {j} jobseekers per vacancy\n• Registered unemployment rate: {u} %\n\nExplore every region, field and month on the free dashboard, updated automatically every month:\n{url}\n\n#Finland #JobMarket #OpenData #DataAnalytics",
   nav_home:"Home", nav_map:"Regions map", side_sub:"Updates every month", grp_explore:"Explore", grp_people:"People & places", grp_more:"More", menu:"Menu",
   hc_h:"What can I expect after my degree?", hc_lead:"Pick your field and degree. Real data in plain words, for the region you choose at the top.",
   hc_step1:"1 · Your field", hc_step2:"2 · Your degree", hc_lvl_62:"UAS degree", hc_lvl_72:"Master's degree",
@@ -727,6 +830,18 @@ const T = {
   sw_th:["Municipality", "Rate", "Unemployed", "vs year ago", "Long-term", "Vacancies"],
  },
  fi: {
+  nav_blog:"Blogi", nav_social:"Some ja jakaminen", hb_h:"Uusimmat blogissa", hb_all:"Kaikki kirjoitukset →",
+  blog_h:"Blogi", blog_lead:"Uusimmasta datasta automaattisesti kirjoitetut kuukausikatsaukset sekä artikkeleita Suomen työmarkkinoista.", blog_rss:"Seuraa RSS:llä",
+  blog_back:"Kaikki kirjoitukset", blog_only_en:"Tämä artikkeli on englanniksi.", blog_f_all:"Kaikki", blog_f_article:"Artikkelit", blog_f_report:"Kuukausikatsaukset",
+  blog_t_report:"Kuukausikatsaus", blog_t_article:"Artikkeli", blog_min:"{n} min lukuaika", blog_read:"Lue", blog_none:"Ei vielä kirjoituksia.", blog_missing:"Kirjoitusta ei löytynyt.",
+  blog_loading:"Ladataan…", blog_share:"Jaa:",
+  so_h:"Seuraa ja jaa", so_lead:"Seuraa projektia, ota yhteyttä tai jaa koontinäyttö jollekulle, joka etsii työtä tai suunnittelee opiskelua Suomessa.",
+  so_follow:"Seuraa ja ota yhteyttä", so_li:"Rabiul Islam · julkaisut ja päivitykset", so_gh:"Koodi ja data · tähti tai seuraa projektia", so_mail:"Sähköposti", so_rss:"Blogin syöte", so_rss_s:"Uusi katsaus joka kuukausi",
+  so_share:"Jaa koontinäyttö", so_share_lead:"Yksi napautus avaa sovelluksen ja linkin sivulle.", so_native:"Jaa…", so_copylink:"Kopioi linkki", so_copied:"Kopioitu",
+  so_share_text:"Suomen työmarkkinat -koontinäyttö: työpaikat, kilpailu, palkat ja ennuste jokaiselle maakunnalle",
+  so_post:"Valmis julkaisu tämän kuun luvuilla", so_post_lead:"Päivittyy automaattisesti kuukausittain. Kopioi, muokkaa halutessasi ja julkaise.",
+  so_copy:"Kopioi julkaisu", so_open_li:"Avaa LinkedIn",
+  so_post_text:"📊 Suomen työmarkkinat, {m}:\n• Avoimet työpaikat: {v} ({p} vuodentakaisesta)\n• {j} työnhakijaa avointa paikkaa kohden\n• Rekisteröity työttömyysaste: {u} %\n\nTutki jokaista maakuntaa, alaa ja kuukautta ilmaisella koontinäytöllä, joka päivittyy automaattisesti:\n{url}\n\n#Suomi #Työmarkkinat #AvoinData #Data",
   nav_home:"Etusivu", nav_map:"Aluekartta", side_sub:"Päivittyy kuukausittain", grp_explore:"Tutki", grp_people:"Ihmiset ja alueet", grp_more:"Lisää", menu:"Valikko",
   hc_h:"Mitä voin odottaa tutkinnon jälkeen?", hc_lead:"Valitse alasi ja tutkintosi. Oikeaa dataa selkokielellä, ylhäältä valitsemallesi alueelle.",
   hc_step1:"1 · Alasi", hc_step2:"2 · Tutkintosi", hc_lvl_62:"AMK-tutkinto", hc_lvl_72:"Ylempi korkeakoulututkinto",
@@ -988,7 +1103,9 @@ async function init() {
     "foreign_population_by_area.csv", "foreign_unemployment_by_region.csv",
     "web/graduate_outcomes_summary.csv", "web/degrees_summary.csv", "foreign_graduates.csv", "foreign_graduates_by_country.csv",
     "web/field_monthly.csv", "web/summary.csv", "web/forecast_vs_actual.csv", "web/quality_report.csv", "web/field_occupations.csv", "web/field_pay.csv", "graduates_by_field.csv"];
-  const res = await Promise.all(files.map(load));
+  const [res, blog] = await Promise.all([Promise.all(files.map(load)),
+    fetch("blog/posts.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : []).catch(() => [])]);
+  D.blog = blog;
   files.forEach((f, i) => D[f.replace("web/", "").replace(".csv", "")] = res[i]);
   if (!D.vacancies_region_monthly) { $("kpis").textContent = "Could not load data."; return; }
   D.vacancies_region_monthly.forEach(r => r.RegionName = regionName(r.region, r.region_code));
@@ -1036,17 +1153,20 @@ function renderAll() {
   const lu = D.last_updated && D.last_updated[0];
   $("updated").textContent = lu ? t("updated", { m: monthName(ym(lu.latest_month)),
     d: new Date(String(lu.updated_utc).replace(" ", "T") + "Z").toLocaleDateString(LANG === "fi" ? "fi-FI" : "en-GB", { day: "numeric", month: "short", year: "numeric" }) }) : "";
-  heroExtras();
+  heroExtras(); blogRender(); socialRender();
+  if (String(location.hash).startsWith("#blog/")) openPost(decodeURIComponent(location.hash.slice(6)));
   kpis(); trend(); regionChart(); flex(); pay(); munis(); foreignStatic(); foreignGraduates();
   regional();
 }
 function regional() { homeCompass(); mapView(); whatChanged(); compass(); forecastSection(); forecastVsActual(); jobs(); groups(); monthHistory(); foreignMonthly(); foreignRegional(state.region); graduates(); }
 
 // ------------------------------------------------------------------ views (each menu item opens as its own tab)
-const VIEWS = ["home", "map", "overview", "compass", "forecast", "jobs", "unemployed", "history", "foreign", "graduates", "pay", "regions", "southwest", "about"];
+const VIEWS = ["home", "map", "overview", "compass", "forecast", "jobs", "unemployed", "history", "foreign", "graduates", "pay", "regions", "southwest", "blog", "social", "about"];
 const VIEW_OF = { download: "about", quality: "about", changed: "overview" };
 function showView(hash) {
-  const id = String(hash || "").replace("#", "");
+  let id = String(hash || "").replace("#", "");
+  if (id.startsWith("blog/")) { openPost(decodeURIComponent(id.slice(5))); id = "blog"; state.post = true; }
+  else if (id === "blog") { closePost(); }
   const v = VIEWS.includes(id) ? id : VIEW_OF[id] || (document.getElementById(id) && document.getElementById(id).closest("[data-view]") ? document.getElementById(id).closest("[data-view]").dataset.view : "home");
   document.querySelectorAll("[data-view]").forEach(el => el.classList.toggle("off-view", el.dataset.view !== v));
   document.querySelectorAll("#side a").forEach(a => { const h = a.getAttribute("href").slice(1);
@@ -1136,6 +1256,94 @@ function mapView() {
   ].map(c => `<div><div class="l">${c[0]}</div><div class="v">${c[1]}</div><div class="s ${c[3] || ""}">${c[2]}</div></div>`).join("");
   $("mapReset").classList.toggle("hidden", !sel);
   $("mapNote").textContent = mon !== state.month ? t("map_old") : t("map_note");
+}
+
+// ------------------------------------------------------------------ blog
+state.blogTag = "all";
+const pv = p => p[LANG] || p.en || p.fi;
+const fmtDate = d => new Date(d + "T12:00:00").toLocaleDateString(LANG === "fi" ? "fi-FI" : "en-GB", { day: "numeric", month: "short", year: "numeric" });
+function postCard(p, featured) {
+  const e = pv(p);
+  return `<a class="post-card${featured ? " featured" : ""}" href="#blog/${encodeURIComponent(p.slug)}">
+    <div class="meta"><span class="tag${p.auto ? " report" : ""}">${p.auto ? t("blog_t_report") : t("blog_t_article")}</span><span>${fmtDate(p.date)}</span><span>· ${t("blog_min", { n: e.minutes })}</span></div>
+    <h3>${e.title}</h3><p>${e.summary}</p><span class="more">${t("blog_read")} →</span></a>`;
+}
+function blogRender() {
+  const posts = D.blog || [];
+  $("blogFilter").innerHTML = ["all", "article", "report"].map(k => `<button type="button" class="${k === state.blogTag ? "on" : ""}" data-k="${k}">${t("blog_f_" + k)}</button>`).join("");
+  $("blogFilter").querySelectorAll("button").forEach(b => b.onclick = () => { state.blogTag = b.dataset.k; blogRender(); });
+  const list = posts.filter(p => state.blogTag === "all" || (state.blogTag === "report") === !!p.auto);
+  $("blogList").innerHTML = list.length ? list.map((p, i) => postCard(p, i === 0 && state.blogTag === "all")).join("") : `<p class="note">${t("blog_none")}</p>`;
+  $("homeBlog").innerHTML = posts.slice(0, 3).map(p => postCard(p, false)).join("");
+  $("homeBlogBox").classList.toggle("hidden", !posts.length);
+}
+// small Markdown formatter, used if the Markdown library could not load
+function mdLite(md) {
+  const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const inline = x => esc(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>")
+    .replace(/\[([^\]]+)\]\((https?:[^)\s]+|#[^)\s]*|[^)\s:]+)\)/g, '<a href="$2">$1</a>');
+  let out = "", list = null;
+  const close = () => { if (list) { out += `</${list}>`; list = null; } };
+  md.split(/\n/).forEach(l => {
+    let m;
+    if ((m = l.match(/^(#{1,3})\s+(.*)/))) { close(); const h = m[1].length === 3 ? 3 : 2; out += `<h${h}>${inline(m[2])}</h${h}>`; }
+    else if ((m = l.match(/^\s*[-*]\s+(.*)/))) { if (list !== "ul") { close(); out += "<ul>"; list = "ul"; } out += `<li>${inline(m[1])}</li>`; }
+    else if ((m = l.match(/^\s*\d+\.\s+(.*)/))) { if (list !== "ol") { close(); out += "<ol>"; list = "ol"; } out += `<li>${inline(m[1])}</li>`; }
+    else if (l.trim()) { close(); out += `<p>${inline(l)}</p>`; }
+    else close();
+  });
+  close(); return out;
+}
+function closePost() { $("blogPost").classList.add("hidden"); $("blogListWrap").classList.remove("hidden"); state.post = false; }
+async function openPost(slug) {
+  const p = (D.blog || []).find(x => x.slug === slug);
+  $("blogListWrap").classList.add("hidden"); $("blogPost").classList.remove("hidden");
+  if (!p) { $("postTitle").textContent = t("blog_missing"); $("postBody").innerHTML = ""; $("postMeta").innerHTML = ""; $("postShare").innerHTML = ""; return; }
+  const e = pv(p);
+  $("postTitle").textContent = e.title;
+  $("postMeta").innerHTML = `<span class="tag${p.auto ? " report" : ""}">${p.auto ? t("blog_t_report") : t("blog_t_article")}</span><span>${fmtDate(p.date)}</span><span>· ${t("blog_min", { n: e.minutes })}</span>${p.auto ? "" : " <span>· Rabiul Islam</span>"}`;
+  $("postLangNote").classList.toggle("hidden", !!p[LANG]);
+  $("postBody").innerHTML = `<p class="note">${t("blog_loading")}</p>`;
+  try {
+    const md = (await (await fetch(e.file, { cache: "no-cache" })).text()).replace(/^---[\s\S]*?---\s*/, "");
+    const html = window.marked ? marked.parse(md) : mdLite(md);
+    $("postBody").innerHTML = window.DOMPurify ? DOMPurify.sanitize(html) : html.replace(/<script[\s\S]*?<\/script>/gi, "");
+    $("postBody").querySelectorAll("a[href^='http']").forEach(a => { if (!a.href.startsWith(location.origin)) { a.target = "_blank"; a.rel = "noopener"; } });
+  } catch (err) { $("postBody").innerHTML = `<p class="note">${t("blog_missing")}</p>`; }
+  const url = location.origin + location.pathname + "#blog/" + encodeURIComponent(slug);
+  $("postShare").innerHTML = `<b style="margin-right:4px">${t("blog_share")}</b>` + shareButtons(url, e.title);
+  bindShare($("postShare"), url, e.title);
+}
+
+// ------------------------------------------------------------------ social & share
+const SHARE = [
+  ["LinkedIn", "#0A66C2", "in", (u, x) => "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(u)],
+  ["X", "#000000", "X", (u, x) => "https://twitter.com/intent/tweet?text=" + encodeURIComponent(x) + "&url=" + encodeURIComponent(u)],
+  ["Facebook", "#1877F2", "f", (u, x) => "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(u)],
+  ["WhatsApp", "#1FA855", "W", (u, x) => "https://wa.me/?text=" + encodeURIComponent(x + " " + u)],
+  ["Email", "#4d5560", "@", (u, x) => "mailto:?subject=" + encodeURIComponent(x) + "&body=" + encodeURIComponent(u)]];
+function shareButtons(url, text) {
+  return (navigator.share ? `<button type="button" class="sbtn" data-native="1"><i style="background:var(--accent)">↗</i>${t("so_native")}</button>` : "") +
+    SHARE.map(s => `<a class="sbtn" href="${s[3](url, text)}" target="_blank" rel="noopener"><i style="background:${s[1]}">${s[2]}</i>${s[0] === "Email" ? t("so_mail") : s[0]}</a>`).join("") +
+    `<button type="button" class="sbtn" data-copy="1"><i style="background:#185FA5">⧉</i>${t("so_copylink")}</button>`;
+}
+function bindShare(box, url, text) {
+  const n = box.querySelector("[data-native]"); if (n) n.onclick = () => navigator.share({ title: text, url }).catch(() => {});
+  const c = box.querySelector("[data-copy]"); if (c) c.onclick = () => copyText(url, c, t("so_copied"));
+}
+function copyText(txt, btn, ok) {
+  const done = () => { const o = btn.innerHTML; btn.textContent = "✓ " + ok; setTimeout(() => btn.innerHTML = o, 1800); };
+  if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, () => { prompt("", txt); });
+  else { prompt("", txt); }
+}
+function socialRender() {
+  const site = location.origin + location.pathname;
+  $("siteShare").innerHTML = shareButtons(site, t("so_share_text"));
+  bindShare($("siteShare"), site, t("so_share_text"));
+  const r = (D.summary || []).filter(x => x.RegionName === "Whole country").sort((a, b) => a.month_code.localeCompare(b.month_code)).pop();
+  if (r) $("postText").value = t("so_post_text", { m: monthName(ym(r.month_code)), v: fmt(r.vacancies), p: pct(r.vac_yoy), j: num(r.jpv), u: r.rate != null ? num(r.rate) : "–", url: site });
+  $("copyPost").onclick = () => copyText($("postText").value, $("copyPost"), t("so_copied"));
+  $("postLinkedIn").href = "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(site);
 }
 
 // ------------------------------------------------------------------ month selection

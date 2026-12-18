@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "why-i-built-this",
+  "date": "2026-12-19",
+  "auto": false,
+  "en": {
+   "title": "Why I built a dashboard of Finland's job market",
+   "summary": "Finland's job market data is open, but spread over many tables. Here is why I built one place for it, how it works, and what surprised me.",
+   "tags": "Article",
+   "minutes": 2,
+   "file": "blog/posts/why-i-built-this.en.md"
+  }
+ },
+ {
+  "slug": "report-2026-10",
+  "date": "2026-10-28",
+  "auto": true,
+  "en": {
+   "title": "Finland's job market in October 2026: vacancies −5.1 %",
+   "summary": "Open vacancies fell 5.1 % from a year ago to 51 944, with 11.1 jobseekers per vacancy.",
+   "tags": "Monthly report",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-10.en.md"
+  },
+  "fi": {
+   "title": "Työmarkkinat lokakuussa 2026: avoimet paikat −5,1 %",
+   "summary": "Avoimet työpaikat vähenivät 5,1 % vuodentakaisesta 51 944 paikkaan; työnhakijoita oli 11,1 paikkaa kohden.",
+   "tags": "Kuukausikatsaus",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-10.fi.md"
+  }
+ },
+ {
+  "slug": "report-2026-09",
+  "date": "2026-09-28",
+  "auto": true,
+  "en": {
+   "title": "Finland's job market in September 2026: vacancies −5.7 %",
+   "summary": "Open vacancies fell 5.7 % from a year ago to 54 469, with 10.6 jobseekers per vacancy.",
+   "tags": "Monthly report",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-09.en.md"
+  },
+  "fi": {
+   "title": "Työmarkkinat syyskuussa 2026: avoimet paikat −5,7 %",
+   "summary": "Avoimet työpaikat vähenivät 5,7 % vuodentakaisesta 54 469 paikkaan; työnhakijoita oli 10,6 paikkaa kohden.",
+   "tags": "Kuukausikatsaus",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-09.fi.md"
+  }
+ },
+ {
+  "slug": "report-2026-08",
+  "date": "2026-08-28",
+  "auto": true,
+  "en": {
+   "title": "Finland's job market in August 2026: vacancies −3.4 %",
+   "summary": "Open vacancies fell 3.4 % from a year ago to 53 901, with 11.4 jobseekers per vacancy.",
+   "tags": "Monthly report",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-08.en.md"
+  },
+  "fi": {
+   "title": "Työmarkkinat elokuussa 2026: avoimet paikat −3,4 %",
+   "summary": "Avoimet työpaikat vähenivät 3,4 % vuodentakaisesta 53 901 paikkaan; työnhakijoita oli 11,4 paikkaa kohden.",
+   "tags": "Kuukausikatsaus",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-08.fi.md"
+  }
+ },
+ {
+  "slug": "report-2026-07",
+  "date": "2026-07-28",
+  "auto": true,
+  "en": {
+   "title": "Finland's job market in July 2026: vacancies +2.1 %",
+   "summary": "Open vacancies rose 2.1 % from a year ago to 50 245, with 11.6 jobseekers per vacancy.",
+   "tags": "Monthly report",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-07.en.md"
+  },
+  "fi": {
+   "title": "Työmarkkinat heinäkuussa 2026: avoimet paikat +2,1 %",
+   "summary": "Avoimet työpaikat lisääntyivät 2,1 % vuodentakaisesta 50 245 paikkaan; työnhakijoita oli 11,6 paikkaa kohden.",
+   "tags": "Kuukausikatsaus",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-07.fi.md"
+  }
+ },
+ {
+  "slug": "report-2026-06",
+  "date": "2026-06-28",
+  "auto": true,
+  "en": {
+   "title": "Finland's job market in June 2026: vacancies −12.8 %",
+   "summary": "Open vacancies fell 12.8 % from a year ago to 55 531, with 10.8 jobseekers per vacancy.",
+   "tags": "Monthly report",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-06.en.md"
+  },
+  "fi": {
+   "title": "Työmarkkinat kesäkuussa 2026: avoimet paikat −12,8 %",
+   "summary": "Avoimet työpaikat vähenivät 12,8 % vuodentakaisesta 55 531 paikkaan; työnhakijoita oli 10,8 paikkaa kohden.",
+   "tags": "Kuukausikatsaus",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-06.fi.md"
+  }
+ },
+ {
+  "slug": "report-2026-05",
+  "date": "2026-05-28",
+  "auto": true,
+  "en": {
+   "title": "Finland's job market in May 2026: vacancies −27.0 %",
+   "summary": "Open vacancies fell 27.0 % from a year ago to 62 039, with 9.7 jobseekers per vacancy.",
+   "tags": "Monthly report",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-05.en.md"
+  },
+  "fi": {
+   "title": "Työmarkkinat toukokuussa 2026: avoimet paikat −27,0 %",
+   "summary": "Avoimet työpaikat vähenivät 27,0 % vuodentakaisesta 62 039 paikkaan; työnhakijoita oli 9,7 paikkaa kohden.",
+   "tags": "Kuukausikatsaus",
+   "minutes": 1,
+   "file": "blog/posts/report-2026-05.fi.md"
+  }
+ }
+]
